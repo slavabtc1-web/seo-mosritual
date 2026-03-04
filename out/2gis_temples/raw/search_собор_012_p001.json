@@ -1,0 +1,1518 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076178494858",
+          "components": [
+            {
+              "number": "1Б/1",
+              "street": "улица Яблочкова",
+              "street_id": "5067288315167399",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "300053"
+        },
+        "address_name": "улица Яблочкова, 1Б/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073745",
+            "name": "Тула городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "5067172351050327",
+            "is_default": true,
+            "name": "Тула",
+            "type": "city"
+          },
+          {
+            "id": "5067159466147842",
+            "name": "Пролетарский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "residential_quarter",
+            "id": "70030076281759743",
+            "name": "Глушанки квартал",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Храм Нектария Эгинского",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тула, улица Яблочкова, 1Б/1",
+        "full_name": "Тула, Храм Нектария Эгинского",
+        "id": "70000001062488778",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.705154 54.197477,37.705089 54.208815)"
+                ],
+                "points": [
+                  "POINT(37.705089379133419 54.20881505658388)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.704936 54.208813,37.705089 54.208815)"
+                ]
+              },
+              "id": "70030076403799877",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076334850658"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 440,
+              "id": "5067335559807345",
+              "name": "Онкологический диспансер",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь святителя Нектария Эгинского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001062488777",
+          "name": "Храм в честь святителя Нектария Эгинского",
+          "primary": "Храм в честь святителя Нектария Эгинского"
+        },
+        "point": {
+          "lat": 54.208816,
+          "lon": 37.705181
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "12:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "12:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "12:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "12:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "12:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076149137497",
+          "components": [
+            {
+              "number": "33",
+              "street": "Красная площадь",
+              "street_id": "70030076134120573",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301320"
+        },
+        "address_name": "Красная площадь, 33",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073750",
+            "name": "Веневский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "venyov",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128016228",
+            "name": "Венев",
+            "type": "city"
+          }
+        ],
+        "building_name": "Колокольня Никольской церкви",
+        "flags": {
+          "has_model": {},
+          "photos": true
+        },
+        "full_address_name": "Венев (город Венёв ГП, Веневский муниципальный район), Красная площадь, 33",
+        "full_name": "Венев, Колокольня Никольской церкви",
+        "id": "70000001062025821",
+        "links": {
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.307417 54.615668,38.271178 54.348901)"
+                ],
+                "points": [
+                  "POINT(38.271178386107273 54.348901398561104)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.271039 54.34894,38.271178 54.348901)"
+                ]
+              },
+              "id": "70030076390506471",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076194312341"
+            },
+            {
+              "id": "70030076250476552"
+            },
+            {
+              "id": "70030076250476553"
+            },
+            {
+              "id": "70030076194309262"
+            },
+            {
+              "id": "70030076175562554"
+            },
+            {
+              "id": "70030076250476554"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 220,
+              "id": "70030076149798770",
+              "name": "Гостиница",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Колокольня Никольской церкви",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001062025820",
+          "name": "Колокольня Никольской церкви",
+          "primary": "Колокольня Никольской церкви"
+        },
+        "point": {
+          "lat": 54.34883,
+          "lon": 38.271147
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076150010199",
+          "components": [
+            {
+              "number": "58",
+              "street": "улица Володарского",
+              "street_id": "70030076133675925",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301320"
+        },
+        "address_name": "улица Володарского, 58",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073750",
+            "name": "Веневский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "venyov",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128016228",
+            "name": "Венев",
+            "type": "city"
+          }
+        ],
+        "building_name": "Собор Воскресения Христова",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Венев (город Венёв ГП, Веневский муниципальный район), улица Володарского, 58",
+        "full_name": "Венев, Собор Воскресения Христова",
+        "id": "70000001050183322",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в 1803 г.",
+              "description": "Воскресенский собор является памятником истории и культуры регионального назначения 1803-1825 г.",
+              "id": "70030076406217069",
+              "name": "Собор Воскресения Христова",
+              "subtype_name": "интересное здание"
+            },
+            {
+              "description": "Надпись на доске: \"Здесь в декабре 1941 года немецко-фашистскими захватчиками были зверски замучены красноармейцы-защитники города Венева. Подвиг их бессмертен.\"",
+              "id": "70030076827124718",
+              "name": "Памятная доска",
+              "subtype_name": "памятная доска"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.292517 54.542931,38.273046 54.346559)"
+                ],
+                "points": [
+                  "POINT(38.273046163246022 54.346559343775432)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.272901 54.346588,38.273046 54.346559)"
+                ]
+              },
+              "id": "70030076496632496",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 370,
+              "id": "70030076149798770",
+              "name": "Гостиница",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Собор Воскресения Христова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050183321",
+          "name": "Собор Воскресения Христова",
+          "primary": "Собор Воскресения Христова"
+        },
+        "point": {
+          "lat": 54.346517,
+          "lon": 38.273159
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076149137029",
+          "components": [
+            {
+              "number": "32",
+              "street": "Красная площадь",
+              "street_id": "70030076134120573",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301320"
+        },
+        "address_name": "Красная площадь, 32",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073750",
+            "name": "Веневский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "venyov",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128016228",
+            "name": "Венев",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Венев (город Венёв ГП, Веневский муниципальный район), Красная площадь, 32",
+        "full_name": "Венев, Красная площадь, 32",
+        "id": "70000001029690044",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1766 г.",
+              "id": "70030076150117090",
+              "name": "Богоявленская церковь",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.286237 54.503043,38.274202 54.348366)"
+                ],
+                "points": [
+                  "POINT(38.274201756027516 54.34836622451602)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.274053 54.348389,38.274202 54.348366)"
+                ]
+              },
+              "id": "70030076191560111",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 440,
+              "id": "70030076149798770",
+              "name": "Гостиница",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Богоявленский храм, г. Венев",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001029690043",
+          "name": "Богоявленский храм, г. Венев",
+          "primary": "Богоявленский храм"
+        },
+        "point": {
+          "lat": 54.348347,
+          "lon": 38.274336
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "17:00",
+                "to": "18:30"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "09:30"
+              },
+              {
+                "from": "17:00",
+                "to": "18:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "09:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236027386",
+          "components": [
+            {
+              "number": "74а",
+              "street": "деревня Медвенка",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301118"
+        },
+        "address_name": "деревня Медвенка, 74а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073745",
+            "name": "Тула городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "5067172351049758",
+            "name": "д. Медвенка",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Николая Чудотворца д. Медвенка",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Медвенка, деревня Медвенка, 74а",
+        "full_name": "Медвенка, Церковь Николая Чудотворца д. Медвенка",
+        "id": "70000001006140041",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Основана в 1773 г.",
+              "id": "5067245365494920",
+              "name": "Церковь святителя Николая Чудотворца",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.766386 53.913624,37.70588 54.256191)"
+                ],
+                "points": [
+                  "POINT(37.70587989658344 54.25619073573035)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.70575 54.256143,37.70588 54.256191)"
+                ]
+              },
+              "id": "70030076181456674",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 850,
+              "id": "5067335559807342",
+              "name": "д. Медвенка",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001006140042",
+          "name": "Церковь Николая Чудотворца",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 54.25629,
+          "lon": 37.706154
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "11:00"
+              },
+              {
+                "from": "17:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076149135411",
+          "components": [
+            {
+              "number": "7а",
+              "street": "улица Бундурина",
+              "street_id": "70030076133674987",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301320"
+        },
+        "address_name": "улица Бундурина, 7а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073750",
+            "name": "Веневский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "venyov",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128016228",
+            "name": "Венев",
+            "type": "city"
+          }
+        ],
+        "building_name": "Иоанно-Предтеченский храм",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Венев (город Венёв ГП, Веневский муниципальный район), улица Бундурина, 7а",
+        "full_name": "Венев, Иоанно-Предтеченский храм",
+        "id": "70000001029696571",
+        "links": {
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.793713 55.197497,38.260693 54.351394)"
+                ],
+                "points": [
+                  "POINT(38.260692980616454 54.351393922207706)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.260746 54.351478,38.260693 54.351394)"
+                ]
+              },
+              "id": "70030076192056322",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076990102932"
+            },
+            {
+              "id": "70030076990102934"
+            },
+            {
+              "id": "70030076258902276"
+            },
+            {
+              "id": "70030077120101007"
+            },
+            {
+              "id": "70030076258790925"
+            },
+            {
+              "id": "70030076646615801"
+            },
+            {
+              "id": "70030076646615804"
+            },
+            {
+              "id": "70030076646445209"
+            },
+            {
+              "id": "70030076258892037"
+            },
+            {
+              "id": "70030076149635743"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 310,
+              "id": "70030076149702681",
+              "name": "Автостанция Венев",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Иоанно-Предтеченский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001029696570",
+          "name": "Иоанно-Предтеченский храм",
+          "primary": "Иоанно-Предтеченский храм"
+        },
+        "point": {
+          "lat": 54.351407,
+          "lon": 38.260527
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076150167726",
+          "components": [
+            {
+              "number": "10а",
+              "street": "Школьная улица",
+              "street_id": "70030076150284995",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301320"
+        },
+        "address_name": "Школьная улица, 10а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073750",
+            "name": "Веневский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "70030076128016431",
+            "name": "с. Хавки",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Хавки (Центральное СП, Веневский муниципальный район), Школьная улица, 10а",
+        "full_name": "Хавки, Школьная улица, 10а",
+        "id": "70000001029698005",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.215498 54.240087,38.211675 54.327442)"
+                ],
+                "points": [
+                  "POINT(38.211675239328606 54.327441930665742)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.211523 54.327429,38.211675 54.327442)"
+                ]
+              },
+              "id": "70030076171365064",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ]
+        },
+        "name": "Храм Рождества Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001029698004",
+          "name": "Храм Рождества Пресвятой Богородицы",
+          "primary": "Храм Рождества Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.327451,
+          "lon": 38.211922
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "10:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236006291",
+          "components": [
+            {
+              "number": "10а",
+              "street": "Лесная улица",
+              "street_id": "5067288315172179",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301320"
+        },
+        "address_name": "Лесная улица, 10а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073750",
+            "name": "Веневский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "5067172351050020",
+            "name": "с. Борщевое",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Собор Иверской иконы Божией Матери в Успенско-Иверском монастыре",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Борщевое (Центральное СП, Веневский муниципальный район), Лесная улица, 10а",
+        "full_name": "Борщевое, Собор Иверской иконы Божией Матери в Успенско-Иверском монастыре",
+        "id": "70000001029698252",
+        "links": {
+          "attractions": [
+            {
+              "id": "5067245365494906",
+              "name": "Собор Иверской иконы Божией Матери в Успенско-Иверском монастыре",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.168729 54.020446,38.14302 54.245739)"
+                ],
+                "points": [
+                  "POINT(38.14301987677225 54.245738621900742)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.142877 54.245706,38.14302 54.245739)"
+                ]
+              },
+              "id": "70030076336232494",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 320,
+              "id": "5067335602669143",
+              "name": "Борщевое",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь иконы Божией Матери Иверская",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001029698251",
+          "name": "Храм в честь иконы Божией Матери Иверская",
+          "primary": "Храм в честь иконы Божией Матери Иверская"
+        },
+        "point": {
+          "lat": 54.24584,
+          "lon": 38.143449
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "10:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236035342",
+          "components": [
+            {
+              "number": "2Б",
+              "street": "улица Фёдорова",
+              "street_id": "5067288315170655",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301111"
+        },
+        "address_name": "улица Фёдорова, 2Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073745",
+            "name": "Тула городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "5067172351049915",
+            "name": "пос. Рождественский",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Православный храм Рождества Христова",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рождественский, улица Фёдорова, 2Б",
+        "full_name": "Рождественский, Православный храм Рождества Христова",
+        "id": "70000001031394661",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.607769 54.053336,37.578392 54.29394)"
+                ],
+                "points": [
+                  "POINT(37.578391979608014 54.293940006320533)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.578251 54.293905,37.578392 54.29394)"
+                ]
+              },
+              "id": "70030076158288995",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076149490436"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 200,
+              "id": "70030076963764328",
+              "name": "Храм Рождества Христова",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Православный храм Рождества Христова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001031394660",
+          "name": "Православный храм Рождества Христова",
+          "primary": "Православный храм Рождества Христова"
+        },
+        "point": {
+          "lat": 54.293983,
+          "lon": 37.578545
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076155134019",
+          "components": [
+            {
+              "number": "190/1",
+              "street": "Комсомольская улица",
+              "street_id": "5067288315167027",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "300020"
+        },
+        "address_name": "Комсомольская улица, 190/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073745",
+            "name": "Тула городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "5067172351050327",
+            "is_default": true,
+            "name": "Тула",
+            "type": "city"
+          },
+          {
+            "id": "5067159466147841",
+            "name": "Зареченский район",
+            "type": "district"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тула, Комсомольская улица, 190/1",
+        "full_name": "Тула, Комсомольская улица, 190/1",
+        "id": "70000001033533617",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.168156 55.122846,37.617195 54.229334)"
+                ],
+                "points": [
+                  "POINT(37.617195247294731 54.229333682955634)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.617152 54.22942,37.617195 54.229334)"
+                ]
+              },
+              "id": "70030076168131044",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076748346189"
+            },
+            {
+              "id": "70030076920061138"
+            },
+            {
+              "id": "70030076748346190"
+            },
+            {
+              "id": "70030076920061136"
+            },
+            {
+              "id": "70030076920061020"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 430,
+              "id": "5067335559807267",
+              "name": "Токарева",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь святого благоверного великого князя Дмитрия Донского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001033533616",
+          "name": "Храм в честь святого благоверного великого князя Дмитрия Донского",
+          "primary": "Храм в честь святого благоверного великого князя Дмитрия Донского"
+        },
+        "point": {
+          "lat": 54.229269,
+          "lon": 37.61723
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 25
+  }
+}

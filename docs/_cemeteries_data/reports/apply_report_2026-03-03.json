@@ -1,0 +1,2458 @@
+{
+  "date": "2026-03-03",
+  "plan_counts": {
+    "to_set_meta": 315,
+    "skipped": 1,
+    "unresolved": 57,
+    "wp_publish_total": 373,
+    "wp_used": 372
+  },
+  "apply_counts": {
+    "success": 315,
+    "failed": 0
+  },
+  "verify_counts": {
+    "publish_total": 373,
+    "with_meta": 315
+  },
+  "backup_path": "docs/_cemeteries_data/backups/cemetery_dataset_id_before_apply_2026-03-03.json",
+  "to_set_meta": [
+    {
+      "wp_id": 11532,
+      "wp_slug": "zaman-musulmanskoe-kladbishhe",
+      "dataset_id": "103",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11526,
+      "wp_slug": "yasenevskoe-kladbishhe",
+      "dataset_id": "360",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11525,
+      "wp_slug": "chernevskoe-kladbishhe",
+      "dataset_id": "347",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11524,
+      "wp_slug": "cherkizovskoe-kladbishhe",
+      "dataset_id": "346",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11523,
+      "wp_slug": "feninskoe-kladbishhe",
+      "dataset_id": "336",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11522,
+      "wp_slug": "troice-lykovskoe-kladbishhe",
+      "dataset_id": "328",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11521,
+      "wp_slug": "tokarevskoe-kladbishhe",
+      "dataset_id": "325",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11520,
+      "wp_slug": "staro-markovskoe-kladbishhe",
+      "dataset_id": "297",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11519,
+      "wp_slug": "spasskoe-kladbishhe",
+      "dataset_id": "295",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11518,
+      "wp_slug": "spasskoe-municipalnoe-kladbishhe",
+      "dataset_id": "294",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11517,
+      "wp_slug": "rublevskoe-kladbishhe",
+      "dataset_id": "275",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11516,
+      "wp_slug": "rozhdestvenskoe-kladbishhe",
+      "dataset_id": "271",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11515,
+      "wp_slug": "rodnikovskoe-municipalnoe-kladbishhe",
+      "dataset_id": "269",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11514,
+      "wp_slug": "peredelkinskoe-kladbishhe",
+      "dataset_id": "236",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11513,
+      "wp_slug": "orlovskoe-municipalnoe-kladbishhe",
+      "dataset_id": "228",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11512,
+      "wp_slug": "orekhovskoe-kladbishhe",
+      "dataset_id": "226",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11511,
+      "wp_slug": "ozereckoe-kladbishhe",
+      "dataset_id": "221",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11510,
+      "wp_slug": "novskoe-kladbishhe",
+      "dataset_id": "219",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11509,
+      "wp_slug": "novofryazinskoe-municipalnoe-kladbishhe",
+      "dataset_id": "218",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11508,
+      "wp_slug": "novoskhodnenskoe-kladbishhe",
+      "dataset_id": "217",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11507,
+      "wp_slug": "novoderevenskoe-kladbishhe",
+      "dataset_id": "203",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11506,
+      "wp_slug": "novodeviche-kladbishhe",
+      "dataset_id": "202",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11505,
+      "wp_slug": "novaya-derevnya-kladbishhe",
+      "dataset_id": "199",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11504,
+      "wp_slug": "malakhovskoe-municipalnoe-kladbishhe",
+      "dataset_id": "170",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11503,
+      "wp_slug": "kuncevskoe-kladbishhe",
+      "dataset_id": "150",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11502,
+      "wp_slug": "municipalnoe-ivanovskoe-kladbishhe",
+      "dataset_id": "118",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11501,
+      "wp_slug": "domodedovskoe-kladbishhe",
+      "dataset_id": "91",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11500,
+      "wp_slug": "domodedovskoe-gorodskoe-kladbishhe",
+      "dataset_id": "90",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11499,
+      "wp_slug": "bolshevolzhskoe-municipalnoe-kladbishhe",
+      "dataset_id": "31",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11304,
+      "wp_slug": "yastrebkovskoe-kladbishhe",
+      "dataset_id": "361",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11303,
+      "wp_slug": "yakotskoe-kladbishhe",
+      "dataset_id": "359",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11302,
+      "wp_slug": "yakovlevskoe-kladbishhe",
+      "dataset_id": "358",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11301,
+      "wp_slug": "yazykovskoe-kladbishhe",
+      "dataset_id": "357",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11300,
+      "wp_slug": "yudinskoe-kladbishhe",
+      "dataset_id": "356",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11299,
+      "wp_slug": "kladbishhe-yudanovka",
+      "dataset_id": "355",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11298,
+      "wp_slug": "shhurovskoe-kladbishhe",
+      "dataset_id": "354",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11297,
+      "wp_slug": "shherbinskoe-centralnoe-kladbishhe",
+      "dataset_id": "353",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11296,
+      "wp_slug": "shhapovoskoe-kladbishhe",
+      "dataset_id": "352",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11295,
+      "wp_slug": "shukolovskoe-kladbishhe",
+      "dataset_id": "351",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11294,
+      "wp_slug": "shakhovskoe-kladbishhe",
+      "dataset_id": "350",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11293,
+      "wp_slug": "shaturskoe-gorodskoe-kladbishhe",
+      "dataset_id": "349",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11292,
+      "wp_slug": "chirikovo-kladbishhe",
+      "dataset_id": "348",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11290,
+      "wp_slug": "centralizovannaya-ritualnaya-sluzhba-kladbishhe",
+      "dataset_id": "344",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11289,
+      "wp_slug": "khovanskoe-severnoe-kladbishhe",
+      "dataset_id": "342",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11288,
+      "wp_slug": "khovanskoe-kladbishhe",
+      "dataset_id": "340",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11287,
+      "wp_slug": "khatminkinskoe-kladbishhe",
+      "dataset_id": "338",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11286,
+      "wp_slug": "filimonkovskoe-kladbishhe",
+      "dataset_id": "337",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11285,
+      "wp_slug": "kladbishhe-usovo",
+      "dataset_id": "335",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11284,
+      "wp_slug": "uvarovskoe-kladbishhe",
+      "dataset_id": "334",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11283,
+      "wp_slug": "turgenevskoe-kladbishhe",
+      "dataset_id": "333",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11282,
+      "wp_slug": "turaevskoe-staroobryadcheskoe-kladbishhe",
+      "dataset_id": "332",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11280,
+      "wp_slug": "troice-selcevskoe-kladbishhe",
+      "dataset_id": "329",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11279,
+      "wp_slug": "tomilinskoe-kladbishhe",
+      "dataset_id": "326",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11278,
+      "wp_slug": "tovarishhevo-1-kladbishhe",
+      "dataset_id": "324",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11276,
+      "wp_slug": "timoshkinskoe-kladbishhe",
+      "dataset_id": "322",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11275,
+      "wp_slug": "timonovskoe-kladbishhe",
+      "dataset_id": "321",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11274,
+      "wp_slug": "tarychevskoe-kladbishhe",
+      "dataset_id": "320",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11272,
+      "wp_slug": "staroskhodnenskoe-municipalnoe-kladbishhe",
+      "dataset_id": "318",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11271,
+      "wp_slug": "staroobryadcheskoe-kladbishhe",
+      "dataset_id": "317",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11270,
+      "wp_slug": "starokupavinskoe-kladbishhe",
+      "dataset_id": "316",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11269,
+      "wp_slug": "staroe-taldomskoe-kladbishhe",
+      "dataset_id": "315",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11268,
+      "wp_slug": "staroe-rastunovskoe-kladbishhe",
+      "dataset_id": "314",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11267,
+      "wp_slug": "staroe-malyshevskoe-kladbishhe",
+      "dataset_id": "313",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11266,
+      "wp_slug": "staroe-malodubenskoe-kladbishhe",
+      "dataset_id": "312",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11265,
+      "wp_slug": "staroe-lyubereckoe-municipalnoe-kladbishhe",
+      "dataset_id": "311",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11264,
+      "wp_slug": "staroe-lajkovskoe-kladbishhe",
+      "dataset_id": "310",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11263,
+      "wp_slug": "staroe-kubinskoe-kladbishhe",
+      "dataset_id": "309",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11262,
+      "wp_slug": "staroe-kriveckoe-kladbishhe",
+      "dataset_id": "308",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11261,
+      "wp_slug": "staroe-kamenskoe-kladbishhe",
+      "dataset_id": "307",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11260,
+      "wp_slug": "staroe-dubrovskoe-kladbishhe",
+      "dataset_id": "306",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11259,
+      "wp_slug": "staroe-gorodskoe-municipalnoe-kladbishhe",
+      "dataset_id": "303",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11258,
+      "wp_slug": "staroe-gorodskoe-kladbishhe",
+      "dataset_id": "302",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11255,
+      "wp_slug": "starovnukovskoe-kladbishhe",
+      "dataset_id": "299",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11254,
+      "wp_slug": "staro-pokrovskoe-kladbishhe",
+      "dataset_id": "298",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11253,
+      "wp_slug": "stanislavskoe-kladbishhe",
+      "dataset_id": "296",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11252,
+      "wp_slug": "sosenskoe-kladbishhe",
+      "dataset_id": "293",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11251,
+      "wp_slug": "sinkovskoe-kladbishhe",
+      "dataset_id": "292",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11250,
+      "wp_slug": "sidorovskoe-kladbishhe",
+      "dataset_id": "291",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11249,
+      "wp_slug": "serednevskoe-kladbishhe",
+      "dataset_id": "290",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11246,
+      "wp_slug": "kladbishhe-svitino",
+      "dataset_id": "287",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11245,
+      "wp_slug": "satino-russkoe-kladbishhe",
+      "dataset_id": "285",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11244,
+      "wp_slug": "salkovo-kladbishhe",
+      "dataset_id": "284",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11243,
+      "wp_slug": "salarevskoe-kladbishhe",
+      "dataset_id": "282",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11242,
+      "wp_slug": "kladbishhe-sadki",
+      "dataset_id": "281",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11241,
+      "wp_slug": "savvinskoe-cerkovnoe-municipalnoe-kladbishhe",
+      "dataset_id": "280",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11240,
+      "wp_slug": "saburovskoe-kladbishhe",
+      "dataset_id": "279",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11239,
+      "wp_slug": "kladbishhe-s-novyj-byt",
+      "dataset_id": "278",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11238,
+      "wp_slug": "ruzskoe-gorodskoe-kladbishhe",
+      "dataset_id": "277",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11237,
+      "wp_slug": "kladbishhe-rudnevo",
+      "dataset_id": "276",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11236,
+      "wp_slug": "roshalskoe-gorodskoe-kladbishhe",
+      "dataset_id": "274",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11235,
+      "wp_slug": "romashkovskoe-kladbishhe",
+      "dataset_id": "273",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11234,
+      "wp_slug": "kladbishhe-romancevo",
+      "dataset_id": "272",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11233,
+      "wp_slug": "kladbishhe-rozhdestvenno",
+      "dataset_id": "270",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11232,
+      "wp_slug": "rogachevskoe-kladbishhe",
+      "dataset_id": "267",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11231,
+      "wp_slug": "ritual-kladbishhe",
+      "dataset_id": "266",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11230,
+      "wp_slug": "ramenskoe-staroe-gorodskoe-kladbishhe",
+      "dataset_id": "265",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11229,
+      "wp_slug": "ramenskoe-municipalnoe-kladbishhe",
+      "dataset_id": "264",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11228,
+      "wp_slug": "ramenskaya-ritualnaya-sluzhba-kladbishhe",
+      "dataset_id": "263",
+      "reason": "matched_disambiguated"
+    },
+    {
+      "wp_id": 11227,
+      "wp_slug": "raevo-kladbishhe",
+      "dataset_id": "260",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11226,
+      "wp_slug": "puchkovskoe-kladbishhe",
+      "dataset_id": "257",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11225,
+      "wp_slug": "privokzalnoe-kladbishhe",
+      "dataset_id": "254",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11224,
+      "wp_slug": "kladbishhe-popovka",
+      "dataset_id": "252",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11223,
+      "wp_slug": "polivanovskoe-kladbishhe",
+      "dataset_id": "251",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11222,
+      "wp_slug": "pogost-mikhaila-arkhangela-kladbishhe",
+      "dataset_id": "248",
+      "reason": "matched_disambiguated"
+    },
+    {
+      "wp_id": 11221,
+      "wp_slug": "peshkovskoe-kladbishhe",
+      "dataset_id": "247",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11220,
+      "wp_slug": "petelinskoe-kladbishhe",
+      "dataset_id": "244",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11219,
+      "wp_slug": "pese-kladbishhe",
+      "dataset_id": "243",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11217,
+      "wp_slug": "perkhushkovskoe-kladbishhe",
+      "dataset_id": "241",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11216,
+      "wp_slug": "perepechinskoe-kladbishhe",
+      "dataset_id": "238",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11215,
+      "wp_slug": "peredelcevskoe-kladbishhe",
+      "dataset_id": "237",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11214,
+      "wp_slug": "panteon-zashhitnikov-otechestva-kladbishhe",
+      "dataset_id": "234",
+      "reason": "matched_disambiguated"
+    },
+    {
+      "wp_id": 11213,
+      "wp_slug": "pavlo-slobodskoe-kladbishhe",
+      "dataset_id": "233",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11212,
+      "wp_slug": "ostroveckoe-kladbishhe",
+      "dataset_id": "232",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11211,
+      "wp_slug": "kladbishhe-ostafevo",
+      "dataset_id": "231",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11210,
+      "wp_slug": "orudevskoe-kladbishhe",
+      "dataset_id": "229",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11209,
+      "wp_slug": "olyavidovskoe-kladbishhe",
+      "dataset_id": "225",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11208,
+      "wp_slug": "olgovskoe-kladbishhe",
+      "dataset_id": "224",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11207,
+      "wp_slug": "oktyabrskoe-municipalnoe-kladbishhe",
+      "dataset_id": "223",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11206,
+      "wp_slug": "oznobishino-kladbishhe",
+      "dataset_id": "222",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11204,
+      "wp_slug": "novoluzhinskoe-kladbishhe",
+      "dataset_id": "216",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11203,
+      "wp_slug": "novokarcevskoe-kladbishhe",
+      "dataset_id": "215",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11202,
+      "wp_slug": "novoe-yamskoe-kladbishhe",
+      "dataset_id": "214",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11201,
+      "wp_slug": "novoe-chekhovskoe-kladbishhe",
+      "dataset_id": "213",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11200,
+      "wp_slug": "novoe-spasskoe-kladbishhe",
+      "dataset_id": "212",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11199,
+      "wp_slug": "novoe-solnechnogorskoe-kladbishhe",
+      "dataset_id": "211",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11198,
+      "wp_slug": "novoe-podyachevskoe-kladbishhe",
+      "dataset_id": "210",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11197,
+      "wp_slug": "novoe-naro-fominskoe-kladbishhe",
+      "dataset_id": "209",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11196,
+      "wp_slug": "novoe-kubinskoe-kladbishhe",
+      "dataset_id": "208",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11195,
+      "wp_slug": "novoe-kamenskoe-kladbishhe",
+      "dataset_id": "207",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11192,
+      "wp_slug": "novogromovo-kladbishhe",
+      "dataset_id": "201",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11191,
+      "wp_slug": "novo-lyubereckoe-kladbishhe",
+      "dataset_id": "200",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11190,
+      "wp_slug": "nikolskoe-zelenogradskoe-kladbishhe",
+      "dataset_id": "198",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11189,
+      "wp_slug": "nikolsko-trubeckoe-kladbishhe",
+      "dataset_id": "192",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11188,
+      "wp_slug": "nikolo-khovanskoe-kladbishhe",
+      "dataset_id": "191",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11186,
+      "wp_slug": "nekropol-spaso-andronikova-monastyrya-kladbishhe",
+      "dataset_id": "189",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11185,
+      "wp_slug": "nekropol-donskogo-monastyrya-kladbishhe",
+      "dataset_id": "188",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11184,
+      "wp_slug": "nekrasovskoe-kladbishhe",
+      "dataset_id": "187",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11183,
+      "wp_slug": "musulmanskoe-kladbishhe",
+      "dataset_id": "184",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11182,
+      "wp_slug": "mikhnevskoe-kladbishhe",
+      "dataset_id": "183",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11181,
+      "wp_slug": "kladbishhe-mikhajlovskaya-sloboda",
+      "dataset_id": "182",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11179,
+      "wp_slug": "memorialnoe-municipalnoe-kladbishhe",
+      "dataset_id": "178",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11178,
+      "wp_slug": "mashkinskoe-kladbishhe",
+      "dataset_id": "176",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11177,
+      "wp_slug": "mamonovskoe-gorodskoe-kladbishhe",
+      "dataset_id": "173",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11176,
+      "wp_slug": "malodubenskoe-novoe-kladbishhe",
+      "dataset_id": "172",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11175,
+      "wp_slug": "mavrino-kladbishhe",
+      "dataset_id": "169",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11174,
+      "wp_slug": "lyubicheskoe-kladbishhe",
+      "dataset_id": "167",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11173,
+      "wp_slug": "lvovskoe-kladbishhe",
+      "dataset_id": "166",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11172,
+      "wp_slug": "lucinskoe-kladbishhe",
+      "dataset_id": "165",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11171,
+      "wp_slug": "lukhovickoe-gorodskoe-kladbishhe",
+      "dataset_id": "164",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11170,
+      "wp_slug": "lukoshkinskoe-kladbishhe",
+      "dataset_id": "163",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11169,
+      "wp_slug": "lotoshinskoe-staroe-kladbishhe",
+      "dataset_id": "161",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11168,
+      "wp_slug": "losino-petrovskoe-kladbishhe",
+      "dataset_id": "160",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11167,
+      "wp_slug": "lobanovskoe-kladbishhe",
+      "dataset_id": "159",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11166,
+      "wp_slug": "likhachevskoe-gorodskoe-kladbishhe",
+      "dataset_id": "158",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11165,
+      "wp_slug": "lipeckoe-kladbishhe",
+      "dataset_id": "157",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11164,
+      "wp_slug": "letovskoe-kladbishhe",
+      "dataset_id": "155",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11163,
+      "wp_slug": "lemeshovskoe-kladbishhe",
+      "dataset_id": "152",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11162,
+      "wp_slug": "kulikovskoe-kladbishhe",
+      "dataset_id": "149",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11161,
+      "wp_slug": "kuzminskoe-kladbishhe",
+      "dataset_id": "147",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11160,
+      "wp_slug": "kuznecovskoe-kladbishhe",
+      "dataset_id": "146",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11159,
+      "wp_slug": "kuvekinskoe-kladbishhe",
+      "dataset_id": "145",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11158,
+      "wp_slug": "krasnoznamenskoe-kladbishhe",
+      "dataset_id": "144",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11157,
+      "wp_slug": "krasnozavodskoe-kladbishhe",
+      "dataset_id": "143",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11156,
+      "wp_slug": "krasnoe-kladbishhe",
+      "dataset_id": "142",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11155,
+      "wp_slug": "krasnogorskoe-kladbishhe",
+      "dataset_id": "141",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11153,
+      "wp_slug": "kotelnikovskoe-municipalnoe-kladbishhe",
+      "dataset_id": "136",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11152,
+      "wp_slug": "konstantinovskoe-kladbishhe",
+      "dataset_id": "135",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11151,
+      "wp_slug": "komyaginskoe-kladbishhe",
+      "dataset_id": "134",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11150,
+      "wp_slug": "kozinskoe-kladbishhe",
+      "dataset_id": "133",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11149,
+      "wp_slug": "kobyakovskoe-kladbishhe",
+      "dataset_id": "132",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11148,
+      "wp_slug": "klyazminskoe-municipalnoe-kladbishhe",
+      "dataset_id": "131",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11147,
+      "wp_slug": "klokovo-kladbishhe",
+      "dataset_id": "130",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11146,
+      "wp_slug": "klimovskoe-kladbishhe",
+      "dataset_id": "129",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11145,
+      "wp_slug": "kladbishhe-klenovo",
+      "dataset_id": "128",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11144,
+      "wp_slug": "kirillovskoe-kladbishhe",
+      "dataset_id": "127",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11143,
+      "wp_slug": "kachalovskoe-kladbishhe",
+      "dataset_id": "126",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11142,
+      "wp_slug": "kapotnenskoe-kladbishhe",
+      "dataset_id": "125",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11141,
+      "wp_slug": "kladbishhe-isakovo",
+      "dataset_id": "122",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11140,
+      "wp_slug": "izvarinskoe-kladbishhe",
+      "dataset_id": "119",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11139,
+      "wp_slug": "zuevskoe-municipalnoe-kladbishhe",
+      "dataset_id": "115",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11138,
+      "wp_slug": "kladbishhe-zosimova-pustyn",
+      "dataset_id": "114",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11137,
+      "wp_slug": "znamenskoe-kladbishhe",
+      "dataset_id": "113",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11136,
+      "wp_slug": "zelenogradskoe-centralnoe-kladbishhe",
+      "dataset_id": "112",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11135,
+      "wp_slug": "zelenogradskoe-severnoe-kladbishhe",
+      "dataset_id": "111",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11134,
+      "wp_slug": "zvyaginskoe-kladbishhe",
+      "dataset_id": "110",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11133,
+      "wp_slug": "zvenigorodskoe-kladbishhe",
+      "dataset_id": "109",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11132,
+      "wp_slug": "zakharovskoe-kladbishhe",
+      "dataset_id": "107",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11130,
+      "wp_slug": "zaprudnenskoe-kladbishhe",
+      "dataset_id": "105",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11129,
+      "wp_slug": "zanarskoe-kladbishhe",
+      "dataset_id": "104",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11127,
+      "wp_slug": "zaborevskoe-kladbishhe",
+      "dataset_id": "102",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11126,
+      "wp_slug": "zhokhovskoe-kladbishhe",
+      "dataset_id": "101",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11125,
+      "wp_slug": "zhilinskoe-kladbishhe",
+      "dataset_id": "100",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11124,
+      "wp_slug": "zhilinskoe-municipalnoe-kladbishhe",
+      "dataset_id": "99",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11123,
+      "wp_slug": "zhestylevskoe-kladbishhe",
+      "dataset_id": "98",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11122,
+      "wp_slug": "zhegalovskoe-kladbishhe",
+      "dataset_id": "97",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11121,
+      "wp_slug": "eremino-kladbishhe",
+      "dataset_id": "96",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11120,
+      "wp_slug": "egorevskoe-kladbishhe",
+      "dataset_id": "95",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11119,
+      "wp_slug": "dyatlovskoe-kladbishhe",
+      "dataset_id": "94",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11118,
+      "wp_slug": "drozhzhinskoe-kladbishhe",
+      "dataset_id": "93",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11117,
+      "wp_slug": "dolgoprudnenskoe-yuzhnoe-kladbishhe",
+      "dataset_id": "89",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11116,
+      "wp_slug": "dmitrovskoe-kladbishhe",
+      "dataset_id": "87",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11115,
+      "wp_slug": "dedovskoe-kladbishhe",
+      "dataset_id": "86",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11114,
+      "wp_slug": "dedinovskoe-kladbishhe",
+      "dataset_id": "85",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11113,
+      "wp_slug": "devyatskoe-kladbishhe",
+      "dataset_id": "84",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11112,
+      "wp_slug": "darino-kladbishhe",
+      "dataset_id": "83",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11111,
+      "wp_slug": "danilovskoe-centralnoe-kladbishhe",
+      "dataset_id": "82",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11110,
+      "wp_slug": "kladbishhe-d-spas-kuplya",
+      "dataset_id": "80",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11109,
+      "wp_slug": "gulnevskoe-kladbishhe",
+      "dataset_id": "79",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11108,
+      "wp_slug": "grebenskoe-kladbishhe",
+      "dataset_id": "77",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11107,
+      "wp_slug": "kladbishhe-gorodskogo-poseleniya-bolshie-vyazemy",
+      "dataset_id": "76",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11106,
+      "wp_slug": "kladbishhe-gorodskogo-okruga-likino-dulevo",
+      "dataset_id": "75",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11105,
+      "wp_slug": "gorodishhenskoe-kladbishhe",
+      "dataset_id": "74",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11104,
+      "wp_slug": "vsekhsvyatskoe-kladbishhe",
+      "dataset_id": "70",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11103,
+      "wp_slug": "vostryakovskoe-yuzhnoe-iudejskoe-kladbishhe",
+      "dataset_id": "69",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11102,
+      "wp_slug": "vostryakovskoe-severnoe-kladbishhe",
+      "dataset_id": "67",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11101,
+      "wp_slug": "vorsino-kladbishhe",
+      "dataset_id": "66",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11100,
+      "wp_slug": "voronovo-kladbishhe",
+      "dataset_id": "65",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11099,
+      "wp_slug": "volodarskoe-kladbishhe",
+      "dataset_id": "64",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11098,
+      "wp_slug": "voznesenskoe-kladbishhe",
+      "dataset_id": "62",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11097,
+      "wp_slug": "vozmishhenskoe-kladbishhe",
+      "dataset_id": "61",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11096,
+      "wp_slug": "vlasovskoe-kladbishhe",
+      "dataset_id": "60",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11095,
+      "wp_slug": "vinogradovo-kladbishhe",
+      "dataset_id": "58",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11094,
+      "wp_slug": "vidnovskoe-kladbishhe",
+      "dataset_id": "57",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11093,
+      "wp_slug": "veshnyakovskoe-kladbishhe",
+      "dataset_id": "56",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11092,
+      "wp_slug": "vertkovskoe-kladbishhe",
+      "dataset_id": "55",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11091,
+      "wp_slug": "verzilovo-kladbishhe",
+      "dataset_id": "54",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11090,
+      "wp_slug": "verbilki-kladbishhe",
+      "dataset_id": "53",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11089,
+      "wp_slug": "vatutinskoe-kladbishhe",
+      "dataset_id": "51",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11088,
+      "wp_slug": "vasyunino-kladbishhe",
+      "dataset_id": "50",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11087,
+      "wp_slug": "varvarinskoe-kladbishhe",
+      "dataset_id": "49",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11086,
+      "wp_slug": "bylovskoe-kladbishhe",
+      "dataset_id": "47",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11085,
+      "wp_slug": "bykovo-kladbishhe",
+      "dataset_id": "46",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11084,
+      "wp_slug": "budennovskoe-kladbishhe",
+      "dataset_id": "42",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11083,
+      "wp_slug": "bronnickoe-gorodskoe-kladbishhe",
+      "dataset_id": "41",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11082,
+      "wp_slug": "bratskoe-kladbishhe",
+      "dataset_id": "40",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11081,
+      "wp_slug": "bratovshhina-kladbishhe",
+      "dataset_id": "39",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11080,
+      "wp_slug": "bochevinka-kladbishhe",
+      "dataset_id": "38",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11079,
+      "wp_slug": "kladbishhe-borodino",
+      "dataset_id": "37",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11078,
+      "wp_slug": "kladbishhe-bolshoe-svinore",
+      "dataset_id": "34",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11077,
+      "wp_slug": "bolshoe-pokrovskoe-kladbishhe",
+      "dataset_id": "33",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11076,
+      "wp_slug": "bolshoe-ivanovskoe-kladbishhe",
+      "dataset_id": "32",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11075,
+      "wp_slug": "kladbishhe-bogoyavlenie",
+      "dataset_id": "30",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11074,
+      "wp_slug": "bogoslovskoe-novoe-kladbishhe",
+      "dataset_id": "29",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11073,
+      "wp_slug": "belousovo-kladbishhe",
+      "dataset_id": "26",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11072,
+      "wp_slug": "belorastovskoe-kladbishhe",
+      "dataset_id": "25",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11071,
+      "wp_slug": "belopesockoe-kladbishhe",
+      "dataset_id": "24",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11070,
+      "wp_slug": "beloomutskoe-kladbishhe",
+      "dataset_id": "23",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11069,
+      "wp_slug": "belavinskoe-kladbishhe",
+      "dataset_id": "22",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11068,
+      "wp_slug": "batyushkovskoe-kladbishhe",
+      "dataset_id": "21",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11067,
+      "wp_slug": "baryshi-kladbishhe",
+      "dataset_id": "20",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11066,
+      "wp_slug": "balabanovskoe-kladbishhe",
+      "dataset_id": "19",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11065,
+      "wp_slug": "bakovskoe-kladbishhe",
+      "dataset_id": "18",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11064,
+      "wp_slug": "achkasovskoe-kladbishhe",
+      "dataset_id": "16",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11063,
+      "wp_slug": "ankudinovo-kladbishhe",
+      "dataset_id": "15",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11062,
+      "wp_slug": "andreevskoe-kladbishhe",
+      "dataset_id": "14",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 11061,
+      "wp_slug": "aksininskoe-kladbishhe",
+      "dataset_id": "10",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 11060,
+      "wp_slug": "gorodskoe-kladbishhe",
+      "dataset_id": "9",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 9282,
+      "wp_slug": "kavezinskoe-kladbishhe",
+      "dataset_id": "123",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 9281,
+      "wp_slug": "malakhovskoe-evrejjskoe-kladbishhe",
+      "dataset_id": "171",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8876,
+      "wp_slug": "gorkinskoe-kladbishhe",
+      "dataset_id": "73",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8872,
+      "wp_slug": "volkovskoe-kladbishhe",
+      "dataset_id": "63",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8870,
+      "wp_slug": "danilovskoe-musulmanskoe-kladbishhe",
+      "dataset_id": "81",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8857,
+      "wp_slug": "vostryakovskoe-centralnoe",
+      "dataset_id": "68",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 8855,
+      "wp_slug": "saltykovskoe-evrejjskoe-kladbishhe",
+      "dataset_id": "283",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8698,
+      "wp_slug": "lugovskoe-kladbishhe",
+      "dataset_id": "162",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8694,
+      "wp_slug": "penyaginskoe-kladbishhe",
+      "dataset_id": "235",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8692,
+      "wp_slug": "nevzorovskoe-kladbishhe",
+      "dataset_id": "186",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8674,
+      "wp_slug": "sverdlovskoe-kladbishhe",
+      "dataset_id": "286",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8663,
+      "wp_slug": "vagankovskoe-kladbishhe",
+      "dataset_id": "48",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8653,
+      "wp_slug": "marino-znamenskoe-kladbishhe",
+      "dataset_id": "175",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8639,
+      "wp_slug": "vvedenskoe-kladbishhe",
+      "dataset_id": "52",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8635,
+      "wp_slug": "kladbishhe-gubcevo",
+      "dataset_id": "78",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8631,
+      "wp_slug": "raevskoe-kladbishhe",
+      "dataset_id": "261",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8629,
+      "wp_slug": "petrovskoe-kladbishhe",
+      "dataset_id": "246",
+      "reason": "matched_disambiguated"
+    },
+    {
+      "wp_id": 8625,
+      "wp_slug": "medvedkovskoe-kladbishhe",
+      "dataset_id": "177",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8616,
+      "wp_slug": "ilinskoe-kladbishhe",
+      "dataset_id": "121",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8601,
+      "wp_slug": "borisovskoe-kladbishhe",
+      "dataset_id": "35",
+      "reason": "matched_disambiguated"
+    },
+    {
+      "wp_id": 8598,
+      "wp_slug": "akulovskoe-kladbishhe",
+      "dataset_id": "override-akulovskoe",
+      "reason": "exception_by_wp_id"
+    },
+    {
+      "wp_id": 8595,
+      "wp_slug": "pyatnickoe-kladbishhe",
+      "dataset_id": "259",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8593,
+      "wp_slug": "prokshinskoe-kladbishhe",
+      "dataset_id": "255",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8588,
+      "wp_slug": "preobrazhenskoe-kladbishhe",
+      "dataset_id": "253",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8584,
+      "wp_slug": "perovskoe-kladbishhe",
+      "dataset_id": "240",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8580,
+      "wp_slug": "perlovskoe-kladbishhe",
+      "dataset_id": "239",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8578,
+      "wp_slug": "nikolskoe-kladbishhe",
+      "dataset_id": "196",
+      "reason": "matched_disambiguated"
+    },
+    {
+      "wp_id": 8574,
+      "wp_slug": "nakhabinskoe-kladbishhe",
+      "dataset_id": "185",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8570,
+      "wp_slug": "miusskoe-kladbishhe",
+      "dataset_id": "181",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8568,
+      "wp_slug": "marfinskoe-kladbishhe",
+      "dataset_id": "174",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8562,
+      "wp_slug": "lianozovskoe-kladbishhe",
+      "dataset_id": "156",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8553,
+      "wp_slug": "troekurovskoe-kladbishhe",
+      "dataset_id": "327",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8544,
+      "wp_slug": "ostankinskoe-kladbishhe",
+      "dataset_id": "230",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8538,
+      "wp_slug": "bogorodskoe-kladbishhe",
+      "dataset_id": "28",
+      "reason": "matched_disambiguated"
+    },
+    {
+      "wp_id": 8526,
+      "wp_slug": "kotlyakovskoe-kladbishhe",
+      "dataset_id": "137",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8522,
+      "wp_slug": "altufevskoe-kladbishhe",
+      "dataset_id": "13",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8518,
+      "wp_slug": "purshevskoe-kladbishhe",
+      "dataset_id": "256",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8514,
+      "wp_slug": "kalitnikovskoe-kladbishhe",
+      "dataset_id": "124",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8505,
+      "wp_slug": "zakharinskoe-kladbishhe",
+      "dataset_id": "108",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8501,
+      "wp_slug": "donskoe-kladbishhe",
+      "dataset_id": "92",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8496,
+      "wp_slug": "dolgoprudnenskoe-kladbishhe-centralnoe",
+      "dataset_id": "88",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 8492,
+      "wp_slug": "golyanovskoe-kladbishhe",
+      "dataset_id": "72",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8485,
+      "wp_slug": "golovinskoe-kladbishhe",
+      "dataset_id": "71",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8481,
+      "wp_slug": "vladykinskoe-kladbishhe",
+      "dataset_id": "59",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8477,
+      "wp_slug": "butovskoe-kladbishhe",
+      "dataset_id": "45",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8473,
+      "wp_slug": "businovskoe-kladbishhe",
+      "dataset_id": "44",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8465,
+      "wp_slug": "alekseevskoe-kladbishhe",
+      "dataset_id": "12",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8459,
+      "wp_slug": "khimkinskoe-kladbishhe",
+      "dataset_id": "339",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8455,
+      "wp_slug": "rogozhskoe-kladbishhe",
+      "dataset_id": "268",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8451,
+      "wp_slug": "pykhtinskoe-kladbishhe",
+      "dataset_id": "258",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8444,
+      "wp_slug": "mitinskoe-kladbishhe",
+      "dataset_id": "180",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8440,
+      "wp_slug": "lyublinskoe-kladbishhe",
+      "dataset_id": "168",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8436,
+      "wp_slug": "rakitki-kladbishhe",
+      "dataset_id": "262",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 8432,
+      "wp_slug": "bulatnikovskoe-kladbishhe",
+      "dataset_id": "43",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8428,
+      "wp_slug": "babushkinskoe-kladbishhe",
+      "dataset_id": "17",
+      "reason": "matched_exact"
+    },
+    {
+      "wp_id": 8416,
+      "wp_slug": "kuzminskoe-musulmanskoe-kladbishhe",
+      "dataset_id": "148",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 8395,
+      "wp_slug": "khovanskoe-kladbishhe-zapadnoe",
+      "dataset_id": "341",
+      "reason": "matched_normalized"
+    },
+    {
+      "wp_id": 8386,
+      "wp_slug": "alabushevskoe-kladbishhe-5",
+      "dataset_id": "11",
+      "reason": "matched_exact"
+    }
+  ],
+  "skipped": [
+    {
+      "wp_id": 11059,
+      "wp_slug": "kladbishhe",
+      "reason": "skip_list"
+    }
+  ],
+  "unresolved": [
+    {
+      "wp_id": 11542,
+      "wp_slug": "centralnoe-gorodskoe-kladbishhe-ramenskogo-gorodskogo-okruga-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11541,
+      "wp_slug": "khovrino-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11540,
+      "wp_slug": "stolichnoe-kladbishhe-domashnikh-zhivotnykh-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11539,
+      "wp_slug": "peselencheskoe-kladbishhe-derevni-grebnevo-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11538,
+      "wp_slug": "noginskoe-gorodskoe-kladbishhe-2-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11537,
+      "wp_slug": "misailovskoe-municipalnoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11536,
+      "wp_slug": "laikovskoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11535,
+      "wp_slug": "krasnaya-gorka-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11534,
+      "wp_slug": "izmailovskoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11533,
+      "wp_slug": "zaraiskoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11291,
+      "wp_slug": "centralnoe-gorodskoe-kladbishhe-ramenskogo-gorodskogo-okruga",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11281,
+      "wp_slug": "troickoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 11277,
+      "wp_slug": "tikhaya-roshha-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 11273,
+      "wp_slug": "stolichnoe-kladbishhe-domashnikh-zhivotnykh",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11257,
+      "wp_slug": "staroe-kladbishhe-2",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 11256,
+      "wp_slug": "staroe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 11248,
+      "wp_slug": "seleckoe-kladbishhe-2",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11247,
+      "wp_slug": "seleckoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11218,
+      "wp_slug": "peselencheskoe-kladbishhe-derevni-grebnevo",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11205,
+      "wp_slug": "noginskoe-gorodskoe-kladbishhe-2",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11194,
+      "wp_slug": "novoe-voskresenskoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11193,
+      "wp_slug": "novoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 11187,
+      "wp_slug": "nikolo-arkhangelskoe-kladbishhe-2",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11180,
+      "wp_slug": "misajlovskoe-municipalnoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11154,
+      "wp_slug": "krasnoarmejskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 11131,
+      "wp_slug": "zarajskoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 11128,
+      "wp_slug": "zaman-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8851,
+      "wp_slug": "ivanovskoe-kladbishhe-2",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 8704,
+      "wp_slug": "novofryazinskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8702,
+      "wp_slug": "novoselkovskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8700,
+      "wp_slug": "krasnopolyanskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8696,
+      "wp_slug": "kladbishhe-kiovo",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8690,
+      "wp_slug": "kladbishhe-krasnaya-gorka",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 8688,
+      "wp_slug": "staroe-dzerzhinskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8685,
+      "wp_slug": "novoe-dzerzhinskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8679,
+      "wp_slug": "penyaginskogo-kladbishha",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8670,
+      "wp_slug": "kladbishhe-matvejjkovo",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8649,
+      "wp_slug": "pushkinskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8618,
+      "wp_slug": "lajjkovskoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 8614,
+      "wp_slug": "voskresenskoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 8612,
+      "wp_slug": "vinogradovskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8606,
+      "wp_slug": "vasilevskoe-staroobryadcheskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8603,
+      "wp_slug": "bykovskoe-kladbishhe-bykovo",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8566,
+      "wp_slug": "malakhovskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8560,
+      "wp_slug": "kladbishhe-khovrino",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 8540,
+      "wp_slug": "kladbishhe-veshki",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8534,
+      "wp_slug": "pokrovskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8530,
+      "wp_slug": "leonovskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8509,
+      "wp_slug": "izmajjlovskoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 8469,
+      "wp_slug": "armyanskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8450,
+      "wp_slug": "nikolo-arkhangelskoe-kladbishhe-vostochnoe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 8446,
+      "wp_slug": "nikolo-arkhangelskoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 8424,
+      "wp_slug": "danilovskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8412,
+      "wp_slug": "ivanovskoe-kladbishhe",
+      "reason": "duplicate_conflict"
+    },
+    {
+      "wp_id": 8408,
+      "wp_slug": "khovanskoe-kladbishhe-centralnoe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8403,
+      "wp_slug": "perepechinskoe-centralnaya-territoriya-kladbishhe",
+      "reason": "unmatched_v2"
+    },
+    {
+      "wp_id": 8400,
+      "wp_slug": "novobogorodskoe-kladbishhe",
+      "reason": "unmatched_v2"
+    }
+  ],
+  "failed": [],
+  "verify_sample_50": [
+    {
+      "wp_id": 8386,
+      "slug": "alabushevskoe-kladbishhe-5",
+      "cemetery_dataset_id": "11"
+    },
+    {
+      "wp_id": 8395,
+      "slug": "khovanskoe-kladbishhe-zapadnoe",
+      "cemetery_dataset_id": "341"
+    },
+    {
+      "wp_id": 8400,
+      "slug": "novobogorodskoe-kladbishhe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8403,
+      "slug": "perepechinskoe-centralnaya-territoriya-kladbishhe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8408,
+      "slug": "khovanskoe-kladbishhe-centralnoe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8412,
+      "slug": "ivanovskoe-kladbishhe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8416,
+      "slug": "kuzminskoe-musulmanskoe-kladbishhe",
+      "cemetery_dataset_id": "148"
+    },
+    {
+      "wp_id": 8424,
+      "slug": "danilovskoe-kladbishhe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8428,
+      "slug": "babushkinskoe-kladbishhe",
+      "cemetery_dataset_id": "17"
+    },
+    {
+      "wp_id": 8432,
+      "slug": "bulatnikovskoe-kladbishhe",
+      "cemetery_dataset_id": "43"
+    },
+    {
+      "wp_id": 8436,
+      "slug": "rakitki-kladbishhe",
+      "cemetery_dataset_id": "262"
+    },
+    {
+      "wp_id": 8440,
+      "slug": "lyublinskoe-kladbishhe",
+      "cemetery_dataset_id": "168"
+    },
+    {
+      "wp_id": 8444,
+      "slug": "mitinskoe-kladbishhe",
+      "cemetery_dataset_id": "180"
+    },
+    {
+      "wp_id": 8446,
+      "slug": "nikolo-arkhangelskoe-kladbishhe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8450,
+      "slug": "nikolo-arkhangelskoe-kladbishhe-vostochnoe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8451,
+      "slug": "pykhtinskoe-kladbishhe",
+      "cemetery_dataset_id": "258"
+    },
+    {
+      "wp_id": 8455,
+      "slug": "rogozhskoe-kladbishhe",
+      "cemetery_dataset_id": "268"
+    },
+    {
+      "wp_id": 8459,
+      "slug": "khimkinskoe-kladbishhe",
+      "cemetery_dataset_id": "339"
+    },
+    {
+      "wp_id": 8465,
+      "slug": "alekseevskoe-kladbishhe",
+      "cemetery_dataset_id": "12"
+    },
+    {
+      "wp_id": 8469,
+      "slug": "armyanskoe-kladbishhe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8473,
+      "slug": "businovskoe-kladbishhe",
+      "cemetery_dataset_id": "44"
+    },
+    {
+      "wp_id": 8477,
+      "slug": "butovskoe-kladbishhe",
+      "cemetery_dataset_id": "45"
+    },
+    {
+      "wp_id": 8481,
+      "slug": "vladykinskoe-kladbishhe",
+      "cemetery_dataset_id": "59"
+    },
+    {
+      "wp_id": 8485,
+      "slug": "golovinskoe-kladbishhe",
+      "cemetery_dataset_id": "71"
+    },
+    {
+      "wp_id": 8492,
+      "slug": "golyanovskoe-kladbishhe",
+      "cemetery_dataset_id": "72"
+    },
+    {
+      "wp_id": 8496,
+      "slug": "dolgoprudnenskoe-kladbishhe-centralnoe",
+      "cemetery_dataset_id": "88"
+    },
+    {
+      "wp_id": 8501,
+      "slug": "donskoe-kladbishhe",
+      "cemetery_dataset_id": "92"
+    },
+    {
+      "wp_id": 8505,
+      "slug": "zakharinskoe-kladbishhe",
+      "cemetery_dataset_id": "108"
+    },
+    {
+      "wp_id": 8509,
+      "slug": "izmajjlovskoe-kladbishhe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8514,
+      "slug": "kalitnikovskoe-kladbishhe",
+      "cemetery_dataset_id": "124"
+    },
+    {
+      "wp_id": 8518,
+      "slug": "purshevskoe-kladbishhe",
+      "cemetery_dataset_id": "256"
+    },
+    {
+      "wp_id": 8522,
+      "slug": "altufevskoe-kladbishhe",
+      "cemetery_dataset_id": "13"
+    },
+    {
+      "wp_id": 8526,
+      "slug": "kotlyakovskoe-kladbishhe",
+      "cemetery_dataset_id": "137"
+    },
+    {
+      "wp_id": 8530,
+      "slug": "leonovskoe-kladbishhe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8534,
+      "slug": "pokrovskoe-kladbishhe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8538,
+      "slug": "bogorodskoe-kladbishhe",
+      "cemetery_dataset_id": "28"
+    },
+    {
+      "wp_id": 8540,
+      "slug": "kladbishhe-veshki",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8544,
+      "slug": "ostankinskoe-kladbishhe",
+      "cemetery_dataset_id": "230"
+    },
+    {
+      "wp_id": 8553,
+      "slug": "troekurovskoe-kladbishhe",
+      "cemetery_dataset_id": "327"
+    },
+    {
+      "wp_id": 8560,
+      "slug": "kladbishhe-khovrino",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8562,
+      "slug": "lianozovskoe-kladbishhe",
+      "cemetery_dataset_id": "156"
+    },
+    {
+      "wp_id": 8566,
+      "slug": "malakhovskoe-kladbishhe",
+      "cemetery_dataset_id": "NULL"
+    },
+    {
+      "wp_id": 8568,
+      "slug": "marfinskoe-kladbishhe",
+      "cemetery_dataset_id": "174"
+    },
+    {
+      "wp_id": 8570,
+      "slug": "miusskoe-kladbishhe",
+      "cemetery_dataset_id": "181"
+    },
+    {
+      "wp_id": 8574,
+      "slug": "nakhabinskoe-kladbishhe",
+      "cemetery_dataset_id": "185"
+    },
+    {
+      "wp_id": 8578,
+      "slug": "nikolskoe-kladbishhe",
+      "cemetery_dataset_id": "196"
+    },
+    {
+      "wp_id": 8580,
+      "slug": "perlovskoe-kladbishhe",
+      "cemetery_dataset_id": "239"
+    },
+    {
+      "wp_id": 8584,
+      "slug": "perovskoe-kladbishhe",
+      "cemetery_dataset_id": "240"
+    },
+    {
+      "wp_id": 8588,
+      "slug": "preobrazhenskoe-kladbishhe",
+      "cemetery_dataset_id": "253"
+    },
+    {
+      "wp_id": 8593,
+      "slug": "prokshinskoe-kladbishhe",
+      "cemetery_dataset_id": "255"
+    }
+  ]
+}

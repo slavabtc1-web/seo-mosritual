@@ -1,0 +1,33 @@
+URL: https://mosritual.net/poleznaya-informaciya/dopolnitelnaya-informaciya/ritualnoe-moshennichestvo/
+Page ID: 3909
+
+GOAL
+- Maximize on-page SEO quality for intent cluster:
+  "ритуальное мошенничество", "как проверить ритуальную службу", "мошенники ритуальные услуги".
+- Target internal quality score after implementation: 95-100/100.
+
+IMPLEMENTATION
+1) Replace page body content with:
+   - c:\SEO\out\post_3909_ritualnoe_moshennichestvo_seo100.html
+2) Update snippet metadata:
+   - SEO title: Ритуальное мошенничество: как не стать жертвой в Москве | Мосритуал
+   - Meta description: Как распознать ритуальных мошенников, проверить службу и договор перед оплатой. Признаки обмана, чек-лист безопасности и пошаговые действия в Москве.
+   - H1: Ритуальное мошенничество: как защитить себя и близких
+3) Internal links in body (contextual):
+   - /poleznaya-informaciya/neobkhodimye-dokumenty-na-pogrebenie/
+   - /poleznaya-informaciya/gorodskie-uchrezhdeniya/
+   - /poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy/
+   - /poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/
+   - /services/organizacija-pohoron/
+   - /services/ritualnyjj-agent/
+4) Ensure one FAQ block and one FAQPage schema block in content.
+5) Flush WordPress cache and clear WP Rocket page cache for slug.
+
+QUALITY CHECKLIST
+- HTTP 200 on clean URL.
+- No mojibake (no "Ð" / "Ñ").
+- Exactly one H1.
+- Exactly one visible FAQ heading section.
+- FAQPage mention count = 1.
+- Updated title/description visible in source.
+- Canonical URL is clean and matches slug URL.

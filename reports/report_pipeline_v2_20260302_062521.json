@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "total": 1,
+    "avg_before": 0.0,
+    "avg_after": 92.0,
+    "pct_ge_97": 0.0
+  },
+  "pages": [
+    {
+      "slug": "feninskoe-kladbishhe",
+      "url": "https://mosritual.net/cemeteries/feninskoe-kladbishhe/",
+      "score_before": 0,
+      "score_after": 92,
+      "status": "blocked_pre_apply",
+      "attempts": 3,
+      "model": "openai/gpt-4o",
+      "changed_blocks": [
+        "single_phone_in_top_region"
+      ],
+      "created_from_scratch": true,
+      "backup_file": "",
+      "technical_score": 92,
+      "live_score": 92,
+      "remediation_attempts": 3,
+      "apply_rc": 0,
+      "cache_rc": 0
+    }
+  ]
+}

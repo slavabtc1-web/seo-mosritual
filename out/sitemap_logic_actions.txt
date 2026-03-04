@@ -1,0 +1,5 @@
+1) Оставить /cemeteries/ как основной SEO-кластер кладбищ в cemeteries-sitemap.xml
+2) URL из legacy-кластера /mesto-na-kladbishhe/ использовать как справочные или переводить в noindex
+3) Удалить utility URL (/cart/, /checkout/, /my-account/) из page-sitemap
+4) Проверить и зафиксировать 1 canonical-стратегию между legacy и /cemeteries/
+5) Догружать новые кладбища только в основной кластер, чтобы не множить дубль-структуры

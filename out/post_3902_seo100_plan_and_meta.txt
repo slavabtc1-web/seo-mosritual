@@ -1,0 +1,44 @@
+URL: https://mosritual.net/poleznaya-informaciya/dopolnitelnaya-informaciya/umer-chelovek-chto-delat/
+Page ID: 3902
+
+GOAL
+- Reach near-maximum on-page quality for informational intent "умер человек что делать".
+- Target score after implementation: 90-96/100 (absolute 100 is unrealistic due to external ranking factors).
+
+IMPLEMENTATION PLAN
+1) Replace outdated body content with:
+   - c:\SEO\out\post_3902_seo100_final.html
+2) Update snippet metadata:
+   - Title: Что делать, если умер человек: пошаговая инструкция в Москве | МосРитуал
+   - Meta description: Умер человек — что делать в первую очередь? Пошаговый порядок действий: дома, в больнице, вне дома и за границей. Какие документы нужны и куда обращаться в Москве.
+   - H1: Умер человек: что делать в первую очередь
+3) Add/verify internal links:
+   - /poleznaya-informaciya/neobkhodimye-dokumenty-na-pogrebenie/
+   - /poleznaya-informaciya/gorodskie-uchrezhdeniya/
+   - /poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy/
+   - /poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/
+4) Keep one clear support CTA and avoid aggressive repetition.
+5) Validate rich results:
+   - FAQPage schema block is present and not duplicated.
+6) Re-crawl and compare before/after:
+   - title uniqueness
+   - description quality
+   - word count
+   - heading hierarchy
+   - FAQ visibility
+
+QUALITY CHECKLIST BEFORE PUBLISH
+- Exactly one H1.
+- No typo/mojibake.
+- Clean heading tree (H2 -> H3 only if needed).
+- No duplicated FAQ blocks.
+- Canonical points to clean URL.
+- Robots meta allows indexing.
+- Mobile readability is preserved.
+
+POST-PUBLISH TRACKING (14-28 days)
+- GSC: impressions/clicks for queries:
+  "что делать если умер человек", "умер человек порядок действий", "человек умер дома что делать".
+- CTR on the page URL.
+- Position dynamics for intent cluster.
+

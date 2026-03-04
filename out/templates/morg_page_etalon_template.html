@@ -1,0 +1,166 @@
+<!--
+ETALON TEMPLATE: Morgue detail page (RU)
+
+HOW TO USE
+- Replace placeholders like {{...}} with real values from your data source.
+- Replace AI blocks marked as {{AI:...}} with output from GPT-4.0 (see prompt file).
+- Canonical must be the clean URL WITHOUT query params.
+
+NON-NEGOTIABLE QUALITY RULES
+- Exactly one H1.
+- No keyword stuffing; natural Russian.
+- No invented (hallucinated) facts: if unknown -> say "уточните по телефону" / omit.
+- Keep commercial blocks below informational blocks.
+-->
+
+<!-- SEO (store these in WP SEO plugin fields) -->
+<!-- TITLE: {{SEO_TITLE}} -->
+<!-- META_DESCRIPTION: {{SEO_DESCRIPTION}} -->
+<!-- CANONICAL: {{CANONICAL_URL}} -->
+
+<div class="morg-page">
+  <!-- Breadcrumbs are handled by theme/plugin -->
+
+  <h1>{{H1}}</h1>
+
+  <!-- TL;DR for CTR + UX -->
+  <div class="morg-tldr">
+    <p><strong>{{MORG_NAME_SHORT}}</strong> — адрес: <strong>{{ADDRESS_SHORT}}</strong>. Телефоны: <strong>{{PHONE_REFERENCE}}</strong>{{#PHONE_DOC_STATUS}}; статус готовности документов: <strong>{{PHONE_DOC_STATUS}}</strong>{{/PHONE_DOC_STATUS}}.</p>
+    <p>{{AI:TLDR_2_SENTENCES}}</p>
+  </div>
+
+  <!-- Object card (entity) -->
+  <div class="morg-card">
+    <h2>Контакты и краткая справка</h2>
+    <ul>
+      <li><strong>Адрес:</strong> {{ADDRESS_FULL}}</li>
+      {{#DISTRICT}}<li><strong>Район/округ:</strong> {{DISTRICT}}</li>{{/DISTRICT}}
+      {{#NEAREST_METRO}}<li><strong>Ближайшее метро:</strong> {{NEAREST_METRO}}</li>{{/NEAREST_METRO}}
+      {{#WORK_HOURS}}<li><strong>Режим работы:</strong> {{WORK_HOURS}}</li>{{/WORK_HOURS}}
+      <li><strong>Справочная:</strong> {{PHONE_REFERENCE}}</li>
+      {{#PHONE_DOC_STATUS}}<li><strong>Готовность мед. документов:</strong> {{PHONE_DOC_STATUS}}</li>{{/PHONE_DOC_STATUS}}
+      {{#OFFICIAL_SITE}}<li><strong>Официальный сайт/страница учреждения:</strong> <a href="{{OFFICIAL_SITE}}" rel="nofollow">{{OFFICIAL_SITE}}</a></li>{{/OFFICIAL_SITE}}
+    </ul>
+    <p class="morg-card__note">{{AI:TRUST_NOTE_UPDATED_SOURCES}}</p>
+  </div>
+
+  <!-- Name variants (controlled, no spam) -->
+  <div class="morg-name-variants">
+    <h2>Как морг может называться в документах</h2>
+    <ul>
+      {{AI:NAME_VARIANTS_LI_LIST}}
+    </ul>
+  </div>
+
+  <!-- What to do (HowTo content) -->
+  <div class="morg-howto">
+    <h2>Что делать родственникам: пошагово</h2>
+    <ol>
+      {{AI:HOWTO_STEPS_LI_LIST}}
+    </ol>
+    <p>{{AI:HOWTO_AFTERCARE_PARAGRAPH}}</p>
+  </div>
+
+  <!-- Documents (scenario-aware) -->
+  <div class="morg-docs">
+    <h2>Какие документы обычно нужны</h2>
+    <ul>
+      {{AI:DOCS_BASE_LI_LIST}}
+    </ul>
+    <h3>Если ситуация отличается</h3>
+    <div class="morg-scenarios">
+      <h4>Смерть дома</h4>
+      <p>{{AI:SCENARIO_HOME}}</p>
+      <h4>Смерть в стационаре</h4>
+      <p>{{AI:SCENARIO_HOSPITAL}}</p>
+      <h4>Судебно-медицинский порядок (при необходимости)</h4>
+      <p>{{AI:SCENARIO_SME}}</p>
+      <h4>Перевозка из другого города (Груз 200)</h4>
+      <p>{{AI:SCENARIO_GRUZ200}}</p>
+    </div>
+    <p><em>Важно:</em> перечень документов и порядок действий могут отличаться. Если есть сомнения — уточните по телефону справочной.</p>
+  </div>
+
+  <!-- Timing -->
+  <div class="morg-timing">
+    <h2>Сроки и что может повлиять на выдачу документов</h2>
+    <ul>
+      {{AI:TIMING_FACTORS_LI_LIST}}
+    </ul>
+    <p>{{AI:TIMING_DISCLAIMER}}</p>
+  </div>
+
+  <!-- Mistakes -->
+  <div class="morg-mistakes">
+    <h2>Частые ошибки, из-за которых теряется время</h2>
+    <ul>
+      {{AI:MISTAKES_LI_LIST}}
+    </ul>
+  </div>
+
+  <!-- How to get there (map + text) -->
+  <div class="morg-route">
+    <h2>Как добраться</h2>
+    <div class="morg-route__text">
+      <p>{{AI:ROUTE_PUBLIC_TRANSPORT}}</p>
+      <p>{{AI:ROUTE_BY_CAR_PARKING}}</p>
+      {{#ENTRANCE_HINT}}<p><strong>Ориентир/вход:</strong> {{ENTRANCE_HINT}}</p>{{/ENTRANCE_HINT}}
+    </div>
+    <!-- Map embed handled by your theme/widget; keep placeholder -->
+    <div class="morg-map">
+      {{MAP_EMBED_OR_WIDGET}}
+    </div>
+  </div>
+
+  <!-- FAQ (must be unique per morg) -->
+  <div class="morg-faq">
+    <h2>FAQ</h2>
+    {{AI:FAQ_HTML_BLOCK}}
+  </div>
+
+  <!-- Related internal links -->
+  <div class="morg-related">
+    <h2>Полезные страницы по теме</h2>
+    <ul>
+      <li><a href="/poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy/">Морги Москвы — список</a></li>
+      <li><a href="/poleznaya-informaciya/neobkhodimye-dokumenty-na-pogrebenie/">Необходимые документы на погребение</a></li>
+      <li><a href="/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/">Крематории Москвы</a></li>
+      <li><a href="/poleznaya-informaciya/kladbishha-moskvy/">Кладбища Москвы</a></li>
+      {{AI:RELATED_LINKS_LI_LIST}}
+    </ul>
+  </div>
+
+  <!-- Other morgues nearby / in district -->
+  <div class="morg-nearby">
+    <h2>Другие морги рядом</h2>
+    <ul>
+      {{AI:NEARBY_MORGUES_LI_LIST}}
+    </ul>
+  </div>
+
+  <!-- Commercial blocks (keep below info) -->
+  <div class="morg-services">
+    <h2>Сопутствующие ритуальные услуги</h2>
+    <div class="morg-services__grid">
+      {{AI:SERVICES_CARDS_HTML}}
+    </div>
+  </div>
+
+  <div class="morg-products">
+    <h2>Наши товары</h2>
+    <div class="morg-products__grid">
+      {{AI:PRODUCTS_CARDS_HTML}}
+    </div>
+  </div>
+
+  <!-- Anti-spam trust note -->
+  <div class="morg-trust">
+    <h2>Как снизить риски и избежать навязчивых услуг</h2>
+    <p>{{AI:ANTI_SCAM_PARAGRAPH}}</p>
+  </div>
+
+  <!-- JSON-LD placeholders (optional, if you inject via theme/plugin) -->
+  <script type="application/ld+json">
+  {{AI:JSONLD_PLACE_HOWTO_FAQ}}
+  </script>
+</div>

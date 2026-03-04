@@ -1,0 +1,46 @@
+---
+description: Unified technical and editorial standard for cemetery pages
+alwaysApply: true
+---
+
+# Cemetery Page Quality Standard
+
+Apply this to every `/cemeteries/<slug>/` page audit, generation, and publish step.
+
+## Mandatory Technical Baseline
+- Keep HTTP 200, canonical, robots, OG (`og:title`, `og:description`, `og:image`) and viewport.
+- Keep exactly one H1; title target 50-60 chars; meta description target 150-160 chars.
+- Treat these as mandatory SEO fields for every page: `title`, `meta description`, and image `alt`.
+- Keep no mojibake (`Ð`, `Ñ`, `�`) in rendered page and source.
+- Keep one SEO description block and one FAQ block; remove duplicates before re-apply.
+
+## Mandatory Content Structure
+- Preserve and render these blocks (one each unless explicitly stated):
+  - `seo-services-links`
+  - `seo_random_products_dynamic` (or runtime products block)
+  - `seo-cemetery-links`
+  - `seo-faq-bottom`
+- `seo-services-links` must be a short CTA-only helper block (no package tables, no economy/standard/premium cards).
+- `seo-free-plots-links` is optional and must be hidden when there is no relevant data for the current cemetery.
+- Never show zero-result plots plus unrelated cemetery examples on the same page.
+- Preserve block order:
+  1) `Сопутствующие ритуальные услуги`
+  2) `Наши товары`
+  3) `Полезные страницы по кладбищам`
+
+## Editorial Requirements
+- Main content should be useful and specific; avoid generic filler.
+- Target text volume for main body: at least 800 words.
+- Keep keyword density for primary intent around 1-3%.
+- Keep readable paragraphing and heading flow (no unnecessary heading level jumps).
+- Ban template phrases like "живописная часть города", "богатая история", "известные личности" when they are not supported by facts.
+- Keep cemetery cards informational-first (address, routes, rules, infrastructure, documents); move commercial details to dedicated services pages.
+
+## Top Phone Rule
+- In top region from `<h1` to `Схема проезда`, `+7 (495) 291-33-51` must appear exactly once.
+- Keep this number in route/CTA map block (`Вызов агента`).
+- Do not duplicate it in top `block-about` description near photo.
+
+## Acceptance Gate
+- Technical pipeline score: 100/100.
+- Live SEO acceptance: hard minimum 96/100, target 97+/100.

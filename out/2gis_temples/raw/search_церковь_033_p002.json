@@ -1,0 +1,1514 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076201596546",
+          "components": [
+            {
+              "number": "21",
+              "street": "площадь Партизан",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143103"
+        },
+        "address_name": "площадь Партизан, 21",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479922",
+            "name": "Рузский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ruza",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129363726",
+            "name": "Руза",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Руза (Рузский муниципальный округ), площадь Партизан, 21",
+        "full_name": "Руза, площадь Партизан, 21",
+        "id": "70000001046621255",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в начале XVIII в., перестроен в середине XIX, конце XIX вв.",
+              "id": "70030076968179524",
+              "name": "Собор Воскресения Христова",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.197955 55.613965,36.194322 55.699124)"
+                ],
+                "points": [
+                  "POINT(36.194322227742866 55.699123965428534)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.194165 55.699111,36.194322 55.699124)"
+                ]
+              },
+              "id": "70030076475840761",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077062865728"
+            },
+            {
+              "id": "70030076311673380"
+            },
+            {
+              "id": "70030076312782765"
+            },
+            {
+              "id": "70030076475494140"
+            },
+            {
+              "id": "70030077062865723"
+            },
+            {
+              "id": "70030076475494139"
+            },
+            {
+              "id": "70030076475494138"
+            },
+            {
+              "id": "70030076941327756"
+            },
+            {
+              "id": "70030076311673336"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 250,
+              "id": "70030076307435677",
+              "name": "КБО",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ],
+          "providers": {
+            "count": 1
+          }
+        },
+        "name": "Собор Воскресения Христова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001046621254",
+          "name": "Собор Воскресения Христова",
+          "primary": "Собор Воскресения Христова"
+        },
+        "point": {
+          "lat": 55.699083,
+          "lon": 36.194428
+        },
+        "purpose_name": "Ремонтируемое здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "religioznye_tovary",
+            "id": "12249",
+            "kind": "additional",
+            "name": "Религиозные товары",
+            "parent_id": "4",
+            "short_id": 12249
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076201786168",
+          "components": [
+            {
+              "number": "2 ст1",
+              "street": "Социалистическая улица",
+              "street_id": "70030076198012958",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143103"
+        },
+        "address_name": "Социалистическая улица, 2 ст1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479922",
+            "name": "Рузский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ruza",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129363726",
+            "name": "Руза",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Покрова Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Руза (Рузский муниципальный округ), Социалистическая улица, 2 ст1",
+        "full_name": "Руза, Церковь Покрова Пресвятой Богородицы",
+        "id": "70000001049660762",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1781 г.",
+              "id": "70030077021109929",
+              "name": "Церковь Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.187739 55.646789,36.18626 55.701162)"
+                ],
+                "points": [
+                  "POINT(36.186259848067905 55.701161609201279)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.186101 55.701153,36.18626 55.701162)"
+                ]
+              },
+              "id": "70030076475494071",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077062865663"
+            },
+            {
+              "id": "70030077062865707"
+            },
+            {
+              "id": "70030076624366129"
+            },
+            {
+              "id": "70030076312332731"
+            },
+            {
+              "id": "70030076475494120"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 550,
+              "id": "70030076307435677",
+              "name": "КБО",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Покровский храм, г. Руза",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104983121",
+          "name": "Покровский храм, г. Руза",
+          "primary": "Покровский храм"
+        },
+        "point": {
+          "lat": 55.701167,
+          "lon": 36.186383
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076262027967",
+          "components": [
+            {
+              "number": "1а",
+              "street": "Благовещенская улица",
+              "street_id": "70030076133674356",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143623"
+        },
+        "address_name": "Благовещенская улица, 1а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652354",
+            "name": "Волоколамский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365200",
+            "name": "д. Бражниково",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Бражниково (Волоколамский муниципальный округ), Благовещенская улица, 1а",
+        "full_name": "Бражниково, Благовещенская улица, 1а",
+        "id": "70000001050647588",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1713-1715 гг.",
+              "description": "Построена в вотчине князя П.И. Прозоровского на месте сгоревшей деревянной церкви.",
+              "id": "70030076292612899",
+              "name": "Благовещенская церковь",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.917849 54.844464,35.871864 55.843406)"
+                ],
+                "points": [
+                  "POINT(35.871864051333681 55.843406189412576)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.871868 55.843316,35.871864 55.843406)"
+                ]
+              },
+              "id": "70030077104257102",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 120,
+              "id": "70030076307463606",
+              "name": "Церковь Бражниково",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Благовещения Пресвятой Богородицы, д. Бражниково",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050647587",
+          "name": "Церковь Благовещения Пресвятой Богородицы, д. Бражниково",
+          "primary": "Церковь Благовещения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.843461,
+          "lon": 35.871926
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "comment": "по предварительному звонку"
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076200847242",
+          "components": [
+            {
+              "number": "62",
+              "street": "Социалистическая улица",
+              "street_id": "70030076198012958",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143103"
+        },
+        "address_name": "Социалистическая улица, 62",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479922",
+            "name": "Рузский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ruza",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129363726",
+            "name": "Руза",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Руза (Рузский муниципальный округ), Социалистическая улица, 62",
+        "full_name": "Руза, Социалистическая улица, 62",
+        "id": "70000001050647637",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1801 г.",
+              "id": "70030076932319380",
+              "name": "Церковь Бориса и Глеба",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.204666 55.630326,36.202059 55.702493)"
+                ],
+                "points": [
+                  "POINT(36.202059057958877 55.702492924457381)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.201901 55.702482,36.202059 55.702493)"
+                ]
+              },
+              "id": "70030077062021856",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076312779456"
+            },
+            {
+              "id": "70030076312779427"
+            },
+            {
+              "id": "70030076311673867"
+            },
+            {
+              "id": "70030076312779466"
+            },
+            {
+              "id": "70030076311677337"
+            },
+            {
+              "id": "70030077062022173"
+            },
+            {
+              "id": "70030076311672153"
+            },
+            {
+              "id": "70030076311672621"
+            },
+            {
+              "id": "70030076475198892"
+            },
+            {
+              "id": "70030076312779459"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 600,
+              "id": "70030076307435677",
+              "name": "КБО",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Бориса и Глеба",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050647636",
+          "name": "Церковь Бориса и Глеба",
+          "primary": "Церковь Бориса и Глеба"
+        },
+        "point": {
+          "lat": 55.702451,
+          "lon": 36.202155
+        },
+        "purpose_name": "Ремонтируемое здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076201786535",
+          "components": [
+            {
+              "number": "12а",
+              "street": "Дмитровская улица",
+              "street_id": "70030076198010537",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143103"
+        },
+        "address_name": "Дмитровская улица, 12а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479922",
+            "name": "Рузский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ruza",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129363726",
+            "name": "Руза",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Руза (Рузский муниципальный округ), Дмитровская улица, 12а",
+        "full_name": "Руза, Дмитровская улица, 12а",
+        "id": "70000001050647933",
+        "links": {
+          "attractions": [
+            {
+              "authors": "Архитектор: М.Ф. Казаков (1792 г.).",
+              "dates": "Построена в 1792 г., трапезная и колокольня - в 1848 г.",
+              "id": "70030076984193519",
+              "name": "Церковь Димитрия Солунского",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.194112 55.552942,36.183439 55.698654)"
+                ],
+                "points": [
+                  "POINT(36.183439227907293 55.698653627229334)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.183285 55.698631,36.183439 55.698654)"
+                ]
+              },
+              "id": "70030076475489393",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076475489395"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 850,
+              "id": "70030076307435734",
+              "name": "Мастерские",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Димитрия Солунского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050647932",
+          "name": "Церковь Димитрия Солунского",
+          "primary": "Церковь Димитрия Солунского"
+        },
+        "point": {
+          "lat": 55.698667,
+          "lon": 36.183653
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "religioznye_tovary",
+            "id": "12249",
+            "kind": "additional",
+            "name": "Религиозные товары",
+            "parent_id": "4",
+            "short_id": 12249
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076261188798",
+          "components": [
+            {
+              "number": "2а",
+              "street": "улица Свободы",
+              "street_id": "70030076239933882",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143641"
+        },
+        "address_name": "улица Свободы, 2а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652354",
+            "name": "Волоколамский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076144257542",
+            "name": "с. Ильинское",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Ильинское (Волоколамский муниципальный округ), улица Свободы, 2а",
+        "full_name": "Ильинское, улица Свободы, 2а",
+        "id": "70000001050648129",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1783 г.",
+              "id": "70030077011513698",
+              "name": "Церковь Илии Пророка",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 390,
+              "id": "70030076307436040",
+              "name": "Ильинское-3",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Илии Пророка, с. Ильинское",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050648128",
+          "name": "Храм Илии Пророка, с. Ильинское",
+          "primary": "Храм Илии Пророка"
+        },
+        "point": {
+          "lat": 56.067755,
+          "lon": 35.758112
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260093821",
+          "components": [
+            {
+              "number": "29",
+              "street": "Матрёнино деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143600"
+        },
+        "address_name": "Матрёнино деревня, 29",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652354",
+            "name": "Волоколамский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364688",
+            "name": "д. Матрёнино",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Матрёнино (Волоколамский муниципальный округ), Матрёнино деревня, 29",
+        "id": "70000001050648358",
+        "links": {
+          "nearest_stations": [
+            {
+              "distance": 800,
+              "id": "70030076312316458",
+              "name": "д. Матрёнино",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца в Матренино",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050648357",
+          "name": "Церковь Николая Чудотворца в Матренино",
+          "primary": "Церковь Николая Чудотворца в Матренино"
+        },
+        "point": {
+          "lat": 55.987222,
+          "lon": 36.125417
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263124789",
+          "components": [
+            {
+              "number": "19а",
+              "street": "Центральная улица",
+              "street_id": "70030076137909433",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143626"
+        },
+        "address_name": "Центральная улица, 19а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652354",
+            "name": "Волоколамский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365101",
+            "name": "с. Болычево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Болычево (Волоколамский муниципальный округ), Центральная улица, 19а",
+        "full_name": "Болычево, Центральная улица, 19а",
+        "id": "70000001050649051",
+        "links": {
+          "attractions": [
+            {
+              "description": "Троицкая церковь возведена на средства Л.К. Разумовского. \nВ советское время храм был закрыт. Верхний ярус колокольни разрушен,  уцелел только нижний ярус.",
+              "id": "70030076292660860",
+              "name": "Церковь Троицы Живоначальной",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Троицы Живоначальной, с. Болычево",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050649050",
+          "name": "Церковь Троицы Живоначальной, с. Болычево",
+          "primary": "Церковь Троицы Живоначальной"
+        },
+        "point": {
+          "lat": 55.762255,
+          "lon": 35.716831
+        },
+        "purpose_name": "Сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "comment": "по предварительному звонку"
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260024220",
+          "components": [
+            {
+              "number": "1",
+              "street": "Усадьба Август-парк",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143722"
+        },
+        "address_name": "Усадьба Август-парк, 1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652544",
+            "name": "Шаховская муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364821",
+            "name": "д. Панюково",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Панюково (Шаховская муниципальный округ), Усадьба Август-парк, 1",
+        "full_name": "Панюково, Усадьба Август-парк, 1",
+        "id": "70000001050718135",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1798-1803 гг.",
+              "id": "70030077021076304",
+              "name": "Церковь Рождества Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Рождества Пресвятой Богородицы д. Панюково",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050718134",
+          "name": "Церковь Рождества Пресвятой Богородицы д. Панюково",
+          "primary": "Церковь Рождества Пресвятой Богородицы д. Панюково"
+        },
+        "point": {
+          "lat": 55.786675,
+          "lon": 35.401348
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076261126970",
+          "components": [
+            {
+              "number": "40",
+              "street": "Шитьково деревня",
+              "type": "street_number"
+            }
+          ]
+        },
+        "address_name": "Шитьково деревня, 40",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652354",
+            "name": "Волоколамский муниципальный округ",
+            "type": "district_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Шитьково деревня, 40",
+        "full_name": "Шитьково деревня, 40",
+        "id": "70000001050718150",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1816-1824 гг.",
+              "description": "Церковь построена на средства прихожан ныне не существующего села Казаново. Здание представляет собой бесстолпный куб храма, увенчанный купольной ротондой, с боковыми притворами. Построена колокольня со шпилем. Имеется трапезная с приделом пророка Божия Илии.<br>\n<br>В настоящее время доведена почти до руинного состояния.",
+              "id": "70030076292317881",
+              "name": "Церковь Рождества Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Рождества Пресвятой Богородицы, д. Шитьково",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050718149",
+          "name": "Церковь Рождества Пресвятой Богородицы, д. Шитьково",
+          "primary": "Церковь Рождества Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.934579,
+          "lon": 36.076711
+        },
+        "purpose_name": "Ремонтируемое здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 33
+  }
+}

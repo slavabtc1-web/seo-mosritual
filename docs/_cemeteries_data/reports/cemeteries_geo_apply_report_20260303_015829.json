@@ -1,0 +1,13 @@
+{
+  "dry_run": true,
+  "wp_available": false,
+  "meta_nearby": "cemetery_nearby_json",
+  "meta_transport": "cemetery_transport_json",
+  "updates_planned": 328,
+  "success": 0,
+  "failed": 0,
+  "backup_path": "C:\\SEO\\docs\\_cemeteries_data\\backups\\cemeteries_geo_meta_backup_20260303_015829.json",
+  "success_rows": [],
+  "failed_rows": [],
+  "note": "WP-CLI is unavailable in current environment. Report contains planned updates only."
+}

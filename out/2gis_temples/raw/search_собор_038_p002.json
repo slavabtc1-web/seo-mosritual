@@ -1,0 +1,1382 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "4504235283255308",
+          "components": [
+            {
+              "comment": "Киржачский район",
+              "type": "location"
+            }
+          ]
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239653376",
+            "name": "Киржачский район",
+            "type": "district_area"
+          }
+        ],
+        "building_name": "Храм святого Андрея Первозванного",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Храм святого Андрея Первозванного",
+        "id": "70000001104567625",
+        "name": "Храм святого Андрея Первозванного",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104567624",
+          "name": "Храм святого Андрея Первозванного",
+          "primary": "Храм святого Андрея Первозванного"
+        },
+        "point": {
+          "lat": 56.049033,
+          "lon": 39.01948
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "4504235283375364",
+          "components": [
+            {
+              "number": "9",
+              "street": "Егорьевская улица",
+              "street_id": "4504338361899238",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "142600"
+        },
+        "address_name": "Егорьевская улица, 9",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652564",
+            "name": "Орехово-Зуевский городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "o_zuevo",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "4504222397638881",
+            "name": "Орехово-Зуево",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Новомучеников и Исповедников Орехово-Зуевских",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Орехово-Зуево (Орехово-Зуевский городской округ, Московская обл.), Егорьевская улица, 9",
+        "full_name": "Орехово-Зуево, Церковь Новомучеников и Исповедников Орехово-Зуевских",
+        "id": "70000001023046784",
+        "links": {
+          "attractions": [
+            {
+              "description": "Надпись на мемориальной доске на стене церкви: «Храм сей освящен в честь святых Новомучеников и исповедников Орехово-Зуевских»",
+              "id": "70030076267886989",
+              "name": "Церковь Новомучеников и Исповедников Орехово-Зуевских",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.972408 55.803347,38.972363 55.79382)"
+                ],
+                "points": [
+                  "POINT(38.972362962534717 55.7938202460552)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.972204 55.793822,38.972363 55.79382)"
+                ]
+              },
+              "id": "4504643305023845",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076335146438"
+            },
+            {
+              "id": "70030076319264586"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 440,
+              "id": "4504385606435687",
+              "name": "Орехово-Зуево",
+              "route_logo": "suburban_train",
+              "route_types": [
+                "suburban_train"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь новомучеников и исповедников Орехово-Зуевских",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001023046783",
+          "name": "Церковь новомучеников и исповедников Орехово-Зуевских",
+          "primary": "Церковь новомучеников и исповедников Орехово-Зуевских"
+        },
+        "point": {
+          "lat": 55.793818,
+          "lon": 38.972427
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076202066937",
+          "components": [
+            {
+              "number": "2 к3",
+              "street": "Больничный проезд",
+              "street_id": "70030076198010082",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140700"
+        },
+        "address_name": "Больничный проезд, 2 к3",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "shatura",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129366031",
+            "name": "Шатура",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Шатура (Шатура муниципальный округ), Больничный проезд, 2 к3",
+        "id": "70000001042918964",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.900843 54.649178,39.540877 55.582143)"
+                ],
+                "points": [
+                  "POINT(39.540876612291946 55.582143436323889)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.54091 55.582056,39.540877 55.582143)"
+                ]
+              },
+              "id": "70030076313427876",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077074672526"
+            },
+            {
+              "id": "70030076953785851"
+            },
+            {
+              "id": "70030076953785852"
+            },
+            {
+              "id": "70030076297332373"
+            },
+            {
+              "id": "70030076297332378"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 210,
+              "id": "70030076305127809",
+              "name": "Больница",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Целительница, храм иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "extension": "храм иконы Божией Матери",
+          "id": "70000001042918963",
+          "name": "Целительница, храм иконы Божией Матери",
+          "primary": "Целительница"
+        },
+        "point": {
+          "lat": 55.582152,
+          "lon": 39.540873
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076202641355",
+          "components": [
+            {
+              "number": "57а",
+              "street": "проспект Ильича",
+              "street_id": "70030076198010790",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140704"
+        },
+        "address_name": "проспект Ильича, 57а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "shatura",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129366031",
+            "name": "Шатура",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Шатура (Шатура муниципальный округ), проспект Ильича, 57а",
+        "full_name": "Шатура, проспект Ильича, 57а",
+        "id": "70000001042919043",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.52019 55.576608,39.52019 55.576287)"
+                ],
+                "points": [
+                  "POINT(39.52018966894007 55.576286574090808)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.520031 55.576287,39.52019 55.576287)"
+                ]
+              },
+              "id": "70030076449165595",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077117720369"
+            },
+            {
+              "id": "70030076627595198"
+            },
+            {
+              "id": "70030076304948128"
+            },
+            {
+              "id": "70030076952657479"
+            },
+            {
+              "id": "70030076952720336"
+            },
+            {
+              "id": "70030076303917238"
+            },
+            {
+              "id": "70030076303909649"
+            },
+            {
+              "id": "70030076304945154"
+            },
+            {
+              "id": "70030076303915941"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 250,
+              "id": "70030076304945044",
+              "name": "Шашлычная",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Новомучеников и Исповедников Шатурских",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001042919042",
+          "name": "Церковь Новомучеников и Исповедников Шатурских",
+          "primary": "Церковь Новомучеников и Исповедников Шатурских"
+        },
+        "point": {
+          "lat": 55.576286,
+          "lon": 39.520332
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076200836259",
+          "components": [
+            {
+              "number": "51",
+              "street": "Пролетарская улица",
+              "street_id": "70030076198012438",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140700"
+        },
+        "address_name": "Пролетарская улица, 51",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "shatura",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129366031",
+            "name": "Шатура",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Шатура (Шатура муниципальный округ), Пролетарская улица, 51",
+        "full_name": "Шатура, Пролетарская улица, 51",
+        "id": "70000001042919047",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.535037 55.660559,39.530391 55.564279)"
+                ],
+                "points": [
+                  "POINT(39.530390937306542 55.564278670786713)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.530235 55.564294,39.530391 55.564279)"
+                ]
+              },
+              "id": "70030076297208533",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 140,
+              "id": "70030076307416066",
+              "name": "3-й проезд",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Часовня",
+        "org": {
+          "branch_count": 1,
+          "extension": "Часовня",
+          "id": "70000001042919046",
+          "name": "Часовня"
+        },
+        "point": {
+          "lat": 55.564272,
+          "lon": 39.530454
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259938197",
+          "components": [
+            {
+              "number": "6Б",
+              "street": "Петровское село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140700"
+        },
+        "address_name": "Петровское село, 6Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365694",
+            "name": "с. Петровское",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Петровское (Шатура муниципальный округ), Петровское село, 6Б",
+        "full_name": "Петровское, Петровское село, 6Б",
+        "id": "70000001050183409",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в 1896-1900 годы.",
+              "id": "70030076298981408",
+              "name": "Храм Казанской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.488562 55.53403,39.487576 55.57843)"
+                ],
+                "points": [
+                  "POINT(39.48757579356095 55.578429980203609)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.487418 55.578423,39.487576 55.57843)"
+                ]
+              },
+              "id": "70030076953768782",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 440,
+              "id": "70030076316008633",
+              "name": "д. Левошево",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Казанской иконы Божией Матери",
+        "org": {
+          "branch_count": 6,
+          "id": "70000001050183392",
+          "name": "Церковь Казанской иконы Божией Матери",
+          "primary": "Церковь Казанской иконы Божией Матери"
+        },
+        "point": {
+          "lat": 55.578456,
+          "lon": 39.487991
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263201643",
+          "components": [
+            {
+              "number": "2а",
+              "street": "Пашнево деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "142636"
+        },
+        "address_name": "Пашнево деревня, 2а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652564",
+            "name": "Орехово-Зуевский городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076144254010",
+            "name": "д. Пашнево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Пашнево (Орехово-Зуевский городской округ), Пашнево деревня, 2а",
+        "full_name": "Пашнево, Пашнево деревня, 2а",
+        "id": "70000001055150807",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1849 г.",
+              "id": "70030076968196067",
+              "name": "Церковь Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.394844 55.456005,39.363984 55.702513)"
+                ],
+                "points": [
+                  "POINT(39.36398422929885 55.702513469089062)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.363839 55.702477,39.363984 55.702513)"
+                ]
+              },
+              "id": "70030076305130292",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ]
+        },
+        "name": "Храм Покрова Пресвятой Богородицы, с. Пашнево",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001055150806",
+          "name": "Храм Покрова Пресвятой Богородицы, с. Пашнево",
+          "primary": "Храм Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.702621,
+          "lon": 39.364367
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259990830",
+          "components": [
+            {
+              "comment": "д. Яковлево",
+              "type": "location"
+            }
+          ],
+          "postcode": "142636"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652564",
+            "name": "Орехово-Зуевский городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076144254439",
+            "name": "д. Яковлево",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Покрова Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Яковлево, Церковь Покрова Пресвятой Богородицы",
+        "id": "70000001063442110",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1906-1915 гг.",
+              "id": "70030077021349549",
+              "name": "Церковь Ахтырской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Покрова Пресвятой Богородицы, г. Волоколамск",
+        "org": {
+          "branch_count": 2,
+          "id": "70000001050718091",
+          "name": "Церковь Покрова Пресвятой Богородицы, г. Волоколамск",
+          "primary": "Церковь Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.693787,
+          "lon": 39.22242
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "4504235283380714",
+          "components": [
+            {
+              "number": "41а",
+              "street": "Центральная улица",
+              "street_id": "4504338361868022",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "142633"
+        },
+        "address_name": "Центральная улица, 41а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652564",
+            "name": "Орехово-Зуевский городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "4504222397639552",
+            "name": "пос. Верея",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Верея (Орехово-Зуевский городской округ), Центральная улица, 41а",
+        "full_name": "Верея, Центральная улица, 41а",
+        "id": "70000001065014424",
+        "links": {
+          "nearest_parking": [
+            {
+              "id": "70030076346301728"
+            },
+            {
+              "id": "70030076699235166"
+            }
+          ]
+        },
+        "name": "Храм во имя Святой Блаженной Матроны Московской",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001065014423",
+          "name": "Храм во имя Святой Блаженной Матроны Московской",
+          "primary": "Храм во имя Святой Блаженной Матроны Московской"
+        },
+        "point": {
+          "lat": 55.77732,
+          "lon": 39.096011
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259937901",
+          "components": [
+            {
+              "comment": "с. Петровское",
+              "type": "location"
+            }
+          ],
+          "postcode": "140700"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365694",
+            "name": "с. Петровское",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Петровское, Религиозное сооружение",
+        "id": "70000001092514688",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076959666382",
+              "name": "Церковь Александра и Иоанна Шатурских в Петровском",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.487358 54.578497,39.487358 55.578497)"
+                ],
+                "points": [
+                  "POINT(39.487358041936069 55.578497001098512)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.487358 55.578407,39.487358 55.578497)"
+                ]
+              },
+              "id": "70030076953768810",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 450,
+              "id": "70030076316008633",
+              "name": "д. Левошево",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Александра и Иоанна Шатурских в Петровском",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001092514687",
+          "name": "Церковь Александра и Иоанна Шатурских в Петровском",
+          "primary": "Церковь Александра и Иоанна Шатурских в Петровском"
+        },
+        "point": {
+          "lat": 55.578544,
+          "lon": 39.487299
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 41
+  }
+}

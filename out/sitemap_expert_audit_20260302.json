@@ -1,0 +1,26 @@
+{
+  "score_1_100": 100,
+  "score_parts": {
+    "availability_35": 35,
+    "cemetery_duplicates_20": 20,
+    "global_duplicates_15": 15,
+    "hygiene_20": 20,
+    "http_error_guard_10": 10
+  },
+  "cemeteries_urls_total": 362,
+  "cemeteries_http_200": 362,
+  "cemeteries_http_non_200": 0,
+  "cemeteries_redirected": 0,
+  "sitemap_child_files": 6,
+  "sitemap_urls_raw_total": 1583,
+  "sitemap_urls_unique_total": 1583,
+  "sitemap_duplicates_total": 0,
+  "sitemap_cemeteries_duplicates": 0,
+  "sitemap_utility_urls": 0,
+  "sitemap_legacy_mesto_urls": 0,
+  "outputs": {
+    "http_csv": "C:\\SEO\\out\\cemeteries_http_status_20260302.csv",
+    "audit_json": "C:\\SEO\\out\\sitemap_expert_audit_20260302.json",
+    "audit_md": "C:\\SEO\\out\\sitemap_expert_audit_20260302.md"
+  }
+}

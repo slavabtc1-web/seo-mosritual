@@ -1,0 +1,1817 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "6615297607876716",
+          "components": [
+            {
+              "number": "5 к1",
+              "street": "улица Королёва",
+              "street_id": "6615400687078187",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170030"
+        },
+        "address_name": "улица Королёва, 5 к1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056453",
+            "name": "Московский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6615323377664024",
+            "name": "Южный м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Собор в честь иконы Божией Матери Неупиваемая Чаша",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, улица Королёва, 5 к1",
+        "full_name": "Тверь, Собор в честь иконы Божией Матери Неупиваемая Чаша",
+        "id": "6615190233692856",
+        "links": {
+          "branches": {
+            "count": 2
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.934819 56.597355,35.908083 56.827048)"
+                ],
+                "points": [
+                  "POINT(35.908082506621859 56.827047890315448)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.907932 56.827012,35.908083 56.827048)"
+                ]
+              },
+              "id": "70030076277476783",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077113934476"
+            },
+            {
+              "id": "70030077113937121"
+            },
+            {
+              "id": "70030077111958528"
+            },
+            {
+              "id": "70030077065284162"
+            },
+            {
+              "id": "70030077113955143"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 140,
+              "id": "6615447931715619",
+              "name": "бульвар Гусева",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь иконы Божией Матери Неупиваемая Чаша",
+        "org": {
+          "branch_count": 1,
+          "id": "6615198823619721",
+          "name": "Храм в честь иконы Божией Матери Неупиваемая Чаша",
+          "primary": "Храм в честь иконы Божией Матери Неупиваемая Чаша"
+        },
+        "point": {
+          "lat": 56.827134,
+          "lon": 35.908396
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607877386",
+          "components": [
+            {
+              "number": "1",
+              "street": "Краснофлотская набережная",
+              "street_id": "6615400687077304",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170006"
+        },
+        "address_name": "Краснофлотская набережная, 1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056449",
+            "name": "Центральный район",
+            "type": "district"
+          }
+        ],
+        "building_name": "Храм в честь святого благоверного великого князя Михаила Тверского",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, Краснофлотская набережная, 1",
+        "full_name": "Тверь, Храм в честь святого благоверного великого князя Михаила Тверского",
+        "id": "70000001017925228",
+        "links": {
+          "attractions": [
+            {
+              "authors": "Архитекторы: В. Курочкин, А. Барковский.",
+              "dates": "Построен в 2002 г.",
+              "description": "Храм построили в честь великого князя всея Руси, князя Тверского и Владимирского. Находится храм в центре г. Твери, на острове Памяти. Здание построено во владимиро-суздальском стиле.",
+              "id": "70030076448866424",
+              "name": "Храм в честь святого благоверного великого князя Михаила Тверского",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.579449 55.914413,35.894017 56.863648)"
+                ],
+                "points": [
+                  "POINT(35.894016865566165 56.863647501475718)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.893988 56.863559,35.894017 56.863648)"
+                ]
+              },
+              "id": "6615705655786819",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 470,
+              "id": "6615447931715652",
+              "name": "Площадь Соборная",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь святого благоверного великого князя Михаила Тверского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001017925227",
+          "name": "Храм в честь святого благоверного великого князя Михаила Тверского",
+          "primary": "Храм в честь святого благоверного великого князя Михаила Тверского"
+        },
+        "point": {
+          "lat": 56.863674,
+          "lon": 35.894024
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607902848",
+          "components": [
+            {
+              "number": "1Б",
+              "street": "посёлок Литвинки",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170015"
+        },
+        "address_name": "посёлок Литвинки, 1Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056452",
+            "name": "Заволжский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "poselok",
+            "id": "6615323377664006",
+            "name": "Литвинки пос.",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Храм Святителя Иоанна и Шанхайского Чудотворца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, посёлок Литвинки, 1Б",
+        "full_name": "Тверь, Храм Святителя Иоанна и Шанхайского Чудотворца",
+        "id": "70000001018397309",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.152196 57.874509,35.878608 56.912662)"
+                ],
+                "points": [
+                  "POINT(35.87860833299225 56.912662109737866)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.878634 56.912751,35.878608 56.912662)"
+                ]
+              },
+              "id": "6615705659203998",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "6615718514656301"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 50,
+              "id": "6615447931715741",
+              "name": "пос. Литвинки",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь Святителя Иоанна Сан-Францисского и Шанхайского чудотворца, просветителя Америки и Китая",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001018397308",
+          "name": "Храм в честь Святителя Иоанна Сан-Францисского и Шанхайского чудотворца, просветителя Америки и Китая",
+          "primary": "Храм в честь Святителя Иоанна Сан-Францисского и Шанхайского чудотворца, просветителя Америки и Китая"
+        },
+        "point": {
+          "lat": 56.912635,
+          "lon": 35.878602
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607867963",
+          "components": [
+            {
+              "number": "4Б",
+              "street": "Петербургское шоссе",
+              "street_id": "6615400687076844",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170003"
+        },
+        "address_name": "Петербургское шоссе, 4Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056452",
+            "name": "Заволжский район",
+            "type": "district"
+          }
+        ],
+        "building_name": "Церковь Иконы Владимирской Божией Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, Петербургское шоссе, 4Б",
+        "full_name": "Тверь, Церковь Иконы Владимирской Божией Матери",
+        "id": "6615190233688581",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.426948 55.975485,35.871053 56.87146)"
+                ],
+                "points": [
+                  "POINT(35.871052513306 56.871459802522715)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.87101 56.871373,35.871053 56.87146)"
+                ]
+              },
+              "id": "6615705629755539",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076412439480"
+            },
+            {
+              "id": "6615718514655573"
+            },
+            {
+              "id": "70030076492660055"
+            },
+            {
+              "id": "70030076492660054"
+            },
+            {
+              "id": "70030077059750784"
+            },
+            {
+              "id": "70030076355529674"
+            },
+            {
+              "id": "70030076355529112"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 150,
+              "id": "6615447931715683",
+              "name": "3-я городская больница",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Иконы Владимирской Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "6615198823617784",
+          "name": "Церковь Иконы Владимирской Божией Матери",
+          "primary": "Церковь Иконы Владимирской Божией Матери"
+        },
+        "point": {
+          "lat": 56.871607,
+          "lon": 35.870841
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607870779",
+          "components": [
+            {
+              "number": "26",
+              "street": "4-я улица Красной Слободы",
+              "street_id": "6615400687077612",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170001"
+        },
+        "address_name": "4-я улица Красной Слободы, 26",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056450",
+            "name": "Пролетарский район",
+            "type": "district"
+          }
+        ],
+        "building_name": "Храм Николая Чудотворца (Красная Слобода)",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, 4-я улица Красной Слободы, 26",
+        "full_name": "Тверь, Храм Николая Чудотворца (Красная Слобода)",
+        "id": "6615190233690516",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.238829 55.930401,35.862938 56.857065)"
+                ],
+                "points": [
+                  "POINT(35.862937672018433 56.857064632603446)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.862973 56.856977,35.862938 56.857065)"
+                ]
+              },
+              "id": "70030076159534667",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076184894063"
+            },
+            {
+              "id": "70030077113722284"
+            },
+            {
+              "id": "70030076201229540"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 440,
+              "id": "6615447931715657",
+              "name": "Пролетарка",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца в Красной Слободе",
+        "org": {
+          "branch_count": 1,
+          "id": "6615198823618870",
+          "name": "Церковь Николая Чудотворца в Красной Слободе",
+          "primary": "Церковь Николая Чудотворца в Красной Слободе"
+        },
+        "point": {
+          "lat": 56.857084,
+          "lon": 35.862647
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607868540",
+          "components": [
+            {
+              "number": "19/2",
+              "street": "улица Кропоткина",
+              "street_id": "6615400687076981",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170533"
+        },
+        "address_name": "улица Кропоткина, 19/2",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056452",
+            "name": "Заволжский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6615323377664028",
+            "name": "Затверечье м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Церковь Великомученицы Екатерины Свято-Екатерининского монастыря",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, улица Кропоткина, 19/2",
+        "full_name": "Тверь, Церковь Великомученицы Екатерины Свято-Екатерининского монастыря",
+        "id": "6615190233796523",
+        "links": {
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.223605 56.149339,35.923255 56.863825)"
+                ],
+                "points": [
+                  "POINT(35.923254692444523 56.8638254711893)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.923177 56.863746,35.923255 56.863825)"
+                ]
+              },
+              "id": "70030076216381717",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "6615718514656230"
+            },
+            {
+              "id": "70030077122382399"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 550,
+              "id": "6615447931715687",
+              "name": "Пожарная пл.",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Великомученицы Екатерины Свято-Екатерининского монастыря",
+        "org": {
+          "branch_count": 1,
+          "id": "6615198823659074",
+          "name": "Церковь Великомученицы Екатерины Свято-Екатерининского монастыря",
+          "primary": "Церковь Великомученицы Екатерины Свято-Екатерининского монастыря"
+        },
+        "point": {
+          "lat": 56.863929,
+          "lon": 35.923074
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:30"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:30"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:30"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:30"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:30"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607873239",
+          "components": [
+            {
+              "number": "5",
+              "street": "Краснофлотская набережная",
+              "street_id": "6615400687077304",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170006"
+        },
+        "address_comment": "1-4 этаж",
+        "address_name": "Краснофлотская набережная, 5",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056449",
+            "name": "Центральный район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6615323377664046",
+            "name": "Затьмачье м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Церковь Бориса и Глеба",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, Краснофлотская набережная, 5",
+        "full_name": "Тверь, Церковь Бориса и Глеба",
+        "id": "70000001017924798",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.960094 57.860275,35.884202 56.863159)"
+                ],
+                "points": [
+                  "POINT(35.884202052434944 56.863158806144853)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.884209 56.863249,35.884202 56.863159)"
+                ]
+              },
+              "id": "6615705655786864",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "6615718514655907"
+            },
+            {
+              "id": "6615718514655917"
+            },
+            {
+              "id": "70030077056593475"
+            },
+            {
+              "id": "6615718514655865"
+            },
+            {
+              "id": "6615718514656157"
+            },
+            {
+              "id": "70030076252027217"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 650,
+              "id": "6615447931715768",
+              "name": "Площадь Победы",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Бориса и Глеба",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001017924797",
+          "name": "Церковь Бориса и Глеба",
+          "primary": "Церковь Бориса и Глеба"
+        },
+        "point": {
+          "lat": 56.86311,
+          "lon": 35.884356
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607880542",
+          "components": [
+            {
+              "number": "15",
+              "street": "улица Коробкова",
+              "street_id": "6615400687078350",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170001"
+        },
+        "address_name": "улица Коробкова, 15",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056450",
+            "name": "Пролетарский район",
+            "type": "district"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, улица Коробкова, 15",
+        "full_name": "Тверь, улица Коробкова, 15",
+        "id": "70000001068995590",
+        "links": {
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.691332 55.864517,35.878119 56.846917)"
+                ],
+                "points": [
+                  "POINT(35.878119020656996 56.846917259217257)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.878102 56.846828,35.878119 56.846917)"
+                ]
+              },
+              "id": "6615705629757415",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "6615718514656197"
+            },
+            {
+              "id": "70030077130222343"
+            },
+            {
+              "id": "70030076608036414"
+            },
+            {
+              "id": "70030076853028051"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 60,
+              "id": "6615447931715754",
+              "name": "6-я Пролетарская",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Часовня праведного Филарета Милостивого",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001068995589",
+          "name": "Часовня праведного Филарета Милостивого",
+          "primary": "Часовня праведного Филарета Милостивого"
+        },
+        "point": {
+          "lat": 56.84697,
+          "lon": 35.87813
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607872763",
+          "components": [
+            {
+              "number": "1а",
+              "street": "набережная реки Тьмаки",
+              "street_id": "6615400687077346",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170006"
+        },
+        "address_name": "набережная реки Тьмаки, 1а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056449",
+            "name": "Центральный район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6615323377664046",
+            "name": "Затьмачье м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Церковь Покрова Божией Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, набережная реки Тьмаки, 1а",
+        "full_name": "Тверь, Церковь Покрова Божией Матери",
+        "id": "6615190233729049",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.901251 56.849146,35.901241 56.853652)"
+                ],
+                "points": [
+                  "POINT(35.901240757754941 56.85365188523285)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.901077 56.853651,35.901241 56.853652)"
+                ]
+              },
+              "id": "6615705629758265",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "6615718514656347"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 550,
+              "id": "6615447931715711",
+              "name": "Тверской областной суд",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Покрова Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "6615198823641288",
+          "name": "Церковь Покрова Богородицы",
+          "primary": "Церковь Покрова Богородицы"
+        },
+        "point": {
+          "lat": 56.853595,
+          "lon": 35.901414
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607880092",
+          "components": [
+            {
+              "number": "102а",
+              "street": "улица Склизкова",
+              "street_id": "6615400687077377",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170028"
+        },
+        "address_name": "улица Склизкова, 102а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056453",
+            "name": "Московский район",
+            "type": "district"
+          }
+        ],
+        "building_name": "Храм в честь благоверного князя Александра Невского",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, улица Склизкова, 102а",
+        "full_name": "Тверь, Храм в честь благоверного князя Александра Невского",
+        "id": "6615190233777923",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.938038 56.792275,35.937271 56.831425)"
+                ],
+                "points": [
+                  "POINT(35.9372712854857 56.831424670304678)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.937108 56.831418,35.937271 56.831425)"
+                ]
+              },
+              "id": "6615705655786060",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076533560656"
+            },
+            {
+              "id": "70030076573204631"
+            },
+            {
+              "id": "70030077137664851"
+            },
+            {
+              "id": "70030076573208574"
+            },
+            {
+              "id": "70030077101609017"
+            },
+            {
+              "id": "70030077114683437"
+            },
+            {
+              "id": "70030076208862203"
+            },
+            {
+              "id": "70030076208862225"
+            },
+            {
+              "id": "70030076533561203"
+            },
+            {
+              "id": "70030076573208594"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 600,
+              "id": "6615447931715757",
+              "name": "Торговый центр Метро",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь благоверного князя Александра Невского",
+        "org": {
+          "branch_count": 1,
+          "id": "6615198823655493",
+          "name": "Храм в честь благоверного князя Александра Невского",
+          "primary": "Храм в честь благоверного князя Александра Невского"
+        },
+        "point": {
+          "lat": 56.83147,
+          "lon": 35.937422
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 62
+  }
+}

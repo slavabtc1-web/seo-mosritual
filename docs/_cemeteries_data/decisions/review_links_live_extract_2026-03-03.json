@@ -1,0 +1,258 @@
+[
+  {
+    "url": "https://mosritual.net/cemeteries/novobogorodskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/perepechinskoe-centralnaya-territoriya-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/khovanskoe-kladbishhe-centralnoe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/danilovskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/armyanskoe-kladbishhe/",
+    "status": 200,
+    "h1": "Армянское кладбище",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/leonovskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/pokrovskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/kladbishhe-veshki/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/malakhovskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/bykovskoe-kladbishhe-bykovo/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/vasilevskoe-staroobryadcheskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/vinogradovskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/pushkinskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/kladbishhe-matvejjkovo/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/penyaginskogo-kladbishha/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/novoe-dzerzhinskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/staroe-dzerzhinskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/kladbishhe-kiovo/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/krasnopolyanskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/novoselkovskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/novofryazinskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/ivanovskoe-kladbishhe-2/",
+    "status": 200,
+    "h1": "Ивановское кладбище",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/ivanovskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/krasnoarmejskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/nikolo-arkhangelskoe-kladbishhe-2/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/nikolo-arkhangelskoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/novoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/noginskoe-gorodskoe-kladbishhe-2/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/staroe-kladbishhe-2/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/staroe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/troickoe-kladbishhe/",
+    "status": 403,
+    "h1": "",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  },
+  {
+    "url": "https://mosritual.net/cemeteries/noginskoe-gorodskoe-kladbishhe-2-kladbishhe/",
+    "status": 200,
+    "h1": "Ногинское городское кладбище №2",
+    "city_ld": "",
+    "addr_ld": "",
+    "telephone": ""
+  }
+]

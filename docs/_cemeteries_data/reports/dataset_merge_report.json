@@ -1,0 +1,10 @@
+{
+  "base_count": 361,
+  "patch_count": 1,
+  "merged_count": 362,
+  "overwritten_ids": [],
+  "added_ids": [
+    "override-akulovskoe"
+  ],
+  "merged_path": "out\\cemeteries_dataset_merged.json"
+}

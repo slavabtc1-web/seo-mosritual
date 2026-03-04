@@ -1,0 +1,40 @@
+{
+  "rows_total": 36,
+  "slugs_total": 4,
+  "slugs_complete_3x3x3": 4,
+  "errors": [],
+  "coverage": {
+    "domodedovskiy-krematoriy": {
+      "counts": {
+        "cemeteries": 3,
+        "temples": 3,
+        "morgues": 3
+      },
+      "complete_3x3x3": true
+    },
+    "khovanskiy-krematoriy": {
+      "counts": {
+        "cemeteries": 3,
+        "temples": 3,
+        "morgues": 3
+      },
+      "complete_3x3x3": true
+    },
+    "mitinskiy-krematoriy": {
+      "counts": {
+        "cemeteries": 3,
+        "temples": 3,
+        "morgues": 3
+      },
+      "complete_3x3x3": true
+    },
+    "nikolo-arhangelskiy-krematoriy": {
+      "counts": {
+        "cemeteries": 3,
+        "temples": 3,
+        "morgues": 3
+      },
+      "complete_3x3x3": true
+    }
+  }
+}

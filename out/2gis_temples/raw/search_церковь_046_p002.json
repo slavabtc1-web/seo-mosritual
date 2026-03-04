@@ -1,0 +1,767 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076298754922",
+          "components": [
+            {
+              "number": "3а",
+              "street": "улица 1 Мая",
+              "street_id": "70030076133652194",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601800"
+        },
+        "address_name": "улица 1 Мая, 3а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "8304525425246289",
+            "name": "Юрьев-Польский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "yurev-polskij",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129361164",
+            "name": "Юрьев-Польский",
+            "type": "city"
+          }
+        ],
+        "building_name": "Свято-Троицкий собор",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Юрьев-Польский (Город Юрьев-Польский ГП, Юрьев-Польский район), улица 1 Мая, 3а",
+        "full_name": "Юрьев-Польский, Свято-Троицкий собор",
+        "id": "70000001054581295",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076299148819",
+              "name": "Свято-Троицкий собор",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Свято-Троицкий собор",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001054581294",
+          "name": "Свято-Троицкий собор",
+          "primary": "Свято-Троицкий собор"
+        },
+        "point": {
+          "lat": 56.496845,
+          "lon": 39.680285
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076247519129",
+          "components": [
+            {
+              "number": "137",
+              "street": "улица Металлургов",
+              "street_id": "70030076219734983",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601782"
+        },
+        "address_name": "улица Металлургов, 137",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118166997",
+            "name": "Кольчугинский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kolchugino",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129361025",
+            "name": "Кольчугино",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Кольчугино (Город Кольчугино ГП, Кольчугинский район), улица Металлургов, 137",
+        "full_name": "Кольчугино, улица Металлургов, 137",
+        "id": "70000001059389710",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076343999242",
+              "name": "Церковь Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Покрова Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001059389709",
+          "name": "Церковь Покрова Пресвятой Богородицы",
+          "primary": "Церковь Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 56.299181,
+          "lon": 39.355626
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076524357935",
+          "components": [
+            {
+              "number": "52",
+              "street": "Центральная улица",
+              "street_id": "70030076137915829",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601127"
+        },
+        "address_name": "Центральная улица, 52",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "8304525425246292",
+            "name": "Петушинский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076129359623",
+            "name": "д. Головино",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Головино, Центральная улица, 52",
+        "full_name": "Головино, Центральная улица, 52",
+        "id": "70000001070771008",
+        "name": "Церковь Троицы Живоначальной",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001070771007",
+          "name": "Церковь Троицы Живоначальной",
+          "primary": "Церковь Троицы Живоначальной"
+        },
+        "point": {
+          "lat": 56.021665,
+          "lon": 39.1893
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076247887408",
+          "components": [
+            {
+              "number": "2",
+              "street": "улица Дружбы",
+              "street_id": "70030076219732110",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601785"
+        },
+        "address_name": "улица Дружбы, 2",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118166997",
+            "name": "Кольчугинский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kolchugino",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129361025",
+            "name": "Кольчугино",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Владимирской иконы Божией матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Кольчугино (Город Кольчугино ГП, Кольчугинский район), улица Дружбы, 2",
+        "full_name": "Кольчугино, Церковь Владимирской иконы Божией матери",
+        "id": "70000001076235790",
+        "name": "Церковь Владимирской иконы Божией матери",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076235785",
+          "name": "Церковь Владимирской иконы Божией матери",
+          "primary": "Церковь Владимирской иконы Божией матери"
+        },
+        "point": {
+          "lat": 56.299011,
+          "lon": 39.37932
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076274027349",
+          "components": [
+            {
+              "number": "4",
+              "street": "Авангардский переулок",
+              "street_id": "70030076133658146",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601800"
+        },
+        "address_name": "Авангардский переулок, 4",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "8304525425246289",
+            "name": "Юрьев-Польский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "yurev-polskij",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129361164",
+            "name": "Юрьев-Польский",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Рождества Христова и Бориса и Глеба",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Юрьев-Польский (Город Юрьев-Польский ГП, Юрьев-Польский район), Авангардский переулок, 4",
+        "full_name": "Юрьев-Польский, Церковь Рождества Христова и Бориса и Глеба",
+        "id": "70000001078929709",
+        "name": "Церкви Рождества Христова и Бориса и Глеба",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001078929708",
+          "name": "Церкви Рождества Христова и Бориса и Глеба",
+          "primary": "Церкви Рождества Христова и Бориса и Глеба"
+        },
+        "point": {
+          "lat": 56.506176,
+          "lon": 39.684539
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076273092249",
+          "components": [
+            {
+              "comment": "Юрьев-Польский",
+              "type": "location"
+            }
+          ],
+          "postcode": "601800"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "8304525425246289",
+            "name": "Юрьев-Польский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "yurev-polskij",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129361164",
+            "name": "Юрьев-Польский",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Покрова Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Юрьев-Польский, Церковь Покрова Пресвятой Богородицы",
+        "id": "70000001088201217",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030077026850643",
+              "name": "Церковь Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Свято-Покровский храм в честь Святого Великомученика Никиты",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001088201216",
+          "name": "Свято-Покровский храм в честь Святого Великомученика Никиты",
+          "primary": "Свято-Покровский храм в честь Святого Великомученика Никиты"
+        },
+        "point": {
+          "lat": 56.496724,
+          "lon": 39.673604
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076289592390",
+          "components": [
+            {
+              "comment": "Юрьев-Польский",
+              "type": "location"
+            }
+          ],
+          "postcode": "601803"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "8304525425246289",
+            "name": "Юрьев-Польский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "yurev-polskij",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129361164",
+            "name": "Юрьев-Польский",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Успения Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Юрьев-Польский, Церковь Успения Пресвятой Богородицы",
+        "id": "70000001104561380",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030077026880549",
+              "name": "Церковь Успения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104561379",
+          "name": "Церковь Успения Пресвятой Богородицы",
+          "primary": "Церковь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 56.511945,
+          "lon": 39.684134
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076477024321",
+          "components": [
+            {
+              "comment": "Кольчугинский район",
+              "type": "location"
+            }
+          ]
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118166997",
+            "name": "Кольчугинский район",
+            "type": "district_area"
+          }
+        ],
+        "building_name": "Богородице-Рождественская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Богородице-Рождественская церковь",
+        "id": "70000001104561991",
+        "name": "Богородице-Рождественская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104561990",
+          "name": "Богородице-Рождественская церковь",
+          "primary": "Богородице-Рождественская церковь"
+        },
+        "point": {
+          "lat": 56.438711,
+          "lon": 39.173944
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076477029691",
+          "components": [
+            {
+              "comment": "д. Новофетинино",
+              "type": "location"
+            }
+          ],
+          "postcode": "601785"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118166997",
+            "name": "Кольчугинский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076129359783",
+            "name": "д. Новофетинино",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Всехсвятская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Новофетинино, Всехсвятская церковь",
+        "id": "70000001104563312",
+        "name": "Всехсвятская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104563311",
+          "name": "Всехсвятская церковь",
+          "primary": "Всехсвятская церковь"
+        },
+        "point": {
+          "lat": 56.228284,
+          "lon": 39.283349
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076475830501",
+          "components": [
+            {
+              "number": "6",
+              "street": "Шестая улица",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601751"
+        },
+        "address_name": "Шестая улица, 6",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118166997",
+            "name": "Кольчугинский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076129359894",
+            "name": "с. Флорищи",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Введенская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Флорищи (Флорищенское СП, Кольчугинский район), Шестая улица, 6",
+        "full_name": "Флорищи, Введенская церковь",
+        "id": "70000001104563592",
+        "name": "Введенская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104563591",
+          "name": "Введенская церковь",
+          "primary": "Введенская церковь"
+        },
+        "point": {
+          "lat": 56.302116,
+          "lon": 39.211105
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 25
+  }
+}

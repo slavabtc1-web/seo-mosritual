@@ -1,0 +1,125 @@
+total=1350
+ok=1350
+errors=0
+empty_title_count=0
+
+TOP 30 DUPS (title_norm)
+================================================================================
+01. count=31 | title_norm=купить в москве мосритуал
+    - https://mosritual.net/product-category/lampady/
+    - https://mosritual.net/product-category/venki/girlyandy/
+    - https://mosritual.net/product-category/groby/ehlitnye/
+    - https://mosritual.net/product-category/groby/derevyannye/
+    - https://mosritual.net/product-category/groby/musulmanskie/
+
+02. count=13 | title_norm=женский комплект ритуальной одежды "жемчуг" - мосритуал
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-zhemchug84/
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-zhemchug-12/
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-zhemchug-11/
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-zhemchug-10/
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-zhemchug-9/
+
+03. count=7 | title_norm=женский комплект ритуальной одежды "классика" - мосритуал
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-klassika-7/
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-klassika-6/
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-klassika-5/
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-klassika-4/
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-klassika-3/
+
+04. count=4 | title_norm=трафарет «памятник» без фото 60*40см - мосритуал
+    - https://mosritual.net/product/trafaret-pamyatnik-bez-foto-6040sm-4/
+    - https://mosritual.net/product/trafaret-pamyatnik-bez-foto-6040sm-3/
+    - https://mosritual.net/product/trafaret-pamyatnik-bez-foto-6040sm-2/
+    - https://mosritual.net/product/trafaret-pamyatnik-bez-foto-6040sm/
+
+05. count=2 | title_norm=ритуальные услуги в москве - мосритуал
+    - https://mosritual.net/poleznaya-informaciya/dopolnitelnaya-informaciya/stati/hramprogram/
+    - https://mosritual.net/poleznaya-informaciya/dopolnitelnaya-informaciya/stati/ritualnye-uslugi-v-moskve/
+
+06. count=2 | title_norm=бальзамирование - мосритуал
+    - https://mosritual.net/poleznaya-informaciya/dopolnitelnaya-informaciya/stati/balzamirovanie/
+    - https://mosritual.net/services/balzamirovanie/
+
+07. count=2 | title_norm=иудейские похороны - мосритуал
+    - https://mosritual.net/poleznaya-informaciya/konfessionalnye-obryady/iudejjskie-pokhorony/
+    - https://mosritual.net/services/iudejjskie-pokhorony/
+
+08. count=2 | title_norm=корзина - мосритуал
+    - https://mosritual.net/cart/
+    - https://mosritual.net/checkout/
+
+09. count=2 | title_norm=трафарет "портрет в раме" 84*119 см - мосритуал
+    - https://mosritual.net/product/trafaret-portret-v-rame-84119-sm-2/
+    - https://mosritual.net/product/trafaret-portret-v-rame-84119-sm/
+
+10. count=2 | title_norm=трафарет "памятник" 60*40 см - мосритуал
+    - https://mosritual.net/product/trafaret-pamyatnik-6040-sm-2/
+    - https://mosritual.net/product/trafaret-pamyatnik-6040-sm/
+
+11. count=2 | title_norm=иудейский трафарет "памятник" 60*40 см - мосритуал
+    - https://mosritual.net/product/iudejjskijj-trafaret-pamyatnik-6040-sm-2/
+    - https://mosritual.net/product/iudejjskijj-trafaret-pamyatnik-6040-sm/
+
+12. count=2 | title_norm=католический трафарет "памятник" 60*40 см - мосритуал
+    - https://mosritual.net/product/katolicheskijj-trafaret-pamyatnik-6040-sm-2/
+    - https://mosritual.net/product/katolicheskijj-trafaret-pamyatnik-6040-sm/
+
+13. count=2 | title_norm=православный трафарет "памятник" 60*40 см - мосритуал
+    - https://mosritual.net/product/pravoslavnyjj-trafaret-pamyatnik-6040-sm-2/
+    - https://mosritual.net/product/pravoslavnyjj-trafaret-pamyatnik-6040-sm/
+
+14. count=2 | title_norm=трафарет "портрет в раме" 60*84 см - мосритуал
+    - https://mosritual.net/product/trafaret-portret-v-rame-6084-sm-2/
+    - https://mosritual.net/product/trafaret-portret-v-rame-6084-sm/
+
+15. count=2 | title_norm=иудейский трафарет «памятник» без фото 60*40см - мосритуал
+    - https://mosritual.net/product/iudejjskijj-trafaret-pamyatnik-bez-foto-6040sm-2/
+    - https://mosritual.net/product/iudejjskijj-trafaret-pamyatnik-bez-foto-6040sm/
+
+16. count=2 | title_norm=православный трафарет «памятник» без фото 60*40см - мосритуал
+    - https://mosritual.net/product/pravoslavnyjj-trafaret-pamyatnik-bez-foto-6040sm-2/
+    - https://mosritual.net/product/pravoslavnyjj-trafaret-pamyatnik-bez-foto-6040sm/
+
+17. count=2 | title_norm=трафарет "портрет в раме" 40*60 см - мосритуал
+    - https://mosritual.net/product/trafaret-portret-v-rame-4060-sm-2/
+    - https://mosritual.net/product/trafaret-portret-v-rame-4060-sm/
+
+18. count=2 | title_norm=крест лакированный "сосна фигурный" - мосритуал
+    - https://mosritual.net/product/krest-lakirovannyjj-sosna-figurnyjj-2/
+    - https://mosritual.net/product/krest-lakirovannyjj-sosna-figurnyjj/
+
+19. count=2 | title_norm=мужской комплект ритуальной одежды "эталон" - мосритуал
+    - https://mosritual.net/product/muzhskojj-komplekt-ritualnojj-odezhdy-ehtalon-2/
+    - https://mosritual.net/product/muzhskojj-komplekt-ritualnojj-odezhdy-ehtalon/
+
+20. count=2 | title_norm=женский комплект ритуальной одежды "велюр" - мосритуал
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-velyur-2/
+    - https://mosritual.net/product/zhenskijj-komplekt-ritualnojj-odezhdy-velyur/
+
+21. count=2 | title_norm=ритуальная одежда женская "элит-3" - мосритуал
+    - https://mosritual.net/product/ritualnaya-odezhda-zhenskaya-ehlit-3-2/
+    - https://mosritual.net/product/ritualnaya-odezhda-zhenskaya-ehlit-3/
+
+22. count=2 | title_norm=ритуальная одежда женская стандарт - мосритуал
+    - https://mosritual.net/product/ritualnaya-odezhda-zhenskaya-standart-2/
+    - https://mosritual.net/product/ritualnaya-odezhda-zhenskaya-standart/
+
+23. count=2 | title_norm=ритуальная одежда мужская - мосритуал
+    - https://mosritual.net/product/ritualnaya-odezhda-muzhskaya-2/
+    - https://mosritual.net/product/ritualnaya-odezhda-muzhskaya/
+
+24. count=2 | title_norm=гирлянда в изголовье "авторская" - мосритуал
+    - https://mosritual.net/product/girlyanda-v-izgolove-avtorskaya-2/
+    - https://mosritual.net/product/girlyanda-v-izgolove-avtorskaya/
+
+25. count=2 | title_norm=памятник вп 1.21 - мосритуал
+    - https://mosritual.net/product/pamyatnik-vp-1-21-2/
+    - https://mosritual.net/product/pamyatnik-vp-1-21/
+
+26. count=2 | title_norm=ивановское кладбище - мосритуал
+    - https://mosritual.net/cemeteries/ivanovskoe-kladbishhe-2/
+    - https://mosritual.net/cemeteries/ivanovskoe-kladbishhe/
+
+
+TOP EMPTY TITLE URLS (up to 30)
+================================================================================

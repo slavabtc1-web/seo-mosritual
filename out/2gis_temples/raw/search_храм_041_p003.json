@@ -1,0 +1,656 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076260138669",
+          "components": [
+            {
+              "number": "20",
+              "street": "село Шестаково",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143616"
+        },
+        "address_name": "село Шестаково, 20",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Шестаково (Волоколамский муниципальный округ), село Шестаково, 20",
+        "full_name": "Шестаково, село Шестаково, 20",
+        "id": "70000001095266435",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1819 г.",
+              "id": "70030076958049820",
+              "name": "Церковь Рождества Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076551399702"
+            },
+            {
+              "id": "70030076680845074"
+            },
+            {
+              "id": "70030076551400645"
+            },
+            {
+              "id": "70030076680877763"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 330,
+              "id": "70030076307463687",
+              "name": "с. Шестаково",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Рождества Богородицы, с. Шестаково",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001095266434",
+          "name": "Церковь Рождества Богородицы, с. Шестаково",
+          "primary": "Церковь Рождества Богородицы"
+        },
+        "point": {
+          "lat": 56.161616,
+          "lon": 36.257897
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260116994",
+          "components": [
+            {
+              "comment": "д. Амельфино",
+              "type": "location"
+            }
+          ],
+          "postcode": "143600"
+        },
+        "building_name": "Церковь Николая Чудотворца",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Амельфино, Церковь Николая Чудотворца",
+        "id": "70000001111350967",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1857-1861 гг.",
+              "id": "70030077012089754",
+              "name": "Церковь Николая Чудотворца",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца, д. Амельфино",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001111350966",
+          "name": "Церковь Николая Чудотворца, д. Амельфино",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 56.061501,
+          "lon": 36.129292
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "is_24x7": true
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260147733",
+          "components": [
+            {
+              "number": "20",
+              "street": "Тархово деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141656"
+        },
+        "address_name": "Тархово деревня, 20",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тархово, Тархово деревня, 20",
+        "full_name": "Тархово, Тархово деревня, 20",
+        "id": "70000001111351603",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1805 г.",
+              "id": "70030076930455344",
+              "name": "Церковь Вознесения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 370,
+              "id": "70030076307432909",
+              "name": "д. Тархово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Вознесенский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001111351602",
+          "name": "Вознесенский храм",
+          "primary": "Вознесенский храм"
+        },
+        "point": {
+          "lat": 56.203817,
+          "lon": 36.320262
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076283570483",
+          "components": [
+            {
+              "number": "3",
+              "street": "Торговая площадь",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170542"
+        },
+        "address_name": "Торговая площадь, 3",
+        "building_name": "Церковь Покрова Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тургиново (Калининский муниципальный округ), Торговая площадь, 3",
+        "full_name": "Тургиново, Церковь Покрова Пресвятой Богородицы",
+        "id": "70000001050718102",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076299272637",
+              "name": "Храм Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          }
+        },
+        "name": "Церковь Покрова Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050718101",
+          "name": "Церковь Покрова Пресвятой Богородицы",
+          "primary": "Церковь Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 56.495133,
+          "lon": 35.999076
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076275916152",
+          "components": [
+            {
+              "number": "11",
+              "street": "Пушкино село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170556"
+        },
+        "address_name": "Пушкино село, 11",
+        "building_name": "Успенская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Пушкино (Калининский муниципальный округ), Пушкино село, 11",
+        "full_name": "Пушкино, Успенская церковь",
+        "id": "70000001050718231",
+        "name": "Православный приход Церкви Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050718230",
+          "name": "Православный приход Церкви Успения Пресвятой Богородицы, МРО"
+        },
+        "point": {
+          "lat": 56.592403,
+          "lon": 35.759819
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076275995263",
+          "components": [
+            {
+              "comment": "д. Нестерово (Верхневолжское сп)",
+              "type": "location"
+            }
+          ],
+          "postcode": "170558"
+        },
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Нестерово (Верхневолжское сп), Сооружение",
+        "id": "70000001105452914",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076299243866",
+              "name": "Троицкая церковь",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Троицы Живоначальной",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105452913",
+          "name": "Церковь Троицы Живоначальной",
+          "primary": "Церковь Троицы Живоначальной"
+        },
+        "point": {
+          "lat": 56.462775,
+          "lon": 35.49347
+        },
+        "purpose_name": "Сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076527812766",
+          "components": [
+            {
+              "number": "38а",
+              "street": "Койдиново деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "171274"
+        },
+        "address_name": "Койдиново деревня, 38а",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Койдиново (Козловское СП, Конаковский муниципальный округ), Койдиново деревня, 38а",
+        "full_name": "Койдиново, Койдиново деревня, 38а",
+        "id": "70000001105481612",
+        "name": "Церковь Вознесения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105481611",
+          "name": "Церковь Вознесения Господня",
+          "primary": "Церковь Вознесения Господня"
+        },
+        "point": {
+          "lat": 56.387624,
+          "lon": 36.042393
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "11:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260133362",
+          "components": [
+            {
+              "number": "22",
+              "street": "Садовая улица",
+              "street_id": "70030076137901305",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143632"
+        },
+        "address_name": "Садовая улица, 22",
+        "flags": {
+          "photos": true,
+          "temporary_closed": "unknown"
+        },
+        "full_address_name": "Ярополец, Садовая улица, 22",
+        "full_name": "Ярополец, Садовая улица, 22",
+        "id": "70000001047053325",
+        "links": {
+          "nearest_stations": [
+            {
+              "distance": 200,
+              "id": "70030076307419273",
+              "name": "с. Ярополец - Дом отдыха",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Казанской иконы Божией Матери, с. Ярополец",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001047053324",
+          "name": "Храм Казанской иконы Божией Матери, с. Ярополец",
+          "primary": "Храм Казанской иконы Божией Матери"
+        },
+        "point": {
+          "lat": 56.1364,
+          "lon": 35.835942
+        },
+        "purpose_name": "Частный дом",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 28
+  }
+}

@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Алексеевское кладбище — Мосритуал</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+/* ============================================================
+   БАЗОВЫЙ CSS — НЕ МЕНЯТЬ. Скопировать 1 в 1 в каждый шаблон.
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Public Sans',sans-serif;font-size:14px;color:#1e293b;background:#f1f1f1;line-height:1.5}
+
+.page-wrap{max-width:900px;margin:0 auto;padding:24px 16px 60px}
+
+/* H1 */
+.page-title{font-size:22px;font-weight:900;color:#1e293b;margin-bottom:20px;letter-spacing:-0.3px}
+
+/* Двухколоночная сетка (секция 2) */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+@media(max-width:600px){.info-grid{grid-template-columns:1fr}}
+
+/* Карточка официальной информации */
+.card-info{background:#fff;border:1px solid #D9D9D9;border-radius:12px;padding:24px 28px;display:flex;flex-direction:column;justify-content:space-between;min-height:220px}
+.official-header{display:flex;align-items:center;gap:8px;margin-bottom:16px}
+.dot-red{width:9px;height:9px;border-radius:50%;background:#8F3F3A;flex-shrink:0}
+.official-label{font-size:13px;font-weight:700;color:#8F3F3A}
+.info-rows{display:flex;flex-direction:column;gap:12px}
+.info-row{display:flex;gap:10px;align-items:flex-start}
+.info-icon{font-size:14px;margin-top:1px;flex-shrink:0;width:16px;text-align:center}
+.info-label{font-size:11px;color:#94a3b8;margin-bottom:1px}
+.info-value{font-size:13px;color:#1e293b;font-weight:500;line-height:1.4}
+.info-value a{color:inherit;text-decoration:none}
+.info-footer{margin-top:20px;padding-top:14px;border-top:1px solid #D9D9D9;display:flex;justify-content:space-between;align-items:center}
+.status-text{font-size:10px;color:#8F3F3A;font-weight:600;text-transform:uppercase;letter-spacing:0.8px}
+.updated-text{font-size:10px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.5px}
+
+/* Фото слайдер */
+.photo-wrap{border-radius:12px;overflow:hidden;border:1px solid #D9D9D9;position:relative;min-height:220px;background:#e2e8f0}
+.photo-wrap img{width:100%;height:100%;object-fit:cover;display:block;min-height:220px}
+.photo-gradient{position:absolute;bottom:0;left:0;right:0;height:60px;background:linear-gradient(to top,rgba(0,0,0,0.35),transparent)}
+.photo-dots{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:5px}
+.photo-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,0.5)}
+.photo-dot.active{background:#fff}
+
+/* Универсальная карточка с рамкой */
+.section-card{background:#fff;border:1px solid #D9D9D9;border-radius:12px;padding:24px 28px;margin-bottom:16px}
+.section-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:14px}
+.section-h4{font-size:13px;font-weight:700;color:#1e293b;margin-bottom:4px}
+.section-p{font-size:13px;color:#475569;line-height:1.6;margin-bottom:8px}
+.section-p:last-child{margin-bottom:0}
+.transport-block{margin-bottom:12px}
+
+/* Секция карты */
+.map-section{background:#fff;border:1px solid #D9D9D9;border-radius:12px;padding:24px 28px;margin-bottom:16px}
+.map-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.map-coords{font-size:11px;color:#64748b;margin-top:3px}
+.map-btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn-primary{background:#8F3F3A;color:#fff;border:none;border-radius:7px;padding:7px 14px;font-size:12px;font-weight:700;font-family:inherit;cursor:pointer;white-space:nowrap}
+.btn-outline{background:#fff;color:#1e293b;border:1px solid #D9D9D9;border-radius:7px;padding:7px 14px;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;white-space:nowrap}
+.map-frame-wrap{border-radius:10px;overflow:hidden;border:1px solid #D9D9D9}
+.map-frame-wrap iframe{display:block;width:100%;height:360px;border:none}
+
+/* Полезные особенности */
+.facts-section{background:#fff;border:1px solid #D9D9D9;border-radius:12px;padding:24px 28px;margin-bottom:16px}
+.facts-ul{list-style:disc;padding-left:18px;display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.facts-ul li{font-size:13px;color:#1e293b;line-height:1.5}
+.facts-note{font-size:12px;color:#64748b;line-height:1.5}
+
+/* Объекты поблизости — БЕЗ рамки */
+.nearby-section{margin-bottom:24px}
+.nearby-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:16px}
+.nearby-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+@media(max-width:600px){.nearby-grid{grid-template-columns:1fr}}
+.nearby-cat{font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid #D9D9D9;padding-bottom:7px;margin-bottom:10px}
+.nearby-item{font-size:12px;color:#1e293b;margin-bottom:8px;line-height:1.45}
+
+/* Основной текст 2/3 + пакеты 1/3 */
+.content-grid{display:grid;grid-template-columns:2fr 1fr;gap:28px;margin-bottom:24px}
+@media(max-width:660px){.content-grid{grid-template-columns:1fr}}
+.main-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:10px;margin-top:22px}
+.main-h3:first-child{margin-top:0}
+.main-p{font-size:13px;color:#475569;line-height:1.65;margin-bottom:0}
+.main-ol{padding-left:20px;margin-top:8px}
+.main-ol li{font-size:13px;color:#475569;line-height:1.6;margin-bottom:6px;padding-left:4px}
+
+/* Блок «Доступные услуги сегодня» */
+.services-box{background:#fff;border:1px solid #D9D9D9;border-radius:10px;padding:16px 20px;margin-top:20px}
+.services-box h4{font-size:13px;font-weight:700;margin-bottom:12px;color:#1e293b}
+.services-grid-2col{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;list-style:none}
+.services-grid-2col li{font-size:12px;color:#475569}
+
+/* Пакеты услуг (sidebar) */
+.packages-wrap{border:1px solid #D9D9D9;border-radius:12px;overflow:hidden}
+.packages-header{background:#f8f9fa;padding:14px 16px;border-bottom:1px solid #D9D9D9}
+.packages-title{font-size:13px;font-weight:700;color:#1e293b}
+.packages-sub{font-size:11px;color:#94a3b8;margin-top:2px}
+.pkg-details{border-bottom:1px solid #D9D9D9}
+.pkg-details:last-child{border-bottom:none}
+.pkg-summary{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;cursor:pointer;list-style:none;font-size:13px;font-weight:500;color:#1e293b;user-select:none}
+.pkg-summary::-webkit-details-marker{display:none}
+.pkg-summary::marker{display:none}
+.pkg-summary:hover{background:#fafafa}
+.pkg-chevron{font-size:11px;color:#94a3b8;transition:transform 0.15s}
+details[open] .pkg-chevron{transform:rotate(180deg)}
+.pkg-body{padding:0 16px 14px;font-size:12px;color:#64748b}
+.pkg-body ul{list-style:disc;padding-left:14px;display:flex;flex-direction:column;gap:3px}
+.pkg-footer{display:flex;align-items:center;justify-content:space-between;margin-top:10px;padding-top:10px;border-top:1px solid #D9D9D9}
+.pkg-price{font-size:14px;font-weight:900;color:#8F3F3A}
+.pkg-btn{background:#8F3F3A;color:#fff;border:none;border-radius:6px;padding:6px 12px;font-size:11px;font-weight:700;font-family:inherit;cursor:pointer}
+
+/* Ритуальные услуги */
+.ritual-section{margin-bottom:24px}
+.ritual-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:14px}
+.ritual-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:600px){.ritual-grid{grid-template-columns:1fr 1fr}}
+.ritual-card{background:#fff;border:1px solid #D9D9D9;border-radius:10px;padding:16px;font-size:13px;font-weight:600;color:#8F3F3A;text-decoration:none;display:block}
+.ritual-card:hover{box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+
+/* Товары — горизонтальный скроллер */
+.products-section{margin-bottom:28px}
+.products-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:14px}
+.products-scroller{position:relative}
+.products-track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-ms-overflow-style:none;scrollbar-width:none;padding-bottom:4px}
+.products-track::-webkit-scrollbar{display:none}
+.product-card{flex:0 0 110px;border:1px solid #D9D9D9;border-radius:10px;background:#fff;overflow:hidden;scroll-snap-align:start}
+.product-img{width:100%;height:80px;object-fit:cover;display:block;background:#e2e8f0}
+.product-body{padding:8px}
+.product-cat{font-size:9px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:2px}
+.product-name{font-size:11px;font-weight:600;color:#1e293b;line-height:1.3;margin-bottom:6px;min-height:28px}
+.product-price{font-size:11px;color:#8F3F3A;font-weight:700;margin-bottom:6px}
+.product-btn{display:block;width:100%;background:#8F3F3A;color:#fff;border:none;border-radius:5px;padding:5px 0;font-size:11px;font-weight:700;font-family:inherit;cursor:pointer;text-align:center}
+.scroll-arrow{position:absolute;top:50%;transform:translateY(-50%);background:#fff;border:1px solid #D9D9D9;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:11px;z-index:2;color:#475569}
+.scroll-arrow.left{left:-6px}
+.scroll-arrow.right{right:-6px}
+.scroll-bar-wrap{margin-top:10px;height:4px;background:#e2e8f0;border-radius:2px}
+.scroll-bar{height:4px;background:#94a3b8;border-radius:2px;width:50%}
+
+/* FAQ */
+.faq-section{margin-bottom:16px}
+.faq-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:14px}
+.faq-wrap{background:#fff;border:1px solid #D9D9D9;border-radius:12px;overflow:hidden}
+.faq-item{border-bottom:1px solid #D9D9D9}
+.faq-item:last-child{border-bottom:none}
+.faq-summary{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;cursor:pointer;list-style:none;user-select:none}
+.faq-summary::-webkit-details-marker{display:none}
+.faq-summary::marker{display:none}
+.faq-q{font-size:13px;font-weight:600;color:#1e293b}
+.faq-chevron{font-size:12px;color:#94a3b8;flex-shrink:0;margin-left:8px}
+.faq-body{padding:0 20px 14px;font-size:12px;color:#64748b;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+<!-- СЕКЦИЯ 1: H1 -->
+<h1 class="page-title">Алексеевское кладбище</h1>
+
+<!-- СЕКЦИЯ 2: ОФИЦИАЛЬНАЯ ИНФОРМАЦИЯ + ФОТО -->
+<div class="info-grid">
+
+  <!-- Карточка данных -->
+  <div class="card-info">
+    <div>
+      <div class="official-header">
+        <div class="dot-red"></div>
+        <span class="official-label">Официальная информация</span>
+      </div>
+      <div class="info-rows">
+
+        <div class="info-row">
+          <span class="info-icon">📍</span>
+          <div>
+            <div class="info-label">Адрес</div>
+            <div class="info-value">Москва, проспект Мира, 130 ст1</div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <span class="info-icon">🕘</span>
+          <div>
+            <div class="info-label">Часы работы</div>
+            <div class="info-value">Пн 09:00-19:00, Вт 09:00-19:00, Ср 09:00-19:00, Чт 09:00-19:00, Пт 09:00-19:00, Сб 09:00-19:00, Вс 09:00-19:00</div>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <span class="info-icon">🚇</span>
+          <div>
+            <div class="info-label">Метро/остановка</div>
+            <div class="info-value">ВДНХ; Алексеевская; Ботанический сад; Бутырская; Ростокино; Рижская — ≈3 мин на машине от ВДНХ</div>
+          </div>
+        </div>
+
+        <!-- Телефон — глобальный номер Мосритуал, один раз в верхней зоне -->
+        <div class="info-row">
+          <span class="info-icon">📞</span>
+          <div>
+            <div class="info-label">Телефон</div>
+            <div class="info-value">
+              <a href="tel:+74952913351">+7 (495) 291-33-51</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="info-footer">
+      <span class="status-text">Статус: открытое</span>
+      <span class="updated-text">Обновлено: 02.03.2026</span>
+    </div>
+  </div>
+
+  <!-- Фото слайдер -->
+  <div class="photo-wrap">
+    <img id="hero-img"
+         src="/wp-content/uploads/cemeteries/alekseevskoe-1.jpg"
+         alt="Алексеевское кладбище, фото"/>
+    <div class="photo-gradient"></div>
+    <div class="photo-dots">
+      <div class="photo-dot active" id="dot0"></div>
+      <div class="photo-dot" id="dot1"></div>
+      <div class="photo-dot" id="dot2"></div>
+    </div>
+  </div>
+
+</div><!-- конец info-grid -->
+
+
+<!-- СЕКЦИЯ 3: КАК ДОБРАТЬСЯ -->
+<div class="section-card">
+  <h3 class="section-h3">Как добраться</h3>
+
+  <div class="transport-block">
+    <h4 class="section-h4">На авто</h4>
+    <p class="section-p">
+      Удобнее всего ехать по проспекту Мира в сторону ВДНХ, ориентируясь на адрес «проспект Мира, 130, строение 1».
+      Въезд к Алексеевскому кладбищу расположен рядом с основным подъездом к территории: при движении от центра съезд к кладбищу будет справа по ходу движения.
+      В будни дорога от Третьего транспортного кольца обычно занимает 15–25 минут, в часы пик закладывайте дополнительное время из‑за заторов у ВДНХ и съездов к парковкам.
+    </p>
+  </div>
+
+  <div class="transport-block">
+    <h4 class="section-h4">Общественным транспортом</h4>
+    <p class="section-p">
+      Ближайшая станция метро — «ВДНХ»: от выхода в сторону проспекта Мира до входной группы кладбища примерно 10–15 минут пешком вдоль проспекта по направлению к области.
+      Также можно добраться от станций «Алексеевская», «Ботанический сад», «Бутырская», «Ростокино» и «Рижская» с пересадкой на наземный транспорт до остановок в районе дома 130 по проспекту Мира.
+      Перед поездкой уточните актуальные маршруты автобусов и трамваев по городским картам или в транспортном приложении.
+    </p>
+  </div>
+
+  <div class="transport-block">
+    <h4 class="section-h4">Такси</h4>
+    <p class="section-p">
+      В качестве точки назначения при заказе такси указывайте «Алексеевское кладбище, проспект Мира, 130, строение 1».
+      Так проще приехать непосредственно к основной входной группе, а не к служебным проездам или хозяйственным воротам.
+      При заказе такси из центра Москвы учитывайте возможные задержки на проспекте Мира и в районе развязок около ВДНХ.
+    </p>
+  </div>
+
+  <p class="section-p"><strong>Ближайшие ориентиры:</strong> павильоны ВДНХ, проспект Мира 130, остановки общественного транспорта вдоль проспекта, жилые кварталы Алексеевского района.</p>
+  <p class="section-p"><strong>Где вход:</strong> основной вход на территорию Алексеевского кладбища расположен с фасадной стороны вдоль проспекта Мира; ориентируйтесь на входную группу, ограждение и информационные таблички.</p>
+  <p class="section-p"><strong>Где парковка:</strong> для посетителей используются придорожные парковочные карманы вдоль проспекта Мира и ближайшие открытые стоянки; в выходные и памятные даты свободные места быстро заполняются, поэтому лучше приезжать с запасом времени.</p>
+  <p class="section-p"><strong>На что обратить внимание зимой:</strong> в оттепели и после снегопада возможна наледь на дорожках внутри кладбища и на подходах от остановок, поэтому планируйте дополнительное время на путь пешком и используйте обувь с нескользящей подошвой.</p>
+  <p class="section-p"><strong>Координаты входа:</strong> 55.818349, 37.643471.</p>
+  <p class="section-p"><strong>Карты:</strong>
+    <a href="https://yandex.ru/maps/?ll=37.643471,55.818349&z=16&pt=37.643471,55.818349,pm2rdm"
+       target="_blank" rel="nofollow noopener" style="color:#1e293b">Яндекс Карты</a>
+    и
+    <a href="https://www.google.com/maps/dir/?api=1&destination=55.818349,37.643471"
+       target="_blank" rel="nofollow noopener" style="color:#1e293b">Google Maps</a>.
+  </p>
+</div>
+
+
+<!-- СЕКЦИЯ 4: СХЕМА ПРОЕЗДА (координаты есть, показываем) -->
+<div class="map-section">
+  <div class="map-top">
+    <div>
+      <h3 class="section-h3" style="margin-bottom:0">Схема проезда</h3>
+      <div class="map-coords">Координаты входа: 55.818349, 37.643471</div>
+    </div>
+    <div class="map-btns">
+      <button class="btn-primary"
+        onclick="window.open('https://yandex.ru/maps/?rtext=~55.818349,37.643471&rtt=auto','_blank')">
+        Проложить маршрут
+      </button>
+      <button class="btn-outline"
+        onclick="window.open('https://yandex.ru/maps/?ll=37.643471,55.818349&z=16','_blank')">
+        Открыть на карте
+      </button>
+      <button class="btn-outline"
+        onclick="window.open('https://www.google.com/maps/dir/?api=1&destination=55.818349,37.643471','_blank')">
+        Google Maps
+      </button>
+    </div>
+  </div>
+  <div class="map-frame-wrap">
+    <iframe
+      src="https://yandex.ru/map-widget/v1/?ll=37.643471%2C55.818349&z=16&pt=37.643471,55.818349,pm2rdm"
+      title="Карта проезда к Алексеевскому кладбищу"
+      allowfullscreen="true"
+      loading="lazy">
+    </iframe>
+  </div>
+</div>
+
+
+<!-- СЕКЦИЯ 5: ПОЛЕЗНЫЕ ОСОБЕННОСТИ -->
+<div class="facts-section">
+  <h3 class="section-h3" id="cemetery-unique-facts">
+    Полезные особенности Алексеевского кладбища
+  </h3>
+  <ul class="facts-ul">
+    <li>Координаты входа 55.818349, 37.643471 удобнее всего указывать в навигаторе и при заказе такси, чтобы маршрут строился прямо к основной входной группе.</li>
+    <li>Ближайшая станция метро — «ВДНХ»; от выхода в сторону проспекта Мира до входа на кладбище около 10–15 минут пешком вдоль проспекта.</li>
+    <li>Режим работы кладбища по регламенту: ежедневно с 09:00 до 19:00, однако отдельные ограничения по въезду транспорта лучше уточнять заранее.</li>
+    <li>В памятные и поминальные дни нагрузка на проспект Мира и парковочные карманы повышенная, поэтому стоит приезжать с запасом времени на поиск места для автомобиля.</li>
+    <li>Для оформления захоронения и работ на участке обычно требуются паспорт заявителя и документы‑основания, что помогает избежать повторных визитов в администрацию.</li>
+    <li>Расположение внутри города делает Алексеевское кладбище удобным для посещения жителями разных районов Москвы как на общественном транспорте, так и на личном авто.</li>
+  </ul>
+  <p class="facts-note">Информацию по режиму и регламенту работ рекомендуем уточнять перед выездом по телефону и у администрации на месте.</p>
+</div>
+
+
+<!-- СЕКЦИЯ 6: ЛОТЫ (скрытый блок, JS раскроет при наличии данных) -->
+<div id="lots-sale-block" style="display:none;margin-bottom:20px">
+  <details style="background:#fdf5f5;border:1px solid rgba(143,63,58,0.2);border-radius:12px;overflow:hidden">
+    <summary style="display:flex;align-items:center;justify-content:space-between;padding:18px 24px;cursor:pointer;list-style:none">
+      <div style="display:flex;align-items:center;gap:12px">
+        <span style="font-size:24px">🛒</span>
+        <div>
+          <p style="font-weight:700;font-size:14px;color:#8F3F3A">
+            Купить место (доступно <span id="lots-sale-count">0</span>)
+          </p>
+          <p style="font-size:12px;color:#64748b">Официальные лоты через Департамент торговли и услуг</p>
+        </div>
+      </div>
+      <span style="color:#94a3b8;font-size:12px">▾</span>
+    </summary>
+    <div id="lots-sale-body" style="padding:0 24px 18px;border-top:1px solid rgba(143,63,58,0.1)">
+    </div>
+  </details>
+</div>
+
+
+<!-- СЕКЦИЯ 7: ОБЪЕКТЫ ПОБЛИЗОСТИ — для этой демо‑версии считаем, что данных нет, блок не выводим -->
+
+
+<!-- СЕКЦИИ 8+9: ОСНОВНЫЕ ТЕКСТЫ + ПАКЕТЫ -->
+<div class="content-grid">
+
+  <!-- Левая часть: тексты -->
+  <div>
+
+    <h3 class="main-h3">Описание Алексеевского кладбища</h3>
+    <p class="main-p">
+      Алексеевское кладбище расположено в Москве на проспекте Мира, 130, строение 1, рядом с выставочным комплексом ВДНХ и крупными транспортными развязками.
+      Основной вход находится вдоль проспекта, к нему удобно подходить как от ближайших остановок общественного транспорта, так и от придорожной парковки.
+      Территория кладбища разделена на участки с центральными аллеями и более узкими проходами, что помогает ориентироваться при регулярных посещениях.
+    </p>
+    <p class="main-p" style="margin-top:8px">
+      За счёт расположения в городской черте до Алексеевского кладбища удобно добираться из разных районов Москвы.
+      При первом визите полезно обратить внимание на информационные таблички у входа и указатели внутри территории, а при необходимости уточнить расположение нужного участка в администрации или у дежурного персонала.
+    </p>
+    <p class="main-p" style="margin-top:8px">
+      На территории действует установленный регламент посещения и проведения работ: выделены проезды для спецтранспорта, пешеходные дорожки и зоны, где возможно подзахоронение.
+      Перед началом масштабных работ по благоустройству или установке памятника важно согласовать сроки, формат и допускаемые материалы с администрацией кладбища.
+    </p>
+
+    <h3 class="main-h3">Услуги и виды захоронений</h3>
+    <p class="main-p">
+      На Алексеевском кладбище, как правило, оформляют родственные захоронения в существующие семейные участки, а также захоронения урн с прахом при наличии необходимых оснований и документов.
+      Дополнительно можно заказать уход за могилами: разовую или сезонную уборку, покос травы, обновление цветников и оград.
+      Работы по установке и ремонту памятников выполняются по предварительному согласованию с администрацией с учётом действующих требований к размерам, внешнему виду и срокам монтажа.
+    </p>
+
+    <h3 class="main-h3">Как оформить захоронение на Алексеевском кладбище</h3>
+    <ol class="main-ol">
+      <li>Уточните в администрации Алексеевского кладбища, возможен ли в вашем случае формат родственного захоронения или захоронения урны и какие участки доступны по действующему регламенту.</li>
+      <li>Подготовьте комплект документов: паспорт заявителя, свидетельство о смерти, а также бумаги, подтверждающие право на участок или родство с ранее захороненным лицом.</li>
+      <li>Согласуйте с администрацией дату и время проведения захоронения, порядок въезда транспорта на территорию и требования к организации процессии у входа.</li>
+      <li>По итогам проверки документов оформите заявку или договор на оказание услуг, убедитесь, что в них отражены все необходимые работы, и получите подтверждение в соответствии с установленным порядком.</li>
+    </ol>
+
+    <h3 class="main-h3">Тарифы на услуги Алексеевского кладбища</h3>
+    <p class="main-p">
+      Стоимость услуг на Алексеевском кладбище формируется из нескольких составляющих: оформления документов, организации захоронения, транспортной логистики и отдельных работ по благоустройству участка.
+      Конкретная цена зависит от набора и объёма услуг, поэтому перед оплатой рекомендуется запросить детализированную смету с разбивкой по позициям, чтобы при необходимости скорректировать перечень работ и избежать непредвиденных расходов.
+    </p>
+
+    <h3 class="main-h3">Как добраться до Алексеевского кладбища</h3>
+    <p class="main-p">
+      До Алексеевского кладбища удобнее всего добираться от метро «ВДНХ», двигаясь пешком вдоль проспекта Мира к дому 130, строение 1, либо на наземном транспорте до ближайших остановок.
+      При поездке на автомобиле ориентируйтесь на основную входную группу вдоль проспекта, учитывайте интенсивное движение на этом участке и заранее планируйте время на поиск парковочного места.
+    </p>
+
+    <div class="services-box">
+      <h4>Доступные услуги сегодня:</h4>
+      <ul class="services-grid-2col">
+        <li>Подзахоронение в родственную могилу</li>
+        <li>Захоронение урн в колумбарии</li>
+        <li>Покос травы и уборка участка</li>
+        <li>Установка и реставрация памятников</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Правая часть: пакеты услуг — фиксированный блок -->
+  <div>
+    <div class="packages-wrap">
+      <div class="packages-header">
+        <div class="packages-title">Пакеты услуг Мосритуал</div>
+        <div class="packages-sub">Форматы сопровождения как на основных страницах услуг</div>
+      </div>
+
+      <details class="pkg-details">
+        <summary class="pkg-summary">
+          <span>Пакет «Эконом»</span>
+          <span class="pkg-chevron">▾</span>
+        </summary>
+        <div class="pkg-body">
+          <ul>
+            <li>Выезд ритуального агента.</li>
+            <li>Оформление заказа и базовых документов.</li>
+            <li>Гроб деревянный, обитый тканью.</li>
+            <li>Похоронный комплект (подушка и покрывало).</li>
+            <li>Катафальный автобус по часам.</li>
+            <li>Доставка ритуальных принадлежностей.</li>
+          </ul>
+          <div class="pkg-footer">
+            <span class="pkg-price">от 29 500 ₽</span>
+            <a href="tel:+74952913351"><button class="pkg-btn">Заказать</button></a>
+          </div>
+        </div>
+      </details>
+
+      <details class="pkg-details">
+        <summary class="pkg-summary">
+          <span>Пакет «Стандарт»</span>
+          <span class="pkg-chevron">▾</span>
+        </summary>
+        <div class="pkg-body">
+          <ul>
+            <li>Выезд агента и оформление заказа.</li>
+            <li>Гроб «Атлас Наполеон» и комплект принадлежностей.</li>
+            <li>Крест на крышку гроба, ручки, траурная лента.</li>
+            <li>Ритуальная композиция и базовая атрибутика.</li>
+            <li>Перевозка к месту захоронения (микроавтобус).</li>
+            <li>Доставка ритуальных принадлежностей.</li>
+          </ul>
+          <div class="pkg-footer">
+            <span class="pkg-price">от 47 250 ₽</span>
+            <a href="tel:+74952913351"><button class="pkg-btn">Заказать</button></a>
+          </div>
+        </div>
+      </details>
+
+      <details class="pkg-details">
+        <summary class="pkg-summary">
+          <span>Пакет «Стандарт +»</span>
+          <span class="pkg-chevron">▾</span>
+        </summary>
+        <div class="pkg-body">
+          <ul>
+            <li>Полное сопровождение оформления.</li>
+            <li>Гроб комбинированный и атласный комплект с кружевом.</li>
+            <li>Тапочки, траурная лента, венок‑композиция.</li>
+            <li>Перевозка к месту захоронения.</li>
+            <li>Доставка принадлежностей на площадку.</li>
+          </ul>
+          <div class="pkg-footer">
+            <span class="pkg-price">от 76 850 ₽</span>
+            <a href="tel:+74952913351"><button class="pkg-btn">Заказать</button></a>
+          </div>
+        </div>
+      </details>
+
+      <details class="pkg-details">
+        <summary class="pkg-summary">
+          <span>Пакет «Бизнес»</span>
+          <span class="pkg-chevron">▾</span>
+        </summary>
+        <div class="pkg-body">
+          <ul>
+            <li>Гроб лакированный и расширенный атласный комплект.</li>
+            <li>Венок повышенного уровня и заказная траурная лента.</li>
+            <li>Перевозка к месту захоронения на микроавтобусе Mercedes.</li>
+            <li>Похоронная сервисная бригада.</li>
+            <li>Комплекс услуг распорядителя похорон.</li>
+          </ul>
+          <div class="pkg-footer">
+            <span class="pkg-price">от 151 650 ₽</span>
+            <a href="tel:+74952913351"><button class="pkg-btn">Заказать</button></a>
+          </div>
+        </div>
+      </details>
+
+      <details class="pkg-details">
+        <summary class="pkg-summary">
+          <span>Пакет «Элит»</span>
+          <span class="pkg-chevron">▾</span>
+        </summary>
+        <div class="pkg-body">
+          <ul>
+            <li>Максимальная комплектация ритуальных принадлежностей.</li>
+            <li>Авторский венок и дополнительные траурные элементы.</li>
+            <li>Перевозка на микроавтобусе Mercedes и катафалк легковой.</li>
+            <li>VIP‑бригада сопровождения церемонии.</li>
+            <li>Распорядитель похорон и расширенная координация.</li>
+            <li>Предоставление ритуального лифта (по составу пакета).</li>
+          </ul>
+          <div class="pkg-footer">
+            <span class="pkg-price">от 385 150 ₽</span>
+            <a href="tel:+74952913351"><button class="pkg-btn">Заказать</button></a>
+          </div>
+        </div>
+      </details>
+
+    </div><!-- конец packages-wrap -->
+  </div>
+
+</div><!-- конец content-grid -->
+
+
+<!-- СЕКЦИЯ 10: РИТУАЛЬНЫЕ УСЛУГИ -->
+<div class="ritual-section">
+  <h3 class="ritual-h3">Ритуальные услуги</h3>
+  <div class="ritual-grid">
+    <a href="https://mosritual.net/services/ritualnyjj-agent/" class="ritual-card">Ритуальный агент</a>
+    <a href="https://mosritual.net/services/ritual-transport/" class="ritual-card">Ритуальный транспорт</a>
+    <a href="https://mosritual.net/services/ustanovka-pamyatnika/" class="ritual-card">Установка памятника</a>
+    <a href="https://mosritual.net/services/socialnye-pokhorony/" class="ritual-card">Социальные похороны</a>
+  </div>
+</div>
+
+
+<!-- СЕКЦИЯ 11: НАШИ ТОВАРЫ (в реальном шаблоне заменится на do_shortcode) -->
+<div class="products-section">
+  <h3 class="products-h3">Наши товары</h3>
+  <div class="products-scroller">
+    <button class="scroll-arrow left" id="scroll-left" aria-label="Назад">&#8249;</button>
+    <div class="products-track" id="products-track">
+      <!-- Здесь в боевом шаблоне будет вывод [seo_random_products] -->
+      <div class="product-card">
+        <div class="product-img" style="background:#2d5a27"></div>
+        <div class="product-body">
+          <div class="product-cat">Гробы</div>
+          <div class="product-name">Гроб мусульманский, обитый шелком</div>
+          <div class="product-price">от 15 300 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#3d7a3a"></div>
+        <div class="product-body">
+          <div class="product-cat">Венки</div>
+          <div class="product-name">Венок из живых цветов 23</div>
+          <div class="product-price">от 29 000 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#c084a0"></div>
+        <div class="product-body">
+          <div class="product-cat">Венки</div>
+          <div class="product-name">Композиция 7</div>
+          <div class="product-price">от 33 800 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#8B5A2B"></div>
+        <div class="product-body">
+          <div class="product-cat">Гробы</div>
+          <div class="product-name">Гроб «ДВУХКРЫШЕЧНЫЙ РУСИЧ»</div>
+          <div class="product-price">от 164 000 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#4a7c59"></div>
+        <div class="product-body">
+          <div class="product-cat">Венки</div>
+          <div class="product-name">Корзина 18</div>
+          <div class="product-price">от 29 000 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#1e3a5f"></div>
+        <div class="product-body">
+          <div class="product-cat">Венки</div>
+          <div class="product-name">Элитный венок</div>
+          <div class="product-price">от 6 600 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+    </div>
+    <button class="scroll-arrow right" id="scroll-right" aria-label="Вперёд">&#8250;</button>
+  </div>
+  <div class="scroll-bar-wrap">
+    <div class="scroll-bar" id="scroll-bar"></div>
+  </div>
+</div>
+
+
+<!-- СЕКЦИЯ 12: FAQ -->
+<div class="faq-section" id="cemetery-faq">
+  <h3 class="faq-h3">Частые вопросы</h3>
+  <div class="faq-wrap">
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">Можно ли купить место на Алексеевском кладбище?</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">
+        В большинстве случаев на Алексеевском кладбище доступны родственные захоронения в существующие семейные участки,
+        возможность оформления нового места и конкретные условия лучше уточнить в администрации по действующему регламенту.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">Как оформить подзахоронение на Алексеевском кладбище?</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">
+        Для подзахоронения подготовьте паспорт заявителя, свидетельство о смерти, документы, подтверждающие право на участок
+        или родство, и обратитесь в администрацию кладбища для проверки документов, согласования даты и оформления заявки.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">Есть ли на Алексеевском кладбище колумбарий?</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">
+        Возможность захоронения урн в колумбарных нишах или на отдельных участках зависит от текущей схемы размещения,
+        поэтому наличие мест и формат захоронения стоит уточнить в администрации перед планированием церемонии.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">Можно ли приехать на Алексеевское кладбище на личном автомобиле?</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">
+        Подъезд на личном транспорте возможен по проспекту Мира, для посетителей используются придорожные парковочные карманы
+        и ближайшие открытые стоянки; в поминальные дни и выходные лучше закладывать дополнительное время из‑за загруженности движения.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">Какие документы подготовить перед визитом в администрацию кладбища?</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">
+        Минимально потребуется паспорт заявителя и документы‑основания по обращению: свидетельство о смерти, бумаги на участок
+        или документы, подтверждающие родство; полный перечень лучше заранее уточнить по телефону администрации.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">Где посмотреть точный вход на территорию Алексеевского кладбища?</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">
+        Для навигации указывайте в картах координаты 55.818349, 37.643471 или адрес «Москва, проспект Мира, 130, строение 1» —
+        это помогает построить маршрут прямо к основной входной группе кладбища.
+      </div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">Есть ли сезонные ограничения по работам на участке на Алексеевском кладбище?</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">
+        Отдельные виды работ по благоустройству, установке памятников и оград зависят от сезона и погодных условий,
+        поэтому перед заказом услуг важно согласовать сроки и допустимые форматы работ с администрацией кладбища.
+      </div>
+    </details>
+
+  </div>
+</div>
+
+
+</div><!-- конец page-wrap -->
+
+<!-- INLINE JS — не менять -->
+<script>
+(function(){
+
+  /* 1. Слайдер фото */
+  var slides = [
+    '/wp-content/uploads/cemeteries/alekseevskoe-1.jpg',
+    '/wp-content/uploads/cemeteries/alekseevskoe-2.jpg',
+    '/wp-content/uploads/cemeteries/alekseevskoe-3.jpg'
+  ];
+  var idx = 0;
+  var heroImg = document.getElementById('hero-img');
+  function setSlide(n) {
+    idx = (n + slides.length) % slides.length;
+    if (heroImg) heroImg.src = slides[idx];
+    for (var i = 0; i < 3; i++) {
+      var d = document.getElementById('dot' + i);
+      if (d) d.className = 'photo-dot' + (i === idx ? ' active' : '');
+    }
+  }
+  if (slides[0]) setInterval(function(){ setSlide(idx + 1); }, 3000);
+
+  /* 2. Лоты: раскрыть блок если в ACF-блоке есть строки */
+  var lotsWrap    = document.getElementById('lots-sale-block');
+  var lotsBody    = document.getElementById('lots-sale-body');
+  var lotsCountEl = document.getElementById('lots-sale-count');
+  if (lotsWrap && lotsBody && lotsCountEl) {
+    var srcBlock = document.querySelector('.wp-block-acf-block-place-layout-2');
+    var rows     = srcBlock ? srcBlock.querySelectorAll('tbody tr') : [];
+    if (rows.length > 0) {
+      lotsCountEl.textContent = String(rows.length);
+      lotsWrap.style.display  = 'block';
+      var max = Math.min(rows.length, 3);
+      for (var r = 0; r < max; r++) {
+        var cols  = rows[r].querySelectorAll('td');
+        var title = cols[0] ? cols[0].textContent.trim() : 'Участок';
+        var kind  = cols[1] ? cols[1].textContent.trim() : '';
+        var price = cols[2] ? cols[2].textContent.trim() : '';
+        lotsBody.insertAdjacentHTML('beforeend',
+          '<div style="background:#fff;border:1px solid #D9D9D9;border-radius:8px;padding:12px 16px;' +
+          'display:flex;justify-content:space-between;align-items:center;margin-top:10px">' +
+          '<div><p style="font-weight:700;font-size:13px">' + title + '</p>' +
+          '<p style="font-size:11px;color:#64748b">' + kind + '</p></div>' +
+          '<span style="font-size:14px;font-weight:900;color:#8F3F3A">' + price + '</span>' +
+          '</div>'
+        );
+      }
+    }
+  }
+
+  /* 3. Скроллер товаров */
+  var track = document.getElementById('products-track');
+  var bar   = document.getElementById('scroll-bar');
+  var btnL  = document.getElementById('scroll-left');
+  var btnR  = document.getElementById('scroll-right');
+  if (track && btnL && btnR) {
+    btnL.addEventListener('click', function(){ track.scrollBy({left:-130, behavior:'smooth'}); });
+    btnR.addEventListener('click', function(){ track.scrollBy({left: 130, behavior:'smooth'}); });
+    track.addEventListener('scroll', function(){
+      if (!bar) return;
+      var ratio = track.scrollLeft / (track.scrollWidth - track.clientWidth) || 0;
+      bar.style.marginLeft = (ratio * 50) + '%';
+    });
+  }
+
+})();
+</script>
+
+</body>
+</html>
+

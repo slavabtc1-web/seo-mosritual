@@ -1,0 +1,985 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076217034181",
+          "components": [
+            {
+              "number": "1/2",
+              "street": "улица Дмитрова",
+              "street_id": "70030076217022197",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249010"
+        },
+        "address_name": "улица Дмитрова, 1/2",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167184",
+            "name": "Боровский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "borovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128124644",
+            "name": "Боровск",
+            "type": "city"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "70030077106149177",
+            "name": "Роща м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Собор Рождества Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Боровск (Город Боровск ГП, Боровский район), улица Дмитрова, 1/2",
+        "full_name": "Боровск, Собор Рождества Пресвятой Богородицы",
+        "id": "70000001063026113",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076412393141",
+              "name": "Собор Рождества Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Собор Рождества Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063026112",
+          "name": "Собор Рождества Пресвятой Богородицы",
+          "primary": "Собор Рождества Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.21499,
+          "lon": 36.533336
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076217178972",
+          "components": [
+            {
+              "number": "1/5",
+              "street": "улица Дмитрова",
+              "street_id": "70030076217022197",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249010"
+        },
+        "address_name": "улица Дмитрова, 1/5",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167184",
+            "name": "Боровский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "borovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128124644",
+            "name": "Боровск",
+            "type": "city"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "70030077106149177",
+            "name": "Роща м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Церковь Илии Пророка",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Боровск (Город Боровск ГП, Боровский район), улица Дмитрова, 1/5",
+        "full_name": "Боровск, Церковь Илии Пророка",
+        "id": "70000001063026509",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076412394653",
+              "name": "Церковь Илии Пророка",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Илии Пророка",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063026508",
+          "name": "Церковь Илии Пророка",
+          "primary": "Церковь Илии Пророка"
+        },
+        "point": {
+          "lat": 55.215278,
+          "lon": 36.533529
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076357851490",
+          "components": [
+            {
+              "number": "4",
+              "street": "Спас-Прогнанье село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249167"
+        },
+        "address_name": "Спас-Прогнанье село, 4",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652786",
+            "name": "Жуковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128195157",
+            "name": "с. Спас-Прогнанье",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Спас-Прогнанье (Село Совхоз Победа СП, Жуковский район), Спас-Прогнанье село, 4",
+        "full_name": "Спас-Прогнанье, Спас-Прогнанье село, 4",
+        "id": "70000001065387181",
+        "name": "Церковь Преображения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001065387180",
+          "name": "Церковь Преображения Господня",
+          "primary": "Церковь Преображения Господня"
+        },
+        "point": {
+          "lat": 55.185519,
+          "lon": 36.751517
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076369701708",
+          "components": [
+            {
+              "number": "58",
+              "street": "Кутепово деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249172"
+        },
+        "address_name": "Кутепово деревня, 58",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652786",
+            "name": "Жуковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128125886",
+            "name": "д. Кутепово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Кутепово (село Трубино СП, Жуковский район), Кутепово деревня, 58",
+        "full_name": "Кутепово, Кутепово деревня, 58",
+        "id": "70000001071203769",
+        "name": "Храм Архангела Михаила",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071203768",
+          "name": "Храм Архангела Михаила",
+          "primary": "Храм Архангела Михаила"
+        },
+        "point": {
+          "lat": 54.964818,
+          "lon": 36.729
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "is_24x7": true
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076443952113",
+          "components": [
+            {
+              "number": "52",
+              "street": "улица Невского",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249180"
+        },
+        "address_name": "улица Невского, 52",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652786",
+            "name": "Жуковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128124354",
+            "name": "с. Высокиничи",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Высокиничи (Село Высокиничи СП, Жуковский район), улица Невского, 52",
+        "full_name": "Высокиничи, улица Невского, 52",
+        "id": "70000001071209535",
+        "name": "Церковь Александра Невского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071209534",
+          "name": "Церковь Александра Невского",
+          "primary": "Церковь Александра Невского"
+        },
+        "point": {
+          "lat": 54.909418,
+          "lon": 36.916797
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076304062442",
+          "components": [
+            {
+              "number": "83",
+              "street": "улица Русиново",
+              "street_id": "70030076222835422",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249028"
+        },
+        "address_name": "улица Русиново, 83",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167184",
+            "name": "Боровский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ermolino",
+            "id": "70030076128124659",
+            "name": "Ермолино",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Ермолино (Город Ермолино ГП, Боровский район), улица Русиново, 83",
+        "full_name": "Ермолино, улица Русиново, 83",
+        "id": "70000001075777512",
+        "name": "Храм святителя Николая Чудотворца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001075777511",
+          "name": "Храм святителя Николая Чудотворца",
+          "primary": "Храм святителя Николая Чудотворца"
+        },
+        "point": {
+          "lat": 55.20869,
+          "lon": 36.567282
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076303945213",
+          "components": [
+            {
+              "number": "35",
+              "street": "улица Шмидта",
+              "street_id": "70030076264179843",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249010"
+        },
+        "address_name": "улица Шмидта, 35",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167184",
+            "name": "Боровский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "borovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128124644",
+            "name": "Боровск",
+            "type": "city"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "70030077106149177",
+            "name": "Роща м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Церковь Рождества Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Боровск (Город Боровск ГП, Боровский район), улица Шмидта, 35",
+        "full_name": "Боровск, Церковь Рождества Пресвятой Богородицы",
+        "id": "70000001076260816",
+        "name": "Церковь Рождества Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076260815",
+          "name": "Церковь Рождества Пресвятой Богородицы",
+          "primary": "Церковь Рождества Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.214379,
+          "lon": 36.525295
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "11:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "11:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292261343",
+          "components": [
+            {
+              "number": "54",
+              "street": "улица Володарского",
+              "street_id": "70030076133675887",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249010"
+        },
+        "address_name": "улица Володарского, 54",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167184",
+            "name": "Боровский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "borovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128124644",
+            "name": "Боровск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Воздвижения Честного Креста Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Боровск (Город Боровск ГП, Боровский район), улица Володарского, 54",
+        "full_name": "Боровск, Церковь Воздвижения Честного Креста Господня",
+        "id": "70000001076260937",
+        "name": "Церковь Воздвижения Честного Креста Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076260936",
+          "name": "Церковь Воздвижения Честного Креста Господня",
+          "primary": "Церковь Воздвижения Честного Креста Господня"
+        },
+        "point": {
+          "lat": 55.201589,
+          "lon": 36.485263
+        },
+        "purpose_name": "Административное здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292263068",
+          "components": [
+            {
+              "number": "10",
+              "street": "улица Циолковского",
+              "street_id": "70030076137910893",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249010"
+        },
+        "address_name": "улица Циолковского, 10",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167184",
+            "name": "Боровский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "borovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128124644",
+            "name": "Боровск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Старообрядческая церковь Введения во храм Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Боровск (Город Боровск ГП, Боровский район), улица Циолковского, 10",
+        "full_name": "Боровск, Старообрядческая церковь Введения во храм Пресвятой Богородицы",
+        "id": "70000001076260969",
+        "name": "Старообрядческая церковь Введения во храм Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076260968",
+          "name": "Старообрядческая церковь Введения во храм Пресвятой Богородицы",
+          "primary": "Старообрядческая церковь Введения во храм Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.207908,
+          "lon": 36.493144
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "14:30",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "11:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076355934579",
+          "components": [
+            {
+              "number": "25",
+              "street": "улица Победы",
+              "street_id": "70030076355494544",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249010"
+        },
+        "address_name": "улица Победы, 25",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167184",
+            "name": "Боровский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128195314",
+            "name": "д. Уваровское",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Введения Пресвятой Богородицы во Храм в Уваровском",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Уваровское (Село Совхоз Боровский СП, Боровский район), улица Победы, 25",
+        "full_name": "Уваровское, Церковь Введения Пресвятой Богородицы во Храм в Уваровском",
+        "id": "70000001076265343",
+        "name": "Церковь Введения Пресвятой Богородицы во Храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076265342",
+          "name": "Церковь Введения Пресвятой Богородицы во Храм",
+          "primary": "Церковь Введения Пресвятой Богородицы во Храм"
+        },
+        "point": {
+          "lat": 55.164973,
+          "lon": 36.471409
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 52
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "timestamp": "2026-03-03_01-27-05",
+  "csv_path": "docs\\_cemeteries_data\\decisions\\review_decisions_template_2026-03-03.csv",
+  "backup_dir": "docs\\_cemeteries_data\\backups\\review_decisions_2026-03-03_01-27-05",
+  "counts": {
+    "total_rows": 29,
+    "apply_exception": 9,
+    "skip": 5,
+    "hold_or_other": 15,
+    "invalid_rows": 0
+  },
+  "apply_rows": [
+    {
+      "wp_id": 8400,
+      "wp_slug": "novobogorodskoe-kladbishhe",
+      "dataset_id": "28"
+    },
+    {
+      "wp_id": 8403,
+      "wp_slug": "perepechinskoe-centralnaya-territoriya-kladbishhe",
+      "dataset_id": "238"
+    },
+    {
+      "wp_id": 8408,
+      "wp_slug": "khovanskoe-kladbishhe-centralnoe",
+      "dataset_id": "340"
+    },
+    {
+      "wp_id": 8530,
+      "wp_slug": "leonovskoe-kladbishhe",
+      "dataset_id": "153"
+    },
+    {
+      "wp_id": 8679,
+      "wp_slug": "penyaginskogo-kladbishha",
+      "dataset_id": "235"
+    },
+    {
+      "wp_id": 8685,
+      "wp_slug": "novoe-dzerzhinskoe-kladbishhe",
+      "dataset_id": "207"
+    },
+    {
+      "wp_id": 8688,
+      "wp_slug": "staroe-dzerzhinskoe-kladbishhe",
+      "dataset_id": "307"
+    },
+    {
+      "wp_id": 11154,
+      "wp_slug": "krasnoarmejskoe-kladbishhe",
+      "dataset_id": "139"
+    },
+    {
+      "wp_id": 11281,
+      "wp_slug": "troickoe-kladbishhe",
+      "dataset_id": "331"
+    }
+  ],
+  "skip_rows": [
+    {
+      "wp_id": 8851,
+      "wp_slug": "ivanovskoe-kladbishhe-2"
+    },
+    {
+      "wp_id": 11187,
+      "wp_slug": "nikolo-arkhangelskoe-kladbishhe-2"
+    },
+    {
+      "wp_id": 11205,
+      "wp_slug": "noginskoe-gorodskoe-kladbishhe-2"
+    },
+    {
+      "wp_id": 11257,
+      "wp_slug": "staroe-kladbishhe-2"
+    },
+    {
+      "wp_id": 11538,
+      "wp_slug": "noginskoe-gorodskoe-kladbishhe-2-kladbishhe"
+    }
+  ],
+  "hold_rows": [
+    {
+      "wp_id": "8424",
+      "wp_slug": "danilovskoe-kladbishhe",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8469",
+      "wp_slug": "armyanskoe-kladbishhe",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8534",
+      "wp_slug": "pokrovskoe-kladbishhe",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8540",
+      "wp_slug": "kladbishhe-veshki",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8566",
+      "wp_slug": "malakhovskoe-kladbishhe",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8603",
+      "wp_slug": "bykovskoe-kladbishhe-bykovo",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8606",
+      "wp_slug": "vasilevskoe-staroobryadcheskoe-kladbishhe",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8612",
+      "wp_slug": "vinogradovskoe-kladbishhe",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8649",
+      "wp_slug": "pushkinskoe-kladbishhe",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8670",
+      "wp_slug": "kladbishhe-matvejjkovo",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8696",
+      "wp_slug": "kladbishhe-kiovo",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8700",
+      "wp_slug": "krasnopolyanskoe-kladbishhe",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8702",
+      "wp_slug": "novoselkovskoe-kladbishhe",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "8704",
+      "wp_slug": "novofryazinskoe-kladbishhe",
+      "decision": "hold"
+    },
+    {
+      "wp_id": "11193",
+      "wp_slug": "novoe-kladbishhe",
+      "decision": "hold"
+    }
+  ],
+  "invalid_rows": [],
+  "written_files": [
+    "docs\\_cemeteries_data\\decisions\\exceptions_map.json",
+    "docs\\_cemeteries_data\\decisions\\skip_list.json"
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076302832461",
+          "components": [
+            {
+              "number": "5",
+              "street": "улица Дзержинского",
+              "street_id": "70030076134113914",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249930"
+        },
+        "address_name": "улица Дзержинского, 5",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167196",
+            "name": "Мосальский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "mosalsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126049",
+            "name": "Мосальск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Троицы Живоначальной",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мосальск (Город Мосальск ГП, Мосальский район), улица Дзержинского, 5",
+        "full_name": "Мосальск, Церковь Троицы Живоначальной",
+        "id": "70000001063023799",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076412934711",
+              "name": "Церковь Троицы Живоначальной",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Троицы Живоначальной",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063023798",
+          "name": "Церковь Троицы Живоначальной",
+          "primary": "Церковь Троицы Живоначальной"
+        },
+        "point": {
+          "lat": 54.486853,
+          "lon": 34.975027
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076350839031",
+          "components": [
+            {
+              "number": "5/3",
+              "street": "Монастырская улица",
+              "street_id": "70030076416415606",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "Монастырская улица, 5/3",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167195",
+            "name": "Мещовский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128124695",
+            "name": "с. Искра",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Новомучеников и Исповедников",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Искра (город Мещовск ГП, Мещовский район), Монастырская улица, 5/3",
+        "full_name": "Искра, Церковь Новомучеников и Исповедников",
+        "id": "70000001063024810",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076413014565",
+              "name": "Церковь Новомучеников и Исповедников",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Новомученников и Исповедников",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063024809",
+          "name": "Церковь Новомученников и Исповедников",
+          "primary": "Церковь Новомученников и Исповедников"
+        },
+        "point": {
+          "lat": 54.330924,
+          "lon": 35.26958
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076302840675",
+          "components": [
+            {
+              "number": "15а",
+              "street": "Советская улица",
+              "street_id": "70030076137903515",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249930"
+        },
+        "address_name": "Советская улица, 15а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167196",
+            "name": "Мосальский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "mosalsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126049",
+            "name": "Мосальск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Собор Николая Чудотворца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мосальск (Город Мосальск ГП, Мосальский район), Советская улица, 15а",
+        "full_name": "Мосальск, Собор Николая Чудотворца",
+        "id": "70000001063025852",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076412937272",
+              "name": "Собор Николая Чудотворца",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Собор Николая Чудотворца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063025851",
+          "name": "Собор Николая Чудотворца",
+          "primary": "Собор Николая Чудотворца"
+        },
+        "point": {
+          "lat": 54.489259,
+          "lon": 34.981652
+        },
+        "purpose_name": "Административное здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076350838967",
+          "components": [
+            {
+              "number": "5/1",
+              "street": "Монастырская улица",
+              "street_id": "70030076416415606",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "Монастырская улица, 5/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167195",
+            "name": "Мещовский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128124695",
+            "name": "с. Искра",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Искра (город Мещовск ГП, Мещовский район), Монастырская улица, 5/1",
+        "full_name": "Искра, Монастырская улица, 5/1",
+        "id": "70000001063027156",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076413013858",
+              "name": "Храм Петра и Павла",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Храм Петра и Павла",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063027155",
+          "name": "Храм Петра и Павла",
+          "primary": "Храм Петра и Павла"
+        },
+        "point": {
+          "lat": 54.330553,
+          "lon": 35.269133
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076350837263",
+          "components": [
+            {
+              "number": "5/2",
+              "street": "Монастырская улица",
+              "street_id": "70030076416415606",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "Монастырская улица, 5/2",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167195",
+            "name": "Мещовский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128124695",
+            "name": "с. Искра",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Георгия Победоносца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Искра (город Мещовск ГП, Мещовский район), Монастырская улица, 5/2",
+        "full_name": "Искра, Храм Георгия Победоносца",
+        "id": "70000001063027209",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076413014169",
+              "name": "Храм Георгия Победоносца",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          }
+        },
+        "name": "Храм Георгия Победоносца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063027208",
+          "name": "Храм Георгия Победоносца",
+          "primary": "Храм Георгия Победоносца"
+        },
+        "point": {
+          "lat": 54.33077,
+          "lon": 35.26862
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076545287610",
+          "components": [
+            {
+              "number": "6",
+              "street": "улица Миронова",
+              "street_id": "70030076466508692",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249921"
+        },
+        "address_name": "улица Миронова, 6",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167201",
+            "name": "Юхновский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128194729",
+            "name": "с. Щелканово",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Рождества Христова",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Щелканово (Село Щелканово СП, Юхновский район), улица Миронова, 6",
+        "full_name": "Щелканово, Церковь Рождества Христова",
+        "id": "70000001071206693",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076545292261",
+              "name": "Церковь Рождества Христова",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Рождества Христова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071206692",
+          "name": "Церковь Рождества Христова",
+          "primary": "Церковь Рождества Христова"
+        },
+        "point": {
+          "lat": 54.577412,
+          "lon": 35.433488
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "17:00",
+                "to": "18:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "10:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076303109963",
+          "components": [
+            {
+              "number": "51",
+              "street": "улица Мира",
+              "street_id": "70030076134257276",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "улица Мира, 51",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167195",
+            "name": "Мещовский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "meshchovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126094",
+            "name": "Мещовск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Спаса Преображения",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мещовск (город Мещовск ГП, Мещовский район), улица Мира, 51",
+        "full_name": "Мещовск, Церковь Спаса Преображения",
+        "id": "70000001104559288",
+        "name": "Церковь Спаса Преображения",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104559287",
+          "name": "Церковь Спаса Преображения",
+          "primary": "Церковь Спаса Преображения"
+        },
+        "point": {
+          "lat": 54.327442,
+          "lon": 35.289403
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076552653327",
+          "components": [
+            {
+              "comment": "д. Ольхи",
+              "type": "location"
+            }
+          ],
+          "postcode": "249920"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167201",
+            "name": "Юхновский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128194415",
+            "name": "д. Ольхи",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Николая Чудотворца",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Ольхи, Церковь Николая Чудотворца",
+        "id": "70000001104559985",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076688454418",
+              "name": "Церковь Николая Чудотворца",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104559984",
+          "name": "Церковь Николая Чудотворца",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 54.66782,
+          "lon": 35.308956
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292243024",
+          "components": [
+            {
+              "number": "31",
+              "street": "улица Ленина",
+              "street_id": "70030076134122340",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249910"
+        },
+        "address_name": "улица Ленина, 31",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167201",
+            "name": "Юхновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "yuhnov",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128195447",
+            "name": "Юхнов",
+            "type": "city"
+          }
+        ],
+        "building_name": "Казанский собор",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Юхнов (Город Юхнов ГП, Юхновский район), улица Ленина, 31",
+        "full_name": "Юхнов, Казанский собор",
+        "id": "70000001104562049",
+        "name": "Казанский собор",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104562048",
+          "name": "Казанский собор",
+          "primary": "Казанский собор"
+        },
+        "point": {
+          "lat": 54.740952,
+          "lon": 35.227334
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292213281",
+          "components": [
+            {
+              "number": "4",
+              "street": "улица Ф. Энгельса",
+              "street_id": "70030076137916466",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "улица Ф. Энгельса, 4",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167195",
+            "name": "Мещовский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "meshchovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126094",
+            "name": "Мещовск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Благовещения Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мещовск (город Мещовск ГП, Мещовский район), улица Ф. Энгельса, 4",
+        "full_name": "Мещовск, Церковь Благовещения Пресвятой Богородицы",
+        "id": "70000001104563120",
+        "name": "Церковь Благовещения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104563119",
+          "name": "Церковь Благовещения Пресвятой Богородицы",
+          "primary": "Церковь Благовещения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.323476,
+          "lon": 35.277891
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 13
+  }
+}

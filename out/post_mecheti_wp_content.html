@@ -1,0 +1,441 @@
+<!-- wp:html -->
+<style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #1d4ed8;
+      --line: #e5e7eb;
+      --ok: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: var(--text); background: var(--bg); line-height: 1.45; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 16px 36px; }
+    .catalog-title { margin: 0 0 8px; font-size: 30px; line-height: 1.2; }
+    .lead { margin: 0 0 16px; color: var(--muted); }
+    .seo-block, .controls, .map-section, .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+    .seo-block, .controls, .map-section { padding: 14px; margin-bottom: 16px; }
+    .seo-block h2 { margin: 0 0 8px; font-size: 22px; }
+    .seo-block h3 { margin: 12px 0 6px; font-size: 18px; }
+    .seo-block p { margin: 0 0 8px; font-size: 15px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .row:last-child { margin-bottom: 0; }
+    .filters-row {
+      display: grid;
+      grid-template-columns: minmax(250px, 2fr) repeat(3, minmax(150px, 1fr)) minmax(156px, auto) minmax(120px, auto);
+      gap: 8px; align-items: center;
+    }
+    .filters-row > * { min-height: 42px; }
+    input[type="search"], select, button, .btn {
+      border: 1px solid #d1d5db; border-radius: 8px; font-size: 14px; min-height: 42px; background: #fff; color: #111827;
+    }
+    input[type="search"], select { padding: 10px 12px; }
+    button, .btn { padding: 10px 12px; cursor: pointer; text-decoration: none; display: inline-block; white-space: nowrap; }
+    .primary { border-color: var(--primary); color: #fff; background: var(--primary); }
+    .alpha button { padding: 6px 8px; min-height: 34px; min-width: 34px; font-size: 12px; }
+    .alpha .active { background: #111827; color: #fff; border-color: #111827; }
+    .meta { margin: 0; font-size: 14px; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(315px, 1fr)); gap: 12px; }
+    .card { padding: 14px; }
+    .card-title { margin: 0 0 8px; font-size: 18px; line-height: 1.3; }
+    .card p { margin: 6px 0; font-size: 14px; }
+    .tag {
+      display: inline-block; padding: 3px 8px; border-radius: 999px; border: 1px solid #a5f3fc;
+      background: #ecfeff; color: var(--ok); font-size: 12px; margin-bottom: 8px;
+    }
+    .card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .load-more-wrap { display: flex; justify-content: center; margin-top: 14px; }
+    .map-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+    #map { width: 100%; height: 520px; border-radius: 10px; border: 1px solid var(--line); overflow: hidden; }
+    .hidden { display: none; }
+    .modal { position: fixed; inset: 0; background: rgba(17, 24, 39, 0.55); display: flex; align-items: center; justify-content: center; padding: 14px; z-index: 1000; }
+    .modal.hidden { display: none; }
+    .modal-card { width: min(760px, 100%); max-height: 88vh; overflow: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+    .station-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; margin-top: 10px; }
+    .station-item { text-align: left; padding: 8px 10px; }
+    .station-item.active { border-color: var(--primary); background: #eff6ff; }
+    .top-static-list { columns: 2; column-gap: 20px; margin-top: 8px; }
+    .top-static-list ul { margin: 0; padding-left: 18px; }
+    .top-static-list li { break-inside: avoid; margin: 0 0 6px; font-size: 14px; }
+    @media (max-width: 1100px) { .filters-row { grid-template-columns: minmax(250px, 1fr) repeat(3, minmax(145px, 1fr)); } #metroBtn, #metroResetBtn { width: 100%; } }
+    @media (max-width: 760px) { .catalog-title { font-size: 24px; } .filters-row { grid-template-columns: 1fr; } #map { height: 360px; } .top-static-list { columns: 1; } }
+  </style>
+
+<div class="wrap">
+    <h2 class="catalog-title">Мечети Москвы и религиозные исламские учреждения — каталог</h2>
+    <p class="lead">Найдите мечети, муфтияты и религиозные исламские организации по названию, адресу, типу, городу и метро. Доступна карта объектов и быстрый маршрут.</p>
+
+    <section class="controls">
+      <div class="row filters-row">
+        <input id="searchInput" type="search" placeholder="Поиск по названию, адресу, метро, телефону...">
+        <select id="regionSelect"><option value="">Регион: все</option><option value="Москва">Москва</option><option value="Московская область">Московская область</option></select>
+        <select id="citySelect"><option value="">Город: все</option></select>
+        <select id="typeSelect"><option value="">Тип: все</option></select>
+        <button id="metroBtn" type="button">Поиск по метро</button>
+        <button id="metroResetBtn" type="button">Сброс метро</button>
+      </div>
+      <div class="row alpha" id="alphaRow"></div>
+      <div class="row"><p class="meta" id="resultMeta">Показано: 10 из 10</p></div>
+    </section>
+
+    <section class="seo-block">
+      <h2>Каталог мечетей и исламской религиозной инфраструктуры</h2>
+      <p>Собраны мечети Москвы и религиозные исламские учреждения. Используйте фильтры по региону, городу, типу и станции метро для точного подбора.</p>
+      <p>В карточках доступны контакты, адреса и кнопка построения маршрута в Яндекс Картах.</p>
+    </section>
+
+    <section class="cards" id="cards">
+<article class="card"><span class="tag">Москва</span><p><strong>Тип:</strong> Муфтият</p><h3 class="card-title">Духовное управление мусульман Москвы и Центрального региона (Московский Муфтият)</h3><p><strong>Адрес:</strong> 1-й Крутицкий переулок, 5/2</p><p><strong>Метро/остановка:</strong> Пролетарская</p><p><strong>Телефон:</strong> +7 (495) 626-63-09</p><div class="card-actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.7286829,37.6676288&amp;rtt=auto&amp;z=16">Маршрут в Яндекс Картах</a></div></article>
+<article class="card"><span class="tag">Москва</span><p><strong>Тип:</strong> Исламский центр</p><h3 class="card-title">Исламский культурный центр</h3><p><strong>Адрес:</strong> Малый Татарский переулок, 5</p><p><strong>Метро/остановка:</strong> Новокузнецкая</p><p><strong>Телефон:</strong> +7 (495) 951-88-56</p><div class="card-actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.7377847,37.6330842&amp;rtt=auto&amp;z=16">Маршрут в Яндекс Картах</a></div></article>
+<article class="card"><span class="tag">Москва</span><p><strong>Тип:</strong> Исламская миссия</p><h3 class="card-title">Международная исламская миссия</h3><p><strong>Адрес:</strong> улица Остоженка, 49</p><p><strong>Метро/остановка:</strong> Парк Культуры</p><p><strong>Телефон:</strong> +7 (499) 255-75-08</p><div class="card-actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.7376538,37.5956727&amp;rtt=auto&amp;z=16">Маршрут в Яндекс Картах</a></div></article>
+<article class="card"><span class="tag">Москва</span><p><strong>Тип:</strong> Мечеть</p><h3 class="card-title">Мемориальная мечеть на Поклонной горе</h3><p><strong>Адрес:</strong> улица Минская, 2Б</p><p><strong>Метро/остановка:</strong> Парк Победы</p><p><strong>Телефон:</strong> +7 (495) 449-81-13; +7 (499) 502-19-06</p><div class="card-actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.7253994,37.4971436&amp;rtt=auto&amp;z=16">Маршрут в Яндекс Картах</a></div></article>
+<article class="card"><span class="tag">Москва</span><p><strong>Тип:</strong> Мечеть</p><h3 class="card-title">Мечеть Ярдям</h3><p><strong>Адрес:</strong> улица Хачатуряна, 8</p><p><strong>Метро/остановка:</strong> Отрадное</p><p><strong>Телефон:</strong> +7 (495) 903-60-88; +7 (495) 903-63-37</p><div class="card-actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.8564667,37.5929416&amp;rtt=auto&amp;z=16">Маршрут в Яндекс Картах</a></div></article>
+<article class="card"><span class="tag">Москва</span><p><strong>Тип:</strong> Мечеть</p><h3 class="card-title">Московская историческая мечеть</h3><p><strong>Адрес:</strong> Большая Татарская улица, 28с1-2</p><p><strong>Метро/остановка:</strong> Новокузнецкая</p><p><strong>Телефон:</strong> +7 (495) 951-17-81; +7 (495) 951-84-48</p><div class="card-actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.7390396,37.6326125&amp;rtt=auto&amp;z=16">Маршрут в Яндекс Картах</a></div></article>
+<article class="card"><span class="tag">Москва</span><p><strong>Тип:</strong> Мечеть</p><h3 class="card-title">Московская соборная мечеть</h3><p><strong>Адрес:</strong> Выползов переулок, 7с1</p><p><strong>Метро/остановка:</strong> Проспект Мира</p><p><strong>Телефон:</strong> +7 (495) 681-49-04</p><div class="card-actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.779198,37.6269763&amp;rtt=auto&amp;z=16">Маршрут в Яндекс Картах</a></div></article>
+<article class="card"><span class="tag">Москва</span><p><strong>Тип:</strong> Религиозная община</p><h3 class="card-title">Мусульманское общество Байт Аллах при Московской исторической мечети</h3><p><strong>Адрес:</strong> Большая Татарская улица, 28с1-2</p><p><strong>Метро/остановка:</strong> Новокузнецкая</p><p><strong>Телефон:</strong> +7 (495) 951-84-48</p><div class="card-actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.7390396,37.6326125&amp;rtt=auto&amp;z=16">Маршрут в Яндекс Картах</a></div></article>
+<article class="card"><span class="tag">Москва</span><p><strong>Тип:</strong> Религиозная организация</p><h3 class="card-title">Религиозное объединение мусульман Минарет</h3><p><strong>Адрес:</strong> улица Кулакова, 24к1</p><p><strong>Метро/остановка:</strong> Строгино</p><p><strong>Телефон:</strong> +7 (495) 750-53-06</p><div class="card-actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.8011139,37.3898055&amp;rtt=auto&amp;z=16">Маршрут в Яндекс Картах</a></div></article>
+<article class="card"><span class="tag">Москва</span><p><strong>Тип:</strong> Муфтият</p><h3 class="card-title">Центральный муфтият</h3><p><strong>Адрес:</strong> Чертановская улица, 45А к1</p><p><strong>Метро/остановка:</strong> Пражская</p><p><strong>Телефон:</strong> +7 (499) 322-82-30</p><div class="card-actions"><a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.6237629,37.5958537&amp;rtt=auto&amp;z=16">Маршрут в Яндекс Картах</a></div></article>
+</section>
+    <div class="load-more-wrap"><button id="loadMoreBtn" type="button" class="primary hidden">Показать еще</button></div>
+
+    <section class="map-section" id="mapSection">
+      <div class="map-header">
+        <h2 style="margin:0;font-size:22px;">Мечети и исламские учреждения на карте</h2>
+        <button id="showAllOnMap" type="button">Показать найденные на карте</button>
+      </div>
+      <div id="map"></div>
+    </section>
+
+    <section class="seo-block">
+      <h2>Топ объектов каталога</h2>
+      <p class="meta">Статический список ключевых мечетей и религиозных учреждений.</p>
+      <div class="top-static-list"><ul>
+        <li><strong>Мемориальная мечеть на Поклонной горе</strong> — Москва, ул. Минская, 2Б.</li>
+        <li><strong>Московская историческая мечеть</strong> — Москва, Большая Татарская, 28с1-2.</li>
+        <li><strong>Московская соборная мечеть</strong> — Москва, Выползов пер., 7с1.</li>
+        <li><strong>Мечеть Ярдям</strong> — Москва, ул. Хачатуряна, 8.</li>
+        <li><strong>Исламский культурный центр</strong> — Москва, Малый Татарский пер., 5.</li>
+        <li><strong>Международная исламская миссия</strong> — Москва, ул. Остоженка, 49.</li>
+        <li><strong>Религиозное объединение мусульман Минарет</strong> — Москва, ул. Кулакова, 24к1.</li>
+        <li><strong>Духовное управление мусульман Москвы и Центрального региона</strong> — Москва, 1-й Крутицкий пер., 5/2.</li>
+      </ul></div>
+    </section>
+
+    <section class="seo-block" id="muslimClientBlock">
+      <h2>Полезно для мусульманских клиентов</h2>
+      <p><strong>Московская историческая мечеть:</strong> <a href="tel:+74959511781">+7 (495) 951-17-81</a>, <a href="tel:+74959518448">+7 (495) 951-84-48</a>.</p>
+      <p><strong>Московский Муфтият:</strong> <a href="tel:+74956266309">+7 (495) 626-63-09</a>, Москва, 1-й Крутицкий переулок, 5/2.</p>
+      <p><strong>Центральный муфтият:</strong> <a href="tel:+74993228230">+7 (499) 322-82-30</a>, Москва, Чертановская ул., 45А к1.</p>
+      <p class="meta"><strong>Контакты проверены:</strong> 01.03.2026 по официальным страницам учреждений.</p>
+      <p class="meta">Перед обращением уточняйте график работы на официальных страницах организаций.</p>
+      <p>
+        <a href="https://mosmechet.ru/" rel="nofollow">Историческая мечеть</a> |
+        <a href="https://77islam.ru/contacts.html" rel="nofollow">Московский Муфтият</a> |
+        <a href="https://centralmuftiyat.ru/" rel="nofollow">Центральный муфтият</a>
+      </p>
+    </section>
+
+    <section class="seo-block" id="seoFaq">
+      <h2>Часто задаваемые вопросы</h2>
+      <h3>Как найти ближайшую мечеть?</h3>
+      <p>Введите название или адрес в строку поиска, затем откройте карточку и постройте маршрут.</p>
+      <h3>Можно ли фильтровать по метро?</h3>
+      <p>Да, используйте кнопку «Поиск по метро» и выберите одну или несколько станций.</p>
+      <h3>Есть ли на странице только религиозные учреждения?</h3>
+      <p>Да, каталог содержит мечети и религиозные исламские учреждения без нерелевантных коммерческих объектов.</p>
+      <h3>Как уточнить официальный контакт учреждения?</h3>
+      <p>В карточке указаны проверенные контакты и ссылка на источник, где можно подтвердить данные.</p>
+    </section>
+
+    <section class="seo-block">
+      <h2>Полезные разделы</h2>
+      <p>
+        <a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy/">Морги Москвы</a>
+        <a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/">Крематории Москвы</a>
+      </p>
+    </section>
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как найти ближайшую мечеть?","acceptedAnswer":{"@type":"Answer","text":"Введите название или адрес в строку поиска, затем откройте карточку и постройте маршрут."}},{"@type":"Question","name":"Можно ли фильтровать по метро?","acceptedAnswer":{"@type":"Answer","text":"Да, используйте кнопку поиска по метро и выберите одну или несколько станций."}},{"@type":"Question","name":"Есть ли на странице только религиозные учреждения?","acceptedAnswer":{"@type":"Answer","text":"Да, каталог содержит мечети и религиозные исламские учреждения без нерелевантных коммерческих объектов."}},{"@type":"Question","name":"Как уточнить официальный контакт учреждения?","acceptedAnswer":{"@type":"Answer","text":"В карточке указаны проверенные контакты и ссылка на источник, где можно подтвердить данные."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://mosritual.net/"},{"@type":"ListItem","position":2,"name":"Полезная информация","item":"https://mosritual.net/poleznaya-informaciya/"},{"@type":"ListItem","position":3,"name":"Ритуальная инфраструктура","item":"https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/"},{"@type":"ListItem","position":4,"name":"Мечети Москвы","item":"https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/mecheti-moskvy/"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Мечети Москвы и религиозные исламские учреждения","url":"https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/mecheti-moskvy/","about":["Мечети","Муфтият","Исламские религиозные учреждения"],"isPartOf":{"@type":"WebSite","name":"Мосритуал","url":"https://mosritual.net/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Мечети Москвы и исламские религиозные учреждения: поиск, контакты, карта","url":"https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/mecheti-moskvy/","inLanguage":"ru-RU","dateModified":"2026-03-01","isPartOf":{"@type":"WebSite","name":"Мосритуал","url":"https://mosritual.net/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Мечети и религиозные исламские учреждения Москвы","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Place","name":"Мемориальная мечеть на Поклонной горе","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"улица Минская, 2Б"}}},{"@type":"ListItem","position":2,"item":{"@type":"Place","name":"Московская историческая мечеть","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"Большая Татарская улица, 28с1-2"}}},{"@type":"ListItem","position":3,"item":{"@type":"Place","name":"Московская соборная мечеть","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"Выползов переулок, 7с1"}}},{"@type":"ListItem","position":4,"item":{"@type":"Place","name":"Мечеть Ярдям","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"улица Хачатуряна, 8"}}},{"@type":"ListItem","position":5,"item":{"@type":"Place","name":"Исламский культурный центр","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"Малый Татарский переулок, 5"}}},{"@type":"ListItem","position":6,"item":{"@type":"Place","name":"Международная исламская миссия","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"улица Остоженка, 49"}}},{"@type":"ListItem","position":7,"item":{"@type":"Place","name":"Религиозное объединение мусульман Минарет","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"улица Кулакова, 24к1"}}},{"@type":"ListItem","position":8,"item":{"@type":"Place","name":"Московский Муфтият","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"1-й Крутицкий переулок, 5/2"}}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Mosque","name":"Московская историческая мечеть","url":"https://mosmechet.ru/","telephone":"+7 (495) 951-17-81","address":{"@type":"PostalAddress","streetAddress":"Большая Татарская улица, 28с1-2","addressLocality":"Москва","addressRegion":"Москва","postalCode":"115184","addressCountry":"RU"}},{"@type":"Mosque","name":"Московская соборная мечеть","telephone":"+7 (495) 681-49-04","address":{"@type":"PostalAddress","streetAddress":"Выползов переулок, 7с1","addressLocality":"Москва","addressRegion":"Москва","addressCountry":"RU"}},{"@type":"ReligiousOrganization","name":"Духовное управление мусульман Москвы и Центрального региона","url":"https://77islam.ru/contacts.html","telephone":"+7 (495) 626-63-09","address":{"@type":"PostalAddress","streetAddress":"1-й Крутицкий переулок, 5/2","addressLocality":"Москва","addressRegion":"Москва","addressCountry":"RU"}},{"@type":"ReligiousOrganization","name":"Центральный муфтият","url":"https://centralmuftiyat.ru/","telephone":"+7 (499) 322-82-30","address":{"@type":"PostalAddress","streetAddress":"Чертановская улица, 45А к1","addressLocality":"Москва","addressRegion":"Москва","addressCountry":"RU"}}]}</script>
+    <script type="application/ld+json" id="itemListSchema"></script>
+    <noscript>
+      <section class="seo-block">
+        <h2>Каталог мечетей без JavaScript</h2>
+        <ul>
+          <li><strong>Мемориальная мечеть на Поклонной горе</strong> — Москва, улица Минская, 2Б</li>
+          <li><strong>Московская историческая мечеть</strong> — Москва, Большая Татарская улица, 28с1-2</li>
+          <li><strong>Московская соборная мечеть</strong> — Москва, Выползов переулок, 7с1</li>
+          <li><strong>Мечеть Ярдям</strong> — Москва, улица Хачатуряна, 8</li>
+          <li><strong>Московский Муфтият</strong> — Москва, 1-й Крутицкий переулок, 5/2</li>
+        </ul>
+      </section>
+    </noscript>
+  </div>
+
+  <div id="metroModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+        <h3 style="margin:0;">Выберите станцию метро</h3>
+        <button id="closeMetroModal" type="button">Закрыть</button>
+      </div>
+      <p class="meta" style="margin-top:8px;">Доступны станции метро, которые указаны в карточках каталога.</p>
+      <input id="stationSearchInput" type="search" placeholder="Поиск станции метро...">
+      <div class="station-grid" id="stationGrid"></div>
+    </div>
+  </div>
+
+  <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU"></script>
+  <script>
+    const DATA_URL = "https://mosritual.net/out/mecheti_dataset.json";
+    const alphabet = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯ".split("");
+    let items = [];
+    let selectedLetter = "";
+    let selectedStations = [];
+    let visibleLimit = 0;
+    let map;
+    let clusterer;
+    let mapInitializing = false;
+    let allStations = [];
+
+    const searchInput = document.getElementById("searchInput");
+    const regionSelect = document.getElementById("regionSelect");
+    const citySelect = document.getElementById("citySelect");
+    const typeSelect = document.getElementById("typeSelect");
+    const cardsNode = document.getElementById("cards");
+    const resultMeta = document.getElementById("resultMeta");
+    const alphaRow = document.getElementById("alphaRow");
+    const metroBtn = document.getElementById("metroBtn");
+    const metroResetBtn = document.getElementById("metroResetBtn");
+    const loadMoreBtn = document.getElementById("loadMoreBtn");
+    const itemListSchemaNode = document.getElementById("itemListSchema");
+    const metroModal = document.getElementById("metroModal");
+    const closeMetroModal = document.getElementById("closeMetroModal");
+    const stationSearchInput = document.getElementById("stationSearchInput");
+    const stationGrid = document.getElementById("stationGrid");
+    const showAllOnMap = document.getElementById("showAllOnMap");
+
+    function getBatchSize() {
+      const w = window.innerWidth || 1200;
+      if (w < 760) return 8;
+      if (w < 1200) return 12;
+      return 18;
+    }
+    function parseMetroTokens(value) {
+      return (value || "").split(/[;,/]/).map((x) => x.trim()).filter(Boolean);
+    }
+    function updateCityOptions() {
+      const current = citySelect.value;
+      const region = regionSelect.value;
+      const cities = Array.from(new Set(items.filter((x) => !region || x.region === region).map((x) => x.city).filter(Boolean))).sort((a, b) => a.localeCompare(b, "ru"));
+      citySelect.innerHTML = "<option value=\"\">Город: все</option>";
+      cities.forEach((city) => {
+        const opt = document.createElement("option");
+        opt.value = city;
+        opt.textContent = city;
+        citySelect.appendChild(opt);
+      });
+      if (cities.includes(current)) citySelect.value = current;
+    }
+    function updateTypeOptions() {
+      const current = typeSelect.value;
+      const types = Array.from(new Set(items.map((x) => x.type).filter(Boolean))).sort((a, b) => a.localeCompare(b, "ru"));
+      typeSelect.innerHTML = "<option value=\"\">Тип: все</option>";
+      types.forEach((type) => {
+        const opt = document.createElement("option");
+        opt.value = type;
+        opt.textContent = type;
+        typeSelect.appendChild(opt);
+      });
+      if (types.includes(current)) typeSelect.value = current;
+    }
+    function buildAlpha() {
+      alphaRow.innerHTML = "";
+      const allBtn = document.createElement("button");
+      allBtn.type = "button";
+      allBtn.textContent = "Все";
+      allBtn.className = selectedLetter ? "" : "active";
+      allBtn.onclick = () => { selectedLetter = ""; buildAlpha(); render(true); };
+      alphaRow.appendChild(allBtn);
+      alphabet.forEach((ch) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = ch;
+        if (selectedLetter === ch) btn.classList.add("active");
+        btn.onclick = () => { selectedLetter = ch; buildAlpha(); render(true); };
+        alphaRow.appendChild(btn);
+      });
+    }
+    function getFiltered() {
+      const q = searchInput.value.trim().toLowerCase();
+      const region = regionSelect.value;
+      const city = citySelect.value;
+      const type = typeSelect.value;
+      return items.filter((item) => {
+        if (region && item.region !== region) return false;
+        if (city && item.city !== city) return false;
+        if (type && item.type !== type) return false;
+        if (selectedLetter && !(item.name || "").toUpperCase().startsWith(selectedLetter)) return false;
+        const stations = parseMetroTokens(item.metro);
+        if (selectedStations.length && !stations.some((s) => selectedStations.includes(s))) return false;
+        if (!q) return true;
+        const blob = [item.name, item.address, item.metro, item.contacts, item.city, item.region, item.type].join(" ").toLowerCase();
+        return blob.includes(q);
+      });
+    }
+    function escapeHtml(v) {
+      return String(v || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\"/g, "&quot;");
+    }
+    function routeLink(item) { return "https://yandex.ru/maps/?rtext=~" + item.lat + "," + item.lon + "&rtt=auto&z=16"; }
+    function renderCards(data) {
+      cardsNode.innerHTML = data.map((item) => {
+        const metroText = item.metro ? "<p><strong>Метро:</strong> " + escapeHtml(item.metro) + "</p>" : "";
+        const contactsText = item.contacts ? "<p><strong>Контакты:</strong> " + escapeHtml(item.contacts) + "</p>" : "";
+        const workTimeText = item.workTime ? "<p><strong>Режим:</strong> " + escapeHtml(item.workTime) + "</p>" : "";
+        return "<article class=\"card\">" +
+          "<span class=\"tag\">" + escapeHtml(item.type || "Объект") + "</span>" +
+          "<h3 class=\"card-title\">" + escapeHtml(item.name) + "</h3>" +
+          "<p><strong>Адрес:</strong> " + escapeHtml(item.address) + "</p>" +
+          "<p><strong>Регион:</strong> " + escapeHtml(item.region || "—") + (item.city ? ", " + escapeHtml(item.city) : "") + "</p>" +
+          metroText + contactsText + workTimeText +
+          "<div class=\"card-actions\">" +
+          "<a class=\"btn primary\" href=\"" + routeLink(item) + "\" target=\"_blank\" rel=\"nofollow noopener\">Маршрут в Яндекс Картах</a>" +
+          "<button type=\"button\" data-focus-map=\"" + item.id + "\">Показать на карте</button>" +
+          "</div>" +
+          "</article>";
+      }).join("");
+    }
+    function updateItemListSchema(data) {
+      const top = data.slice(0, 20);
+      const schema = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Мечети и исламские религиозные учреждения Москвы",
+        "numberOfItems": top.length,
+        "itemListElement": top.map((x, i) => ({
+          "@type": "ListItem",
+          "position": i + 1,
+          "item": { "@type": "Place", "name": x.name, "address": { "@type": "PostalAddress", "addressCountry": "RU", "addressRegion": x.region || "", "addressLocality": x.city || "", "streetAddress": x.address || "" } }
+        }))
+      };
+      itemListSchemaNode.textContent = JSON.stringify(schema);
+    }
+    function renderMapPoints(data) {
+      if (!map || !clusterer) return;
+      clusterer.removeAll();
+      const marks = data.filter((x) => x.lat != null && x.lon != null).map((x) => new ymaps.Placemark([x.lat, x.lon], {
+        balloonContentHeader: escapeHtml(x.name),
+        balloonContentBody: escapeHtml(x.address) + (x.contacts ? "<br>" + escapeHtml(x.contacts) : ""),
+        balloonContentFooter: "<a href='" + routeLink(x) + "' target='_blank' rel='nofollow noopener'>Маршрут</a>"
+      }));
+      clusterer.add(marks);
+      map.geoObjects.add(clusterer);
+      if (marks.length) map.setBounds(clusterer.getBounds(), { checkZoomRange: true, zoomMargin: 20 });
+    }
+    function render(resetLimit) {
+      const filtered = getFiltered().sort((a, b) => a.name.localeCompare(b.name, "ru"));
+      if (resetLimit || visibleLimit <= 0) visibleLimit = getBatchSize();
+      const shown = filtered.slice(0, visibleLimit);
+      renderCards(shown);
+      updateItemListSchema(filtered);
+      resultMeta.textContent = "Показано: " + shown.length + " из " + filtered.length + (selectedStations.length ? " (метро: " + selectedStations.join(", ") + ")" : "");
+      loadMoreBtn.classList.toggle("hidden", shown.length >= filtered.length);
+      renderMapPoints(shown);
+    }
+    function openMapById(id) {
+      const item = items.find((x) => x.id === id);
+      if (!item || item.lat == null || item.lon == null) return;
+      document.getElementById("mapSection").scrollIntoView({ behavior: "smooth", block: "start" });
+      initMap(() => map.setCenter([item.lat, item.lon], 15, { duration: 300 }));
+    }
+    function initMetroModal() {
+      const q = stationSearchInput.value.trim().toLowerCase();
+      const stations = allStations.filter((s) => !q || s.toLowerCase().includes(q));
+      stationGrid.innerHTML = "";
+      stations.forEach((station) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "station-item" + (selectedStations.includes(station) ? " active" : "");
+        btn.textContent = station;
+        btn.onclick = () => {
+          if (selectedStations.includes(station)) selectedStations = selectedStations.filter((x) => x !== station);
+          else selectedStations.push(station);
+          initMetroModal();
+          render(true);
+        };
+        stationGrid.appendChild(btn);
+      });
+    }
+    function bindEvents() {
+      searchInput.addEventListener("input", () => render(true));
+      regionSelect.addEventListener("change", () => { updateCityOptions(); render(true); });
+      citySelect.addEventListener("change", () => render(true));
+      typeSelect.addEventListener("change", () => render(true));
+      metroResetBtn.addEventListener("click", () => { selectedStations = []; render(true); initMetroModal(); });
+      metroBtn.addEventListener("click", () => metroModal.classList.remove("hidden"));
+      closeMetroModal.addEventListener("click", () => metroModal.classList.add("hidden"));
+      metroModal.addEventListener("click", (e) => { if (e.target === metroModal) metroModal.classList.add("hidden"); });
+      stationSearchInput.addEventListener("input", initMetroModal);
+      cardsNode.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-focus-map]");
+        if (!btn) return;
+        openMapById(Number(btn.getAttribute("data-focus-map")));
+      });
+      showAllOnMap.addEventListener("click", () => {
+        document.getElementById("mapSection").scrollIntoView({ behavior: "smooth", block: "start" });
+        initMap(() => renderMapPoints(getFiltered()));
+      });
+      loadMoreBtn.addEventListener("click", () => { visibleLimit += getBatchSize(); render(false); });
+      window.addEventListener("resize", () => render(true));
+    }
+    function initMap(onReady) {
+      if (map) { if (typeof onReady === "function") onReady(); return; }
+      if (mapInitializing) return;
+      if (!window.ymaps) { document.getElementById("map").innerHTML = "<p style='padding:12px'>Карта временно недоступна.</p>"; return; }
+      mapInitializing = true;
+      ymaps.ready(() => {
+        map = new ymaps.Map("map", { center: [55.751244, 37.618423], zoom: 10, controls: ["zoomControl", "fullscreenControl"] });
+        clusterer = new ymaps.Clusterer({ preset: "islands#blueClusterIcons", groupByCoordinates: false });
+        mapInitializing = false;
+        render(true);
+        if (typeof onReady === "function") onReady();
+      });
+    }
+    function setupLazyMap() {
+      const section = document.getElementById("mapSection");
+      if (!("IntersectionObserver" in window)) { initMap(); return; }
+      const observer = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) { initMap(); observer.disconnect(); }
+      }, { rootMargin: "150px 0px", threshold: 0.05 });
+      observer.observe(section);
+    }
+    async function loadData() {
+      resultMeta.textContent = "Загрузка каталога...";
+      try {
+        const resp = await fetch(DATA_URL, { cache: "no-store" });
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        items = await resp.json();
+      } catch (e) { items = []; }
+    }
+    async function bootstrap() {
+      buildAlpha();
+      bindEvents();
+      await loadData();
+      updateTypeOptions();
+      updateCityOptions();
+      allStations = Array.from(new Set(items.flatMap((x) => parseMetroTokens(x.metro)))).sort((a, b) => a.localeCompare(b, "ru"));
+      const metroEnabled = allStations.length > 0;
+      metroBtn.disabled = !metroEnabled;
+      metroResetBtn.disabled = !metroEnabled;
+      if (!metroEnabled) metroBtn.textContent = "Метро не указано";
+      initMetroModal();
+      render(true);
+      setupLazyMap();
+    }
+    bootstrap();
+  </script>
+<!-- /wp:html -->

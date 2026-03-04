@@ -1,0 +1,12 @@
+CREATED	11532	zaman-musulmanskoe-kladbishhe	Заман мусульманское кладбище
+CREATED	11533	zaraiskoe-kladbishhe	Зарайское кладбище
+CREATED	11534	izmailovskoe-kladbishhe	Измайловское кладбище
+CREATED	11535	krasnaya-gorka-kladbishhe	Красная горка кладбище
+CREATED	11536	laikovskoe-kladbishhe	Лайковское кладбище
+CREATED	11537	misailovskoe-municipalnoe-kladbishhe	Мисайловское муниципальное кладбище
+CREATED	11538	noginskoe-gorodskoe-kladbishhe-2-kladbishhe	Ногинское городское кладбище №2
+CREATED	11539	peselencheskoe-kladbishhe-derevni-grebnevo-kladbishhe	Песеленческое кладбище деревни Гребнево
+CREATED	11540	stolichnoe-kladbishhe-domashnikh-zhivotnykh-kladbishhe	Столичное кладбище домашних животных
+CREATED	11541	khovrino-kladbishhe	Ховрино кладбище
+CREATED	11542	centralnoe-gorodskoe-kladbishhe-ramenskogo-gorodskogo-okruga-kladbishhe	Центральное городское кладбище Раменского городского округа
+SUMMARY	created=11	skipped=0	errors=0

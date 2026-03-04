@@ -1,0 +1,475 @@
+﻿<!-- wp:acf/block-infov2 {"name":"acf/block-infov2","data":{"block-title":"╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨╡ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡","_block-title":"field_64672495910e1","image":"","_image":"field_6466f837084d0","desc":"\u003cstrong\u003e╨É╨┤╤Ç╨╡╤ü ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░:\u003c/strong\u003e┬á╨£╨╛╤ü╨║╨╛╨▓╤ü╨║╨░╤Å ╨╛╨▒╨╗╨░╤ü╤é╤î, ╨₧╨┤╨╕╨╜╤å╨╛╨▓╨╛, ╨┐╨╛╤ü╨╡╨╗╨╛╨║ ╨É╨║╤â╨╗╨╛╨▓╨╛\r\n\r\n\u003cstrong\u003e╨Ü╨░╨║ ╨┤╨╛╨╡╤à╨░╤é╤î ╨╜╨░ ╨╛╨▒╤ë╨╡╤ü╤é╨▓╨╡╨╜╨╜╨╛╨╝ ╤é╤Ç╨░╨╜╤ü╨┐╨╛╤Ç╤é╨╡:\u003c/strong\u003e┬á╨┤╨╛ ╤ü╤é╨░╨╜╤å╨╕╨╕ ╨╝╨╡╤é╤Ç╨╛ ╨æ╨╡╨╗╨╛╤Ç╤â╤ü╤ü╨║╨░╤Å, ╨┤╨░╨╗╨╡╨╡ ╤ì╨╗╨╡╨║╤é╤Ç╨╕╤ç╨║╨░ ╨╛╤é ╨æ╨╡╨╗╨╛╤Ç╤â╤ü╤ü╨║╨╛╨│╨╛ ╨▓╨╛╨║╨╖╨░╨╗╨░ ╨▓ ╤ü╤é╨╛╤Ç╨╛╨╜╤â ╤ü╤é╨░╨╜╤å╨╕╨╕ ╨ô╨╛╨╗╨╕╤å╤ï╨╜╨╛. ╨₧╤ü╤é╨░╨╜╨╛╨▓╨║╨░ ΓÇö ╨╢/╨┤ ╤ü╤é╨░╨╜╤å╨╕╤Å ╨₧╤é╤Ç╨░╨┤╨╜╨╛╨╡ (╨┤╨░╨╗╨╡╨╡ ΓÇö ╨┐╨╡╤ê╨║╨╛╨╝ ╨┤╨╛ ╨╜╨╡╨║╤Ç╨╛╨┐╨╛╨╗╤Å). ╨Æ╤Ç╨╡╨╝╤Å ╨▓ ╨┐╤â╤é╨╕ 30 ╨╝╨╕╨╜.\r\n\r\n\u003cstrong\u003e╨Æ╤Ç╨╡╨╝╤Å ╤Ç╨░╨▒╨╛╤é╤ï:\u003c/strong\u003e\r\n╨¢╨╡╤é╨╛ (╤ü 1 ╨╝╨░╤Å ╨┐╨╛ 30 ╤ü╨╡╨╜╤é╤Å╨▒╤Ç╤Å): ╨╡╨╢╨╡╨┤╨╜╨╡╨▓╨╜╨╛ ╤ü 9 ╨┤╨╛ 19.\r\n\r\n╨ù╨╕╨╝╨░ (╤ü 1 ╨╛╨║╤é╤Å╨▒╤Ç╤Å ╨┐╨╛ 30 ╨░╨┐╤Ç╨╡╨╗╤Å): ╨╡╨╢╨╡╨┤╨╜╨╡╨▓╨╜╨╛ ╤ü 10 ╨┤╨╛ 17.\r\n\r\n╨ö╨╗╤Å ╨┐╨╛╨│╤Ç╨╡╨▒╨╡╨╜╨╕╨╣ ╨╡╨╢╨╡╨┤╨╜╨╡╨▓╨╜╨╛ ╤ü 9 ╨┤╨╛ 15.","_desc":"field_6466f846084d1"},"align":"wide","mode":"edit"} /-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- wp:html -->
+<style>
+body.postid-8598 .entry-content > .wp-block-acf-block-infov2:first-of-type {float:left; width:58%; margin-right:2%;}
+body.postid-8598 .entry-content > .wp-block-heading:has(+ .wp-block-acf-block-gallery) {display:none;}
+body.postid-8598 .entry-content > .wp-block-acf-block-gallery {float:right; width:40%; margin-top:0;}
+body.postid-8598 .entry-content > .wp-block-acf-block-gallery .block-gallery__image {display:none;}
+body.postid-8598 .entry-content > .wp-block-acf-block-gallery .block-gallery__image.is-active {display:block;}
+body.postid-8598 .entry-content > .wp-block-acf-block-gallery::after {content:""; display:block; clear:both;}
+body.postid-8598 .entry-content > .wp-block-acf-block-only-map,
+body.postid-8598 .entry-content > .wp-block-acf-block-place-layout-2,
+body.postid-8598 .entry-content > .wp-block-acf-block-infov2 + .wp-block-html {clear:both;}
+body.postid-8598 .entry-content .pilot-cards-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+body.postid-8598 .entry-content .pilot-nearby-col h3{margin:0 0 8px;font-size:20px;}
+body.postid-8598 .entry-content .pilot-nearby-item{display:flex;gap:10px;padding:10px;border:1px solid #ddd;border-radius:8px;background:#fff;margin-bottom:8px;}
+body.postid-8598 .entry-content .pilot-nearby-thumb{width:72px;height:72px;object-fit:cover;border:1px solid #ddd;border-radius:8px;}
+body.postid-8598 .entry-content .pilot-map-cta{display:flex;gap:10px;flex-wrap:wrap;}
+@media (max-width: 900px){
+  body.postid-8598 .entry-content > .wp-block-acf-block-infov2:first-of-type,
+  body.postid-8598 .entry-content > .wp-block-acf-block-gallery{float:none;width:100%;margin-right:0;}
+  body.postid-8598 .entry-content .pilot-cards-grid{grid-template-columns:1fr;}
+}
+</style>
+<script>
+(function(){
+  var root=document.querySelector('body.postid-8598 .entry-content');
+  if(!root){return;}
+  var imgs=root.querySelectorAll('.wp-block-acf-block-gallery .block-gallery__image');
+  if(imgs.length){var i=0;imgs[i].classList.add('is-active');setInterval(function(){imgs[i].classList.remove('is-active');i=(i+1)%imgs.length;imgs[i].classList.add('is-active');},3000);}
+})();
+</script>
+<section class="seo-nearby-block" style="margin:18px 0;padding:18px;border:1px solid #d9d9d9;border-radius:10px;background:#fff;clear:both;">
+  <h2>╨á╤Å╨┤╨╛╨╝</h2>
+  <div class="pilot-cards-grid">
+    <div class="pilot-nearby-col">
+      <h3>╨Ñ╤Ç╨░╨╝╤ï</h3>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/hram-pokrova.jpg" alt="╨Ñ╤Ç╨░╨╝ ╨ƒ╨╛╨║╤Ç╨╛╨▓╨░"><div><a href="https://mosritual.net/khramy/hram-pokrova-v-fili/">╨Ñ╤Ç╨░╨╝ ╨ƒ╨╛╨║╤Ç╨╛╨▓╨░</a><div>Γëê 24 ╨╝╨╕╨╜, ~17.2 ╨║╨╝ ╨╜╨░ ╨╝╨░╤ê╨╕╨╜╨╡</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/hram-georgiya.jpg" alt="╨Ñ╤Ç╨░╨╝ ╨ô╨╡╨╛╤Ç╨│╨╕╤Å ╨ƒ╨╛╨▒╨╡╨┤╨╛╨╜╨╛╤ü╤å╨░"><div><a href="https://mosritual.net/khramy/hram-georgiya-pobedonosca/">╨Ñ╤Ç╨░╨╝ ╨ô╨╡╨╛╤Ç╨│╨╕╤Å ╨ƒ╨╛╨▒╨╡╨┤╨╛╨╜╨╛╤ü╤å╨░</a><div>Γëê 19 ╨╝╨╕╨╜, ~14.8 ╨║╨╝ ╨╜╨░ ╨╝╨░╤ê╨╕╨╜╨╡</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/hram-nikolaya.jpg" alt="╨Ñ╤Ç╨░╨╝ ╨¥╨╕╨║╨╛╨╗╨░╤Å ╨º╤â╨┤╨╛╤é╨▓╨╛╤Ç╤å╨░"><div><a href="https://mosritual.net/khramy/hram-nikolaya-chudotvorca/">╨Ñ╤Ç╨░╨╝ ╨¥╨╕╨║╨╛╨╗╨░╤Å ╨º╤â╨┤╨╛╤é╨▓╨╛╤Ç╤å╨░</a><div>Γëê 27 ╨╝╨╕╨╜, ~21.1 ╨║╨╝ ╨╜╨░ ╨╝╨░╤ê╨╕╨╜╨╡</div></div></article>
+    </div>
+    <div class="pilot-nearby-col">
+      <h3>╨£╨╛╤Ç╨│╨╕</h3>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/morg-odincovo.jpg" alt="╨£╨╛╤Ç╨│ ╨₧╨┤╨╕╨╜╤å╨╛╨▓╨╛"><div><a href="https://mosritual.net/morgi/morg-odincovo/">╨£╨╛╤Ç╨│ ╨₧╨┤╨╕╨╜╤å╨╛╨▓╨╛</a><div>Γëê 21 ╨╝╨╕╨╜, ~15.7 ╨║╨╝ ╨╜╨░ ╨╝╨░╤ê╨╕╨╜╨╡</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/morg-solncevo.jpg" alt="╨£╨╛╤Ç╨│ ╨í╨╛╨╗╨╜╤å╨╡╨▓╨╛"><div><a href="https://mosritual.net/morgi/morg-solncevo/">╨£╨╛╤Ç╨│ ╨í╨╛╨╗╨╜╤å╨╡╨▓╨╛</a><div>Γëê 28 ╨╝╨╕╨╜, ~19.3 ╨║╨╝ ╨╜╨░ ╨╝╨░╤ê╨╕╨╜╨╡</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/morg-zapad.jpg" alt="╨£╨╛╤Ç╨│ ╨ù╨░╨┐╨░╨┤"><div><a href="https://mosritual.net/morgi/morg-zapad/">╨£╨╛╤Ç╨│ ╨ù╨░╨┐╨░╨┤</a><div>Γëê 31 ╨╝╨╕╨╜, ~22.6 ╨║╨╝ ╨╜╨░ ╨╝╨░╤ê╨╕╨╜╨╡</div></div></article>
+    </div>
+    <div class="pilot-nearby-col">
+      <h3>╨Ü╤Ç╨╡╨╝╨░╤é╨╛╤Ç╨╕╨╕</h3>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/nikolo-krematoriy.jpg" alt="╨¥╨╕╨║╨╛╨╗╨╛-╨É╤Ç╤à╨░╨╜╨│╨╡╨╗╤î╤ü╨║╨╕╨╣ ╨║╤Ç╨╡╨╝╨░╤é╨╛╤Ç╨╕╨╣"><div><a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/nikolo-arhangelskiy-krematoriy/">╨¥╨╕╨║╨╛╨╗╨╛-╨É╤Ç╤à╨░╨╜╨│╨╡╨╗╤î╤ü╨║╨╕╨╣ ╨║╤Ç╨╡╨╝╨░╤é╨╛╤Ç╨╕╨╣</a><div>Γëê 42 ╨╝╨╕╨╜, ~33.9 ╨║╨╝ ╨╜╨░ ╨╝╨░╤ê╨╕╨╜╨╡</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/khovanskiy-krematoriy.jpg" alt="╨Ñ╨╛╨▓╨░╨╜╤ü╨║╨╕╨╣ ╨║╤Ç╨╡╨╝╨░╤é╨╛╤Ç╨╕╨╣"><div><a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/khovanskiy-krematoriy/">╨Ñ╨╛╨▓╨░╨╜╤ü╨║╨╕╨╣ ╨║╤Ç╨╡╨╝╨░╤é╨╛╤Ç╨╕╨╣</a><div>Γëê 26 ╨╝╨╕╨╜, ~18.4 ╨║╨╝ ╨╜╨░ ╨╝╨░╤ê╨╕╨╜╨╡</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/mitinskiy-krematoriy.jpg" alt="╨£╨╕╤é╨╕╨╜╤ü╨║╨╕╨╣ ╨║╤Ç╨╡╨╝╨░╤é╨╛╤Ç╨╕╨╣"><div><a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/mitinskiy-krematoriy/">╨£╨╕╤é╨╕╨╜╤ü╨║╨╕╨╣ ╨║╤Ç╨╡╨╝╨░╤é╨╛╤Ç╨╕╨╣</a><div>Γëê 34 ╨╝╨╕╨╜, ~25.2 ╨║╨╝ ╨╜╨░ ╨╝╨░╤ê╨╕╨╜╨╡</div></div></article>
+    </div>
+  </div>
+</section>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">╨ñ╨╛╤é╨╛╨│╤Ç╨░╤ä╨╕╨╕ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░</h2>
+<!-- /wp:heading -->
+
+
+
+
+<!-- wp:acf/block-gallery {"name":"acf/block-gallery","data":{"gallery":["8636","8637","8638"],"_gallery":"field_64663079f848a"},"align":"wide","mode":"edit"} /-->
+
+<!-- wp:html -->
+<style>
+body.postid-8598 .entry-content > *,
+body.postid-8598 .post-content > *,
+body.postid-8598 article > * {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.postid-8598 .entry-content > .wp-block-heading,
+body.postid-8598 .entry-content > .wp-block-buttons,
+body.postid-8598 .entry-content > .wp-block-image,
+body.postid-8598 .entry-content > .wp-block-html,
+body.postid-8598 .entry-content > .wp-block-acf-block-form,
+body.postid-8598 .entry-content > .wp-block-acf-block-gallery,
+body.postid-8598 .entry-content > .wp-block-acf-block-infov2,
+body.postid-8598 .entry-content > .wp-block-acf-block-packages,
+body.postid-8598 .entry-content > .wp-block-acf-block-only-map,
+body.postid-8598 .entry-content > .wp-block-acf-block-place-layout-2 {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.postid-8598 .entry-content .wp-block-heading {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+body.postid-8598 .entry-content > .wp-block-heading {
+  margin-top: 14px !important;
+  margin-bottom: 14px !important;
+}
+body.postid-8598 .entry-content > .wp-block-acf-block-place-layout-2 + .wp-block-html {
+  margin-top: 14px !important;
+}
+body.postid-8598 .entry-content > .wp-block-html + .wp-block-heading {
+  margin-top: 14px !important;
+}
+body.postid-8598 .entry-content h1,
+body.postid-8598 .entry-content h2,
+body.postid-8598 .entry-content h3,
+body.postid-8598 .entry-content .wp-block-heading {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+body.postid-8598 .entry-content > :first-child,
+body.postid-8598 .post-content > :first-child,
+body.postid-8598 article > :first-child {
+  margin-top: 0 !important;
+}
+body.postid-8598 .entry-content > :last-child,
+body.postid-8598 .post-content > :last-child,
+body.postid-8598 article > :last-child {
+  margin-bottom: 0 !important;
+}
+/* Keep internal card/grid spacing untouched */
+body.postid-8598 .seo-random-products * { box-sizing: border-box; }
+
+/* Stronger spacing + headings for theme blocks (ACF renders as custom divs) */
+body.postid-8598 .entry-content > .block-infoV2,
+body.postid-8598 .entry-content > .block-onlyMap,
+body.postid-8598 .entry-content > .block-regions,
+body.postid-8598 .entry-content > .block-form,
+body.postid-8598 .entry-content > .block-packages,
+body.postid-8598 .entry-content > .block-gallery {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.postid-8598 .entry-content .block-infoV2__title,
+body.postid-8598 .entry-content .block-onlyMap__text h3,
+body.postid-8598 .entry-content .block-regions__title,
+body.postid-8598 .entry-content .block-packages__title,
+body.postid-8598 .entry-content .block-gallery__title {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+body.postid-8598 .entry-content .block-onlyMap__text,
+body.postid-8598 .entry-content .block-infoV2__body {
+  margin-bottom: 0 !important;
+}
+
+/* Absolute fallback selectors: theme renders ACF as .block-* (not wp-block-*) */
+body.postid-8598 .block-infoV2,
+body.postid-8598 .block-onlyMap,
+body.postid-8598 .block-regions,
+body.postid-8598 .block-form,
+body.postid-8598 .block-packages,
+body.postid-8598 .block-gallery,
+body.postid-8598 .seo-random-products,
+body.postid-8598 .seo-services-links,
+body.postid-8598 .seo-cemetery-links,
+body.postid-8598 .seo-faq-bottom {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.postid-8598 .block-title,
+body.postid-8598 h1,
+body.postid-8598 h2,
+body.postid-8598 h3,
+body.postid-8598 .wp-block-heading,
+body.postid-8598 .block-onlyMap__text h3 {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+/* Keep small UI headings intact */
+body.postid-8598 h6 {
+  font-size: inherit !important;
+  line-height: inherit !important;
+  font-weight: inherit !important;
+}
+
+
+
+body.page-id-8598 .entry-content > *,
+body.page-id-8598 .post-content > *,
+body.page-id-8598 article > * {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.page-id-8598 .entry-content > .wp-block-heading,
+body.page-id-8598 .entry-content > .wp-block-buttons,
+body.page-id-8598 .entry-content > .wp-block-image,
+body.page-id-8598 .entry-content > .wp-block-html,
+body.page-id-8598 .entry-content > .wp-block-acf-block-form,
+body.page-id-8598 .entry-content > .wp-block-acf-block-gallery,
+body.page-id-8598 .entry-content > .wp-block-acf-block-infov2,
+body.page-id-8598 .entry-content > .wp-block-acf-block-packages,
+body.page-id-8598 .entry-content > .wp-block-acf-block-only-map,
+body.page-id-8598 .entry-content > .wp-block-acf-block-place-layout-2 {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.page-id-8598 .entry-content .wp-block-heading {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+body.page-id-8598 .entry-content > .wp-block-heading {
+  margin-top: 14px !important;
+  margin-bottom: 14px !important;
+}
+body.page-id-8598 .entry-content > .wp-block-acf-block-place-layout-2 + .wp-block-html {
+  margin-top: 14px !important;
+}
+body.page-id-8598 .entry-content > .wp-block-html + .wp-block-heading {
+  margin-top: 14px !important;
+}
+body.page-id-8598 .entry-content h1,
+body.page-id-8598 .entry-content h2,
+body.page-id-8598 .entry-content h3,
+body.page-id-8598 .entry-content .wp-block-heading {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+body.page-id-8598 .entry-content > :first-child,
+body.page-id-8598 .post-content > :first-child,
+body.page-id-8598 article > :first-child {
+  margin-top: 0 !important;
+}
+body.page-id-8598 .entry-content > :last-child,
+body.page-id-8598 .post-content > :last-child,
+body.page-id-8598 article > :last-child {
+  margin-bottom: 0 !important;
+}
+/* Keep internal card/grid spacing untouched */
+body.page-id-8598 .seo-random-products * { box-sizing: border-box; }
+
+/* Stronger spacing + headings for theme blocks (ACF renders as custom divs) */
+body.page-id-8598 .entry-content > .block-infoV2,
+body.page-id-8598 .entry-content > .block-onlyMap,
+body.page-id-8598 .entry-content > .block-regions,
+body.page-id-8598 .entry-content > .block-form,
+body.page-id-8598 .entry-content > .block-packages,
+body.page-id-8598 .entry-content > .block-gallery {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.page-id-8598 .entry-content .block-infoV2__title,
+body.page-id-8598 .entry-content .block-onlyMap__text h3,
+body.page-id-8598 .entry-content .block-regions__title,
+body.page-id-8598 .entry-content .block-packages__title,
+body.page-id-8598 .entry-content .block-gallery__title {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+body.page-id-8598 .entry-content .block-onlyMap__text,
+body.page-id-8598 .entry-content .block-infoV2__body {
+  margin-bottom: 0 !important;
+}
+
+/* Absolute fallback selectors: theme renders ACF as .block-* (not wp-block-*) */
+body.page-id-8598 .block-infoV2,
+body.page-id-8598 .block-onlyMap,
+body.page-id-8598 .block-regions,
+body.page-id-8598 .block-form,
+body.page-id-8598 .block-packages,
+body.page-id-8598 .block-gallery,
+body.page-id-8598 .seo-random-products,
+body.page-id-8598 .seo-services-links,
+body.page-id-8598 .seo-cemetery-links,
+body.page-id-8598 .seo-faq-bottom {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.page-id-8598 .block-title,
+body.page-id-8598 h1,
+body.page-id-8598 h2,
+body.page-id-8598 h3,
+body.page-id-8598 .wp-block-heading,
+body.page-id-8598 .block-onlyMap__text h3 {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+/* Keep small UI headings intact */
+body.page-id-8598 h6 {
+  font-size: inherit !important;
+  line-height: inherit !important;
+  font-weight: inherit !important;
+}
+
+</style>
+<!-- /wp:html -->
+
+
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons">
+<!-- wp:button {"style":{"border":{"radius":"6px"},"spacing":{"padding":{"top":"14px","right":"24px","bottom":"14px","left":"24px"}}},"textColor":"white"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-white-color has-background has-text-color has-background wp-element-button" href="tel:+74952913351" style="border-radius:6px;padding-top:14px;padding-right:24px;padding-bottom:14px;padding-left:24px;background-color:#8f3f3a;border-color:#8f3f3a;color:#ffffff">╨₧╤Ç╨│╨░╨╜╨╕╨╖╨╛╨▓╨░╤é╤î ╨┐╨╛╤à╨╛╤Ç╨╛╨╜╤ï ╨╜╨░ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡ ╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨╡</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+
+
+
+<!-- wp:html -->
+<section class="pilot-map-agent" style="margin:16px 0;padding:16px;border:1px solid #d9d9d9;border-radius:10px;background:#fff;">
+  <h3 style="margin:0 0 10px;">╨Æ╤ï╨╖╨╛╨▓ ╨░╨│╨╡╨╜╤é╨░</h3>
+  <p style="margin:0 0 10px;">╨Ü╨╛╨╜╤ü╤â╨╗╤î╤é╨░╤å╨╕╤Å: +7 (495) 291-33-51</p>
+  <div class="pilot-map-cta">
+    <a href="tel:+74952913351" style="padding:10px 14px;background:#8f3f3a;color:#fff;text-decoration:none;border-radius:8px;font-weight:700;">╨ƒ╨╛╨╖╨▓╨╛╨╜╨╕╤é╤î</a>
+    <button type="button" data-callback-open="1" style="padding:10px 14px;background:#fff;color:#8f3f3a;border:1px solid #8f3f3a;border-radius:8px;font-weight:700;">╨ù╨░╨║╨░╨╖╨░╤é╤î ╨╛╨▒╤Ç╨░╤é╨╜╤ï╨╣ ╨╖╨▓╨╛╨╜╨╛╨║</button>
+  </div>
+  <div data-callback-modal="1" hidden style="margin-top:12px;padding:12px;border:1px solid #ddd;border-radius:8px;">
+    <label for="callbackPhone">╨ó╨╡╨╗╨╡╤ä╨╛╨╜</label>
+    <input id="callbackPhone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" style="display:block;width:100%;max-width:320px;margin:6px 0 10px;padding:8px;border:1px solid #ccc;border-radius:6px;">
+    <button type="button" style="padding:8px 12px;background:#8f3f3a;color:#fff;border:1px solid #8f3f3a;border-radius:6px;">╨₧╤é╨┐╤Ç╨░╨▓╨╕╤é╤î</button>
+    <a href="tel:+74952913351" style="margin-left:8px;color:#8f3f3a;font-weight:700;">╨ƒ╨╛╨╖╨▓╨╛╨╜╨╕╤é╤î</a>
+  </div>
+</section>
+<script>(function(){var o=document.querySelector('[data-callback-open="1"]');var m=document.querySelector('[data-callback-modal="1"]');if(!o||!m){return;}o.addEventListener('click',function(){m.hidden=!m.hidden;});})();</script>
+<!-- /wp:html -->
+
+<!-- wp:acf/block-only-map {"name":"acf/block-only-map","data":{"block-text":"\u003ch3\u003e╨í╤à╨╡╨╝╨░ ╨┐╤Ç╨╛╨╡╨╖╨┤╨░:\u003c/h3\u003e","_block-text":"field_64b14a4a9c162","block-map":"{\u0022center_lat\u0022:55.66901307336574,\u0022center_lng\u0022:37.24061659439566,\u0022zoom\u0022:15,\u0022type\u0022:\u0022map\u0022,\u0022marks\u0022:[{\u0022id\u0022:1,\u0022name\u0022:\u0022╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨╡ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡\u0022,\u0022content\u0022:\u0022\u0022,\u0022type\u0022:\u0022Point\u0022,\u0022coords\u0022:[55.668867543310235,37.24042347534656],\u0022circle_size\u0022:0}]}","_block-map":"field_64b15044ec2fa"},"align":"wide","mode":"edit"} /-->
+
+<!-- wp:html -->
+<section class="pilot-lots-toggle" style="margin:16px 0;">
+  <button type="button" data-lots-toggle="1" disabled style="padding:12px 16px;border:1px solid #cfcfcf;border-radius:8px;background:#efefef;color:#777;">╨£╨╡╤ü╤é ╨╜╨░ ╨┐╤Ç╨╛╨┤╨░╨╢╤â ╨╜╨╡╤é</button>
+</section>
+<script>
+(function(){
+  var btn=document.querySelector('[data-lots-toggle="1"]');
+  var lotsBlock=document.querySelector('body.postid-8598 .wp-block-acf-block-place-layout-2');
+  if(!btn||!lotsBlock){return;}
+  lotsBlock.style.display='none';
+  var rows=lotsBlock.querySelectorAll('tbody tr');
+  var n=rows?rows.length:0;
+  if(n>0){
+    btn.disabled=false;
+    btn.textContent='╨Ü╤â╨┐╨╕╤é╤î ╨╝╨╡╤ü╤é╨╛ ('+n+')';
+    btn.style.background='#8f3f3a'; btn.style.color='#fff'; btn.style.borderColor='#8f3f3a';
+    btn.addEventListener('click',function(){lotsBlock.style.display = lotsBlock.style.display==='none' ? '' : 'none';});
+  }
+})();
+</script>
+<!-- /wp:html -->
+
+<!-- wp:acf/block-place-layout-2 {"name":"acf/block-place-layout-2","data":[],"align":"wide","mode":"edit"} /-->
+
+
+
+<!-- wp:acf/block-infov2 {"name":"acf/block-infov2","data":{"block-title":"","_block-title":"field_64672495910e1","image":"","_image":"field_6466f837084d0","desc":"\u003ch2\u003e╨₧╨┐╨╕╤ü╨░╨╜╨╕╨╡ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░ ╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨╡\u003c/h2\u003e\u003cp\u003e╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨╡ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡ ╤Ç╨░╤ü╨┐╨╛╨╗╨╛╨╢╨╡╨╜╨╛ ╨▓ ╨╢╨╕╨▓╨╛╨┐╨╕╤ü╨╜╨╛╨╣ ╨╝╨╡╤ü╤é╨╜╨╛╤ü╤é╨╕, ╨╛╨║╤Ç╤â╨╢╨╡╨╜╨╜╨╛╨╣ ╨╖╨╡╨╗╨╡╨╜╤ï╨╝╨╕ ╨╜╨░╤ü╨░╨╢╨┤╨╡╨╜╨╕╤Å╨╝╨╕. ╨¡╤é╨╛ ╨╝╨╡╤ü╤é╨╛ ╨╛╤é╨╗╨╕╤ç╨░╨╡╤é╤ü╤Å ╤ü╨┐╨╛╨║╨╛╨╣╨╜╨╛╨╣ ╨░╤é╨╝╨╛╤ü╤ä╨╡╤Ç╨╛╨╣ ╨╕ ╤â╤à╨╛╨╢╨╡╨╜╨╜╤ï╨╝╨╕ ╨░╨╗╨╗╨╡╤Å╨╝╨╕. ╨ù╨┤╨╡╤ü╤î ╨╝╨╛╨╢╨╜╨╛ ╨╜╨░╨╣╤é╨╕ ╨║╨░╨║ ╤ü╨╛╨▓╤Ç╨╡╨╝╨╡╨╜╨╜╤ï╨╡, ╤é╨░╨║ ╨╕ ╨╕╤ü╤é╨╛╤Ç╨╕╤ç╨╡╤ü╨║╨╕╨╡ ╨╖╨░╤à╨╛╤Ç╨╛╨╜╨╡╨╜╨╕╤Å. ╨Ü╨╗╨░╨┤╨▒╨╕╤ë╨╡ ╨┐╤Ç╨╡╨┤╨╛╤ü╤é╨░╨▓╨╗╤Å╨╡╤é ╨▓╤ü╨╡ ╨╜╨╡╨╛╨▒╤à╨╛╨┤╨╕╨╝╤ï╨╡ ╤â╤ü╨╗╨╛╨▓╨╕╤Å ╨┤╨╗╤Å ╨┐╤Ç╨╛╨▓╨╡╨┤╨╡╨╜╨╕╤Å ╨┐╨╛╤à╨╛╤Ç╨╛╨╜╨╜╤ï╤à ╤å╨╡╤Ç╨╡╨╝╨╛╨╜╨╕╨╣. ╨¥╨░ ╤é╨╡╤Ç╤Ç╨╕╤é╨╛╤Ç╨╕╨╕ ╤Ç╨░╨▒╨╛╤é╨░╤Ä╤é ╨┐╤Ç╨╛╤ä╨╡╤ü╤ü╨╕╨╛╨╜╨░╨╗╤î╨╜╤ï╨╡ ╤ü╨╛╤é╤Ç╤â╨┤╨╜╨╕╨║╨╕, ╨│╨╛╤é╨╛╨▓╤ï╨╡ ╨┐╨╛╨╝╨╛╤ç╤î ╨▓ ╨╛╤Ç╨│╨░╨╜╨╕╨╖╨░╤å╨╕╨╕ ╨▓╤ü╨╡╤à ╤ì╤é╨░╨┐╨╛╨▓ ╨┐╤Ç╨╛╤ë╨░╨╜╨╕╤Å.\u003c/p\u003e\u003ch2\u003e╨ú╤ü╨╗╤â╨│╨╕ ╨╕ ╨▓╨╕╨┤╤ï ╨╖╨░╤à╨╛╤Ç╨╛╨╜╨╡╨╜╨╕╨╣\u003c/h2\u003e\u003cp\u003e╨¥╨░ ╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨╝ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡ ╨┤╨╛╤ü╤é╤â╨┐╨╜╤ï ╤Ç╨░╨╖╨╗╨╕╤ç╨╜╤ï╨╡ ╨▓╨╕╨┤╤ï ╨╖╨░╤à╨╛╤Ç╨╛╨╜╨╡╨╜╨╕╨╣, ╨▓╨║╨╗╤Ä╤ç╨░╤Å ╤é╤Ç╨░╨┤╨╕╤å╨╕╨╛╨╜╨╜╤ï╨╡ ╨╕ ╨║╤Ç╨╡╨╝╨░╤å╨╕╨╛╨╜╨╜╤ï╨╡. ╨ƒ╤Ç╨╡╨┤╨╛╤ü╤é╨░╨▓╨╗╤Å╤Ä╤é╤ü╤Å ╤â╤ü╨╗╤â╨│╨╕ ╨┐╨╛ ╨▒╨╗╨░╨│╨╛╤â╤ü╤é╤Ç╨╛╨╣╤ü╤é╨▓╤â ╨╝╨╛╨│╨╕╨╗ ╨╕ ╤â╤ü╤é╨░╨╜╨╛╨▓╨║╨╡ ╨┐╨░╨╝╤Å╤é╨╜╨╕╨║╨╛╨▓. ╨ó╨░╨║╨╢╨╡ ╨╝╨╛╨╢╨╜╨╛ ╨╖╨░╨║╨░╨╖╨░╤é╤î ╤â╤à╨╛╨┤ ╨╖╨░ ╨╖╨░╤à╨╛╤Ç╨╛╨╜╨╡╨╜╨╕╤Å╨╝╨╕, ╨▓╨║╨╗╤Ä╤ç╨░╤Å ╤Ç╨╡╨│╤â╨╗╤Å╤Ç╨╜╤â╤Ä ╤â╨▒╨╛╤Ç╨║╤â ╨╕ ╨╛╨╖╨╡╨╗╨╡╨╜╨╡╨╜╨╕╨╡. ╨Ü╨╗╨░╨┤╨▒╨╕╤ë╨╡ ╨┐╤Ç╨╡╨┤╨╗╨░╨│╨░╨╡╤é ╤â╤ü╨╗╤â╨│╨╕ ╨┐╨╛ ╨╛╤Ç╨│╨░╨╜╨╕╨╖╨░╤å╨╕╨╕ ╨┐╨╛╨╝╨╕╨╜╨░╨╗╤î╨╜╤ï╤à ╨╝╨╡╤Ç╨╛╨┐╤Ç╨╕╤Å╤é╨╕╨╣. ╨Æ╤ü╨╡ ╤Ç╨░╨▒╨╛╤é╤ï ╨▓╤ï╨┐╨╛╨╗╨╜╤Å╤Ä╤é╤ü╤Å ╤ü ╤â╤ç╨╡╤é╨╛╨╝ ╨┐╨╛╨╢╨╡╨╗╨░╨╜╨╕╨╣ ╤Ç╨╛╨┤╤ü╤é╨▓╨╡╨╜╨╜╨╕╨║╨╛╨▓.\u003c/p\u003e\u003ch2\u003e╨Ü╨░╨║ ╨╛╤ä╨╛╤Ç╨╝╨╕╤é╤î ╨╖╨░╤à╨╛╤Ç╨╛╨╜╨╡╨╜╨╕╨╡ ╨╜╨░ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡ ╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨╡\u003c/h2\u003e\u003col\u003e\u003cli\u003e╨í╨▓╤Å╨╢╨╕╤é╨╡╤ü╤î ╤ü ╨░╨┤╨╝╨╕╨╜╨╕╤ü╤é╤Ç╨░╤å╨╕╨╡╨╣ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░ ╨┐╨╛ ╤é╨╡╨╗╨╡╤ä╨╛╨╜╤â \u003ca href=\u0022tel:+74952913351\u0022\u003e+7 495 291-33-51\u003c/a\u003e.\u003c/li\u003e\u003cli\u003e╨ƒ╨╛╨┤╨│╨╛╤é╨╛╨▓╤î╤é╨╡ ╨╜╨╡╨╛╨▒╤à╨╛╨┤╨╕╨╝╤ï╨╡ ╨┤╨╛╨║╤â╨╝╨╡╨╜╤é╤ï ╨┤╨╗╤Å ╨╛╤ä╨╛╤Ç╨╝╨╗╨╡╨╜╨╕╤Å ╨╖╨░╤à╨╛╤Ç╨╛╨╜╨╡╨╜╨╕╤Å.\u003c/li\u003e\u003cli\u003e╨Æ╤ï╨▒╨╡╤Ç╨╕╤é╨╡ ╨╝╨╡╤ü╤é╨╛ ╨╕ ╤é╨╕╨┐ ╨╖╨░╤à╨╛╤Ç╨╛╨╜╨╡╨╜╨╕╤Å.\u003c/li\u003e\u003cli\u003e╨ù╨░╨║╨╗╤Ä╤ç╨╕╤é╨╡ ╨┤╨╛╨│╨╛╨▓╨╛╤Ç ╨╜╨░ ╨╛╨║╨░╨╖╨░╨╜╨╕╨╡ ╤Ç╨╕╤é╤â╨░╨╗╤î╨╜╤ï╤à ╤â╤ü╨╗╤â╨│.\u003c/li\u003e\u003cli\u003e╨₧╤Ç╨│╨░╨╜╨╕╨╖╤â╨╣╤é╨╡ ╨┐╤Ç╨╛╨▓╨╡╨┤╨╡╨╜╨╕╨╡ ╨┐╨╛╤à╨╛╤Ç╨╛╨╜╨╜╨╛╨╣ ╤å╨╡╤Ç╨╡╨╝╨╛╨╜╨╕╨╕.\u003c/li\u003e\u003c/ol\u003e\u003ch2\u003e╨ó╨░╤Ç╨╕╤ä╤ï ╨╜╨░ ╤â╤ü╨╗╤â╨│╨╕ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░ ╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨╡\u003c/h2\u003e\u003cp\u003e╨ª╨╡╨╜╤ï ╨╜╨░ ╤â╤ü╨╗╤â╨│╨╕ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░ ╨▓╨░╤Ç╤î╨╕╤Ç╤â╤Ä╤é╤ü╤Å ╨▓ ╨╖╨░╨▓╨╕╤ü╨╕╨╝╨╛╤ü╤é╨╕ ╨╛╤é ╨▓╤ï╨▒╤Ç╨░╨╜╨╜╨╛╨│╨╛ ╤é╨╕╨┐╨░ ╨╖╨░╤à╨╛╤Ç╨╛╨╜╨╡╨╜╨╕╤Å ╨╕ ╨┤╨╛╨┐╨╛╨╗╨╜╨╕╤é╨╡╨╗╤î╨╜╤ï╤à ╤â╤ü╨╗╤â╨│. ╨í╤é╨╛╨╕╨╝╨╛╤ü╤é╤î ╤â╤ü╤é╨░╨╜╨╛╨▓╨║╨╕ ╨┐╨░╨╝╤Å╤é╨╜╨╕╨║╨╛╨▓ ╤Ç╨░╤ü╤ü╤ç╨╕╤é╤ï╨▓╨░╨╡╤é╤ü╤Å ╨╕╨╜╨┤╨╕╨▓╨╕╨┤╤â╨░╨╗╤î╨╜╨╛. ╨ú╤ü╨╗╤â╨│╨╕ ╨┐╨╛ ╨▒╨╗╨░╨│╨╛╤â╤ü╤é╤Ç╨╛╨╣╤ü╤é╨▓╤â ╨╝╨╛╨│╨╕╨╗ ╤é╨░╨║╨╢╨╡ ╨╕╨╝╨╡╤Ä╤é ╨│╨╕╨▒╨║╤â╤Ä ╤å╨╡╨╜╨╛╨▓╤â╤Ä ╨┐╨╛╨╗╨╕╤é╨╕╨║╤â. ╨ö╨╗╤Å ╨┐╨╛╨╗╤â╤ç╨╡╨╜╨╕╤Å ╤é╨╛╤ç╨╜╨╛╨╣ ╨╕╨╜╤ä╨╛╤Ç╨╝╨░╤å╨╕╨╕ ╨╛ ╤é╨░╤Ç╨╕╤ä╨░╤à ╤Ç╨╡╨║╨╛╨╝╨╡╨╜╨┤╤â╨╡╤é╤ü╤Å ╤ü╨▓╤Å╨╖╨░╤é╤î╤ü╤Å ╤ü ╨░╨┤╨╝╨╕╨╜╨╕╤ü╤é╤Ç╨░╤å╨╕╨╡╨╣. ╨Æ╤ü╨╡ ╤â╤ü╨╗╤â╨│╨╕ ╨┐╤Ç╨╡╨┤╨╛╤ü╤é╨░╨▓╨╗╤Å╤Ä╤é╤ü╤Å ╤ü ╤â╤ç╨╡╤é╨╛╨╝ ╨▓╤ï╤ü╨╛╨║╨╛╨│╨╛ ╨║╨░╤ç╨╡╤ü╤é╨▓╨░ ╨╕ ╨┐╤Ç╨╛╤ä╨╡╤ü╤ü╨╕╨╛╨╜╨░╨╗╨╕╨╖╨╝╨░.\u003c/p\u003e\u003ch3\u003e╨Ü╨░╨║ ╨┤╨╛╨▒╤Ç╨░╤é╤î╤ü╤Å ╨┤╨╛ ╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨╡\u003c/h3\u003e\u003cp\u003e╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨╡ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡ ╤â╨┤╨╛╨▒╨╜╨╛ ╤Ç╨░╤ü╨┐╨╛╨╗╨╛╨╢╨╡╨╜╨╛ ╨╕ ╨┤╨╛╤ü╤é╤â╨┐╨╜╨╛ ╨┤╨╗╤Å ╨┐╨╛╤ü╨╡╤ë╨╡╨╜╨╕╤Å. ╨ö╨╛╨╡╤à╨░╤é╤î ╨╝╨╛╨╢╨╜╨╛ ╨║╨░╨║ ╨╜╨░ ╨╗╨╕╤ç╨╜╨╛╨╝ ╤é╤Ç╨░╨╜╤ü╨┐╨╛╤Ç╤é╨╡, ╤é╨░╨║ ╨╕ ╨╜╨░ ╨╛╨▒╤ë╨╡╤ü╤é╨▓╨╡╨╜╨╜╨╛╨╝. ╨æ╨╗╨╕╨╢╨░╨╣╤ê╨░╤Å ╨╛╤ü╤é╨░╨╜╨╛╨▓╨║╨░ ╨╛╨▒╤ë╨╡╤ü╤é╨▓╨╡╨╜╨╜╨╛╨│╨╛ ╤é╤Ç╨░╨╜╤ü╨┐╨╛╤Ç╤é╨░ ╨╜╨░╤à╨╛╨┤╨╕╤é╤ü╤Å ╨▓ ╨┐╨╡╤ê╨╡╨╣ ╨┤╨╛╤ü╤é╤â╨┐╨╜╨╛╤ü╤é╨╕. ╨ö╨╗╤Å ╨░╨▓╤é╨╛╨╝╨╛╨▒╨╕╨╗╨╕╤ü╤é╨╛╨▓ ╨┐╤Ç╨╡╨┤╤â╤ü╨╝╨╛╤é╤Ç╨╡╨╜╨░ ╨┐╨░╤Ç╨║╨╛╨▓╨║╨░ ╤Ç╤Å╨┤╨╛╨╝ ╤ü ╨▓╤à╨╛╨┤╨╛╨╝ ╨╜╨░ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡.\u003c/p\u003e\u003cp\u003e╨á╨╡╨║╨╛╨╝╨╡╨╜╨┤╤â╨╡╤é╤ü╤Å ╨╖╨░╤Ç╨░╨╜╨╡╨╡ ╨┐╨╗╨░╨╜╨╕╤Ç╨╛╨▓╨░╤é╤î ╨╝╨░╤Ç╤ê╤Ç╤â╤é, ╤ç╤é╨╛╨▒╤ï ╨╕╨╖╨▒╨╡╨╢╨░╤é╤î ╨▓╨╛╨╖╨╝╨╛╨╢╨╜╤ï╤à ╨┐╤Ç╨╛╨▒╨╛╨║. ╨ó╨░╨║╨╢╨╡ ╨╝╨╛╨╢╨╜╨╛ ╨▓╨╛╤ü╨┐╨╛╨╗╤î╨╖╨╛╨▓╨░╤é╤î╤ü╤Å ╤â╤ü╨╗╤â╨│╨░╨╝╨╕ ╤é╨░╨║╤ü╨╕, ╤ç╤é╨╛╨▒╤ï ╨┤╨╛╨▒╤Ç╨░╤é╤î╤ü╤Å ╨┤╨╛ ╨╝╨╡╤ü╤é╨░ ╨▒╤ï╤ü╤é╤Ç╨╛ ╨╕ ╨║╨╛╨╝╤ä╨╛╤Ç╤é╨╜╨╛.\u003c/p\u003e\u003cp\u003e╨ƒ╨╛╨┤╤Ç╨╛╨▒╨╜╤â╤Ä ╨╕╨╜╤ä╨╛╤Ç╨╝╨░╤å╨╕╤Ä ╨╛ ╨╝╨╡╤ü╤é╨╛╨┐╨╛╨╗╨╛╨╢╨╡╨╜╨╕╨╕ ╨╕ ╨╝╨░╤Ç╤ê╤Ç╤â╤é╨░╤à ╨╝╨╛╨╢╨╜╨╛ ╨╜╨░╨╣╤é╨╕ ╨╜╨░ \u003ca href=\u0022https://mosritual.net/cemeteries/akulovskoe-kladbishhe\u0022\u003e╨╛╤ä╨╕╤å╨╕╨░╨╗╤î╨╜╨╛╨╣ ╤ü╤é╤Ç╨░╨╜╨╕╤å╨╡ ╨É╨║╤â╨╗╨╛╨▓╤ü╨║╨╛╨│╨╛ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░\u003c/a\u003e.\u003c/p\u003e\u003cp\u003e╨í╨╝╨╛╤é╤Ç╨╕╤é╨╡ ╤é╨░╨║╨╢╨╡: \u003ca href=\u0022https://mosritual.net/cemeteries/alabushevskoe-kladbishhe-5\u0022\u003eAlabushevskoe Kladbishhe 5\u003c/a\u003e \u003ca href=\u0022https://mosritual.net/cemeteries/alekseevskoe-kladbishhe\u0022\u003eAlekseevskoe Kladbishhe\u003c/a\u003e \u003ca href=\u0022https://mosritual.net/cemeteries/altufevskoe-kladbishhe\u0022\u003eAltufevskoe Kladbishhe\u003c/a\u003e \u003ca href=\u0022https://mosritual.net/cemeteries/armyanskoe-kladbishhe\u0022\u003eArmyanskoe Kladbishhe\u003c/a\u003e.\u003c/p\u003e","_desc":"field_6466f846084d1"},"align":"wide","mode":"edit"} /-->
+
+
+
+
+<!-- wp:html -->
+<section class="seo-free-plots-links" style="margin:20px 0; padding:20px 22px; background:#ffffff; border:1px solid #d9d9d9; border-radius:8px;"><h3 style="margin:0 0 10px; font-size:28px; line-height:1.25; color:#8f3f3a;">╨æ╨╡╤ü╨┐╨╗╨░╤é╨╜╤ï╨╡ ╤â╤ç╨░╤ü╤é╨║╨╕ ╨╜╨░ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░╤à</h3><p style="margin:0 0 12px; font-size:18px; line-height:1.5; color:#3f3f3f;">╨Æ╤ï╨▒╨╡╤Ç╨╕╤é╨╡ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡ ╨╕ ╨┐╨╡╤Ç╨╡╨╣╨┤╨╕╤é╨╡ ╨╜╨░ ╤ü╤é╤Ç╨░╨╜╨╕╤å╤â ╤ü ╨░╨║╤é╤â╨░╨╗╤î╨╜╨╛╨╣ ╨╕╨╜╤ä╨╛╤Ç╨╝╨░╤å╨╕╨╡╨╣:</p><div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;"><a href="https://mosritual.net/cemeteries/zakharinskoe-kladbishhe/" style="display:block; padding:12px 14px; background:#8f3f3a; border:1px solid #8f3f3a; border-radius:8px; color:#fff; text-decoration:none; font-size:20px; font-weight:700; text-align:center;">╨ù╨░╤à╨░╤Ç╤î╨╕╨╜╤ü╨║╨╛╨╡</a><a href="https://mosritual.net/cemeteries/alabushevskoe-kladbishhe-5/" style="display:block; padding:12px 14px; background:#8f3f3a; border:1px solid #8f3f3a; border-radius:8px; color:#fff; text-decoration:none; font-size:20px; font-weight:700; text-align:center;">╨É╨╗╨░╨▒╤â╤ê╨╡╨▓╤ü╨║╨╛╨╡</a><a href="https://mosritual.net/cemeteries-for-order/yastrebkovskoe-kladbishhe/" style="display:block; padding:12px 14px; background:#8f3f3a; border:1px solid #8f3f3a; border-radius:8px; color:#fff; text-decoration:none; font-size:20px; font-weight:700; text-align:center;">╨»╤ü╤é╤Ç╨╡╨▒╨║╨╛╨▓╤ü╨║╨╛╨╡</a><a href="https://mosritual.net/domodedovskoe-kladbishhe/" style="display:block; padding:12px 14px; background:#8f3f3a; border:1px solid #8f3f3a; border-radius:8px; color:#fff; text-decoration:none; font-size:20px; font-weight:700; text-align:center;">╨ö╨╛╨╝╨╛╨┤╨╡╨┤╨╛╨▓╤ü╨║╨╛╨╡</a></div></section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="seo-packages-accordion" style="margin:20px 0;padding:16px;border:1px solid #d9d9d9;border-radius:10px;background:#fff;">
+  <details>
+    <summary style="cursor:pointer;font-weight:700;">╨ƒ╨░╨║╨╡╤é╤ï ╤â╤ü╨╗╤â╨│</summary>
+    <p style="margin-top:10px;">╨ƒ╨░╨║╨╡╤é╤ï ╨╛╤ü╤é╨░╨▓╨╗╨╡╨╜╤ï ╨▓ SEO-safe ╤ä╨╛╤Ç╨╝╨░╤é╨╡: ╤ü╨▓╨╡╤Ç╨╜╤â╤é╤ï ╨┐╨╛ ╤â╨╝╨╛╨╗╤ç╨░╨╜╨╕╤Ä.</p>
+    <p><a href="/services/pakety-uslug">╨₧╤é╨║╤Ç╤ï╤é╤î ╤ü╤é╤Ç╨░╨╜╨╕╤å╤â ╨┐╨░╨║╨╡╤é╨╛╨▓ ╤â╤ü╨╗╤â╨│</a></p>
+  </details>
+</section>
+<!-- /wp:html -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- wp:html -->
+<section class="seo-services-links" style="margin:20px 0; padding:20px 22px; background:#ffffff; border:1px solid #d9d9d9; border-radius:8px;">
+  <h3 style="margin:0 0 10px; font-size:28px; line-height:1.25; color:#8f3f3a;">╨í╨╛╨┐╤â╤é╤ü╤é╨▓╤â╤Ä╤ë╨╕╨╡ ╤Ç╨╕╤é╤â╨░╨╗╤î╨╜╤ï╨╡ ╤â╤ü╨╗╤â╨│╨╕</h3>
+  <p style="margin:0 0 12px; font-size:18px; line-height:1.5; color:#3f3f3f;">4 ╨╜╨░╨╕╨▒╨╛╨╗╨╡╨╡ ╤Ç╨╡╨╗╨╡╨▓╨░╨╜╤é╨╜╤ï╨╡ ╤â╤ü╨╗╤â╨│╨╕ ╨┤╨╗╤Å ╤ì╤é╨╛╨╣ ╤ü╤é╤Ç╨░╨╜╨╕╤å╤ï:</p>
+  <div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;">
+    <a href="https://mosritual.net/services/ritualnyjj-agent" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:19px; font-weight:700;">╨á╨╕╤é╤â╨░╨╗╤î╨╜╤ï╨╣ ╨░╨│╨╡╨╜╤é</a>
+    <a href="https://mosritual.net/services/ritual-transport" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:19px; font-weight:700;">╨á╨╕╤é╤â╨░╨╗╤î╨╜╤ï╨╣ ╤é╤Ç╨░╨╜╤ü╨┐╨╛╤Ç╤é</a>
+    <a href="https://mosritual.net/services/ustanovka-pamyatnika" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:19px; font-weight:700;">╨ú╤ü╤é╨░╨╜╨╛╨▓╨║╨░ ╨┐╨░╨╝╤Å╤é╨╜╨╕╨║╨░</a>
+    <a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:19px; font-weight:700;">╨£╨╛╤Ç╨│╨╕ ╨£╨╛╤ü╨║╨▓╤ï</a>
+  </div>
+</section>
+<!-- /wp:html -->
+
+<!-- wp:shortcode -->
+[seo_random_products_dynamic count="12" per_category_only="1"]
+<!-- /wp:shortcode -->
+
+<!-- wp:html -->
+<section class="seo-cemetery-links" style="margin:20px 0; padding:20px 22px; background:#ffffff; border:1px solid #d9d9d9; border-radius:8px;"><h3 style="margin:0 0 10px; font-size:28px; line-height:1.25; color:#8f3f3a;">╨ƒ╨╛╨╗╨╡╨╖╨╜╤ï╨╡ ╤ü╤é╤Ç╨░╨╜╨╕╤å╤ï ╨┐╨╛ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░╨╝</h3><p style="margin:0 0 12px; font-size:18px; line-height:1.5; color:#3f3f3f;">╨í╨╝╨╛╤é╤Ç╨╕╤é╨╡ ╤é╨░╨║╨╢╨╡ ╨░╨║╤é╤â╨░╨╗╤î╨╜╤â╤Ä ╨╕╨╜╤ä╨╛╤Ç╨╝╨░╤å╨╕╤Ä ╨┐╨╛ ╨┤╤Ç╤â╨│╨╕╨╝ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░╨╝ ╨£╨╛╤ü╨║╨▓╤ï ╨╕ ╨╛╨▒╨╗╨░╤ü╤é╨╕:</p><div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;"><a href="https://mosritual.net/cemeteries/khovanskoe-kladbishhe-zapadnoe/" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">╨Ñ╨╛╨▓╨░╨╜╤ü╨║╨╛╨╡ (╨ù╨░╨┐╨░╨┤╨╜╨╛╨╡)</a><a href="https://mosritual.net/cemeteries/alabushevskoe-kladbishhe-5/" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">╨É╨╗╨░╨▒╤â╤ê╨╡╨▓╤ü╨║╨╛╨╡ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡</a><a href="https://mosritual.net/cemeteries/alekseevskoe-kladbishhe" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">╨É╨╗╨╡╨║╤ü╨╡╨╡╨▓╤ü╨║╨╛╨╡ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡</a><a href="https://mosritual.net/cemeteries/altufevskoe-kladbishhe" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">╨É╨╗╤é╤â╤ä╤î╨╡╨▓╤ü╨║╨╛╨╡ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨╡</a></div></section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="seo-faq-bottom"><h2>╨º╨░╤ü╤é╨╛ ╨╖╨░╨┤╨░╨▓╨░╨╡╨╝╤ï╨╡ ╨▓╨╛╨┐╤Ç╨╛╤ü╤ï</h2>
+<div><h3>╨Ü╨░╨║ ╨┤╨╛╨▒╤Ç╨░╤é╤î╤ü╤Å ╨┤╨╛ ╨║╨╗╨░╨┤╨▒╨╕╤ë╨░?</h3><p>╨£╨░╤Ç╤ê╤Ç╤â╤é ╨╗╤â╤ç╤ê╨╡ ╨┐╤Ç╨╛╨▓╨╡╤Ç╨╕╤é╤î ╨╖╨░╤Ç╨░╨╜╨╡╨╡ ╨▓ ╨╜╨░╨▓╨╕╨│╨░╤é╨╛╤Ç╨╡ ╨╕ ╨┐╨╡╤Ç╨╡╨┤ ╨▓╤ï╨╡╨╖╨┤╨╛╨╝ ╨╛╤å╨╡╨╜╨╕╤é╤î ╨┤╨╛╤Ç╨╛╨╢╨╜╤â╤Ä ╤ü╨╕╤é╤â╨░╤å╨╕╤Ä. ╨ö╨╗╤Å ╤é╨╛╤ç╨╜╨╛╨│╨╛ ╨▓╤à╨╛╨┤╨░ ╨╛╤Ç╨╕╨╡╨╜╤é╨╕╤Ç╤â╨╣╤é╨╡╤ü╤î ╨╜╨░ ╤ü╤à╨╡╨╝╤â ╨┐╤Ç╨╛╨╡╨╖╨┤╨░ ╨╜╨░ ╤ü╤é╤Ç╨░╨╜╨╕╤å╨╡.</p></div>
+<div><h3>╨Ü╨░╨║╨╕╨╡ ╨┤╨╛╨║╤â╨╝╨╡╨╜╤é╤ï ╨╛╨▒╤ï╤ç╨╜╨╛ ╨╜╤â╨╢╨╜╤ï ╨┤╨╗╤Å ╨╛╨▒╤Ç╨░╤ë╨╡╨╜╨╕╤Å?</h3><p>╨Ü╨░╨║ ╨┐╤Ç╨░╨▓╨╕╨╗╨╛, ╤é╤Ç╨╡╨▒╤â╨╡╤é╤ü╤Å ╨▒╨░╨╖╨╛╨▓╤ï╨╣ ╨║╨╛╨╝╨┐╨╗╨╡╨║╤é ╨┤╨╛╨║╤â╨╝╨╡╨╜╤é╨╛╨▓ ╨╜╨░ ╨╖╨░╤à╨╛╤Ç╨╛╨╜╨╡╨╜╨╕╨╡ ╨╕ ╨┤╨╛╨║╤â╨╝╨╡╨╜╤é ╨╖╨░╤Å╨▓╨╕╤é╨╡╨╗╤Å. ╨ƒ╨╡╤Ç╨╡╨┤ ╨▓╨╕╨╖╨╕╤é╨╛╨╝ ╨╗╤â╤ç╤ê╨╡ ╤â╤é╨╛╤ç╨╜╨╕╤é╤î ╨░╨║╤é╤â╨░╨╗╤î╨╜╤ï╨╣ ╨┐╨╡╤Ç╨╡╤ç╨╡╨╜╤î ╨┐╨╛ ╨╛╤ä╨╕╤å╨╕╨░╨╗╤î╨╜╨╛╨╝╤â ╨║╨╛╨╜╤é╨░╨║╤é╤â.</p></div>
+<div><h3>╨£╨╛╨╢╨╜╨╛ ╨╗╨╕ ╨╖╨░╨║╨░╨╖╨░╤é╤î ╨║╨╛╨╜╤ü╤â╨╗╤î╤é╨░╤å╨╕╤Ä ╨▒╨╡╨╖ ╨▓╨╕╨╖╨╕╤é╨░?</h3><p>╨ö╨░, ╤ü╨╜╨░╤ç╨░╨╗╨░ ╤â╨┤╨╛╨▒╨╜╨╛ ╤ü╨▓╤Å╨╖╨░╤é╤î╤ü╤Å ╨┐╨╛ ╤é╨╡╨╗╨╡╤ä╨╛╨╜╤â ╨╕ ╨╛╨┐╨╕╤ü╨░╤é╤î ╤ü╨╕╤é╤â╨░╤å╨╕╤Ä. ╨¡╤é╨╛ ╨┐╨╛╨╝╨╛╨│╨░╨╡╤é ╨╖╨░╤Ç╨░╨╜╨╡╨╡ ╨┐╨╛╨╜╤Å╤é╤î ╨┐╨╛╤Ç╤Å╨┤╨╛╨║ ╨┤╨╡╨╣╤ü╤é╨▓╨╕╨╣ ╨╕ ╨┐╨╛╨┤╨│╨╛╤é╨╛╨▓╨╕╤é╤î ╨╜╤â╨╢╨╜╤ï╨╡ ╨┤╨╛╨║╤â╨╝╨╡╨╜╤é╤ï.</p></div>
+<div><h3>╨º╤é╨╛ ╤ü ╤â╤ç╨░╤ü╤é╨║╨░╨╝╨╕ ╨╕ ╨░╤â╨║╤å╨╕╨╛╨╜╨░╨╝╨╕ ╨╜╨░ ╤ü╤é╤Ç╨░╨╜╨╕╤å╨╡?</h3><p>╨æ╨╗╨╛╨║ ╤ü ╨╗╨╛╤é╨░╨╝╨╕ ╨╛╤é╨║╤Ç╤ï╨▓╨░╨╡╤é╤ü╤Å ╤é╨╛╨╗╤î╨║╨╛ ╨┐╨╛ ╨║╨╜╨╛╨┐╨║╨╡ ╨╕ ╨╜╨╡ ╨╛╤é╨▓╨╗╨╡╨║╨░╨╡╤é ╨╛╤é ╨╛╤ü╨╜╨╛╨▓╨╜╨╛╨╣ ╨╕╨╜╤ä╨╛╤Ç╨╝╨░╤å╨╕╨╕. ╨ò╤ü╨╗╨╕ ╨┤╨╛╤ü╤é╤â╨┐╨╜╤ï╤à ╨╗╨╛╤é╨╛╨▓ ╨╜╨╡╤é, ╨┐╨╛╨║╨░╨╖╤ï╨▓╨░╨╡╤é╤ü╤Å ╨╕╨╜╤ä╨╛╤Ç╨╝╨░╤é╨╕╨▓╨╜╤ï╨╣ ╤ü╤é╨░╤é╤â╤ü ╨▒╨╡╨╖ ╨┐╤â╤ü╤é╨╛╨│╨╛ ╨▒╨╗╨╛╨║╨░.</p></div>
+<div><h3>╨Ü╨░╨║ ╤â╤é╨╛╤ç╨╜╨╕╤é╤î ╤Ç╨╡╨╢╨╕╨╝ ╨┐╨╛╤ü╨╡╤ë╨╡╨╜╨╕╤Å?</h3><p>╨á╨╡╨╢╨╕╨╝ ╨╝╨╛╨╢╨╡╤é ╨╝╨╡╨╜╤Å╤é╤î╤ü╤Å ╨┐╨╛ ╤ü╨╡╨╖╨╛╨╜╤â ╨╕ ╨▓╨╜╤â╤é╤Ç╨╡╨╜╨╜╨╡╨╝╤â ╤Ç╨╡╨│╨╗╨░╨╝╨╡╨╜╤é╤â. ╨ƒ╨╡╤Ç╨╡╨┤ ╨┐╨╛╨╡╨╖╨┤╨║╨╛╨╣ ╤Ç╨╡╨║╨╛╨╝╨╡╨╜╨┤╤â╨╡╤é╤ü╤Å ╨┐╤Ç╨╛╨▓╨╡╤Ç╨╕╤é╤î ╨░╨║╤é╤â╨░╨╗╤î╨╜╤ï╨╡ ╤ç╨░╤ü╤ï ╤Ç╨░╨▒╨╛╤é╤ï.</p></div>
+<div><h3>╨ô╨┤╨╡ ╨┐╨╛╤ü╨╝╨╛╤é╤Ç╨╡╤é╤î ╤â╤ü╨╗╤â╨│╨╕ ╨╕ ╤é╨╛╨▓╨░╤Ç╤ï?</h3><p>╨¥╨╕╨╢╨╡ ╨╜╨░ ╤ü╤é╤Ç╨░╨╜╨╕╤å╨╡ ╨╛╤ü╤é╨░╨▓╨╗╨╡╨╜╤ï ╤Ç╨╡╨╗╨╡╨▓╨░╨╜╤é╨╜╤ï╨╡ ╤ü╨╡╤Ç╨▓╨╕╤ü╨╜╤ï╨╡ ╤ü╤ü╤ï╨╗╨║╨╕ ╨╕ ╨▒╨╗╨╛╨║ ╤é╨╛╨▓╨░╤Ç╨╛╨▓. ╨Ü╨░╤Ç╤é╨╛╤ç╨║╨╕ ╤é╨╛╨▓╨░╤Ç╨╛╨▓ ╤ä╨╛╤Ç╨╝╨╕╤Ç╤â╤Ä╤é╤ü╤Å ╨┤╨╕╨╜╨░╨╝╨╕╤ç╨╡╤ü╨║╨╕ ╨╕ ╨┐╤Ç╨╕╨│╨╛╨┤╨╜╤ï ╨┤╨╗╤Å ╨▒╤ï╤ü╤é╤Ç╨╛╨│╨╛ ╨┐╨╡╤Ç╨╡╤à╨╛╨┤╨░ ╨▓ ╨║╨░╤é╨░╨╗╨╛╨│.</p></div>
+<div><h3>╨¥╨░╤ü╨║╨╛╨╗╤î╨║╨╛ ╨░╨║╤é╤â╨░╨╗╤î╨╜╤ï ╨┤╨░╨╜╨╜╤ï╨╡ ╨▓ ╨▒╨╗╨╛╨║╨╡ ┬½╨á╤Å╨┤╨╛╨╝┬╗?</h3><p>╨Æ╤Ç╨╡╨╝╤Å ╨╕ ╤Ç╨░╤ü╤ü╤é╨╛╤Å╨╜╨╕╨╡ ╨╖╨░╤ä╨╕╨║╤ü╨╕╤Ç╨╛╨▓╨░╨╜╤ï ╨┐╨╛ ╨╝╨░╤Ç╤ê╤Ç╤â╤é╤â ╨╜╨░ ╨░╨▓╤é╨╛╨╝╨╛╨▒╨╕╨╗╨╡ ╨╕ ╨╜╨╡ ╨┐╨╡╤Ç╨╡╤ü╤ç╨╕╤é╤ï╨▓╨░╤Ä╤é╤ü╤Å ╨░╨▓╤é╨╛╨╝╨░╤é╨╕╤ç╨╡╤ü╨║╨╕. ╨¡╤é╨╛ ╤ü╨┐╤Ç╨░╨▓╨╛╤ç╨╜╨░╤Å ╨╛╤å╨╡╨╜╨║╨░, ╨┐╨╡╤Ç╨╡╨┤ ╨▓╤ï╨╡╨╖╨┤╨╛╨╝ ╨╗╤â╤ç╤ê╨╡ ╨┐╨╡╤Ç╨╡╨┐╤Ç╨╛╨▓╨╡╤Ç╨╕╤é╤î ╨╝╨░╤Ç╤ê╤Ç╤â╤é ╨▓ ╨»╨╜╨┤╨╡╨║╤ü ╨Ü╨░╤Ç╤é╨░╤à.</p></div>
+</section>
+<!-- /wp:html -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

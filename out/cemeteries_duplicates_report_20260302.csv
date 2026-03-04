@@ -1,0 +1,4 @@
+type,key,count,ids,titles,slugs
+name_norm,ивановское,2,8851|8412,Ивановское кладбище|Ивановское кладбище,ivanovskoe-kladbishhe-2|ivanovskoe-kladbishhe
+name_norm,селецкое,2,11247|11248,Селецкое кладбище|Селецкое,seleckoe-kladbishhe|seleckoe-kladbishhe-2
+name_norm,старое,2,11256|11257,Старое|Старое кладбище,staroe-kladbishhe|staroe-kladbishhe-2

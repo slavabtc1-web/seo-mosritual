@@ -1,0 +1,1417 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "5067185236038761",
+          "components": [
+            {
+              "number": "59",
+              "street": "улица Луначарского",
+              "street_id": "5067288315166882",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "300002"
+        },
+        "address_name": "улица Луначарского, 59",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тула, улица Луначарского, 59",
+        "full_name": "Тула, улица Луначарского, 59",
+        "id": "70000001040459348",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1757-1769 гг.",
+              "id": "5067245365495112",
+              "name": "Церковь Святодуховская (Георгиевская на Хопре)",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.888181 53.511299,37.605219 54.208332)"
+                ],
+                "points": [
+                  "POINT(37.6052190875899 54.208332394794951)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.60514 54.208255,37.605219 54.208332)"
+                ]
+              },
+              "id": "70030076195511124",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076542745029"
+            },
+            {
+              "id": "5067606142746731"
+            },
+            {
+              "id": "70030076156527345"
+            },
+            {
+              "id": "70030076713652469"
+            },
+            {
+              "id": "70030076352376344"
+            },
+            {
+              "id": "70030076156527279"
+            },
+            {
+              "id": "70030076448115748"
+            },
+            {
+              "id": "70030076542746564"
+            },
+            {
+              "id": "70030076542745031"
+            },
+            {
+              "id": "70030076202716610"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 130,
+              "id": "5067335559807319",
+              "name": "Заварная",
+              "route_types": [
+                "bus",
+                "trolleybus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Святого великомученика Георгия Победоносца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001040459347",
+          "name": "Храм Святого великомученика Георгия Победоносца",
+          "primary": "Храм Святого великомученика Георгия Победоносца"
+        },
+        "point": {
+          "lat": 54.208381,
+          "lon": 37.605358
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185235970789",
+          "components": [
+            {
+              "number": "146а",
+              "street": "Центральная улица",
+              "street_id": "5067288315169349",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301115"
+        },
+        "address_name": "Центральная улица, 146а",
+        "building_name": "Богоявленский храм",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Хрущево, Центральная улица, 146а",
+        "full_name": "Хрущево, Богоявленский храм",
+        "id": "5067078862405636",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1797 г.",
+              "id": "5067245365494922",
+              "name": "Богоявленская церковь",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.538084 54.150909,37.534951 54.230002)"
+                ],
+                "points": [
+                  "POINT(37.5349510694355 54.230001673416581)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.534799 54.22999,37.534951 54.230002)"
+                ]
+              },
+              "id": "5067593285035563",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "5067606170114185"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 220,
+              "id": "5067335559807788",
+              "name": "Хрущёво",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Богоявленский Храм",
+        "org": {
+          "branch_count": 1,
+          "id": "5067087552117773",
+          "name": "Богоявленский Храм",
+          "primary": "Богоявленский Храм"
+        },
+        "point": {
+          "lat": 54.229984,
+          "lon": 37.535124
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236015881",
+          "components": [
+            {
+              "number": "26а",
+              "street": "улица Карла Маркса",
+              "street_id": "5067288315166771",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "300001"
+        },
+        "address_name": "улица Карла Маркса, 26а",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тула, улица Карла Маркса, 26а",
+        "full_name": "Тула, улица Карла Маркса, 26а",
+        "id": "70000001019463475",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Основана в 1725-1732 гг.",
+              "id": "5067245365495095",
+              "name": "Церковь Рождества Христова",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.187843 55.029058,37.630504 54.198773)"
+                ],
+                "points": [
+                  "POINT(37.6305036085659 54.198772934081447)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.63056 54.198857,37.630504 54.198773)"
+                ]
+              },
+              "id": "70030076131595325",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076473232732"
+            },
+            {
+              "id": "70030076473232731"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 370,
+              "id": "5067335559807114",
+              "name": "Площадка",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Рождества Христова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001019463474",
+          "name": "Храм Рождества Христова",
+          "primary": "Храм Рождества Христова"
+        },
+        "point": {
+          "lat": 54.198627,
+          "lon": 37.63055
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "religioznye_tovary",
+            "id": "12249",
+            "kind": "additional",
+            "name": "Религиозные товары",
+            "parent_id": "4",
+            "short_id": 12249
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185235962894",
+          "components": [
+            {
+              "number": "2",
+              "street": "Октябрьская улица",
+              "street_id": "5067288315168210",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "300903"
+        },
+        "address_name": "Октябрьская улица, 2",
+        "building_name": "Храм Державной Иконы Божией Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тула, Октябрьская улица, 2",
+        "full_name": "Тула, Храм Державной Иконы Божией Матери",
+        "id": "5067077861773788",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.553703 54.227657,37.547913 54.120199)"
+                ],
+                "points": [
+                  "POINT(37.547912950501583 54.120198583198118)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.547763 54.120215,37.547913 54.120199)"
+                ]
+              },
+              "id": "5067593257847228",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076150316471"
+            },
+            {
+              "id": "70030076202978500"
+            },
+            {
+              "id": "70030077017204459"
+            },
+            {
+              "id": "70030076788273898"
+            },
+            {
+              "id": "5067606142747918"
+            },
+            {
+              "id": "70030076203196575"
+            },
+            {
+              "id": "5067606186616697"
+            },
+            {
+              "id": "70030076982807561"
+            },
+            {
+              "id": "70030077121432658"
+            },
+            {
+              "id": "70030076552596195"
+            },
+            {
+              "id": "70030076286870618"
+            },
+            {
+              "id": "70030076286870614"
+            },
+            {
+              "id": "70030076190999224"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 70,
+              "id": "5067335559807080",
+              "name": "Дом культуры",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Державной Иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "5067086451706387",
+          "name": "Храм Державной Иконы Божией Матери",
+          "primary": "Храм Державной Иконы Божией Матери"
+        },
+        "point": {
+          "lat": 54.120132,
+          "lon": 37.54798
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185235970933",
+          "components": [
+            {
+              "number": "1а/1",
+              "street": "Советская улица",
+              "street_id": "5067288315166729",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "300041"
+        },
+        "address_name": "Советская улица, 1а/1",
+        "building_name": "Свято-Никольский храм",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тула, Советская улица, 1а/1",
+        "full_name": "Тула, Свято-Никольский храм",
+        "id": "70000001104557574",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Основан в 2000-2001 гг.",
+              "id": "5067245401340535",
+              "name": "Свято-Никольский храм",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076223869904"
+            },
+            {
+              "id": "70030076195099446"
+            },
+            {
+              "id": "5067606168799610"
+            },
+            {
+              "id": "70030076168393651"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 320,
+              "id": "5067335559807321",
+              "name": "Металлистов",
+              "route_types": [
+                "bus",
+                "trolleybus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Свято-Никольский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104557573",
+          "name": "Свято-Никольский храм",
+          "primary": "Свято-Никольский храм"
+        },
+        "point": {
+          "lat": 54.201067,
+          "lon": 37.617397
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236009891",
+          "components": [
+            {
+              "number": "56а",
+              "street": "село Костомарово",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301205"
+        },
+        "address_name": "село Костомарово, 56а",
+        "building_name": "Свято-Димитровский храм",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Костомарово (Огарёвское СП, Щёкинский муниципальный район), село Костомарово, 56а",
+        "full_name": "Костомарово, Свято-Димитровский храм",
+        "id": "5067078862421160",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.629538 53.800133,37.621779 53.924468)"
+                ],
+                "points": [
+                  "POINT(37.62177863153736 53.924468055903795)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.62163 53.924449,37.621779 53.924468)"
+                ]
+              },
+              "id": "5067593257852745",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 600,
+              "id": "5067335559807654",
+              "name": "Костомарово",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Свято-Димитровский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "5067087552128464",
+          "name": "Свято-Димитровский храм",
+          "primary": "Свято-Димитровский храм"
+        },
+        "point": {
+          "lat": 53.924488,
+          "lon": 37.621911
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236005850",
+          "components": [
+            {
+              "number": "5",
+              "street": "Советская площадь",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301761"
+        },
+        "address_name": "Советская площадь, 5",
+        "building_name": "Храм Преображения Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Донской (Донской городской округ), Советская площадь, 5",
+        "full_name": "Донской, Храм Преображения Господня",
+        "id": "5067077861972100",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Основана в 1778 г.",
+              "id": "5067245365494899",
+              "name": "Спасская церковь",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.502501 53.49505,38.373387 53.986534)"
+                ],
+                "points": [
+                  "POINT(38.373387171998417 53.986533861970244)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.373277 53.986472,38.373387 53.986534)"
+                ]
+              },
+              "id": "5067593257855621",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 290,
+              "id": "5067335559807534",
+              "name": "Бобрик-Гора",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Преображения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "5067086451824527",
+          "name": "Храм Преображения Господня",
+          "primary": "Храм Преображения Господня"
+        },
+        "point": {
+          "lat": 53.986608,
+          "lon": 38.373494
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236035307",
+          "components": [
+            {
+              "number": "29а",
+              "street": "село Осиновая Гора",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "300045"
+        },
+        "address_name": "село Осиновая Гора, 29а",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Осиновая Гора, село Осиновая Гора, 29а",
+        "full_name": "Осиновая Гора, село Осиновая Гора, 29а",
+        "id": "70000001041105155",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Основана в 1805 г.",
+              "id": "5067245404038334",
+              "name": "Церковь Казанской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.396426 53.463501,37.679315 54.160461)"
+                ],
+                "points": [
+                  "POINT(37.679315276327578 54.160460676153122)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.679394 54.160384,37.679315 54.160461)"
+                ]
+              },
+              "id": "70030076198473901",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 90,
+              "id": "70030076221553449",
+              "name": "с. Осиновая гора",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь Казанской иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001041105154",
+          "name": "Храм в честь Казанской иконы Божией Матери",
+          "primary": "Храм в честь Казанской иконы Божией Матери"
+        },
+        "point": {
+          "lat": 54.160457,
+          "lon": 37.679126
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "12:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185235958129",
+          "components": [
+            {
+              "number": "12",
+              "street": "Оружейный переулок",
+              "street_id": "5067288315166849",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "300002"
+        },
+        "address_name": "Оружейный переулок, 12",
+        "building_name": "Храм Рождества Христова (Никола-Зарецкий)",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тула, Оружейный переулок, 12",
+        "full_name": "Тула, Храм Рождества Христова (Никола-Зарецкий)",
+        "id": "5067077861772860",
+        "links": {
+          "attractions": [
+            {
+              "description": "Надпись на мемориальной доске: \"Здесь, в родной усыпальнице, покоится прах строителя храма, выдающегося русского предпринимателя, организатора металлургической промышленности Акинфия Никитича Демидова, 1678-1745, и его сына, создателя ботанического сада Григория Акинфиевича Демидова, 1715-1761\".",
+              "id": "5067245365493916",
+              "name": "Мемориальная доска на месте усыпальницы А.Н. Демидова и Г.А. Демидова",
+              "subtype_name": "памятная доска"
+            },
+            {
+              "description": "Надпись на мемориальной доске: \"Николо-Зарецкая церковь. Построена в 1-й половине 30-х гг. 18-го века на средства Акинфия Никитича Демидова\".",
+              "id": "5067245365493917",
+              "name": "Мемориальная доска на месте строительства Николо-Зарецкой церкви",
+              "subtype_name": "памятная доска"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.4167 53.225049,37.616025 54.204983)"
+                ],
+                "points": [
+                  "POINT(37.616025281468687 54.204982515332077)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.616007 54.204893,37.616025 54.204983)"
+                ]
+              },
+              "id": "5067593257847737",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076701449023"
+            },
+            {
+              "id": "5067606142746680"
+            },
+            {
+              "id": "70030077121434483"
+            },
+            {
+              "id": "5067606142746676"
+            },
+            {
+              "id": "70030076963788730"
+            },
+            {
+              "id": "70030076701448067"
+            },
+            {
+              "id": "70030076635575035"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 310,
+              "id": "5067335559807195",
+              "name": "Октябрьская",
+              "route_types": [
+                "bus",
+                "trolleybus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Рождества Христова (Николо-Зарецкий)",
+        "org": {
+          "branch_count": 1,
+          "id": "5067086451705898",
+          "name": "Храм Рождества Христова (Николо-Зарецкий)",
+          "primary": "Храм Рождества Христова (Николо-Зарецкий)"
+        },
+        "point": {
+          "lat": 54.205047,
+          "lon": 37.616072
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "religioznye_tovary",
+            "id": "12249",
+            "kind": "additional",
+            "name": "Религиозные товары",
+            "parent_id": "4",
+            "short_id": 12249
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185235972657",
+          "components": [
+            {
+              "number": "84д",
+              "street": "проспект Ленина",
+              "street_id": "5067288315166722",
+              "type": "street_number"
+            }
+          ],
+          "landmark_name": "Студгородок ТулГУ",
+          "postcode": "300012"
+        },
+        "address_name": "проспект Ленина, 84д",
+        "building_name": "Храм Архистратига Божия Михаила",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тула, проспект Ленина, 84д",
+        "full_name": "Тула, Храм Архистратига Божия Михаила",
+        "id": "5067077861897091",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.594716 54.071225,37.589627 54.171986)"
+                ],
+                "points": [
+                  "POINT(37.589626939371918 54.171985852005015)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.589476 54.171971,37.589627 54.171986)"
+                ]
+              },
+              "id": "5067593285786277",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076255890907"
+            },
+            {
+              "id": "70030076194590142"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 430,
+              "id": "5067335559807017",
+              "name": "Мира",
+              "route_types": [
+                "bus",
+                "trolleybus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Архистратига Божия Михаила",
+        "org": {
+          "branch_count": 1,
+          "id": "5067086451785598",
+          "name": "Храм Архистратига Божия Михаила",
+          "primary": "Храм Архистратига Божия Михаила"
+        },
+        "point": {
+          "lat": 54.172,
+          "lon": 37.58974
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 77
+  }
+}

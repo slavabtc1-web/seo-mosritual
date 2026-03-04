@@ -1,0 +1,1161 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076266425545",
+          "components": [
+            {
+              "number": "2а",
+              "street": "Колхозная улица",
+              "street_id": "70030076248554016",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143716"
+        },
+        "address_name": "Колхозная улица, 2а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652544",
+            "name": "Шаховская муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364168",
+            "name": "с. Раменье",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Раменье (Шаховская муниципальный округ), Колхозная улица, 2а",
+        "full_name": "Раменье, Колхозная улица, 2а",
+        "id": "70000001050648702",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1871 г.",
+              "description": "Современному каменному храму предшествовали три деревянных.\nЦентральной частью храма является придел Воскресенский. Слева – Иоанно-Рождественский придел, справа – Казанский.",
+              "id": "70030076299002065",
+              "name": "Церковь Рождества Иоанна Предтечи в Раменье",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.590544 55.713346,35.489325 56.151743)"
+                ],
+                "points": [
+                  "POINT(35.489324752091989 56.151743481272426)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.489204 56.151684,35.489325 56.151743)"
+                ]
+              },
+              "id": "70030077112881345",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 270,
+              "id": "70030076312592754",
+              "name": "с. Раменье",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Воскресенский храм, с. Раменье",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050648701",
+          "name": "Воскресенский храм, с. Раменье",
+          "primary": "Воскресенский храм"
+        },
+        "point": {
+          "lat": 56.151837,
+          "lon": 35.489556
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076283551104",
+          "components": [
+            {
+              "number": "57а",
+              "street": "Центральная улица",
+              "street_id": "70030076137931017",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143800"
+        },
+        "address_name": "Центральная улица, 57а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652365",
+            "name": "Лотошино муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129365198",
+            "name": "пгт Лотошино",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Серафима Саровского",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Лотошино (Лотошино муниципальный округ), Центральная улица, 57а",
+        "full_name": "Лотошино, Церковь Серафима Саровского",
+        "id": "70000001050648881",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.633822 56.260353,35.633248 56.226489)"
+                ],
+                "points": [
+                  "POINT(35.633248425168723 56.226488605593111)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.633087 56.226494,35.633248 56.226489)"
+                ]
+              },
+              "id": "70030077112880050",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077112878904"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 500,
+              "id": "70030076307416737",
+              "name": "Автостанция Лотошино",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Серафимовский храм",
+        "org": {
+          "branch_count": 2,
+          "id": "70000001050648880",
+          "name": "Серафимовский храм",
+          "primary": "Серафимовский храм"
+        },
+        "point": {
+          "lat": 56.226461,
+          "lon": 35.633391
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076266643596",
+          "components": [
+            {
+              "comment": "д. Городково",
+              "type": "location"
+            }
+          ],
+          "postcode": "143700"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652544",
+            "name": "Шаховская муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365029",
+            "name": "д. Городково",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Городково, Религиозное сооружение",
+        "id": "70000001050717961",
+        "links": {
+          "nearest_stations": [
+            {
+              "distance": 110,
+              "id": "70030076307426716",
+              "name": "д. Городково",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Михаила Архангела",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050717960",
+          "name": "Церковь Михаила Архангела",
+          "primary": "Церковь Михаила Архангела"
+        },
+        "point": {
+          "lat": 56.072698,
+          "lon": 35.36439
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076281581992",
+          "components": [
+            {
+              "number": "46",
+              "street": "Адмирала Корнилова улица",
+              "street_id": "70030076168369786",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "171361"
+        },
+        "address_name": "Адмирала Корнилова улица, 46",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "starica",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145284925",
+            "name": "Старица",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Старица (Город Старица ГП, Старицкий муниципальный округ), Адмирала Корнилова улица, 46",
+        "full_name": "Старица, Адмирала Корнилова улица, 46",
+        "id": "70000001074473411",
+        "name": "Храм Илии Пророка",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001074473410",
+          "name": "Храм Илии Пророка",
+          "primary": "Храм Илии Пророка"
+        },
+        "point": {
+          "lat": 56.51587,
+          "lon": 34.940863
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076540632548",
+          "components": [
+            {
+              "comment": "д. Юрьевское (Архангельское сп)",
+              "type": "location"
+            }
+          ],
+          "postcode": "171372"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076144258113",
+            "name": "д. Юрьевское (Архангельское сп)",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Юрьевское (Архангельское сп), Религиозное сооружение",
+        "id": "70000001074488660",
+        "name": "Храм в честь Святого Георгия Победоносца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001074488656",
+          "name": "Храм в честь Святого Георгия Победоносца",
+          "primary": "Храм в честь Святого Георгия Победоносца"
+        },
+        "point": {
+          "lat": 56.537249,
+          "lon": 35.092527
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076541644323",
+          "components": [
+            {
+              "comment": "д. Холохольня",
+              "type": "location"
+            }
+          ],
+          "postcode": "171351"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128020442",
+            "name": "д. Холохольня",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Холохольня, Сооружение",
+        "id": "70000001074493759",
+        "name": "Церковь Преображения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001074493758",
+          "name": "Церковь Преображения Господня",
+          "primary": "Церковь Преображения Господня"
+        },
+        "point": {
+          "lat": 56.563271,
+          "lon": 34.950002
+        },
+        "purpose_name": "Сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "is_24x7": true
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076541147553",
+          "components": [
+            {
+              "number": "20/1",
+              "street": "улица Пионерская площадь",
+              "street_id": "70030076317509277",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172310"
+        },
+        "address_name": "улица Пионерская площадь, 20/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167915",
+            "name": "Зубцовский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128022341",
+            "name": "с. Погорелое Городище",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Илии Пророка в Погорелом Городище",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Погорелое Городище (Зубцовский муниципальный округ), улица Пионерская площадь, 20/1",
+        "full_name": "Погорелое Городище, Церковь Илии Пророка в Погорелом Городище",
+        "id": "70000001074494283",
+        "name": "Церковь Илии Пророка в Погорелом Городище",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001074494282",
+          "name": "Церковь Илии Пророка в Погорелом Городище",
+          "primary": "Церковь Илии Пророка в Погорелом Городище"
+        },
+        "point": {
+          "lat": 56.139505,
+          "lon": 34.932365
+        },
+        "purpose_name": "Административное здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              },
+              {
+                "from": "17:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076541635945",
+          "components": [
+            {
+              "comment": "Старицкий муниципальный округ",
+              "type": "location"
+            }
+          ]
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          }
+        ],
+        "building_name": "Церковь Владимирской иконы Божией Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Церковь Владимирской иконы Божией Матери",
+        "id": "70000001104557229",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076750031921",
+              "name": "Церковь Владимирской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Владимирской иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104557228",
+          "name": "Церковь Владимирской иконы Божией Матери",
+          "primary": "Церковь Владимирской иконы Божией Матери"
+        },
+        "point": {
+          "lat": 56.570068,
+          "lon": 35.003948
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076281644742",
+          "components": [
+            {
+              "number": "6Б",
+              "street": "улица Адмирала Октябрьского",
+              "street_id": "70030076240437063",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "171360"
+        },
+        "address_name": "улица Адмирала Октябрьского, 6Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "starica",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145284925",
+            "name": "Старица",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Николая Чудотворца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Старица (Город Старица ГП, Старицкий муниципальный округ), улица Адмирала Октябрьского, 6Б",
+        "full_name": "Старица, Церковь Николая Чудотворца",
+        "id": "70000001104557290",
+        "links": {
+          "attractions": [
+            {
+              "description": "Церковь объединяет элементы архитектурных стилей барокко и классицизма.",
+              "id": "70030076753291028",
+              "name": "Церковь Николая Чудотворца",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104557289",
+          "name": "Церковь Николая Чудотворца",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 56.509202,
+          "lon": 34.935193
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076283706230",
+          "components": [
+            {
+              "number": "1/1",
+              "street": "улица Городище",
+              "street_id": "70030076315034651",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "171360"
+        },
+        "address_name": "улица Городище, 1/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "starica",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145284925",
+            "name": "Старица",
+            "type": "city"
+          }
+        ],
+        "building_name": "Собор Бориса и Глеба",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Старица (Город Старица ГП, Старицкий муниципальный округ), улица Городище, 1/1",
+        "full_name": "Старица, Собор Бориса и Глеба",
+        "id": "70000001104558554",
+        "links": {
+          "attractions": [
+            {
+              "authors": "Архитектор: Л. Руска",
+              "dates": "Построен в 1827 г.",
+              "description": "Собор Бориса и Глеба является памятником культурного наследия народов Российской Федерации федерального значения.",
+              "id": "70030076283822147",
+              "name": "Собор Бориса и Глеба",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Собор Бориса и Глеба",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104558553",
+          "name": "Собор Бориса и Глеба",
+          "primary": "Собор Бориса и Глеба"
+        },
+        "point": {
+          "lat": 56.50933,
+          "lon": 34.92747
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 16
+  }
+}

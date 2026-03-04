@@ -1,0 +1,159 @@
+<?php
+// Load parent theme stylesheet (fallback)
+add_action('wp_enqueue_scripts', function () {
+    wp_enqueue_style('themename-parent', get_template_directory_uri() . '/style.css');
+}, 20);
+
+// Ensure WP title-tag support (critical for <title> output)
+add_action('after_setup_theme', function () {
+    add_theme_support('title-tag');
+}, 20);
+
+// Remove malformed legacy FAQ fragments (mojibake) injected in cemetery pages.
+add_action('template_redirect', function () {
+    if (!is_singular('cemeteries')) {
+        return;
+    }
+
+    ob_start(function ($html) {
+        $pattern = '#(?:\xEF\xBB\xBF)?<section class="seo-faq-bottom">.*?</section>#si';
+        return preg_replace_callback($pattern, function ($m) {
+            $section = $m[0];
+            // Remove only broken mojibake FAQ sections, keep valid Russian FAQ blocks.
+            if (strpos($section, 'Ð') !== false || strpos($section, 'Ñ') !== false) {
+                return '';
+            }
+            return $section;
+        }, $html);
+    });
+}, 1);
+
+// Inject structured data for Akulovskoe cemetery page.
+add_action('wp_head', function () {
+    if (!is_singular('cemeteries')) {
+        return;
+    }
+
+    $post = get_queried_object();
+    if (!$post || !isset($post->post_name) || $post->post_name !== 'akulovskoe-kladbishhe') {
+        return;
+    }
+
+    $url = get_permalink($post);
+    $title = get_the_title($post);
+
+    $faq = [
+        [
+            '@type' => 'Question',
+            'name' => 'Можно ли купить место?',
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => 'Да, через официальный аукцион или по факту смерти по действующему регламенту.',
+            ],
+        ],
+        [
+            '@type' => 'Question',
+            'name' => 'Как оформить подзахоронение?',
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => 'Нужны документы заявителя, свидетельство о смерти и подтверждение родства.',
+            ],
+        ],
+        [
+            '@type' => 'Question',
+            'name' => 'Есть ли колумбарий?',
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => 'Да, доступен формат захоронения урн по действующим правилам.',
+            ],
+        ],
+        [
+            '@type' => 'Question',
+            'name' => 'Можно ли приехать на личном автомобиле?',
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => 'Да, подъезд на личном транспорте возможен. В памятные даты и выходные лучше закладывать запас времени из-за загруженности дорог и парковки.',
+            ],
+        ],
+        [
+            '@type' => 'Question',
+            'name' => 'Какие документы проверить перед визитом?',
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => 'Минимально проверяют паспорт заявителя и документы-основания по обращению. Перед выездом уточните актуальный перечень в администрации, чтобы избежать повторного визита.',
+            ],
+        ],
+        [
+            '@type' => 'Question',
+            'name' => 'Где посмотреть точный вход на территорию?',
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => 'Ориентируйтесь на координаты входа 55.668867, 37.240423. На странице есть ссылки на Яндекс и Google карты для построения маршрута.',
+            ],
+        ],
+        [
+            '@type' => 'Question',
+            'name' => 'Есть ли сезонные ограничения по работам на участке?',
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => 'Да, отдельные работы по благоустройству и установке элементов могут зависеть от сезона и погодных условий. Перед заказом работ лучше согласовать сроки и допуски с администрацией.',
+            ],
+        ],
+    ];
+
+    $faqPage = [
+        '@context' => 'https://schema.org',
+        '@type' => 'FAQPage',
+        'mainEntity' => $faq,
+    ];
+
+    $place = [
+        '@context' => 'https://schema.org',
+        '@type' => 'Place',
+        'additionalType' => 'https://schema.org/Cemetery',
+        'name' => $title,
+        'url' => $url,
+        'address' => [
+            '@type' => 'PostalAddress',
+            'addressCountry' => 'RU',
+            'addressRegion' => 'Московская область',
+            'addressLocality' => 'Одинцово',
+            'streetAddress' => 'поселок Акулово',
+        ],
+        'geo' => [
+            '@type' => 'GeoCoordinates',
+            'latitude' => 55.668867,
+            'longitude' => 37.240423,
+        ],
+        'openingHoursSpecification' => [
+            [
+                '@type' => 'OpeningHoursSpecification',
+                'dayOfWeek' => [
+                    'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday',
+                ],
+                'opens' => '09:00',
+                'closes' => '19:00',
+                'validFrom' => '2026-05-01',
+                'validThrough' => '2026-09-30',
+            ],
+            [
+                '@type' => 'OpeningHoursSpecification',
+                'dayOfWeek' => [
+                    'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday',
+                ],
+                'opens' => '10:00',
+                'closes' => '17:00',
+                'validFrom' => '2026-10-01',
+                'validThrough' => '2027-04-30',
+            ],
+        ],
+        'telephone' => '+7 (495) 291-33-51',
+    ];
+
+    echo "\n" . '<script type="application/ld+json">' .
+        wp_json_encode($faqPage, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) .
+        "</script>\n";
+    echo '<script type="application/ld+json">' .
+        wp_json_encode($place, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) .
+        "</script>\n";
+}, 40);

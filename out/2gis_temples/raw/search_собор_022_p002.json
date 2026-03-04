@@ -1,0 +1,1413 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076259758453",
+          "components": [
+            {
+              "comment": "д. Клин-Бельдин",
+              "type": "location"
+            }
+          ],
+          "postcode": "140621"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652358",
+            "name": "Зарайск муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076130176515",
+            "name": "д. Клин-Бельдин",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Клин-Бельдин, Религиозное сооружение",
+        "id": "70000001111352180",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1795 г.",
+              "id": "70030076930377163",
+              "name": "Церковь Благовещения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 260,
+              "id": "70030076307431244",
+              "name": "д. Клин-Бельдин",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Благовещения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001111352179",
+          "name": "Церковь Благовещения Пресвятой Богородицы",
+          "primary": "Церковь Благовещения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.743032,
+          "lon": 39.223436
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "16:40",
+                "to": "19:50"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263886319",
+          "components": [
+            {
+              "number": "4Б",
+              "street": "улица Мичурина",
+              "street_id": "70030076251639870",
+              "type": "street_number"
+            }
+          ]
+        },
+        "address_name": "улица Мичурина, 4Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "4504222397639786",
+            "name": "с. Дединово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Дединово (Луховицы муниципальный округ), улица Мичурина, 4Б",
+        "full_name": "Дединово, улица Мичурина, 4Б",
+        "id": "70000001065014246",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1700 г.",
+              "id": "70030076958991229",
+              "name": "Церковь Троицы Живоначальной",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.19863 55.372535,39.144727 55.048649)"
+                ],
+                "points": [
+                  "POINT(39.14472657885446 55.048648800180452)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.144592 55.048695,39.144727 55.048649)"
+                ]
+              },
+              "id": "70030077109521230",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ]
+        },
+        "name": "Церковь Троицы Живоначальной, с. Дединово",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001065014245",
+          "name": "Церковь Троицы Живоначальной, с. Дединово",
+          "primary": "Церковь Троицы Живоначальной"
+        },
+        "point": {
+          "lat": 55.048577,
+          "lon": 39.144903
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142829732",
+          "components": [
+            {
+              "number": "1 к5",
+              "street": "Монастырская улица",
+              "street_id": "70030076222165887",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391132"
+        },
+        "address_name": "Монастырская улица, 1 к5",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892554",
+            "name": "с. Пощупово",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Святого Бориса и Глеба",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Пощупово (Пощуповское СП, Рыбновский район), Монастырская улица, 1 к5",
+        "full_name": "Пощупово, Храм Святого Бориса и Глеба",
+        "id": "6192977769008920",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076445583133",
+              "name": "Церковь святых Бориса и Глеба",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.560401 55.3508,39.714815 54.816961)"
+                ],
+                "points": [
+                  "POINT(39.714814975304748 54.816960799465576)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.71492 54.817027,39.714815 54.816961)"
+                ]
+              },
+              "id": "6193493164693966",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076137595168"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 310,
+              "id": "70030077105312029",
+              "name": "с. Пощупово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Святого Бориса и Глеба",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358692323",
+          "name": "Храм Святого Бориса и Глеба",
+          "primary": "Храм Святого Бориса и Глеба"
+        },
+        "point": {
+          "lat": 54.816895,
+          "lon": 39.71478
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "4504235283353092",
+          "components": [
+            {
+              "number": "11/1",
+              "street": "улица Голутвинская",
+              "street_id": "4504338361876591",
+              "type": "street_number"
+            }
+          ],
+          "landmark_name": "Богоявленский Старо-Голутвин монастырь",
+          "postcode": "140406"
+        },
+        "address_name": "улица Голутвинская, 11/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652362",
+            "name": "Коломна городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kolomna",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "4504222397638602",
+            "name": "Коломна",
+            "type": "city"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "70030076131205997",
+            "name": "Митяево м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Церковь Сергия Радонежского",
+        "flags": {
+          "has_model": {},
+          "photos": true
+        },
+        "full_address_name": "Коломна (Коломна городской округ, Московская обл.), улица Голутвинская, 11/1",
+        "full_name": "Коломна, Церковь Сергия Радонежского",
+        "id": "70000001062912280",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1828-1833 гг.",
+              "description": "Сергиевская церковь имеет богатую историю, связанная с именем Сергия Радонежского, который был выдающимся церковным и политическим деятелем. В подклете церкви сохранились остатки стен старой трапезной палаты, что добавляет ей исторической ценности.",
+              "id": "70030077011074978",
+              "name": "Церковь Сергия Радонежского",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077116692054"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 700,
+              "id": "4504385606436439",
+              "name": "Бочманово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ],
+          "parking": [
+            {
+              "capacity": "100",
+              "id": "70030076147252639",
+              "is_paid": false,
+              "name": "Парковка Старо-Голутвинского монастыря",
+              "purpose": "car"
+            }
+          ]
+        },
+        "name": "Церковь Сергия Радонежского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001062912279",
+          "name": "Церковь Сергия Радонежского",
+          "primary": "Церковь Сергия Радонежского"
+        },
+        "point": {
+          "lat": 55.079159,
+          "lon": 38.83266
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "4504235283353055",
+          "components": [
+            {
+              "number": "11",
+              "street": "улица Голутвинская",
+              "street_id": "4504338361876591",
+              "type": "street_number"
+            }
+          ],
+          "landmark_name": "Богоявленский Старо-Голутвин монастырь",
+          "postcode": "140406"
+        },
+        "address_name": "улица Голутвинская, 11",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652362",
+            "name": "Коломна городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kolomna",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "4504222397638602",
+            "name": "Коломна",
+            "type": "city"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "70030076131205997",
+            "name": "Митяево м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Собор Богоявления Господня",
+        "flags": {
+          "has_model": {},
+          "photos": true
+        },
+        "full_address_name": "Коломна (Коломна городской округ, Московская обл.), улица Голутвинская, 11",
+        "full_name": "Коломна, Собор Богоявления Господня",
+        "id": "70000001104562574",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в 1700-х гг.",
+              "description": "Собор является четырехстолпным и, вероятно, первоначально был пятиглавым, но в настоящее время имеет одну главу. Он перекрыт крестовыми сводами и поставлен на высокий подклет. Архитектурно собор восходит к традициям русского крестовокупольного храма, с развитием этой схемы в расстановке столбов, разделивших внутреннее пространство на равные ячейки.",
+              "id": "70030077011075336",
+              "name": "Собор Богоявления Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.836724 54.995315,38.833199 55.07921)"
+                ],
+                "points": [
+                  "POINT(38.83319865366478 55.079210385177632)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.833044 55.079197,38.833199 55.07921)"
+                ]
+              },
+              "id": "70030076144264248",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077116692054"
+            },
+            {
+              "id": "70030076147252639"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 700,
+              "id": "4504385606436439",
+              "name": "Бочманово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ],
+          "parking": [
+            {
+              "capacity": "100",
+              "id": "70030076147252639",
+              "is_paid": false,
+              "name": "Парковка Старо-Голутвинского монастыря",
+              "purpose": "car"
+            }
+          ]
+        },
+        "name": "Собор Богоявления Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104562573",
+          "name": "Собор Богоявления Господня",
+          "primary": "Собор Богоявления Господня"
+        },
+        "point": {
+          "lat": 55.07926,
+          "lon": 38.833283
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076200724814",
+          "components": [
+            {
+              "number": "337",
+              "street": "улица Пушкина",
+              "street_id": "70030076198012493",
+              "type": "street_number"
+            }
+          ],
+          "landmark_name": "Луховицкое кладбище",
+          "postcode": "140500"
+        },
+        "address_name": "улица Пушкина, 337",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "luhovicy",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145494205",
+            "name": "Луховицы",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Казанской иконы Божией Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Луховицы (Луховицы муниципальный округ), улица Пушкина, 337",
+        "full_name": "Луховицы, Церковь Казанской иконы Божией Матери",
+        "id": "70000001043521711",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1754 г.",
+              "id": "70030076994151868",
+              "name": "Церковь Казанской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.006041 54.932858,39.006041 54.933189)"
+                ],
+                "points": [
+                  "POINT(39.006041072030946 54.933189236067811)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.005885 54.933189,39.006041 54.933189)"
+                ]
+              },
+              "id": "70030076469448864",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076308466726"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 200,
+              "id": "70030076307449164",
+              "name": "д. Сушково",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Казанской иконы Божией Матери",
+        "org": {
+          "branch_count": 6,
+          "id": "70000001050183392",
+          "name": "Церковь Казанской иконы Божией Матери",
+          "primary": "Церковь Казанской иконы Божией Матери"
+        },
+        "point": {
+          "lat": 54.933177,
+          "lon": 39.006248
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076203217569",
+          "components": [
+            {
+              "number": "1",
+              "street": "Троицкий проезд",
+              "street_id": "70030076198013169",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140500"
+        },
+        "address_name": "Троицкий проезд, 1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "luhovicy",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145494205",
+            "name": "Луховицы",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Луховицы (Луховицы муниципальный округ), Троицкий проезд, 1",
+        "full_name": "Луховицы, Троицкий проезд, 1",
+        "id": "70000001043526778",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.013828 54.992049,39.012601 54.942528)"
+                ],
+                "points": [
+                  "POINT(39.012600660067108 54.942528125343578)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.012445 54.942536,39.012601 54.942528)"
+                ]
+              },
+              "id": "70030076468998677",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076315934943"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 550,
+              "id": "70030076307444142",
+              "name": "д. Кунаково",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Троицы Живоначальной в Луховицах",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001043526777",
+          "name": "Церковь Троицы Живоначальной в Луховицах",
+          "primary": "Церковь Троицы Живоначальной в Луховицах"
+        },
+        "point": {
+          "lat": 54.942531,
+          "lon": 39.012688
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076203217316",
+          "components": [
+            {
+              "number": "1 ст1",
+              "street": "Троицкий проезд",
+              "street_id": "70030076198013169",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140500"
+        },
+        "address_comment": "1 этаж",
+        "address_name": "Троицкий проезд, 1 ст1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "luhovicy",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145494205",
+            "name": "Луховицы",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Луховицы (Луховицы муниципальный округ), Троицкий проезд, 1 ст1",
+        "full_name": "Луховицы, Троицкий проезд, 1 ст1",
+        "id": "70000001047742168",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.246406 55.585059,39.012407 54.94222)"
+                ],
+                "points": [
+                  "POINT(39.01240689346033 54.9422200652392)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.012319 54.942294,39.012407 54.94222)"
+                ]
+              },
+              "id": "70030076468998675",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076315934943"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 490,
+              "id": "70030076307444142",
+              "name": "д. Кунаково",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Сергия Радонежского",
+        "org": {
+          "branch_count": 3,
+          "id": "70000001047742167",
+          "name": "Церковь Сергия Радонежского",
+          "primary": "Церковь Сергия Радонежского"
+        },
+        "point": {
+          "lat": 54.942174,
+          "lon": 39.012531
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076198877264",
+          "components": [
+            {
+              "comment": "Зарайск",
+              "type": "location"
+            }
+          ],
+          "landmark_name": "Зарайский кремль",
+          "postcode": "140600"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652358",
+            "name": "Зарайск муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "zarajsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076144894870",
+            "name": "Зарайск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Никольский собор",
+        "flags": {
+          "has_model": {},
+          "photos": true
+        },
+        "full_name": "Зарайск, Никольский собор",
+        "id": "70000001050183285",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в 1681 г.",
+              "description": "<p>Храм имеет пять глав. На&nbsp;каждой из&nbsp;них установлены кресты, верхушки которых венчают миниатюрные золотые короны. Этот атрибут означает, что в&nbsp;строительстве церкви принимал участие царь. На&nbsp;момент строительства собора трон занимал Фёдор III&nbsp;Алексеевич.</p>",
+              "id": "70030076985697622",
+              "name": "Собор Николая Чудотворца",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.873354 54.800248,38.872419 54.757014)"
+                ],
+                "points": [
+                  "POINT(38.872419368464016 54.757014008174252)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.872264 54.757021,38.872419 54.757014)"
+                ]
+              },
+              "id": "70030076959197092",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076316775128"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 550,
+              "id": "70030076568958215",
+              "name": "Автовокзал Зарайск · перрон 4",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Никольский Собор",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050183284",
+          "name": "Никольский Собор",
+          "primary": "Никольский Собор"
+        },
+        "point": {
+          "lat": 54.756983,
+          "lon": 38.872562
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259803959",
+          "components": [
+            {
+              "number": "11",
+              "street": "Озёрная улица",
+              "street_id": "70030076248584195",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140478"
+        },
+        "address_name": "Озёрная улица, 11",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652362",
+            "name": "Коломна городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129367166",
+            "name": "с. Васильево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Васильево (Коломна городской округ), Озёрная улица, 11",
+        "full_name": "Васильево, Озёрная улица, 11",
+        "id": "70000001050708738",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1712 г.",
+              "id": "70030077015273684",
+              "name": "Церковь Воскресения Словущего",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 360,
+              "id": "70030076311650374",
+              "name": "с. Васильево-1",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Воскресенский храм",
+        "org": {
+          "branch_count": 2,
+          "id": "70000001050708737",
+          "name": "Воскресенский храм",
+          "primary": "Воскресенский храм"
+        },
+        "point": {
+          "lat": 54.961232,
+          "lon": 38.752451
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 49
+  }
+}

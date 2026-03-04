@@ -1,0 +1,866 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076244617462",
+          "components": [
+            {
+              "number": "29",
+              "street": "Грузинская улица",
+              "street_id": "70030076219731821",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172006"
+        },
+        "address_name": "Грузинская улица, 29",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), Грузинская улица, 29",
+        "full_name": "Торжок, Грузинская улица, 29",
+        "id": "70000001054317183",
+        "links": {
+          "attractions": [
+            {
+              "description": "Впервые упоминание о храме встречается в «Писцовой книге» Потапа Нарбекова, датированной 1625 годом. На тот момент он был простым срубом с двускатной крышей и одной главкой.",
+              "id": "70030076810762556",
+              "name": "Храм Тихвинской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Старо-Вознесенская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001054317182",
+          "name": "Старо-Вознесенская церковь",
+          "primary": "Старо-Вознесенская церковь"
+        },
+        "point": {
+          "lat": 57.029231,
+          "lon": 34.96194
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076284316568",
+          "components": [
+            {
+              "number": "6",
+              "street": "Красное деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "171398"
+        },
+        "address_name": "Красное деревня, 6",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128022269",
+            "name": "д. Красное",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Преображения Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Красное (Станция Старица СП, Старицкий муниципальный округ), Красное деревня, 6",
+        "full_name": "Красное, Храм Преображения Господня",
+        "id": "70000001051845403",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076595762830",
+              "name": "Церковь Преображения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Преображения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001051845402",
+          "name": "Церковь Преображения Господня",
+          "primary": "Церковь Преображения Господня"
+        },
+        "point": {
+          "lat": 56.599219,
+          "lon": 34.687956
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076245222286",
+          "components": [
+            {
+              "number": "12/1",
+              "street": "улица Луначарского",
+              "street_id": "70030076219734600",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172002"
+        },
+        "address_name": "улица Луначарского, 12/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "building_name": "Климентовская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), улица Луначарского, 12/1",
+        "full_name": "Торжок, Климентовская церковь",
+        "id": "70000001076231987",
+        "name": "Климентовская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076231986",
+          "name": "Климентовская церковь",
+          "primary": "Климентовская церковь"
+        },
+        "point": {
+          "lat": 57.042524,
+          "lon": 34.959916
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076243529465",
+          "components": [
+            {
+              "number": "9",
+              "street": "улица Красная Гора",
+              "street_id": "70030076219733799",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172008"
+        },
+        "address_name": "улица Красная Гора, 9",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), улица Красная Гора, 9",
+        "full_name": "Торжок, улица Красная Гора, 9",
+        "id": "70000001067109653",
+        "name": "Храм пророка Илии",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001067109652",
+          "name": "Храм пророка Илии",
+          "primary": "Храм пророка Илии"
+        },
+        "point": {
+          "lat": 57.043474,
+          "lon": 34.967493
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076244909140",
+          "components": [
+            {
+              "number": "5",
+              "street": "улица Медниковых",
+              "street_id": "70030076219734930",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172002"
+        },
+        "address_name": "улица Медниковых, 5",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "building_name": "Спасо-Преображенский собор",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), улица Медниковых, 5",
+        "full_name": "Торжок, Спасо-Преображенский собор",
+        "id": "70000001052024953",
+        "name": "Спасо-Преображенский собор",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001052024952",
+          "name": "Спасо-Преображенский собор",
+          "primary": "Спасо-Преображенский собор"
+        },
+        "point": {
+          "lat": 57.038821,
+          "lon": 34.958465
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076275435237",
+          "components": [
+            {
+              "number": "17/1",
+              "street": "Заборовье село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172821"
+        },
+        "address_name": "Заборовье село, 17/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982351",
+            "name": "Калининский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076261373401",
+            "name": "с. Заборовье",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Троицы Живоначальной",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Заборовье (Калининский муниципальный округ), Заборовье село, 17/1",
+        "full_name": "Заборовье, Церковь Троицы Живоначальной",
+        "id": "70000001052939266",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076306045806",
+              "name": "Церковь Троицы Живоначальной",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Храм Святой Троицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001052939265",
+          "name": "Храм Святой Троицы",
+          "primary": "Храм Святой Троицы"
+        },
+        "point": {
+          "lat": 56.785271,
+          "lon": 35.433012
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "is_24x7": true
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076276593760",
+          "components": [
+            {
+              "number": "124",
+              "street": "Советская улица",
+              "street_id": "70030076205879097",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170521"
+        },
+        "address_name": "Советская улица, 124",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982351",
+            "name": "Калининский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128021592",
+            "name": "с. Медное",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Медное (Калининский муниципальный округ), Советская улица, 124",
+        "full_name": "Медное, Советская улица, 124",
+        "id": "70000001058931752",
+        "name": "Храм Казанской Иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001058931751",
+          "name": "Храм Казанской Иконы Божией Матери",
+          "primary": "Храм Казанской Иконы Божией Матери"
+        },
+        "point": {
+          "lat": 56.930744,
+          "lon": 35.475987
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076244624025",
+          "components": [
+            {
+              "number": "7",
+              "street": "Старицкая улица",
+              "street_id": "70030076219738901",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172006"
+        },
+        "address_name": "Старицкая улица, 7",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), Старицкая улица, 7",
+        "id": "70000001061000541",
+        "name": "Надвратная церковь Спаса Нерукотворного",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001061000540",
+          "name": "Надвратная церковь Спаса Нерукотворного",
+          "primary": "Надвратная церковь Спаса Нерукотворного"
+        },
+        "point": {
+          "lat": 57.03454,
+          "lon": 34.956723
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076244031822",
+          "components": [
+            {
+              "comment": "Торжок",
+              "type": "location"
+            }
+          ],
+          "postcode": "172008"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "building_name": "Храм Святителя Василия Великого",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Торжок, Храм Святителя Василия Великого",
+        "id": "70000001061716459",
+        "name": "Храм святителя Василия Великого",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001061716458",
+          "name": "Храм святителя Василия Великого",
+          "primary": "Храм святителя Василия Великого"
+        },
+        "point": {
+          "lat": 57.03611,
+          "lon": 34.971347
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076281581992",
+          "components": [
+            {
+              "number": "46",
+              "street": "Адмирала Корнилова улица",
+              "street_id": "70030076168369786",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "171361"
+        },
+        "address_name": "Адмирала Корнилова улица, 46",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "starica",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145284925",
+            "name": "Старица",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Старица (Город Старица ГП, Старицкий муниципальный округ), Адмирала Корнилова улица, 46",
+        "full_name": "Старица, Адмирала Корнилова улица, 46",
+        "id": "70000001074473411",
+        "name": "Храм Илии Пророка",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001074473410",
+          "name": "Храм Илии Пророка",
+          "primary": "Храм Илии Пророка"
+        },
+        "point": {
+          "lat": 56.51587,
+          "lon": 34.940863
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 36
+  }
+}

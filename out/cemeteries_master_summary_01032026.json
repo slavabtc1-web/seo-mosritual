@@ -1,0 +1,20 @@
+{
+  "input_file": "C:\\SEO\\out\\Кладбища МО 01032026.xlsx",
+  "input_rows_total": 376,
+  "input_unique_name_norm": 328,
+  "master_rows_after_dedupe": 361,
+  "duplicates_collapsed": 15,
+  "site_name_norm_count": 368,
+  "matched_total": 103,
+  "matched_exact": 103,
+  "matched_probable": 0,
+  "to_create_total": 258,
+  "outputs": {
+    "master_csv": "out\\cemeteries_master_01032026.csv",
+    "master_xlsx": "out\\cemeteries_master_01032026.xlsx",
+    "clusters_csv": "out\\cemeteries_duplicate_clusters_01032026.csv",
+    "matched_csv": "out\\cemeteries_matched_site_01032026.csv",
+    "to_create_csv": "out\\cemeteries_to_create_01032026.csv",
+    "summary_json": "out\\cemeteries_master_summary_01032026.json"
+  }
+}

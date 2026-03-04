@@ -1,0 +1,165 @@
+2026-02-25T11:42:56+00:00 | ===== START /kontakty/?tdebug=1 =====
+2026-02-25T11:42:56+00:00 | is_logged_in=1 user_id=3
+2026-02-25T11:42:56+00:00 | theme=Мосритуал
+2026-02-25T11:42:56+00:00 | ---- HOOK DUMP: pre_get_document_title ----
+2026-02-25T11:42:56+00:00 | prio=0 | Closure
+2026-02-25T11:42:56+00:00 | prio=9999 | Closure
+2026-02-25T11:42:56+00:00 | ---- HOOK DUMP: document_title_parts ----
+2026-02-25T11:42:56+00:00 | prio=0 | Closure
+2026-02-25T11:42:56+00:00 | prio=9999 | Closure
+2026-02-25T11:42:56+00:00 | ---- HOOK DUMP: wp_title ----
+2026-02-25T11:42:56+00:00 | prio=10 | wptexturize
+2026-02-25T11:42:56+00:00 | prio=10 | convert_chars
+2026-02-25T11:42:56+00:00 | prio=10 | esc_html
+2026-02-25T11:42:56+00:00 | prio=11 | capital_P_dangit
+2026-02-25T11:42:56+00:00 | ---- HOOK DUMP: rank_math/frontend/title ----
+2026-02-25T11:42:56+00:00 | prio=0 | Closure
+2026-02-25T11:42:56+00:00 | prio=9999 | Closure
+2026-02-25T11:42:56+00:00 | ---- HOOK DUMP: wpseo_title ----
+2026-02-25T11:42:56+00:00 | no callbacks (hook not set)
+2026-02-25T11:42:56+00:00 | [pre_get_document_title @0] IN  = 
+2026-02-25T11:42:56+00:00 | [pre_get_document_title @9999] OUT = 
+2026-02-25T11:42:56+00:00 | [document_title_parts @0] IN  = {"title":"","site":"Мосритуал"}
+2026-02-25T11:42:56+00:00 | [document_title_parts @9999] OUT = {"title":"","site":"Мосритуал"}
+2026-02-25T11:42:56+00:00 | [wp_get_document_title] = Мосритуал
+2026-02-25T11:42:56+00:00 | [rank_math/frontend/title @0] IN  =  Мосритуал
+2026-02-25T11:42:56+00:00 | [rank_math/frontend/title @9999] OUT =  Мосритуал
+2026-02-25T11:42:56+00:00 | ===== END =====
+2026-02-25T11:50:42+00:00 | /kontakty/?tdebug=1 | user_logged_in=1 | user_id=3 | can_manage_options=1 | log_path=/home/s/slavab1j/mosritual.net/public_html/wp-content/uploads/debug-title.log
+2026-02-25T11:57:33+00:00 | /kontakty/?tdebug=1 | wp_get_document_title="Мосритуал" | logged_in=1 uid=3 can_manage_options=1
+2026-02-25T12:04:39+00:00 | ===== START /kontakty/?tdebug=1 =====
+2026-02-25T12:04:39+00:00 | is_logged_in=1 user_id=3
+2026-02-25T12:04:39+00:00 | theme=Мосритуал
+2026-02-25T12:04:39+00:00 | ---- HOOK DUMP: pre_get_document_title ----
+2026-02-25T12:04:39+00:00 | no callbacks (hook not set)
+2026-02-25T12:04:39+00:00 | ---- HOOK DUMP: document_title_parts ----
+2026-02-25T12:04:39+00:00 | no callbacks (hook not set)
+2026-02-25T12:04:39+00:00 | ---- HOOK DUMP: wp_title ----
+2026-02-25T12:04:39+00:00 | prio=10 | wptexturize
+2026-02-25T12:04:39+00:00 | prio=10 | convert_chars
+2026-02-25T12:04:39+00:00 | prio=10 | esc_html
+2026-02-25T12:04:39+00:00 | prio=11 | capital_P_dangit
+2026-02-25T12:04:39+00:00 | ---- HOOK DUMP: rank_math/frontend/title ----
+2026-02-25T12:04:39+00:00 | no callbacks (hook not set)
+2026-02-25T12:04:39+00:00 | ---- HOOK DUMP: wpseo_title ----
+2026-02-25T12:04:39+00:00 | no callbacks (hook not set)
+2026-02-25T12:04:39+00:00 | [wp_get_document_title] = Мосритуал
+2026-02-25T12:04:39+00:00 | [FINAL_HTML] title_tag_count=1
+2026-02-25T12:04:39+00:00 | [FINAL_HTML] title_tag_value=Мосритуал
+2026-02-25T12:04:39+00:00 | ===== END =====
+==== 2026-02-25T12:12:37+00:00 ====
+URI: /kontakty/?tdebug=1
+user_logged_in=1 user_id=3 can_manage_options=1
+wp_get_document_title: Мосритуал
+title_tag_count: 1
+HOOK pre_get_document_title:
+  - prio=15 RankMath\Frontend\Head::title
+  total=1
+HOOK document_title_parts:
+  (no callbacks)
+HOOK wp_title:
+  - prio=10 wptexturize
+  - prio=10 convert_chars
+  - prio=10 esc_html
+  - prio=11 capital_P_dangit
+  - prio=15 RankMath\Frontend\Head::title
+  total=5
+HOOK wpseo_title:
+  (no callbacks)
+HOOK rank_math/frontend/title:
+  (no callbacks)
+
+2026-02-25T12:16:08+00:00 | /kontakty/?tdebug=1 | ip=87.120.166.185 | logged_in=1 | user_id=3 | can_manage_options=1
+2026-02-25T12:16:10+00:00 | /kontakty/?tdebug=1 | ip=87.120.166.185 | logged_in=1 | user_id=3 | can_manage_options=1
+2026-02-25T12:32:06+00:00 | /kontakty/?tdebug=1 | user_logged_in=1 | user_id=3 | can_manage_options=1 | log_path=/home/s/slavab1j/mosritual.net/public_html/wp-content/uploads/debug-title.log
+2026-02-25T12:42:04+00:00 | /kontakty/?tdebug=1 | logged_in=1 | user_id=3 | can_manage_options=1 | wp_get_document_title=Мосритуал
+HOOK pre_get_document_title:
+  (no callbacks)
+HOOK document_title_parts:
+  (no callbacks)
+HOOK wp_title:
+  [10] wptexturize
+  [10] convert_chars
+  [10] esc_html
+  [11] capital_P_dangit
+2026-02-25T12:42:21+00:00 | /kontakty/?tdebug=1 | logged_in=1 | user_id=3 | can_manage_options=1 | wp_get_document_title=Мосритуал
+HOOK pre_get_document_title:
+  (no callbacks)
+HOOK document_title_parts:
+  (no callbacks)
+HOOK wp_title:
+  [10] wptexturize
+  [10] convert_chars
+  [10] esc_html
+  [11] capital_P_dangit
+{"ts_gm":"2026-02-25T12:48:21+00:00","request_uri":"/kontakty/?tdebug=1","user_logged_in":1,"user_id":3,"can_manage_options":1,"wp_get_document_title":"Мосритуал","did_wp_head":0,"hooks":{"pre_get_document_title":[],"document_title_parts":[],"wp_title":[{"hook":"wp_title","priority":10,"cb":"wptexturize","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"37"},{"hook":"wp_title","priority":10,"cb":"convert_chars","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"2483"},{"hook":"wp_title","priority":10,"cb":"esc_html","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"4681"},{"hook":"wp_title","priority":11,"cb":"capital_P_dangit","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"5697"}],"wp_head":[{"hook":"wp_head","priority":1,"cb":"_wp_render_title_tag","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"1297"},{"hook":"wp_head","priority":1,"cb":"wp_enqueue_scripts","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/script-loader.php","line":"2256"},{"hook":"wp_head","priority":1,"cb":"wp_preload_resources","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"3579"},{"hook":"wp_head","priority":1,"cb":"wp_robots","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/robots-template.php","line":"20"},{"hook":"wp_head","priority":1,"cb":"wp_post_preview_js","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/functions.php","line":"7596"},{"hook":"wp_head","priority":1,"cb":"wp_maybe_inline_styles","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/script-loader.php","line":"2940"},{"hook":"wp_head","priority":2,"cb":"wp_resource_hints","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"3456"},{"hook":"wp_head","priority":8,"cb":"wp_print_styles","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/functions.wp-styles.php","line":"44"},{"hook":"wp_head","priority":9,"cb":"wp_print_head_scripts","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/script-loader.php","line":"2209"},{"hook":"wp_head","priority":10,"cb":"locale_stylesheet","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/theme.php","line":"724"},{"hook":"wp_head","priority":10,"cb":"rel_canonical","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/link-template.php","line":"4082"},{"hook":"wp_head","priority":10,"cb":"_custom_logo_header_styles","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/theme.php","line":"2946"},{"hook":"wp_head","priority":10,"cb":"GSE\\Settings->wp_head","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/grampus/classes/Settings.php","line":"118"},{"hook":"wp_head","priority":10,"cb":"WPHeaderAndFooter->frontend_header","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-headers-and-footers/wp-headers-and-footers.php","line":"412"},{"hook":"wp_head","priority":10,"cb":"YaMetrikaBackend->addFrontendMeta","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-yandex-metrika/includes/class.ya-metrika-backend.php","line":"44"},{"hook":"wp_head","priority":10,"cb":"WP_Rocket\\ThirdParty\\Plugins\\Ecommerce\\WooCommerceSubscriber->show_empty_product_gallery_with_delayJS","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-rocket/inc/ThirdParty/Plugins/Ecommerce/WooCommerceSubscriber.php","line":"527"},{"hook":"wp_head","priority":10,"cb":"wc_gallery_noscript","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/woocommerce/includes/wc-template-functions.php","line":"126"},{"hook":"wp_head","priority":10,"cb":"wc_page_noindex","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/woocommerce/includes/wc-template-functions.php","line":"3729"},{"hook":"wp_head","priority":15,"cb":"YaMetrikaFrontend->printPageCounters","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-yandex-metrika/includes/class.ya-metrika-frontend.php","line":"64"},{"hook":"wp_head","priority":16,"cb":"YaMetrikaWoocommerce->registerCommonData","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-yandex-metrika/includes/class.ya-metrika-woocommerce.php","line":"81"},{"hook":"wp_head","priority":50,"cb":"wp_print_font_faces","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/fonts.php","line":"41"},{"hook":"wp_head","priority":99,"cb":"wp_site_icon","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"3403"},{"hook":"wp_head","priority":99,"cb":"RankMath\\Frontend\\Comments->add_attributes","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/seo-by-rank-math/includes/frontend/class-comments.php","line":"41"},{"hook":"wp_head","priority":101,"cb":"wp_custom_css_cb","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/theme.php","line":"1931"},{"hook":"wp_head","priority":9223372036854775807,"cb":"WP_Rocket\\Engine\\Media\\Lazyload\\Subscriber->insert_nojs_style","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-rocket/inc/Engine/Media/Lazyload/Subscriber.php","line":"270"},{"hook":"wp_head","priority":9223372036854775807,"cb":"WP_Rocket\\Engine\\CriticalPath\\CriticalCSSSubscriber->insert_load_css","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-rocket/inc/Engine/CriticalPath/CriticalCSSSubscriber.php","line":"535"}]},"wp_head_title_suspects":[{"hook":"wp_head","priority":1,"cb":"_wp_render_title_tag","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"1297"}]}
+{"ts_gm":"2026-02-25T12:48:23+00:00","request_uri":"/kontakty/?tdebug=1","user_logged_in":1,"user_id":3,"can_manage_options":1,"wp_get_document_title":"Мосритуал","did_wp_head":0,"hooks":{"pre_get_document_title":[],"document_title_parts":[],"wp_title":[{"hook":"wp_title","priority":10,"cb":"wptexturize","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"37"},{"hook":"wp_title","priority":10,"cb":"convert_chars","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"2483"},{"hook":"wp_title","priority":10,"cb":"esc_html","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"4681"},{"hook":"wp_title","priority":11,"cb":"capital_P_dangit","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"5697"}],"wp_head":[{"hook":"wp_head","priority":1,"cb":"_wp_render_title_tag","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"1297"},{"hook":"wp_head","priority":1,"cb":"wp_enqueue_scripts","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/script-loader.php","line":"2256"},{"hook":"wp_head","priority":1,"cb":"wp_preload_resources","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"3579"},{"hook":"wp_head","priority":1,"cb":"wp_robots","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/robots-template.php","line":"20"},{"hook":"wp_head","priority":1,"cb":"wp_post_preview_js","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/functions.php","line":"7596"},{"hook":"wp_head","priority":1,"cb":"wp_maybe_inline_styles","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/script-loader.php","line":"2940"},{"hook":"wp_head","priority":2,"cb":"wp_resource_hints","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"3456"},{"hook":"wp_head","priority":8,"cb":"wp_print_styles","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/functions.wp-styles.php","line":"44"},{"hook":"wp_head","priority":9,"cb":"wp_print_head_scripts","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/script-loader.php","line":"2209"},{"hook":"wp_head","priority":10,"cb":"locale_stylesheet","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/theme.php","line":"724"},{"hook":"wp_head","priority":10,"cb":"rel_canonical","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/link-template.php","line":"4082"},{"hook":"wp_head","priority":10,"cb":"_custom_logo_header_styles","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/theme.php","line":"2946"},{"hook":"wp_head","priority":10,"cb":"GSE\\Settings->wp_head","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/grampus/classes/Settings.php","line":"118"},{"hook":"wp_head","priority":10,"cb":"WPHeaderAndFooter->frontend_header","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-headers-and-footers/wp-headers-and-footers.php","line":"412"},{"hook":"wp_head","priority":10,"cb":"YaMetrikaBackend->addFrontendMeta","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-yandex-metrika/includes/class.ya-metrika-backend.php","line":"44"},{"hook":"wp_head","priority":10,"cb":"WP_Rocket\\ThirdParty\\Plugins\\Ecommerce\\WooCommerceSubscriber->show_empty_product_gallery_with_delayJS","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-rocket/inc/ThirdParty/Plugins/Ecommerce/WooCommerceSubscriber.php","line":"527"},{"hook":"wp_head","priority":10,"cb":"wc_gallery_noscript","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/woocommerce/includes/wc-template-functions.php","line":"126"},{"hook":"wp_head","priority":10,"cb":"wc_page_noindex","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/woocommerce/includes/wc-template-functions.php","line":"3729"},{"hook":"wp_head","priority":15,"cb":"YaMetrikaFrontend->printPageCounters","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-yandex-metrika/includes/class.ya-metrika-frontend.php","line":"64"},{"hook":"wp_head","priority":16,"cb":"YaMetrikaWoocommerce->registerCommonData","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-yandex-metrika/includes/class.ya-metrika-woocommerce.php","line":"81"},{"hook":"wp_head","priority":50,"cb":"wp_print_font_faces","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/fonts.php","line":"41"},{"hook":"wp_head","priority":99,"cb":"wp_site_icon","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"3403"},{"hook":"wp_head","priority":99,"cb":"RankMath\\Frontend\\Comments->add_attributes","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/seo-by-rank-math/includes/frontend/class-comments.php","line":"41"},{"hook":"wp_head","priority":101,"cb":"wp_custom_css_cb","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/theme.php","line":"1931"},{"hook":"wp_head","priority":9223372036854775807,"cb":"WP_Rocket\\Engine\\Media\\Lazyload\\Subscriber->insert_nojs_style","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-rocket/inc/Engine/Media/Lazyload/Subscriber.php","line":"270"},{"hook":"wp_head","priority":9223372036854775807,"cb":"WP_Rocket\\Engine\\CriticalPath\\CriticalCSSSubscriber->insert_load_css","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-rocket/inc/Engine/CriticalPath/CriticalCSSSubscriber.php","line":"535"}]},"wp_head_title_suspects":[{"hook":"wp_head","priority":1,"cb":"_wp_render_title_tag","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"1297"}]}
+{"ts_gm":"2026-02-25T14:22:44+00:00","request_uri":"/kontakty/?tdebug=1","user_logged_in":0,"user_id":0,"can_manage_options":0,"wp_get_document_title":"Мосритуал","did_wp_head":0,"hooks":{"pre_get_document_title":[],"document_title_parts":[],"wp_title":[{"hook":"wp_title","priority":10,"cb":"wptexturize","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"37"},{"hook":"wp_title","priority":10,"cb":"convert_chars","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"2483"},{"hook":"wp_title","priority":10,"cb":"esc_html","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"4681"},{"hook":"wp_title","priority":11,"cb":"capital_P_dangit","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/formatting.php","line":"5697"}],"wp_head":[{"hook":"wp_head","priority":1,"cb":"_wp_render_title_tag","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"1297"},{"hook":"wp_head","priority":1,"cb":"wp_enqueue_scripts","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/script-loader.php","line":"2256"},{"hook":"wp_head","priority":1,"cb":"wp_preload_resources","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"3579"},{"hook":"wp_head","priority":1,"cb":"wp_robots","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/robots-template.php","line":"20"},{"hook":"wp_head","priority":1,"cb":"wp_post_preview_js","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/functions.php","line":"7596"},{"hook":"wp_head","priority":1,"cb":"wp_maybe_inline_styles","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/script-loader.php","line":"2940"},{"hook":"wp_head","priority":2,"cb":"wp_resource_hints","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"3456"},{"hook":"wp_head","priority":8,"cb":"wp_print_styles","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/functions.wp-styles.php","line":"44"},{"hook":"wp_head","priority":9,"cb":"wp_print_head_scripts","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/script-loader.php","line":"2209"},{"hook":"wp_head","priority":10,"cb":"locale_stylesheet","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/theme.php","line":"724"},{"hook":"wp_head","priority":10,"cb":"rel_canonical","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/link-template.php","line":"4082"},{"hook":"wp_head","priority":10,"cb":"_custom_logo_header_styles","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/theme.php","line":"2946"},{"hook":"wp_head","priority":10,"cb":"GSE\\Settings->wp_head","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/grampus/classes/Settings.php","line":"118"},{"hook":"wp_head","priority":10,"cb":"WPHeaderAndFooter->frontend_header","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-headers-and-footers/wp-headers-and-footers.php","line":"412"},{"hook":"wp_head","priority":10,"cb":"YaMetrikaBackend->addFrontendMeta","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-yandex-metrika/includes/class.ya-metrika-backend.php","line":"44"},{"hook":"wp_head","priority":10,"cb":"WP_Rocket\\ThirdParty\\Plugins\\Ecommerce\\WooCommerceSubscriber->show_empty_product_gallery_with_delayJS","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-rocket/inc/ThirdParty/Plugins/Ecommerce/WooCommerceSubscriber.php","line":"527"},{"hook":"wp_head","priority":10,"cb":"wc_gallery_noscript","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/woocommerce/includes/wc-template-functions.php","line":"126"},{"hook":"wp_head","priority":10,"cb":"wc_page_noindex","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/woocommerce/includes/wc-template-functions.php","line":"3729"},{"hook":"wp_head","priority":15,"cb":"YaMetrikaFrontend->printPageCounters","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-yandex-metrika/includes/class.ya-metrika-frontend.php","line":"64"},{"hook":"wp_head","priority":16,"cb":"YaMetrikaWoocommerce->registerCommonData","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-yandex-metrika/includes/class.ya-metrika-woocommerce.php","line":"81"},{"hook":"wp_head","priority":50,"cb":"wp_print_font_faces","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/fonts.php","line":"41"},{"hook":"wp_head","priority":99,"cb":"wp_site_icon","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"3403"},{"hook":"wp_head","priority":99,"cb":"RankMath\\Frontend\\Comments->add_attributes","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/seo-by-rank-math/includes/frontend/class-comments.php","line":"41"},{"hook":"wp_head","priority":101,"cb":"wp_custom_css_cb","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/theme.php","line":"1931"},{"hook":"wp_head","priority":9223372036854775807,"cb":"WP_Rocket\\Engine\\Media\\Lazyload\\Subscriber->insert_nojs_style","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-rocket/inc/Engine/Media/Lazyload/Subscriber.php","line":"270"},{"hook":"wp_head","priority":9223372036854775807,"cb":"WP_Rocket\\Engine\\CriticalPath\\CriticalCSSSubscriber->insert_load_css","file":"/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/wp-rocket/inc/Engine/CriticalPath/CriticalCSSSubscriber.php","line":"535"}]},"wp_head_title_suspects":[{"hook":"wp_head","priority":1,"cb":"_wp_render_title_tag","file":"/home/s/slavab1j/mosritual.net/public_html/wp-includes/general-template.php","line":"1297"}]}
+
+===== TDEBUG START 2026-02-25T14:25:01+00:00 =====
+[PATH] /home/s/slavab1j/mosritual.net/public_html/wp-content/uploads/debug-title.log
+[CTX] uri=/kontakty/?tdebug=1 | is_singular=0 | post_type= | queried_object_id=0 | get_the_ID=0
+--- HOOK DUMP START: pre_get_document_title ---
+prio=-999 | id=aaa_tdebug_pre_get_title_early | type=function | name=aaa_tdebug_pre_get_title_early | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:192
+prio=999 | id=aaa_tdebug_pre_get_title_late | type=function | name=aaa_tdebug_pre_get_title_late | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:201
+--- HOOK DUMP END: pre_get_document_title ---
+--- HOOK DUMP START: document_title_parts ---
+prio=-999 | id=aaa_tdebug_parts_early | type=function | name=aaa_tdebug_parts_early | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:210
+prio=999 | id=aaa_tdebug_parts_late | type=function | name=aaa_tdebug_parts_late | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:219
+--- HOOK DUMP END: document_title_parts ---
+--- HOOK DUMP START: rank_math/frontend/title ---
+prio=-999 | id=aaa_tdebug_rank_math_title_early | type=function | name=aaa_tdebug_rank_math_title_early | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:228
+prio=999 | id=aaa_tdebug_rank_math_title_late | type=function | name=aaa_tdebug_rank_math_title_late | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:237
+--- HOOK DUMP END: rank_math/frontend/title ---
+[CTX] uri=/kontakty/?tdebug=1 | is_singular=1 | post_type=page | queried_object_id=36 | get_the_ID=36
+[pre_get_document_title][early] ""
+[rank_math/frontend/title][early] " \u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+[rank_math/frontend/title][late] " \u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+[pre_get_document_title][late] "\u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+[final] wp_get_document_title="\u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+
+===== TDEBUG START 2026-02-25T14:29:17+00:00 =====
+[PATH] /home/s/slavab1j/mosritual.net/public_html/wp-content/uploads/debug-title.log
+[CTX] uri=/kontakty/?tdebug=1 | is_singular=0 | post_type= | queried_object_id=0 | get_the_ID=0
+[CTX] uri=/kontakty/?tdebug=1 | is_singular=1 | post_type=page | queried_object_id=36 | get_the_ID=36
+--- HOOK DUMP START: pre_get_document_title ---
+hook=pre_get_document_title | prio=-999 | id=aaa_tdebug_pre_get_title_early | type=function | name=aaa_tdebug_pre_get_title_early | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:206
+hook=pre_get_document_title | prio=15 | id=000000001f7b02700000000026007a4atitle | type=object_method | name=RankMath\Frontend\Head->title | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/seo-by-rank-math/includes/frontend/class-head.php:205
+hook=pre_get_document_title | prio=999 | id=aaa_tdebug_pre_get_title_late | type=function | name=aaa_tdebug_pre_get_title_late | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:215
+--- HOOK DUMP END: pre_get_document_title ---
+--- HOOK DUMP START: document_title_parts ---
+hook=document_title_parts | prio=-999 | id=aaa_tdebug_parts_early | type=function | name=aaa_tdebug_parts_early | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:224
+hook=document_title_parts | prio=999 | id=aaa_tdebug_parts_late | type=function | name=aaa_tdebug_parts_late | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:233
+--- HOOK DUMP END: document_title_parts ---
+--- HOOK DUMP START: rank_math/frontend/title ---
+hook=rank_math/frontend/title | prio=-999 | id=aaa_tdebug_rank_math_title_early | type=function | name=aaa_tdebug_rank_math_title_early | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:242
+hook=rank_math/frontend/title | prio=999 | id=aaa_tdebug_rank_math_title_late | type=function | name=aaa_tdebug_rank_math_title_late | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:251
+--- HOOK DUMP END: rank_math/frontend/title ---
+[pre_get_document_title][early] ""
+[rank_math/frontend/title][early] " \u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+[rank_math/frontend/title][late] " \u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+[pre_get_document_title][late] "\u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+[final] wp_get_document_title="\u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+
+===== TDEBUG START 2026-02-25T14:32:28+00:00 =====
+[PATH] /home/s/slavab1j/mosritual.net/public_html/wp-content/uploads/debug-title.log
+[CTX] uri=/kontakty/?tdebug=1 | is_singular=0 | post_type= | queried_object_id=0 | get_the_ID=0
+[CTX] uri=/kontakty/?tdebug=1 | is_singular=1 | post_type=page | queried_object_id=36 | get_the_ID=36
+--- HOOK DUMP START: pre_get_document_title ---
+hook=pre_get_document_title | prio=-999 | id=aaa_tdebug_pre_get_title_early | type=function | name=aaa_tdebug_pre_get_title_early | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:206
+hook=pre_get_document_title | prio=15 | id=00000000760105f5000000002638bf7ctitle | type=object_method | name=RankMath\Frontend\Head->title | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/plugins/seo-by-rank-math/includes/frontend/class-head.php:205
+hook=pre_get_document_title | prio=999 | id=aaa_tdebug_pre_get_title_late | type=function | name=aaa_tdebug_pre_get_title_late | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:215
+--- HOOK DUMP END: pre_get_document_title ---
+--- HOOK DUMP START: document_title_parts ---
+hook=document_title_parts | prio=-999 | id=aaa_tdebug_parts_early | type=function | name=aaa_tdebug_parts_early | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:224
+hook=document_title_parts | prio=999 | id=aaa_tdebug_parts_late | type=function | name=aaa_tdebug_parts_late | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:233
+--- HOOK DUMP END: document_title_parts ---
+--- HOOK DUMP START: rank_math/frontend/title ---
+hook=rank_math/frontend/title | prio=-999 | id=aaa_tdebug_rank_math_title_early | type=function | name=aaa_tdebug_rank_math_title_early | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:242
+hook=rank_math/frontend/title | prio=999 | id=aaa_tdebug_rank_math_title_late | type=function | name=aaa_tdebug_rank_math_title_late | origin=/home/s/slavab1j/mosritual.net/public_html/wp-content/mu-plugins/aaa-title-debug.php:251
+--- HOOK DUMP END: rank_math/frontend/title ---
+[pre_get_document_title][early] ""
+[rank_math/frontend/title][early] " \u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+[rank_math/frontend/title][late] " \u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+[pre_get_document_title][late] "\u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"
+[final] wp_get_document_title="\u041c\u043e\u0441\u0440\u0438\u0442\u0443\u0430\u043b"

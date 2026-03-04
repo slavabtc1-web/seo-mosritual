@@ -1,0 +1,252 @@
+[
+  {
+    "id": 11111,
+    "slug": "danilovskoe-centralnoe-kladbishhe",
+    "url": "https://mosritual.net/cemeteries/danilovskoe-centralnoe-kladbishhe/",
+    "featured_media": 0,
+    "meta": {
+      "inline_featured_image": false
+    },
+    "ld_extract": {
+      "ldjson_scripts_count": 2,
+      "place": {
+        "has_place": true,
+        "additionalType": "https://schema.org/Cemetery",
+        "address": null,
+        "geo": null,
+        "telephone": null,
+        "openingHoursSpecification": null,
+        "image": null
+      },
+      "faq": {
+        "has_faqpage": false,
+        "questions_count": 0
+      }
+    }
+  },
+  {
+    "id": 11123,
+    "slug": "zhestylevskoe-kladbishhe",
+    "url": "https://mosritual.net/cemeteries/zhestylevskoe-kladbishhe/",
+    "featured_media": 0,
+    "meta": {
+      "inline_featured_image": false
+    },
+    "ld_extract": {
+      "ldjson_scripts_count": 2,
+      "place": {
+        "has_place": true,
+        "additionalType": "https://schema.org/Cemetery",
+        "address": null,
+        "geo": null,
+        "telephone": null,
+        "openingHoursSpecification": null,
+        "image": null
+      },
+      "faq": {
+        "has_faqpage": false,
+        "questions_count": 0
+      }
+    }
+  },
+  {
+    "id": 11097,
+    "slug": "vozmishhenskoe-kladbishhe",
+    "url": "https://mosritual.net/cemeteries/vozmishhenskoe-kladbishhe/",
+    "featured_media": 0,
+    "meta": {
+      "inline_featured_image": false
+    },
+    "ld_extract": {
+      "ldjson_scripts_count": 2,
+      "place": {
+        "has_place": true,
+        "additionalType": "https://schema.org/Cemetery",
+        "address": null,
+        "geo": null,
+        "telephone": null,
+        "openingHoursSpecification": null,
+        "image": null
+      },
+      "faq": {
+        "has_faqpage": false,
+        "questions_count": 0
+      }
+    }
+  },
+  {
+    "id": 11202,
+    "slug": "novoe-yamskoe-kladbishhe",
+    "url": "https://mosritual.net/cemeteries/novoe-yamskoe-kladbishhe/",
+    "featured_media": 0,
+    "meta": {
+      "inline_featured_image": false
+    },
+    "ld_extract": {
+      "ldjson_scripts_count": 2,
+      "place": {
+        "has_place": true,
+        "additionalType": "https://schema.org/Cemetery",
+        "address": null,
+        "geo": null,
+        "telephone": null,
+        "openingHoursSpecification": null,
+        "image": null
+      },
+      "faq": {
+        "has_faqpage": false,
+        "questions_count": 0
+      }
+    }
+  },
+  {
+    "id": 11075,
+    "slug": "kladbishhe-bogoyavlenie",
+    "url": "https://mosritual.net/cemeteries/kladbishhe-bogoyavlenie/",
+    "featured_media": 0,
+    "meta": {
+      "inline_featured_image": false
+    },
+    "ld_extract": {
+      "ldjson_scripts_count": 2,
+      "place": {
+        "has_place": true,
+        "additionalType": "https://schema.org/Cemetery",
+        "address": null,
+        "geo": null,
+        "telephone": null,
+        "openingHoursSpecification": null,
+        "image": null
+      },
+      "faq": {
+        "has_faqpage": false,
+        "questions_count": 0
+      }
+    }
+  },
+  {
+    "id": 11230,
+    "slug": "ramenskoe-staroe-gorodskoe-kladbishhe",
+    "url": "https://mosritual.net/cemeteries/ramenskoe-staroe-gorodskoe-kladbishhe/",
+    "featured_media": 0,
+    "meta": {
+      "inline_featured_image": false
+    },
+    "ld_extract": {
+      "ldjson_scripts_count": 2,
+      "place": {
+        "has_place": true,
+        "additionalType": "https://schema.org/Cemetery",
+        "address": null,
+        "geo": null,
+        "telephone": null,
+        "openingHoursSpecification": null,
+        "image": null
+      },
+      "faq": {
+        "has_faqpage": false,
+        "questions_count": 0
+      }
+    }
+  },
+  {
+    "id": 11169,
+    "slug": "lotoshinskoe-staroe-kladbishhe",
+    "url": "https://mosritual.net/cemeteries/lotoshinskoe-staroe-kladbishhe/",
+    "featured_media": 0,
+    "meta": {
+      "inline_featured_image": false
+    },
+    "ld_extract": {
+      "ldjson_scripts_count": 2,
+      "place": {
+        "has_place": true,
+        "additionalType": "https://schema.org/Cemetery",
+        "address": null,
+        "geo": null,
+        "telephone": null,
+        "openingHoursSpecification": null,
+        "image": null
+      },
+      "faq": {
+        "has_faqpage": false,
+        "questions_count": 0
+      }
+    }
+  },
+  {
+    "id": 11060,
+    "slug": "gorodskoe-kladbishhe",
+    "url": "https://mosritual.net/cemeteries/gorodskoe-kladbishhe/",
+    "featured_media": 0,
+    "meta": {
+      "inline_featured_image": false
+    },
+    "ld_extract": {
+      "ldjson_scripts_count": 2,
+      "place": {
+        "has_place": true,
+        "additionalType": "https://schema.org/Cemetery",
+        "address": null,
+        "geo": null,
+        "telephone": null,
+        "openingHoursSpecification": null,
+        "image": null
+      },
+      "faq": {
+        "has_faqpage": false,
+        "questions_count": 0
+      }
+    }
+  },
+  {
+    "id": 11185,
+    "slug": "nekropol-donskogo-monastyrya-kladbishhe",
+    "url": "https://mosritual.net/cemeteries/nekropol-donskogo-monastyrya-kladbishhe/",
+    "featured_media": 0,
+    "meta": {
+      "inline_featured_image": false
+    },
+    "ld_extract": {
+      "ldjson_scripts_count": 2,
+      "place": {
+        "has_place": true,
+        "additionalType": "https://schema.org/Cemetery",
+        "address": null,
+        "geo": null,
+        "telephone": null,
+        "openingHoursSpecification": null,
+        "image": null
+      },
+      "faq": {
+        "has_faqpage": false,
+        "questions_count": 0
+      }
+    }
+  },
+  {
+    "id": 11234,
+    "slug": "kladbishhe-romancevo",
+    "url": "https://mosritual.net/cemeteries/kladbishhe-romancevo/",
+    "featured_media": 0,
+    "meta": {
+      "inline_featured_image": false
+    },
+    "ld_extract": {
+      "ldjson_scripts_count": 2,
+      "place": {
+        "has_place": true,
+        "additionalType": "https://schema.org/Cemetery",
+        "address": null,
+        "geo": null,
+        "telephone": null,
+        "openingHoursSpecification": null,
+        "image": null
+      },
+      "faq": {
+        "has_faqpage": false,
+        "questions_count": 0
+      }
+    }
+  }
+]

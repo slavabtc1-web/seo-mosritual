@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-03-02T11:06:25Z",
+  "sitemap_index_url": "https://mosritual.net/sitemap_index.xml",
+  "metrics": {
+    "sitemap_files_total": 6,
+    "urls_total_raw": 1584,
+    "urls_total_unique": 1584,
+    "cemeteries_urls": 362,
+    "for_order_urls": 0,
+    "mesto_urls": 0,
+    "utility_urls": 0,
+    "duplicate_urls_across_sitemaps": 0,
+    "sitemap_fetch_failures": 0
+  },
+  "sample_statuses": [
+    {
+      "url": "https://mosritual.net/cemeteries/alabushevskoe-kladbishhe-5/",
+      "status_code": 200
+    },
+    {
+      "url": "https://mosritual.net/cemeteries/khovanskoe-kladbishhe-zapadnoe/",
+      "status_code": 200
+    },
+    {
+      "url": "https://mosritual.net/cemeteries/ivanovskoe-kladbishhe/",
+      "status_code": 200
+    }
+  ],
+  "sitemap_failures": [],
+  "checks": [
+    {
+      "name": "Sitemap index reachable",
+      "passed": true,
+      "details": "found 6 child sitemaps"
+    },
+    {
+      "name": "No for-order URLs in sitemap",
+      "passed": true,
+      "details": "count=0"
+    },
+    {
+      "name": "No legacy mesto URLs in sitemap",
+      "passed": true,
+      "details": "count=0"
+    },
+    {
+      "name": "No utility URLs in sitemap",
+      "passed": true,
+      "details": "count=0"
+    },
+    {
+      "name": "Sample cemetery pages return HTTP 200",
+      "passed": true,
+      "details": "200:https://mosritual.net/cemeteries/alabushevskoe-kladbishhe-5/, 200:https://mosritual.net/cemeteries/khovanskoe-kladbishhe-zapadnoe/, 200:https://mosritual.net/cemeteries/ivanovskoe-kladbishhe/"
+    },
+    {
+      "name": "No mojibake on sampled cemetery pages",
+      "passed": true,
+      "details": "sample_mojibake_hits=0"
+    }
+  ]
+}

@@ -1,0 +1,676 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076540963387",
+          "components": [
+            {
+              "comment": "д. Иванищи",
+              "type": "location"
+            }
+          ],
+          "postcode": "171371"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128020503",
+            "name": "д. Иванищи",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Иванищи, Религиозное сооружение",
+        "id": "70000001105439021",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076750031879",
+              "name": "Церковь Успения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Успения Пресвятой Богородицы в Иванищах",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105439020",
+          "name": "Церковь Успения Пресвятой Богородицы в Иванищах",
+          "primary": "Церковь Успения Пресвятой Богородицы в Иванищах"
+        },
+        "point": {
+          "lat": 56.592147,
+          "lon": 35.212778
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076275995263",
+          "components": [
+            {
+              "comment": "д. Нестерово (Верхневолжское сп)",
+              "type": "location"
+            }
+          ],
+          "postcode": "170558"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982351",
+            "name": "Калининский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076144254986",
+            "name": "д. Нестерово (Верхневолжское сп)",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Нестерово (Верхневолжское сп), Сооружение",
+        "id": "70000001105452914",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076299243866",
+              "name": "Троицкая церковь",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Троицы Живоначальной",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105452913",
+          "name": "Церковь Троицы Живоначальной",
+          "primary": "Церковь Троицы Живоначальной"
+        },
+        "point": {
+          "lat": 56.462775,
+          "lon": 35.49347
+        },
+        "purpose_name": "Сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076281657412",
+          "components": [
+            {
+              "comment": "Старица",
+              "type": "location"
+            }
+          ],
+          "postcode": "171360"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "starica",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145284925",
+            "name": "Старица",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Старица, Религиозное сооружение",
+        "id": "70000001111399011",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076547720421",
+              "name": "Вознесенская церковь",
+              "subtype_name": "религиозный объект"
+            }
+          ]
+        },
+        "name": "Церковь Вознесения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001111399010",
+          "name": "Церковь Вознесения Господня",
+          "primary": "Церковь Вознесения Господня"
+        },
+        "point": {
+          "lat": 56.507246,
+          "lon": 34.937401
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "religioznye_obekty",
+            "id": "113291",
+            "kind": "geo",
+            "name": "Религиозные объекты",
+            "parent_id": "112663",
+            "short_id": 113291
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076266425545",
+          "components": [
+            {
+              "number": "2а",
+              "street": "Колхозная улица",
+              "street_id": "70030076248554016",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143716"
+        },
+        "address_name": "Колхозная улица, 2а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652544",
+            "name": "Шаховская муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364168",
+            "name": "с. Раменье",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Раменье (Шаховская муниципальный округ), Колхозная улица, 2а",
+        "full_name": "Раменье, Колхозная улица, 2а",
+        "id": "70000001050648702",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1871 г.",
+              "description": "Современному каменному храму предшествовали три деревянных.\nЦентральной частью храма является придел Воскресенский. Слева – Иоанно-Рождественский придел, справа – Казанский.",
+              "id": "70030076299002065",
+              "name": "Церковь Рождества Иоанна Предтечи в Раменье",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.590544 55.713346,35.489325 56.151743)"
+                ],
+                "points": [
+                  "POINT(35.489324752091989 56.151743481272426)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.489204 56.151684,35.489325 56.151743)"
+                ]
+              },
+              "id": "70030077112881345",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 270,
+              "id": "70030076312592754",
+              "name": "с. Раменье",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Воскресенский храм, с. Раменье",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050648701",
+          "name": "Воскресенский храм, с. Раменье",
+          "primary": "Воскресенский храм"
+        },
+        "point": {
+          "lat": 56.151837,
+          "lon": 35.489556
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076283551104",
+          "components": [
+            {
+              "number": "57а",
+              "street": "Центральная улица",
+              "street_id": "70030076137931017",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143800"
+        },
+        "address_name": "Центральная улица, 57а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652365",
+            "name": "Лотошино муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129365198",
+            "name": "пгт Лотошино",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Серафима Саровского",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Лотошино (Лотошино муниципальный округ), Центральная улица, 57а",
+        "full_name": "Лотошино, Церковь Серафима Саровского",
+        "id": "70000001050648881",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.633822 56.260353,35.633248 56.226489)"
+                ],
+                "points": [
+                  "POINT(35.633248425168723 56.226488605593111)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.633087 56.226494,35.633248 56.226489)"
+                ]
+              },
+              "id": "70030077112880050",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077112878904"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 500,
+              "id": "70030076307416737",
+              "name": "Автостанция Лотошино",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Серафимовский храм",
+        "org": {
+          "branch_count": 2,
+          "id": "70000001050648880",
+          "name": "Серафимовский храм",
+          "primary": "Серафимовский храм"
+        },
+        "point": {
+          "lat": 56.226461,
+          "lon": 35.633391
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076266643596",
+          "components": [
+            {
+              "comment": "д. Городково",
+              "type": "location"
+            }
+          ],
+          "postcode": "143700"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652544",
+            "name": "Шаховская муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365029",
+            "name": "д. Городково",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Городково, Религиозное сооружение",
+        "id": "70000001050717961",
+        "links": {
+          "nearest_stations": [
+            {
+              "distance": 110,
+              "id": "70030076307426716",
+              "name": "д. Городково",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Михаила Архангела",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050717960",
+          "name": "Церковь Михаила Архангела",
+          "primary": "Церковь Михаила Архангела"
+        },
+        "point": {
+          "lat": 56.072698,
+          "lon": 35.36439
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 16
+  }
+}

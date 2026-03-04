@@ -1,0 +1,32 @@
+{
+  "started_at_utc": "2026-03-03T10:10:38.684316+00:00",
+  "inputs": {
+    "dataset_path": "C:\\SEO\\out\\cemeteries_dataset.json",
+    "xlsx_path": "C:\\SEO\\out\\Кладбища МО 01032026.xlsx",
+    "map_report_v2_path": "C:\\SEO\\docs\\_cemeteries_data\\reports\\map_dry_run_v2.json"
+  },
+  "catalog_sizes": {
+    "temples": 671,
+    "morgues": 120,
+    "crematoria": 4
+  },
+  "master": {
+    "rows_total": 361,
+    "issues_total": 68,
+    "output": "C:\\SEO\\out\\master_with_slugs.json",
+    "issues_output": "C:\\SEO\\out\\master_with_slugs_issues.json"
+  },
+  "nearby": {
+    "rows_total": 361,
+    "rows_completed_3x3x3": 361,
+    "output": "C:\\SEO\\out\\cemeteries_nearby_mapping.json"
+  },
+  "transport": {
+    "rows_with_station_times": 161,
+    "output": "C:\\SEO\\out\\cemeteries_transport_mapping.json"
+  },
+  "route_cache": "C:\\SEO\\out\\route_cache.json",
+  "dataset_updated": true,
+  "dataset_output": "C:\\SEO\\out\\cemeteries_dataset.json",
+  "routing_provider": "yandex-routing-api-if-key-else-fallback-haversine"
+}

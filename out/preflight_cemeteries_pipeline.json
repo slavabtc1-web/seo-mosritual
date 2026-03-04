@@ -1,0 +1,27 @@
+{
+  "checklist_path": "C:\\SEO\\templates\\cemeteries_checklist.json",
+  "checklist_exists": true,
+  "hard_blocking_findings": [
+    "commercial_template_overload_absence",
+    "encoding_garbage_absence",
+    "irrelevant_plots_block_absence",
+    "mojibake_absence",
+    "required_blocks_order",
+    "required_blocks_present",
+    "single_faq_block",
+    "single_phone_in_top_region",
+    "single_products_block",
+    "single_seo_description_block",
+    "template_phrases_overuse_absence"
+  ],
+  "apply": {
+    "ok": true,
+    "checks": [
+      {
+        "name": "apply_cmd_has_slug_placeholder",
+        "ok": true,
+        "details": "py run_wp_apply_cemetery_generated.py --apply --slug {slug} --force"
+      }
+    ]
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076244619913",
+          "components": [
+            {
+              "comment": "Торжок",
+              "type": "location"
+            }
+          ],
+          "postcode": "172006"
+        },
+        "building_name": "Входоиерусалимская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Торжок, Входоиерусалимская церковь",
+        "id": "70000001104568356",
+        "name": "Входоиерусалимская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104568355",
+          "name": "Входоиерусалимская церковь",
+          "primary": "Входоиерусалимская церковь"
+        },
+        "point": {
+          "lat": 57.033377,
+          "lon": 34.957005
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076244023541",
+          "components": [
+            {
+              "comment": "Торжок",
+              "type": "location"
+            }
+          ],
+          "postcode": "172008"
+        },
+        "building_name": "Воскресенский собор",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Торжок, Воскресенский собор",
+        "id": "70000001104569289",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076755710440",
+              "name": "Воскресенский собор",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Воскресенский собор",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104569288",
+          "name": "Воскресенский собор",
+          "primary": "Воскресенский собор"
+        },
+        "point": {
+          "lat": 57.04022,
+          "lon": 34.964489
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076540963387",
+          "components": [
+            {
+              "comment": "д. Иванищи",
+              "type": "location"
+            }
+          ],
+          "postcode": "171371"
+        },
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Иванищи, Религиозное сооружение",
+        "id": "70000001105439021",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076750031879",
+              "name": "Церковь Успения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Успения Пресвятой Богородицы в Иванищах",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105439020",
+          "name": "Церковь Успения Пресвятой Богородицы в Иванищах",
+          "primary": "Церковь Успения Пресвятой Богородицы в Иванищах"
+        },
+        "point": {
+          "lat": 56.592147,
+          "lon": 35.212778
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076556892241",
+          "components": [
+            {
+              "comment": "Торжокский район",
+              "type": "location"
+            }
+          ]
+        },
+        "building_name": "Церковь Иконы Божией Матери Казанская в Заречье",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Церковь Иконы Божией Матери Казанская в Заречье",
+        "id": "70000001105442327",
+        "name": "Церковь Иконы Божией Матери Казанская в Заречье",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105442326",
+          "name": "Церковь Иконы Божией Матери Казанская в Заречье",
+          "primary": "Церковь Иконы Божией Матери Казанская в Заречье"
+        },
+        "point": {
+          "lat": 56.728016,
+          "lon": 35.137603
+        },
+        "purpose_name": "Сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076540548843",
+          "components": [
+            {
+              "comment": "д. Глухово (Высоковское сп)",
+              "type": "location"
+            }
+          ],
+          "postcode": "172037"
+        },
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Глухово (Высоковское сп), Религиозное сооружение",
+        "id": "70000001105445394",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076747882335",
+              "name": "Димитриевская церковь",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Димитрия Солунского в Глухове",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105445393",
+          "name": "Церковь Димитрия Солунского в Глухове",
+          "primary": "Церковь Димитрия Солунского в Глухове"
+        },
+        "point": {
+          "lat": 56.745056,
+          "lon": 35.010051
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076281657412",
+          "components": [
+            {
+              "comment": "Старица",
+              "type": "location"
+            }
+          ],
+          "postcode": "171360"
+        },
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Старица, Религиозное сооружение",
+        "id": "70000001111399011",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076547720421",
+              "name": "Вознесенская церковь",
+              "subtype_name": "религиозный объект"
+            }
+          ]
+        },
+        "name": "Церковь Вознесения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001111399010",
+          "name": "Церковь Вознесения Господня",
+          "primary": "Церковь Вознесения Господня"
+        },
+        "point": {
+          "lat": 56.507246,
+          "lon": 34.937401
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "religioznye_obekty",
+            "id": "113291",
+            "kind": "geo",
+            "name": "Религиозные объекты",
+            "parent_id": "112663",
+            "short_id": 113291
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 36
+  }
+}

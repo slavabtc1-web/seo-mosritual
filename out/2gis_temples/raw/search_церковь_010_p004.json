@@ -1,0 +1,1618 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "8585622444845316",
+          "building_name": "Храм Иоанна Воина",
+          "components": [
+            {
+              "number": "28",
+              "street": "улица Гурьянова",
+              "street_id": "8585725524050302",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248029"
+        },
+        "address_name": "улица Гурьянова, 28",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956946",
+            "name": "Калуга городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kaluga",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "8585609559933114",
+            "is_default": true,
+            "name": "Калуга",
+            "type": "city"
+          },
+          {
+            "id": "8585596675031043",
+            "name": "Московский округ",
+            "type": "district"
+          }
+        ],
+        "building_name": "Храм Святого мученика Иоанна Воина",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, улица Гурьянова, 28",
+        "full_name": "Калуга, Храм Святого мученика Иоанна Воина",
+        "id": "8585515070655669",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.225259 54.569328,36.225259 54.568991)"
+                ],
+                "points": [
+                  "POINT(36.2252593976442 54.568990570179004)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.225105 54.568991,36.225259 54.568991)"
+                ]
+              },
+              "id": "8586030466730353",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076165313523"
+            },
+            {
+              "id": "70030077117784923"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 130,
+              "id": "8585772768690286",
+              "name": "Силикатный",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм святого мученика Иоанна Воина",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660590261",
+          "name": "Храм святого мученика Иоанна Воина",
+          "primary": "Храм святого мученика Иоанна Воина"
+        },
+        "point": {
+          "lat": 54.568989,
+          "lon": 36.225538
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444855959",
+          "building_name": "Храм Серафима Саровского",
+          "components": [
+            {
+              "number": "1Б",
+              "street": "бульвар Энтузиастов",
+              "street_id": "8585725524050210",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248017"
+        },
+        "address_name": "бульвар Энтузиастов, 1Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956946",
+            "name": "Калуга городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kaluga",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "8585609559933114",
+            "is_default": true,
+            "name": "Калуга",
+            "type": "city"
+          },
+          {
+            "id": "8585596675031043",
+            "name": "Московский округ",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "8585648214638604",
+            "name": "Терепец м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Храм Преподобного Серафима Саровского",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, бульвар Энтузиастов, 1Б",
+        "full_name": "Калуга, Храм Преподобного Серафима Саровского",
+        "id": "8585515070657673",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.362487 54.985051,36.271772 54.568876)"
+                ],
+                "points": [
+                  "POINT(36.271771557941584 54.568875896963618)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.27165 54.568931,36.271772 54.568876)"
+                ]
+              },
+              "id": "8586030466733331",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076174960260"
+            },
+            {
+              "id": "70030076404163438"
+            },
+            {
+              "id": "70030076174957363"
+            },
+            {
+              "id": "70030076242284378"
+            },
+            {
+              "id": "70030076242283100"
+            },
+            {
+              "id": "70030076174957413"
+            },
+            {
+              "id": "70030076242284276"
+            },
+            {
+              "id": "70030076174945272"
+            },
+            {
+              "id": "70030076296419801"
+            },
+            {
+              "id": "70030076174957456"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 390,
+              "id": "8585772768690244",
+              "name": "Терепец",
+              "route_types": [
+                "bus",
+                "trolleybus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Преподобного Серафима Саровского",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660592265",
+          "name": "Храм Преподобного Серафима Саровского",
+          "primary": "Храм Преподобного Серафима Саровского"
+        },
+        "point": {
+          "lat": 54.568834,
+          "lon": 36.271862
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444838097",
+          "building_name": "Храм в честь Рождества Христова",
+          "components": [
+            {
+              "number": "121",
+              "street": "улица Фридриха Энгельса",
+              "street_id": "8585725524049983",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248002"
+        },
+        "address_name": "улица Фридриха Энгельса, 121",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956946",
+            "name": "Калуга городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kaluga",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "8585609559933114",
+            "is_default": true,
+            "name": "Калуга",
+            "type": "city"
+          },
+          {
+            "id": "8585596675031041",
+            "name": "Ленинский округ",
+            "type": "district"
+          }
+        ],
+        "building_name": "Храм в честь Рождества Христова",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, улица Фридриха Энгельса, 121",
+        "full_name": "Калуга, Храм в честь Рождества Христова",
+        "id": "8585515070700009",
+        "links": {
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.279795 54.508355,36.279789 54.504967)"
+                ],
+                "points": [
+                  "POINT(36.2797892015154 54.504967392723678)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.279635 54.504968,36.279789 54.504967)"
+                ]
+              },
+              "id": "8586030466730729",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076178916666"
+            },
+            {
+              "id": "70030076272863939"
+            },
+            {
+              "id": "70030076982918586"
+            },
+            {
+              "id": "70030076178836280"
+            },
+            {
+              "id": "70030076192518679"
+            },
+            {
+              "id": "70030076192518160"
+            },
+            {
+              "id": "70030076345950860"
+            },
+            {
+              "id": "70030076178836353"
+            },
+            {
+              "id": "70030077092362370"
+            },
+            {
+              "id": "70030077125150228"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 290,
+              "id": "8585772768690298",
+              "name": "Аптека №3",
+              "route_types": [
+                "bus",
+                "trolleybus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь Рождества Христова",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660622468",
+          "name": "Храм в честь Рождества Христова",
+          "primary": "Храм в честь Рождества Христова"
+        },
+        "point": {
+          "lat": 54.504978,
+          "lon": 36.280168
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444842575",
+          "building_name": "Храм в честь преподобного Серафима Саровского чудотворца",
+          "components": [
+            {
+              "number": "9",
+              "street": "Школьная улица",
+              "street_id": "8585725524052499",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249200"
+        },
+        "address_name": "Школьная улица, 9",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167182",
+            "name": "Бабынинский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kaluga",
+            "id": "8585609559933118",
+            "name": "пос. Воротынск",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм в честь преподобного Серафима Саровского чудотворца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Воротынск (Поселок Воротынск ГП, Бабынинский район), Школьная улица, 9",
+        "full_name": "Воротынск, Храм в честь преподобного Серафима Саровского чудотворца",
+        "id": "8585515070730766",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.035036 54.459325,36.034973 54.470525)"
+                ],
+                "points": [
+                  "POINT(36.034972954101825 54.470525300281182)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.034819 54.470524,36.034973 54.470525)"
+                ]
+              },
+              "id": "8586030466731354",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 600,
+              "id": "70030076166778275",
+              "name": "Полиция",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь преподобного Серафима Саровского чудотворца",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660638077",
+          "name": "Храм в честь преподобного Серафима Саровского чудотворца",
+          "primary": "Храм в честь преподобного Серафима Саровского чудотворца"
+        },
+        "point": {
+          "lat": 54.470502,
+          "lon": 36.035188
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444848235",
+          "building_name": "Церковь Трёх Святителей",
+          "components": [
+            {
+              "number": "3а",
+              "street": "1 Мая улица",
+              "street_id": "8585725524051470",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249842"
+        },
+        "address_name": "1 Мая улица, 3а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167186",
+            "name": "Дзержинский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kaluga",
+            "id": "8585609559933152",
+            "name": "с. им. Льва Толстого",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Трёх Святителей",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "им. Льва Толстого (Село Льва Толстого СП, Дзержинский район), 1 Мая улица, 3а",
+        "full_name": "им. Льва Толстого, Церковь Трёх Святителей",
+        "id": "8585515070757567",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.047339 54.464538,36.037227 54.606392)"
+                ],
+                "points": [
+                  "POINT(36.037227006812735 54.606392020993226)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.037077 54.60637,36.037227 54.606392)"
+                ]
+              },
+              "id": "8586030466734339",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076187484818"
+            },
+            {
+              "id": "70030076187478156"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 170,
+              "id": "70030076179403674",
+              "name": "Советская",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Трёх Святителей",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660647845",
+          "name": "Церковь Трёх Святителей",
+          "primary": "Церковь Трёх Святителей"
+        },
+        "point": {
+          "lat": 54.606413,
+          "lon": 36.037377
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444849777",
+          "building_name": "Церковь Николая Чудотворца",
+          "components": [
+            {
+              "number": "70",
+              "street": "Советская улица",
+              "street_id": "8585725524052280",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248926"
+        },
+        "address_name": "Советская улица, 70",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956948",
+            "name": "Ферзиковский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kaluga",
+            "id": "8585609559933160",
+            "name": "с. Грабцево",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Николая Чудотворца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Грабцево (Село Грабцево СП, Ферзиковский район), Советская улица, 70",
+        "full_name": "Грабцево, Церковь Николая Чудотворца",
+        "id": "70000001006995177",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.378663 54.524439,36.377797 54.566053)"
+                ],
+                "points": [
+                  "POINT(36.377796926148825 54.566053121701252)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.377643 54.566047,36.377797 54.566053)"
+                ]
+              },
+              "id": "8586030466731048",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 750,
+              "id": "8585772768690377",
+              "name": "Грабцево",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001006995178",
+          "name": "Церковь Николая Чудотворца",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 54.56606,
+          "lon": 36.377964
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444858202",
+          "components": [
+            {
+              "number": "23",
+              "street": "улица Кутузова",
+              "street_id": "8585725524050228",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248000"
+        },
+        "address_name": "улица Кутузова, 23",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956946",
+            "name": "Калуга городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kaluga",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "8585609559933114",
+            "is_default": true,
+            "name": "Калуга",
+            "type": "city"
+          },
+          {
+            "id": "8585596675031041",
+            "name": "Ленинский округ",
+            "type": "district"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, улица Кутузова, 23",
+        "full_name": "Калуга, улица Кутузова, 23",
+        "id": "70000001031713520",
+        "links": {
+          "attractions": [
+            {
+              "dates": "XVIII в.",
+              "description": "Весною 1739г. строительство было завершено и в сентябре того же года состоялось освящение главного предела во имя Богоявления Господня. В 1746 году состоялось освящение второго предела с одноименным престолом во имя святителя Афанасия Александрийского. Впоследствии храм стал трехпрестольным. К двум названным престолам добавился престол во имя иконы Божией Матери «Всех скорбящих радость» (с северной стороны).",
+              "id": "8585682574377241",
+              "name": "Церковь Богоявления",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.419084 53.960153,36.258557 54.503554)"
+                ],
+                "points": [
+                  "POINT(36.258557429943714 54.503553624889946)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.258454 54.503487,36.258557 54.503554)"
+                ]
+              },
+              "id": "70030076159910977",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076175341664"
+            },
+            {
+              "id": "8586043351629839"
+            },
+            {
+              "id": "70030076175339859"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 140,
+              "id": "8585772768690421",
+              "name": "Вилонова",
+              "route_types": [
+                "bus",
+                "trolleybus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь Богоявления Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001031713519",
+          "name": "Храм в честь Богоявления Господня",
+          "primary": "Храм в честь Богоявления Господня"
+        },
+        "point": {
+          "lat": 54.503518,
+          "lon": 36.258719
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444858192",
+          "components": [
+            {
+              "number": "11Б",
+              "street": "деревня Рождествено",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248921"
+        },
+        "address_name": "деревня Рождествено, 11Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956946",
+            "name": "Калуга городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kaluga",
+            "id": "8585609559932935",
+            "name": "д. Рождествено",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рождествено, деревня Рождествено, 11Б",
+        "full_name": "Рождествено, деревня Рождествено, 11Б",
+        "id": "70000001033095479",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.28656 54.911107,36.179822 54.461571)"
+                ],
+                "points": [
+                  "POINT(36.179822251247316 54.461570580723929)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.179705 54.461629,36.179822 54.461571)"
+                ]
+              },
+              "id": "70030076165099886",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 600,
+              "id": "70030076143475418",
+              "name": "д. Рождествено",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Рождества Христова",
+        "org": {
+          "branch_count": 2,
+          "id": "70000001033095478",
+          "name": "Храм Рождества Христова",
+          "primary": "Храм Рождества Христова"
+        },
+        "point": {
+          "lat": 54.461493,
+          "lon": 36.179972
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444842773",
+          "building_name": "Храм Тихвинской иконы Пресвятой Богородицы",
+          "components": [
+            {
+              "number": "22а",
+              "street": "Козлово село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248903"
+        },
+        "address_name": "Козлово село, 22а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956946",
+            "name": "Калуга городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kaluga",
+            "id": "8585609559933092",
+            "name": "с. Козлово",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм во имя Тихвинской иконы Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Козлово, Козлово село, 22а",
+        "full_name": "Козлово, Храм во имя Тихвинской иконы Пресвятой Богородицы",
+        "id": "70000001043878367",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.033437 54.526162,36.0333 54.509568)"
+                ],
+                "points": [
+                  "POINT(36.033299572390554 54.509568189061078)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.033145 54.509571,36.0333 54.509568)"
+                ]
+              },
+              "id": "70030076212577548",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ]
+        },
+        "name": "Храм во имя Тихвинской иконы Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001043878366",
+          "name": "Храм во имя Тихвинской иконы Пресвятой Богородицы",
+          "primary": "Храм во имя Тихвинской иконы Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.509564,
+          "lon": 36.033562
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076462543569",
+          "building_name": "Церковь иконы Божией Матери Всех скорбящих Радость",
+          "components": [
+            {
+              "number": "4Б",
+              "street": "деревня Колюпаново",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248911"
+        },
+        "address_name": "деревня Колюпаново, 4Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956946",
+            "name": "Калуга городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kaluga",
+            "id": "8585609559932930",
+            "name": "д. Колюпаново",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь иконы Божией Матери Всех скорбящих Радость",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Колюпаново, деревня Колюпаново, 4Б",
+        "full_name": "Колюпаново, Церковь иконы Божией Матери Всех скорбящих Радость",
+        "id": "70000001050648002",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.239995 54.319703,36.233124 54.436727)"
+                ],
+                "points": [
+                  "POINT(36.23312378863055 54.436726746808191)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.232973 54.436709,36.233124 54.436727)"
+                ]
+              },
+              "id": "70030076462545641",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 80,
+              "id": "8585772768690378",
+              "name": "д. Колюпаново",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Приход в честь иконы Божией Матери Всех Скорбящих Радость в д. Колюпаново г. Калуги Калужской Епархии русской православной церкви (Московский Патриархат)",
+        "org": {
+          "branch_count": 2,
+          "id": "70000001043571155",
+          "name": "Приход в честь иконы Божией Матери Всех Скорбящих Радость в д. Колюпаново г. Калуги Калужской Епархии русской православной церкви (Московский Патриархат), МРО"
+        },
+        "point": {
+          "lat": 54.436734,
+          "lon": 36.233184
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 58
+  }
+}

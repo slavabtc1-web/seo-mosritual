@@ -1,0 +1,86 @@
+[
+  {
+    "id": 46,
+    "slug": "bykovo-kladbishhe",
+    "name": "Быково кладбище",
+    "city": "Жуковский",
+    "address": "Жуковский, Молодёжная улица, 31г"
+  },
+  {
+    "id": 218,
+    "slug": "novofryazinskoe-municipalnoe-kladbishhe",
+    "name": "Новофрязинское муниципальное кладбище",
+    "city": "Щёлково городской округ",
+    "address": "Щёлково городской округ"
+  },
+  {
+    "id": 213,
+    "slug": "novoe-chekhovskoe-kladbishhe",
+    "name": "Новое Чеховское кладбище",
+    "city": "Чехов муниципальный округ",
+    "address": "Чехов муниципальный округ"
+  },
+  {
+    "id": 141,
+    "slug": "krasnogorskoe-kladbishhe",
+    "name": "Красногорское кладбище",
+    "city": "Москва",
+    "address": "Москва, Пятницкое шоссе 6 километр, ст3"
+  },
+  {
+    "id": 122,
+    "slug": "kladbishhe-isakovo",
+    "name": "Кладбище Исаково",
+    "city": "Москва",
+    "address": "Москва, деревня Исаково, вл1"
+  },
+  {
+    "id": 58,
+    "slug": "vinogradovo-kladbishhe",
+    "name": "Виноградово кладбище",
+    "city": "Москва",
+    "address": "Москва"
+  },
+  {
+    "id": 47,
+    "slug": "bylovskoe-kladbishhe",
+    "name": "Быловское кладбище",
+    "city": "с. Былово",
+    "address": "с. Былово"
+  },
+  {
+    "id": 63,
+    "slug": "volkovskoe-kladbishhe",
+    "name": "Волковское кладбище",
+    "city": "Мытищи",
+    "address": "Мытищи, Волковское шоссе, 1 ст1 вл1"
+  },
+  {
+    "id": 144,
+    "slug": "krasnoznamenskoe-kladbishhe",
+    "name": "Краснознаменское кладбище",
+    "city": "Краснознаменск",
+    "address": "Краснознаменск, улица Связистов, 19 к1"
+  },
+  {
+    "id": 128,
+    "slug": "kladbishhe-klenovo",
+    "name": "Кладбище Кленово",
+    "city": "с. Кленово",
+    "address": "с. Кленово"
+  },
+  {
+    "id": 335,
+    "slug": "kladbishhe-usovo",
+    "name": "Кладбище Усово",
+    "city": "пос. дома отдыха Огарево",
+    "address": "пос. дома отдыха Огарево"
+  },
+  {
+    "id": 153,
+    "slug": "leonovskoe-kladbische",
+    "name": "Леоновское кладбище",
+    "city": "Москва",
+    "address": "Москва, 1-я Леонова улица, вл8"
+  }
+]

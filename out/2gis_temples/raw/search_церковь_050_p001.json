@@ -1,0 +1,1493 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076266780222",
+          "components": [
+            {
+              "number": "19",
+              "street": "Октябрьская улица",
+              "street_id": "70030076134262084",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141631"
+        },
+        "address_name": "Октябрьская улица, 19",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364952",
+            "name": "пгт Решетниково",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Решетниково, Октябрьская улица, 19",
+        "full_name": "Решетниково, Октябрьская улица, 19",
+        "id": "70000001096318257",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.595947 56.193646,36.564436 56.442703)"
+                ],
+                "points": [
+                  "POINT(36.564436209637677 56.442702803438273)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.564289 56.442665,36.564436 56.442703)"
+                ]
+              },
+              "id": "70030077004240522",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076699900236"
+            },
+            {
+              "id": "70030076699903238"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 420,
+              "id": "70030076307432594",
+              "name": "Техникум",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм преподобного Серафима Вырицкого",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001096318256",
+          "name": "Храм преподобного Серафима Вырицкого",
+          "primary": "Храм преподобного Серафима Вырицкого"
+        },
+        "point": {
+          "lat": 56.442824,
+          "lon": 36.564642
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "16:30",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607882737",
+          "components": [
+            {
+              "number": "7а",
+              "street": "улица Маршала Василевского",
+              "street_id": "6615400687076375",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170904"
+        },
+        "address_name": "улица Маршала Василевского, 7а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056452",
+            "name": "Заволжский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "urban_settlement",
+            "id": "6615323377664037",
+            "name": "Сахарово пгт",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Церковь Иосифа Волоцкого",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, улица Маршала Василевского, 7а",
+        "full_name": "Тверь, Церковь Иосифа Волоцкого",
+        "id": "6615190233760536",
+        "links": {
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.414036 56.129875,36.052327 56.89967)"
+                ],
+                "points": [
+                  "POINT(36.052327417244193 56.899669836585346)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.05226 56.899588,36.052327 56.89967)"
+                ]
+              },
+              "id": "6615705629756833",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "6615718514656088"
+            },
+            {
+              "id": "70030076195772656"
+            },
+            {
+              "id": "70030076195772665"
+            },
+            {
+              "id": "70030077062868194"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 260,
+              "id": "6615447931715800",
+              "name": "Сахарово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Иосифа Волоцкого",
+        "org": {
+          "branch_count": 1,
+          "id": "6615198823652840",
+          "name": "Церковь Иосифа Волоцкого",
+          "primary": "Церковь Иосифа Волоцкого"
+        },
+        "point": {
+          "lat": 56.899711,
+          "lon": 36.052359
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607879171",
+          "components": [
+            {
+              "number": "ст1а",
+              "street": "посёлок Химинститута",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170032"
+        },
+        "address_name": "посёлок Химинститута, ст1а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056453",
+            "name": "Московский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6615323377664010",
+            "name": "Химинститут м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Церковь Казанской иконы Божьей Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тверь, посёлок Химинститута, ст1а",
+        "full_name": "Тверь, Церковь Казанской иконы Божьей Матери",
+        "id": "6615190233729039",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.433794 56.006095,36.039465 56.80181)"
+                ],
+                "points": [
+                  "POINT(36.039465249174647 56.80181000356388)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.039402 56.801727,36.039465 56.80181)"
+                ]
+              },
+              "id": "6615705659128591",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 190,
+              "id": "6615447931715842",
+              "name": "пос. Власьево",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Казанской иконы Божьей Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "6615198823641278",
+          "name": "Церковь Казанской иконы Божьей Матери",
+          "primary": "Церковь Казанской иконы Божьей Матери"
+        },
+        "point": {
+          "lat": 56.801839,
+          "lon": 36.039592
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297633745102",
+          "components": [
+            {
+              "number": "9/1",
+              "street": "деревня Савватьево",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170538"
+        },
+        "address_name": "деревня Савватьево, 9/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982351",
+            "name": "Калининский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "id": "6615284722958560",
+            "name": "д. Савватьево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Савватьево (Калининский муниципальный округ), деревня Савватьево, 9/1",
+        "full_name": "Савватьево, деревня Савватьево, 9/1",
+        "id": "70000001020178422",
+        "links": {
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.105824 56.806471,36.105542 56.830235)"
+                ],
+                "points": [
+                  "POINT(36.105541997707924 56.830235056478578)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.105378 56.830231,36.105542 56.830235)"
+                ]
+              },
+              "id": "6615705655638341",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 600,
+              "id": "6615447931715961",
+              "name": "Савватьево",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Знаменская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001020178421",
+          "name": "Знаменская церковь",
+          "primary": "Знаменская церковь"
+        },
+        "point": {
+          "lat": 56.830236,
+          "lon": 36.105581
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076527896863",
+          "components": [
+            {
+              "comment": "Тверь",
+              "type": "location"
+            }
+          ],
+          "postcode": "170019"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167902",
+            "name": "Тверь городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6615284722958337",
+            "is_default": true,
+            "name": "Тверь",
+            "type": "city"
+          },
+          {
+            "id": "6615271838056452",
+            "name": "Заволжский район",
+            "type": "district"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Тверь, Религиозное сооружение",
+        "id": "70000001094367892",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.992229 56.905693,35.9916 56.870229)"
+                ],
+                "points": [
+                  "POINT(35.991599956564791 56.870228666159427)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.991436 56.870234,35.9916 56.870229)"
+                ]
+              },
+              "id": "70030076986218522",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076527973271"
+            },
+            {
+              "id": "70030076318895558"
+            },
+            {
+              "id": "70030076527973253"
+            },
+            {
+              "id": "70030076527968264"
+            },
+            {
+              "id": "70030076527973209"
+            },
+            {
+              "id": "70030076527973115"
+            },
+            {
+              "id": "70030076527968077"
+            },
+            {
+              "id": "70030076527968027"
+            },
+            {
+              "id": "70030076527968338"
+            },
+            {
+              "id": "70030076527968021"
+            },
+            {
+              "id": "70030076527968278"
+            },
+            {
+              "id": "70030076527973193"
+            },
+            {
+              "id": "70030076527973104"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 50,
+              "id": "70030076787395925",
+              "name": "Жилой комплекс Медовый",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм святителя Симеона",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001094367891",
+          "name": "Храм святителя Симеона",
+          "primary": "Храм святителя Симеона"
+        },
+        "point": {
+          "lat": 56.870224,
+          "lon": 35.991731
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260325989",
+          "components": [
+            {
+              "number": "39",
+              "street": "село Борщево",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141644"
+        },
+        "address_name": "село Борщево, 39",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364641",
+            "name": "с. Борщево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Борщево, село Борщево, 39",
+        "full_name": "Борщево, село Борщево, 39",
+        "id": "70000001050647737",
+        "links": {
+          "nearest_stations": [
+            {
+              "distance": 170,
+              "id": "70030076307419899",
+              "name": "Борщево-3",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Вознесения Господня, с. Борщево",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050647736",
+          "name": "Церковь Вознесения Господня, с. Борщево",
+          "primary": "Церковь Вознесения Господня"
+        },
+        "point": {
+          "lat": 56.498679,
+          "lon": 36.855012
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076266779453",
+          "components": [
+            {
+              "comment": "с. Спас-Заулок",
+              "type": "location"
+            }
+          ],
+          "postcode": "141667"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365302",
+            "name": "с. Спас-Заулок",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Преображения Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Спас-Заулок, Храм Преображения Господня",
+        "id": "70000001095270708",
+        "links": {
+          "attractions": [
+            {
+              "authors": "Архитектор: И.И. Озеров.",
+              "dates": "Построена в 1833-1837 гг.",
+              "id": "70030077012118249",
+              "name": "Церковь Преображения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.617149 56.207012,36.580717 56.474478)"
+                ],
+                "points": [
+                  "POINT(36.580716736857887 56.474477516522853)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.580572 56.474437,36.580717 56.474478)"
+                ]
+              },
+              "id": "70030077005118522",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 360,
+              "id": "70030076307463211",
+              "name": "Спас-Заулок-2",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Преображения Господня",
+        "org": {
+          "branch_count": 3,
+          "id": "70000001050648619",
+          "name": "Храм Преображения Господня",
+          "primary": "Храм Преображения Господня"
+        },
+        "point": {
+          "lat": 56.474593,
+          "lon": 36.581359
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607900898",
+          "components": [
+            {
+              "number": "1",
+              "street": "деревня Щербинино",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170536"
+        },
+        "address_name": "деревня Щербинино, 1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982351",
+            "name": "Калининский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "id": "6615284722958526",
+            "name": "д. Щербинино",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Щербинино (Калининский муниципальный округ), деревня Щербинино, 1",
+        "full_name": "Щербинино, деревня Щербинино, 1",
+        "id": "6615190233760497",
+        "links": {
+          "providers": {
+            "count": 2
+          }
+        },
+        "name": "Церковь Рождества Пресвятой Богородицы",
+        "org": {
+          "branch_count": 2,
+          "id": "6615198823652803",
+          "name": "Церковь Рождества Пресвятой Богородицы",
+          "primary": "Церковь Рождества Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 56.744114,
+          "lon": 36.023979
+        },
+        "purpose_name": "Частный дом",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297607878897",
+          "components": [
+            {
+              "number": "13",
+              "street": "посёлок Эммаусс",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170530"
+        },
+        "address_name": "посёлок Эммаусс, 13",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982351",
+            "name": "Калининский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "id": "6615284722958592",
+            "name": "пос. Эммаусс",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм в честь иконы Божией Матери Отрада и Утешение",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Эммаусс (Калининский муниципальный округ), посёлок Эммаусс, 13",
+        "full_name": "Эммаусс, Храм в честь иконы Божией Матери Отрада и Утешение",
+        "id": "6615190233760510",
+        "links": {
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.111721 56.758736,36.111408 56.783775)"
+                ],
+                "points": [
+                  "POINT(36.111407547355583 56.783774519931875)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.111244 56.78377,36.111408 56.783775)"
+                ]
+              },
+              "id": "70030076264467676",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077118283804"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 550,
+              "id": "6615447931715823",
+              "name": "Эммаус",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь иконы Божией Матери Отрада и Утешение",
+        "org": {
+          "branch_count": 1,
+          "id": "6615198823652816",
+          "name": "Храм в честь иконы Божией Матери Отрада и Утешение",
+          "primary": "Храм в честь иконы Божией Матери Отрада и Утешение"
+        },
+        "point": {
+          "lat": 56.783781,
+          "lon": 36.111693
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6615297646829436",
+          "components": [
+            {
+              "comment": "д. Орша",
+              "type": "location"
+            }
+          ],
+          "postcode": "170538"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982351",
+            "name": "Калининский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tver",
+            "id": "6615284761505851",
+            "name": "д. Орша",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Орша, Религиозное сооружение",
+        "id": "70000001056396259",
+        "name": "Часовня Николая Чудотворца Вознесенского Оршина монастыря",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001056396258",
+          "name": "Часовня Николая Чудотворца Вознесенского Оршина монастыря",
+          "primary": "Часовня Николая Чудотворца Вознесенского Оршина монастыря"
+        },
+        "point": {
+          "lat": 56.799477,
+          "lon": 36.185383
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 23
+  }
+}

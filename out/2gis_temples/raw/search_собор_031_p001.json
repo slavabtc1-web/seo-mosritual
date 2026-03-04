@@ -1,0 +1,937 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076200836259",
+          "components": [
+            {
+              "number": "51",
+              "street": "Пролетарская улица",
+              "street_id": "70030076198012438",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140700"
+        },
+        "address_name": "Пролетарская улица, 51",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "shatura",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129366031",
+            "name": "Шатура",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Шатура (Шатура муниципальный округ), Пролетарская улица, 51",
+        "full_name": "Шатура, Пролетарская улица, 51",
+        "id": "70000001042919047",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.535037 55.660559,39.530391 55.564279)"
+                ],
+                "points": [
+                  "POINT(39.530390937306542 55.564278670786713)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.530235 55.564294,39.530391 55.564279)"
+                ]
+              },
+              "id": "70030076297208533",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 140,
+              "id": "70030076307416066",
+              "name": "3-й проезд",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Часовня",
+        "org": {
+          "branch_count": 1,
+          "extension": "Часовня",
+          "id": "70000001042919046",
+          "name": "Часовня"
+        },
+        "point": {
+          "lat": 55.564272,
+          "lon": 39.530454
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076200525928",
+          "components": [
+            {
+              "number": "7",
+              "street": "улица Коммунаров",
+              "street_id": "70030076198011015",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140730"
+        },
+        "address_name": "улица Коммунаров, 7",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "roshal",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142597895",
+            "name": "Рошаль",
+            "type": "city"
+          }
+        ],
+        "building_name": "Храм в честь иконы Всех скорбящих радость",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рошаль (Шатура муниципальный округ), улица Коммунаров, 7",
+        "full_name": "Рошаль, Храм в честь иконы Всех скорбящих радость",
+        "id": "70000001075282176",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.881912 55.700412,39.881112 55.660408)"
+                ],
+                "points": [
+                  "POINT(39.881111549858588 55.660408214071445)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.880953 55.660415,39.881112 55.660408)"
+                ]
+              },
+              "id": "70030076297894620",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076297894838"
+            },
+            {
+              "id": "70030077073413862"
+            },
+            {
+              "id": "70030076611689379"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 340,
+              "id": "70030076307438515",
+              "name": "Кинотеатр Родина",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь иконы Всех скорбящих радость",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001075282175",
+          "name": "Храм в честь иконы Всех скорбящих радость",
+          "primary": "Храм в честь иконы Всех скорбящих радость"
+        },
+        "point": {
+          "lat": 55.660581,
+          "lon": 39.881353
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076265155934",
+          "components": [
+            {
+              "number": "11а",
+              "street": "улица Кирова",
+              "street_id": "70030076134118334",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140740"
+        },
+        "address_name": "улица Кирова, 11а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129366083",
+            "name": "с. Кривандино",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Кривандино (Шатура муниципальный округ), улица Кирова, 11а",
+        "full_name": "Кривандино, улица Кирова, 11а",
+        "id": "70000001096414519",
+        "links": {
+          "nearest_stations": [
+            {
+              "distance": 330,
+              "id": "70030076307175615",
+              "name": "Леспромхоз",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Покровский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001096414518",
+          "name": "Покровский храм",
+          "primary": "Покровский храм"
+        },
+        "point": {
+          "lat": 55.56276,
+          "lon": 39.670259
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "09:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "09:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "23:00",
+                "to": "24:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076265207579",
+          "components": [
+            {
+              "comment": "с. Власово",
+              "type": "location"
+            }
+          ],
+          "postcode": "140720"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365454",
+            "name": "с. Власово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Власово, Религиозное сооружение",
+        "id": "70000001102973090",
+        "links": {
+          "attractions": [
+            {
+              "description": "Однокупольный храм в русско-византийском стиле, к храму пристроены трапезная и высокая колокольня. Объект культурного наследия народов РФ.\nОснован на средства Петра Голицына. Затем был перестроен из кирпича на средства промышленников Костеревых.",
+              "id": "70030076298815270",
+              "name": "Храм Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.613056 54.674383,39.752177 55.664658)",
+                  "LINESTRING(39.891309 56.655004,39.752187 55.664728)"
+                ],
+                "points": [
+                  "POINT(39.752177 55.664658)",
+                  "POINT(39.752187 55.664728)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.752165 55.664569,39.752177 55.664658)",
+                  "LINESTRING(39.7522 55.664818,39.752187 55.664728)"
+                ]
+              },
+              "id": "70030077076816434",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 330,
+              "id": "70030076446808027",
+              "name": "Власово-2",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Покрова Пресвятой Богородицы",
+        "org": {
+          "branch_count": 2,
+          "id": "70000001050718096",
+          "name": "Храм Покрова Пресвятой Богородицы",
+          "primary": "Храм Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.664651,
+          "lon": 39.752768
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259844054",
+          "components": [
+            {
+              "comment": "с. Дмитровский Погост",
+              "type": "location"
+            }
+          ],
+          "postcode": "140750"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365956",
+            "name": "с. Дмитровский Погост",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Великомученика Димитрия Солунского",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Дмитровский Погост, Храм Великомученика Димитрия Солунского",
+        "id": "70000001104557983",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1864 г.",
+              "id": "70030077021406034",
+              "name": "Церковь Димитрия Солунского",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 380,
+              "id": "70030076307416714",
+              "name": "Автостанция Дмитровский Погост",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Великомученика Димитрия Солунского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104557982",
+          "name": "Храм Великомученика Димитрия Солунского",
+          "primary": "Храм Великомученика Димитрия Солунского"
+        },
+        "point": {
+          "lat": 55.317066,
+          "lon": 39.831089
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076519948526",
+          "components": [
+            {
+              "number": "4",
+              "street": "улица Герцена",
+              "street_id": "70030076487139620",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601554"
+        },
+        "address_name": "улица Герцена, 4",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118166994",
+            "name": "Гусь-Хрустальный район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076129358112",
+            "name": "пос. Уршельский",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Уршельский (Посёлок Уршельский СП, Гусь-Хрустальный район), улица Герцена, 4",
+        "full_name": "Уршельский, улица Герцена, 4",
+        "id": "70000001105447273",
+        "name": "Церковь Иоанна Богослова в Уршельском",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105447272",
+          "name": "Церковь Иоанна Богослова в Уршельском",
+          "primary": "Церковь Иоанна Богослова в Уршельском"
+        },
+        "point": {
+          "lat": 55.677669,
+          "lon": 40.211052
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076522560569",
+          "components": [
+            {
+              "number": "10",
+              "street": "Центральная улица",
+              "street_id": "70030076284860129",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601557"
+        },
+        "address_name": "Центральная улица, 10",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118166994",
+            "name": "Гусь-Хрустальный район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076129358277",
+            "name": "д. Тихоново",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тихоново (Посёлок Уршельский СП, Гусь-Хрустальный район), Центральная улица, 10",
+        "full_name": "Тихоново, Центральная улица, 10",
+        "id": "70000001105451422",
+        "name": "Церковь Воскресения Христова в Тихоново",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105451421",
+          "name": "Церковь Воскресения Христова в Тихоново",
+          "primary": "Церковь Воскресения Христова в Тихоново"
+        },
+        "point": {
+          "lat": 55.555042,
+          "lon": 40.269258
+        },
+        "purpose_name": "Частный дом",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076312206764",
+          "components": [
+            {
+              "number": "16а",
+              "street": "Стружаны село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391040"
+        },
+        "address_name": "Стружаны село, 16а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167689",
+            "name": "Клепиковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076127902236",
+            "name": "с. Стружаны",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Стружаны (Болоньское СП, Клепиковский район), Стружаны село, 16а",
+        "full_name": "Стружаны, Стружаны село, 16а",
+        "id": "70000001056599986",
+        "name": "Церковь Успения Пресвятой Богородицы в Стружанах",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001056599985",
+          "name": "Церковь Успения Пресвятой Богородицы в Стружанах",
+          "primary": "Церковь Успения Пресвятой Богородицы в Стружанах"
+        },
+        "point": {
+          "lat": 55.170515,
+          "lon": 40.01979
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076312186348",
+          "components": [
+            {
+              "number": "40",
+              "street": "деревня Колычево",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391030"
+        },
+        "address_name": "деревня Колычево, 40",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167689",
+            "name": "Клепиковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076130176759",
+            "name": "с. Колычево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "деревня Колычево, 40",
+        "full_name": "Колычево, деревня Колычево, 40",
+        "id": "70000001101708102",
+        "name": "Храм Тихвинской Иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001101708101",
+          "name": "Храм Тихвинской Иконы Божией Матери",
+          "primary": "Храм Тихвинской Иконы Божией Матери"
+        },
+        "point": {
+          "lat": 55.177553,
+          "lon": 39.885453
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 9
+  }
+}

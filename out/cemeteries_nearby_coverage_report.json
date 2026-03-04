@@ -1,0 +1,16 @@
+{
+  "rows_total": 9,
+  "slugs_total": 1,
+  "slugs_complete_3x3x3": 1,
+  "errors": [],
+  "coverage": {
+    "feninskoe-kladbishhe": {
+      "counts": {
+        "temples": 3,
+        "morgues": 3,
+        "crematoria": 3
+      },
+      "complete_3x3x3": true
+    }
+  }
+}

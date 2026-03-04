@@ -1,0 +1,394 @@
+{
+  "domodedovskiy-krematoriy": {
+    "cemeteries": [
+      {
+        "slug": "domodedovskoe-gorodskoe-kladbishhe",
+        "title": "Домодедовское городское кладбище",
+        "url": "https://mosritual.net/cemeteries/domodedovskoe-gorodskoe-kladbishhe/",
+        "thumb": "",
+        "minutes": 11.0,
+        "km": 5.8,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "yamskoe-kladbishhe",
+        "title": "Ямское кладбище",
+        "url": "https://mosritual.net/cemeteries/yamskoe-kladbishhe/",
+        "thumb": "",
+        "minutes": 17.0,
+        "km": 9.9,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "shcherbinskoe-kladbishhe",
+        "title": "Щербинское кладбище",
+        "url": "https://mosritual.net/cemeteries/shcherbinskoe-kladbishhe/",
+        "thumb": "",
+        "minutes": 33.0,
+        "km": 24.2,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ],
+    "temples": [
+      {
+        "slug": "hram-vseh-svyatyh-domodedovo",
+        "title": "Храм Всех Святых (Домодедово)",
+        "url": "https://mosritual.net/khramy/hram-vseh-svyatyh-domodedovo/",
+        "thumb": "",
+        "minutes": 13.0,
+        "km": 6.7,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "sobor-rozhdestva-hristova-domodedovo",
+        "title": "Собор Рождества Христова (Домодедово)",
+        "url": "https://mosritual.net/khramy/sobor-rozhdestva-hristova-domodedovo/",
+        "thumb": "",
+        "minutes": 15.0,
+        "km": 8.0,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "hram-nikolaya-chudotvorca-domodedovo",
+        "title": "Храм Николая Чудотворца (Домодедово)",
+        "url": "https://mosritual.net/khramy/hram-nikolaya-chudotvorca-domodedovo/",
+        "thumb": "",
+        "minutes": 19.0,
+        "km": 10.8,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ],
+    "morgues": [
+      {
+        "slug": "morg-domodedovo",
+        "title": "Морг Домодедово",
+        "url": "https://mosritual.net/morgi/morg-domodedovo/",
+        "thumb": "",
+        "minutes": 9.0,
+        "km": 4.4,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "morg-podolsk",
+        "title": "Морг Подольск",
+        "url": "https://mosritual.net/morgi/morg-podolsk/",
+        "thumb": "",
+        "minutes": 29.0,
+        "km": 22.8,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "morg-vidnoe",
+        "title": "Морг Видное",
+        "url": "https://mosritual.net/morgi/morg-vidnoe/",
+        "thumb": "",
+        "minutes": 25.0,
+        "km": 18.5,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ]
+  },
+  "khovanskiy-krematoriy": {
+    "cemeteries": [
+      {
+        "slug": "khovanskoe-kladbishhe-zapadnoe",
+        "title": "Хованское кладбище (Западное)",
+        "url": "https://mosritual.net/cemeteries/khovanskoe-kladbishhe-zapadnoe/",
+        "thumb": "",
+        "minutes": 5.0,
+        "km": 2.0,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "khovanskoe-kladbishhe-centralnoe",
+        "title": "Хованское кладбище (Центральное)",
+        "url": "https://mosritual.net/cemeteries/khovanskoe-kladbishhe-centralnoe/",
+        "thumb": "",
+        "minutes": 7.0,
+        "km": 2.8,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "nikolo-arkhangelskoe-kladbishhe",
+        "title": "Николо-Архангельское кладбище",
+        "url": "https://mosritual.net/cemeteries/nikolo-arkhangelskoe-kladbishhe/",
+        "thumb": "",
+        "minutes": 53.0,
+        "km": 44.5,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ],
+    "temples": [
+      {
+        "slug": "hram-kazanskoj-ikony-v-sosenkah",
+        "title": "Храм Казанской иконы в Сосенках",
+        "url": "https://mosritual.net/khramy/hram-kazanskoj-ikony-v-sosenkah/",
+        "thumb": "",
+        "minutes": 14.0,
+        "km": 7.7,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "hram-zhivonachalnoj-troicy-v-mosrengtene",
+        "title": "Храм Живоначальной Троицы в Мосрентгене",
+        "url": "https://mosritual.net/khramy/hram-zhivonachalnoj-troicy-v-mosrengtene/",
+        "thumb": "",
+        "minutes": 9.0,
+        "km": 4.8,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "hram-serafima-sarovskogo-v-kommunarke",
+        "title": "Храм Серафима Саровского в Коммунарке",
+        "url": "https://mosritual.net/khramy/hram-serafima-sarovskogo-v-kommunarke/",
+        "thumb": "",
+        "minutes": 18.0,
+        "km": 10.9,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ],
+    "morgues": [
+      {
+        "slug": "morg-kommunarka",
+        "title": "Морг Коммунарка",
+        "url": "https://mosritual.net/morgi/morg-kommunarka/",
+        "thumb": "",
+        "minutes": 19.0,
+        "km": 11.3,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "morg-vidnoe",
+        "title": "Морг Видное",
+        "url": "https://mosritual.net/morgi/morg-vidnoe/",
+        "thumb": "",
+        "minutes": 26.0,
+        "km": 16.5,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "morg-troparyovo",
+        "title": "Морг Тропарево",
+        "url": "https://mosritual.net/morgi/morg-troparyovo/",
+        "thumb": "",
+        "minutes": 22.0,
+        "km": 13.6,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ]
+  },
+  "mitinskiy-krematoriy": {
+    "cemeteries": [
+      {
+        "slug": "mitinskoe-kladbishhe",
+        "title": "Митинское кладбище",
+        "url": "https://mosritual.net/cemeteries/mitinskoe-kladbishhe/",
+        "thumb": "",
+        "minutes": 3.0,
+        "km": 1.1,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "krasnogorskoe-kladbishhe",
+        "title": "Красногорское кладбище",
+        "url": "https://mosritual.net/cemeteries/krasnogorskoe-kladbishhe/",
+        "thumb": "",
+        "minutes": 17.0,
+        "km": 9.2,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "troekurovskoe-kladbishhe",
+        "title": "Троекуровское кладбище",
+        "url": "https://mosritual.net/cemeteries/troekurovskoe-kladbishhe/",
+        "thumb": "",
+        "minutes": 26.0,
+        "km": 16.8,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ],
+    "temples": [
+      {
+        "slug": "hram-ioanna-kronshtadtskogo-v-mitino",
+        "title": "Храм Иоанна Кронштадтского в Митино",
+        "url": "https://mosritual.net/khramy/hram-ioanna-kronshtadtskogo-v-mitino/",
+        "thumb": "",
+        "minutes": 12.0,
+        "km": 6.0,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "hram-pokrova-v-bratcevo",
+        "title": "Храм Покрова в Братцево",
+        "url": "https://mosritual.net/khramy/hram-pokrova-v-bratcevo/",
+        "thumb": "",
+        "minutes": 18.0,
+        "km": 10.7,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "hram-sergiya-radonezhskogo-v-kurkino",
+        "title": "Храм Сергия Радонежского в Куркино",
+        "url": "https://mosritual.net/khramy/hram-sergiya-radonezhskogo-v-kurkino/",
+        "thumb": "",
+        "minutes": 21.0,
+        "km": 12.5,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ],
+    "morgues": [
+      {
+        "slug": "morg-krasnogorsk",
+        "title": "Морг Красногорск",
+        "url": "https://mosritual.net/morgi/morg-krasnogorsk/",
+        "thumb": "",
+        "minutes": 16.0,
+        "km": 8.9,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "morg-52-gkb",
+        "title": "Морг ГКБ №52",
+        "url": "https://mosritual.net/morgi/morg-52-gkb/",
+        "thumb": "",
+        "minutes": 24.0,
+        "km": 14.4,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "morg-tushino",
+        "title": "Морг Тушино",
+        "url": "https://mosritual.net/morgi/morg-tushino/",
+        "thumb": "",
+        "minutes": 20.0,
+        "km": 11.2,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ]
+  },
+  "nikolo-arhangelskiy-krematoriy": {
+    "cemeteries": [
+      {
+        "slug": "nikolo-arkhangelskoe-kladbishhe",
+        "title": "Николо-Архангельское кладбище",
+        "url": "https://mosritual.net/cemeteries/nikolo-arkhangelskoe-kladbishhe/",
+        "thumb": "",
+        "minutes": 4.0,
+        "km": 1.6,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "novokosinskoe-kladbishhe",
+        "title": "Новокосинское кладбище",
+        "url": "https://mosritual.net/cemeteries/novokosinskoe-kladbishhe/",
+        "thumb": "",
+        "minutes": 18.0,
+        "km": 9.4,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "perepechinskoe-centralnaya-territoriya-kladbishhe",
+        "title": "Перепечинское кладбище",
+        "url": "https://mosritual.net/cemeteries/perepechinskoe-centralnaya-territoriya-kladbishhe/",
+        "thumb": "",
+        "minutes": 47.0,
+        "km": 40.8,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ],
+    "temples": [
+      {
+        "slug": "hram-vseh-svyatyh-v-novokosino",
+        "title": "Храм Всех Святых в Новокосино",
+        "url": "https://mosritual.net/khramy/hram-vseh-svyatyh-v-novokosino/",
+        "thumb": "",
+        "minutes": 16.0,
+        "km": 8.3,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "hram-rozhdestva-hristova-v-izmaylovo",
+        "title": "Храм Рождества Христова в Измайлово",
+        "url": "https://mosritual.net/khramy/hram-rozhdestva-hristova-v-izmaylovo/",
+        "thumb": "",
+        "minutes": 24.0,
+        "km": 14.1,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "hram-ikony-bozhiej-materi-vyhino",
+        "title": "Храм иконы Божией Матери в Выхино",
+        "url": "https://mosritual.net/khramy/hram-ikony-bozhiej-materi-vyhino/",
+        "thumb": "",
+        "minutes": 29.0,
+        "km": 17.9,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ],
+    "morgues": [
+      {
+        "slug": "morg-balashiha",
+        "title": "Морг Балашиха",
+        "url": "https://mosritual.net/morgi/morg-balashiha/",
+        "thumb": "",
+        "minutes": 14.0,
+        "km": 7.1,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "morg-gkb-15",
+        "title": "Морг ГКБ №15",
+        "url": "https://mosritual.net/morgi/morg-gkb-15/",
+        "thumb": "",
+        "minutes": 22.0,
+        "km": 12.8,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      },
+      {
+        "slug": "morg-lyubertsy",
+        "title": "Морг Люберцы",
+        "url": "https://mosritual.net/morgi/morg-lyubertsy/",
+        "thumb": "",
+        "minutes": 31.0,
+        "km": 18.7,
+        "source": "yandex-route-manual",
+        "last_verified_at": "2026-03-02"
+      }
+    ]
+  }
+}

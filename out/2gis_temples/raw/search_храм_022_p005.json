@@ -1,0 +1,1132 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "6193085142841426",
+          "components": [
+            {
+              "number": "84",
+              "street": "Летово село",
+              "type": "street_number"
+            }
+          ]
+        },
+        "address_name": "Летово село, 84",
+        "building_name": "Церковь Космы и Дамиана",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Летово (Истобниковское СП, Рыбновский район), Летово село, 84",
+        "full_name": "Летово, Церковь Космы и Дамиана",
+        "id": "6192977768865187",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.524568 54.688151,39.518935 54.794149)"
+                ],
+                "points": [
+                  "POINT(39.518934632656624 54.794149282111427)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.518782 54.794133,39.518935 54.794149)"
+                ]
+              },
+              "id": "6193493164693873",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ]
+        },
+        "name": "Церковь Космы и Дамиана",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358669729",
+          "name": "Церковь Космы и Дамиана",
+          "primary": "Церковь Космы и Дамиана"
+        },
+        "point": {
+          "lat": 54.794181,
+          "lon": 39.519204
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142840039",
+          "components": [
+            {
+              "number": "1 к3",
+              "street": "Монастырская улица",
+              "street_id": "70030076222165887",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391132"
+        },
+        "address_name": "Монастырская улица, 1 к3",
+        "building_name": "Церковь в честь Тихвинской Иконы Божьей Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Пощупово (Пощуповское СП, Рыбновский район), Монастырская улица, 1 к3",
+        "full_name": "Пощупово, Церковь в честь Тихвинской Иконы Божьей Матери",
+        "id": "6192977769008916",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076445582761",
+              "name": "Малая колокольня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.866906 54.289542,39.716018 54.817755)"
+                ],
+                "points": [
+                  "POINT(39.716017909301705 54.817755063163929)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.715912 54.817689,39.716018 54.817755)"
+                ]
+              },
+              "id": "6193493193929469",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076137595168"
+            },
+            {
+              "id": "70030077120127458"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 210,
+              "id": "70030077105312029",
+              "name": "с. Пощупово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Николо-Тихвинский соборный храм",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358692319",
+          "name": "Николо-Тихвинский соборный храм",
+          "primary": "Николо-Тихвинский соборный храм"
+        },
+        "point": {
+          "lat": 54.817793,
+          "lon": 39.716167
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142829730",
+          "components": [
+            {
+              "number": "1 к1",
+              "street": "Монастырская улица",
+              "street_id": "70030076222165887",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391132"
+        },
+        "address_name": "Монастырская улица, 1 к1",
+        "building_name": "Храм иконы Божьей Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Пощупово (Пощуповское СП, Рыбновский район), Монастырская улица, 1 к1",
+        "full_name": "Пощупово, Храм иконы Божьей Матери",
+        "id": "6192977769008918",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в середине XVII в.",
+              "id": "70030076217587740",
+              "name": "Палаты игумена",
+              "subtype_name": "интересное здание"
+            },
+            {
+              "dates": "Конец XIX в.",
+              "id": "70030076217587912",
+              "name": "Братский корпус",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.679275 55.083845,39.715357 54.817645)"
+                ],
+                "points": [
+                  "POINT(39.715356928915654 54.817644777077987)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.715497 54.817684,39.715357 54.817645)"
+                ]
+              },
+              "id": "6193493164693962",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076137595168"
+            },
+            {
+              "id": "70030077120127458"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 200,
+              "id": "70030077105312029",
+              "name": "с. Пощупово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм иконы Божьей Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358692321",
+          "name": "Храм иконы Божьей Матери",
+          "primary": "Храм иконы Божьей Матери"
+        },
+        "point": {
+          "lat": 54.817491,
+          "lon": 39.715303
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142829730",
+          "components": [
+            {
+              "number": "1 к1",
+              "street": "Монастырская улица",
+              "street_id": "70030076222165887",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391132"
+        },
+        "address_name": "Монастырская улица, 1 к1",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Пощупово (Пощуповское СП, Рыбновский район), Монастырская улица, 1 к1",
+        "id": "6192977769008939",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.679275 55.083845,39.715357 54.817645)"
+                ],
+                "points": [
+                  "POINT(39.715356928915654 54.817644777077987)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.715497 54.817684,39.715357 54.817645)"
+                ]
+              },
+              "id": "6193493164693962",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076137595168"
+            },
+            {
+              "id": "70030077120127458"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 200,
+              "id": "70030077105312029",
+              "name": "с. Пощупово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Успенский собор, с. Пощупово",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358692332",
+          "name": "Успенский собор, с. Пощупово",
+          "primary": "Успенский собор"
+        },
+        "point": {
+          "lat": 54.817641,
+          "lon": 39.715343
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085185702475",
+          "components": [
+            {
+              "number": "12а",
+              "street": "Баграмово деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391121"
+        },
+        "address_name": "Баграмово деревня, 12а",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Баграмово (Баграмовское СП, Рыбновский район), Баграмово деревня, 12а",
+        "full_name": "Баграмово, Баграмово деревня, 12а",
+        "id": "70000001006737775",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.454462 54.723185,39.454462 54.723185)"
+                ],
+                "points": [
+                  "POINT(39.45446155656856 54.723185208559016)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.454306 54.723185,39.454462 54.723185)"
+                ]
+              },
+              "id": "70030076502109526",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076289306741"
+            },
+            {
+              "id": "70030076289306739"
+            },
+            {
+              "id": "70030076289306752"
+            },
+            {
+              "id": "70030076289306743"
+            },
+            {
+              "id": "70030076289306750"
+            },
+            {
+              "id": "70030076289306745"
+            },
+            {
+              "id": "70030076289306754"
+            },
+            {
+              "id": "70030076289306735"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 390,
+              "id": "6193235466650010",
+              "name": "д. Баграмово",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Святителя Спиридона Тримифунтского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001006737776",
+          "name": "Храм Святителя Спиридона Тримифунтского",
+          "primary": "Храм Святителя Спиридона Тримифунтского"
+        },
+        "point": {
+          "lat": 54.723253,
+          "lon": 39.454738
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142821992",
+          "components": [
+            {
+              "number": "19Б",
+              "street": "Центральная улица",
+              "street_id": "6193188222009586",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "390535"
+        },
+        "address_name": "Центральная улица, 19Б",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тюшево (Тюшевское СП, Рязанский район), Центральная улица, 19Б",
+        "full_name": "Тюшево, Центральная улица, 19Б",
+        "id": "70000001024100140",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.547685 54.623452,39.549031 54.675329)"
+                ],
+                "points": [
+                  "POINT(39.549031248946591 54.675328761964749)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.549186 54.675321,39.549031 54.675329)"
+                ]
+              },
+              "id": "6193493207658890",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076167129963"
+            },
+            {
+              "id": "70030076289306766"
+            },
+            {
+              "id": "70030076640652128"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 450,
+              "id": "6193235466650029",
+              "name": "с/х Рязанский",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Илии пророка, с. Тюшево",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001024100139",
+          "name": "Храм Илии пророка, с. Тюшево",
+          "primary": "Храм Илии пророка"
+        },
+        "point": {
+          "lat": 54.675336,
+          "lon": 39.548939
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076172356192",
+          "components": [
+            {
+              "number": "3Б",
+              "street": "Берёзовая улица",
+              "street_id": "6193188222013386",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391111"
+        },
+        "address_name": "Берёзовая улица, 3Б",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рыбное (Рыбновское СП, Рыбновский район), Берёзовая улица, 3Б",
+        "full_name": "Рыбное, Берёзовая улица, 3Б",
+        "id": "70000001030279829",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.457016 53.714484,39.50696 54.713236)"
+                ],
+                "points": [
+                  "POINT(39.506960000087794 54.71323642598901)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.506956 54.713147,39.50696 54.713236)"
+                ]
+              },
+              "id": "70030076323679890",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076270065236"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 650,
+              "id": "6193235466649999",
+              "name": "Школа",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм иконы Божией Матери Скоропослушницы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001030279828",
+          "name": "Храм иконы Божией Матери Скоропослушницы",
+          "primary": "Храм иконы Божией Матери Скоропослушницы"
+        },
+        "point": {
+          "lat": 54.713327,
+          "lon": 39.506945
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076306688858",
+          "components": [
+            {
+              "number": "99",
+              "street": "Сельцы село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391101"
+        },
+        "address_name": "Сельцы село, 99",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Сельцы (Селецкое СП, Рыбновский район), Сельцы село, 99",
+        "full_name": "Сельцы, Сельцы село, 99",
+        "id": "70000001075218869",
+        "name": "Церковь Покрова Пресвятой Богородицы с приделами Петропавловским и Космодамианским",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001075218868",
+          "name": "Церковь Покрова Пресвятой Богородицы с приделами Петропавловским и Космодамианским",
+          "primary": "Церковь Покрова Пресвятой Богородицы с приделами Петропавловским и Космодамианским"
+        },
+        "point": {
+          "lat": 54.907106,
+          "lon": 39.519162
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076198844398",
+          "components": [
+            {
+              "number": "16",
+              "street": "площадь Революции",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140600"
+        },
+        "address_name": "площадь Революции, 16",
+        "building_name": "Церковь Троицы Живоначальной",
+        "flags": {
+          "photos": true,
+          "temporary_closed": "unknown"
+        },
+        "full_address_name": "Зарайск (Зарайск муниципальный округ), площадь Революции, 16",
+        "full_name": "Зарайск, Церковь Троицы Живоначальной",
+        "id": "70000001050649066",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1776-1788 гг.",
+              "description": "<p>Троицкая церковь&nbsp;&mdash; каменный храм построенный на&nbsp;месте деревянной церкви бывшего Троицкого Круглого монастыря.</p>",
+              "id": "70030076316588764",
+              "name": "Троицкая церковь",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.101228 55.732902,38.876008 54.758595)"
+                ],
+                "points": [
+                  "POINT(38.87600768886643 54.7585945488362)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.876028 54.758684,38.876008 54.758595)"
+                ]
+              },
+              "id": "70030076316588998",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076310531604"
+            },
+            {
+              "id": "70030076316564290"
+            },
+            {
+              "id": "70030076310531423"
+            },
+            {
+              "id": "70030076473075916"
+            },
+            {
+              "id": "70030077117484523"
+            },
+            {
+              "id": "70030076310531447"
+            },
+            {
+              "id": "70030076958639974"
+            },
+            {
+              "id": "70030076309498645"
+            },
+            {
+              "id": "70030077114347827"
+            },
+            {
+              "id": "70030076959198217"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 220,
+              "id": "70030076568958215",
+              "name": "Автовокзал Зарайск · перрон 4",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Троицы Живоначальной",
+        "org": {
+          "branch_count": 6,
+          "id": "70000001059686939",
+          "name": "Церковь Троицы Живоначальной",
+          "primary": "Церковь Троицы Живоначальной"
+        },
+        "point": {
+          "lat": 54.758542,
+          "lon": 38.876168
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 49
+  }
+}

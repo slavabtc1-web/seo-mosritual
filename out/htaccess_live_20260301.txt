@@ -1,0 +1,855 @@
+
+# BEGIN All In One WP Security
+#AIOWPS_BLOCK_WP_FILE_ACCESS_START
+<Files license.txt>
+<IfModule mod_authz_core.c>
+Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+Order deny,allow
+Deny from all
+</IfModule>
+</Files>
+<Files wp-config-sample.php>
+<IfModule mod_authz_core.c>
+Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+Order deny,allow
+Deny from all
+</IfModule>
+</Files>
+<Files readme.html>
+<IfModule mod_authz_core.c>
+Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+Order deny,allow
+Deny from all
+</IfModule>
+</Files>
+#AIOWPS_BLOCK_WP_FILE_ACCESS_END
+#AIOWPS_DEBUG_LOG_BLOCK_HTACCESS_RULES_START
+<Files debug.log>
+<IfModule mod_authz_core.c>
+Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+Order deny,allow
+Deny from all
+</IfModule>
+</Files>
+#AIOWPS_DEBUG_LOG_BLOCK_HTACCESS_RULES_END
+#AIOWPS_DISABLE_INDEX_VIEWS_START
+Options -Indexes
+#AIOWPS_DISABLE_INDEX_VIEWS_END
+#AIOWPS_PREVENT_IMAGE_HOTLINKS_START
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_REFERER} !^$
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteCond %{REQUEST_FILENAME} \.(gif|jpe?g?|png)$ [NC]
+RewriteCond %{HTTP_REFERER} !^http(s)?://mosritual\.net [NC]
+RewriteRule \.(gif|jpe?g?|png)$ - [F,NC,L]
+</IfModule>
+#AIOWPS_PREVENT_IMAGE_HOTLINKS_END
+# END All In One WP Security
+
+# BEGIN WP Rocket v3.15.9
+# Use UTF-8 encoding for anything served text/plain or text/html
+AddDefaultCharset UTF-8
+# Force UTF-8 for a number of file formats
+<IfModule mod_mime.c>
+AddCharset UTF-8 .atom .css .js .json .rss .vtt .xml
+</IfModule>
+
+# FileETag None is not enough for every server.
+<IfModule mod_headers.c>
+Header unset ETag
+</IfModule>
+
+# Since we’re sending far-future expires, we don’t need ETags for static content.
+# developer.yahoo.com/performance/rules.html#etags
+FileETag None
+
+<IfModule mod_alias.c>
+<FilesMatch "\.(html|htm|rtf|rtx|txt|xsd|xsl|xml)$">
+<IfModule mod_headers.c>
+Header set X-Powered-By "WP Rocket/3.15.9"
+Header unset Pragma
+Header append Cache-Control "public"
+Header unset Last-Modified
+</IfModule>
+</FilesMatch>
+
+<FilesMatch "\.(css|htc|js|asf|asx|wax|wmv|wmx|avi|bmp|class|divx|doc|docx|eot|exe|gif|gz|gzip|ico|jpg|jpeg|jpe|json|mdb|mid|midi|mov|qt|mp3|m4a|mp4|m4v|mpeg|mpg|mpe|mpp|otf|odb|odc|odf|odg|odp|ods|odt|ogg|pdf|png|pot|pps|ppt|pptx|ra|ram|svg|svgz|swf|tar|tif|tiff|ttf|ttc|wav|wma|wri|xla|xls|xlsx|xlt|xlw|zip)$">
+<IfModule mod_headers.c>
+Header unset Pragma
+Header append Cache-Control "public"
+</IfModule>
+</FilesMatch>
+</IfModule>
+
+<IfModule mod_mime.c>
+AddType image/avif                                  avif
+AddType image/avif-sequence                         avifs
+</IfModule>
+# Expires headers (for better cache control)
+<IfModule mod_expires.c>
+ExpiresActive on
+ExpiresDefault                              "access plus 1 month"
+# cache.appcache needs re-requests in FF 3.6 (thanks Remy ~Introducing HTML5)
+ExpiresByType text/cache-manifest           "access plus 0 seconds"
+# Your document html
+ExpiresByType text/html                     "access plus 0 seconds"
+# Data
+ExpiresByType text/xml                      "access plus 0 seconds"
+ExpiresByType application/xml               "access plus 0 seconds"
+ExpiresByType application/json              "access plus 0 seconds"
+# Feed
+ExpiresByType application/rss+xml           "access plus 1 hour"
+ExpiresByType application/atom+xml          "access plus 1 hour"
+# Favicon (cannot be renamed)
+ExpiresByType image/x-icon                  "access plus 1 week"
+# Media: images, video, audio
+ExpiresByType image/gif                     "access plus 4 months"
+ExpiresByType image/png                     "access plus 4 months"
+ExpiresByType image/jpeg                    "access plus 4 months"
+ExpiresByType image/webp                    "access plus 4 months"
+ExpiresByType video/ogg                     "access plus 4 months"
+ExpiresByType audio/ogg                     "access plus 4 months"
+ExpiresByType video/mp4                     "access plus 4 months"
+ExpiresByType video/webm                    "access plus 4 months"
+ExpiresByType image/avif                    "access plus 4 months"
+ExpiresByType image/avif-sequence           "access plus 4 months"
+# HTC files  (css3pie)
+ExpiresByType text/x-component              "access plus 1 month"
+# Webfonts
+ExpiresByType font/ttf                      "access plus 4 months"
+ExpiresByType font/otf                      "access plus 4 months"
+ExpiresByType font/woff                     "access plus 4 months"
+ExpiresByType font/woff2                    "access plus 4 months"
+ExpiresByType image/svg+xml                 "access plus 4 months"
+ExpiresByType application/vnd.ms-fontobject "access plus 1 month"
+# CSS and JavaScript
+ExpiresByType text/css                      "access plus 1 year"
+ExpiresByType application/javascript        "access plus 1 year"
+</IfModule>
+# Gzip compression
+<IfModule mod_deflate.c>
+# Active compression
+SetOutputFilter DEFLATE
+# Force deflate for mangled headers
+<IfModule mod_setenvif.c>
+<IfModule mod_headers.c>
+SetEnvIfNoCase ^(Accept-EncodXng|X-cept-Encoding|X{15}|~{15}|-{15})$ ^((gzip|deflate)\s*,?\s*)+|[X~-]{4,13}$ HAVE_Accept-Encoding
+RequestHeader append Accept-Encoding "gzip,deflate" env=HAVE_Accept-Encoding
+# Don’t compress images and other uncompressible content
+SetEnvIfNoCase Request_URI \
+\.(?:gif|jpe?g|png|rar|zip|exe|flv|mov|wma|mp3|avi|swf|mp?g|mp4|webm|webp|pdf)$ no-gzip dont-vary
+</IfModule>
+</IfModule>
+
+# Compress all output labeled with one of the following MIME-types
+<IfModule mod_filter.c>
+AddOutputFilterByType DEFLATE application/atom+xml \
+application/javascript \
+application/json \
+application/rss+xml \
+application/vnd.ms-fontobject \
+application/x-font-ttf \
+application/xhtml+xml \
+application/xml \
+font/opentype \
+image/svg+xml \
+image/x-icon \
+text/css \
+text/html \
+text/plain \
+text/x-component \
+text/xml
+</IfModule>
+<IfModule mod_headers.c>
+Header append Vary: Accept-Encoding
+</IfModule>
+</IfModule>
+
+<IfModule mod_mime.c>
+AddType text/html .html_gzip
+AddEncoding gzip .html_gzip
+</IfModule>
+<IfModule mod_setenvif.c>
+SetEnvIfNoCase Request_URI \.html_gzip$ no-gzip
+</IfModule>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+RewriteCond %{HTTPS} on [OR]
+RewriteCond %{SERVER_PORT} ^443$ [OR]
+RewriteCond %{HTTP:X-Forwarded-Proto} https
+RewriteRule .* - [E=WPR_SSL:-https]
+RewriteCond %{HTTP:Accept-Encoding} gzip
+RewriteRule .* - [E=WPR_ENC:_gzip]
+RewriteCond %{REQUEST_METHOD} GET
+RewriteCond %{QUERY_STRING} =""
+RewriteCond %{HTTP:Cookie} !(wordpress_logged_in_.+|wp-postpass_|wptouch_switch_toggle|comment_author_|comment_author_email_) [NC]
+RewriteCond %{REQUEST_URI} !^(/(.*)sitemap(.*).xml/|/(.*)sitemap.xsl/|/(?:.+/)?feed(?:/(?:.+/?)?)?$|/(?:.+/)?embed/|/checkout/??(.*)|/cart/?|/my-account/??(.*)|/wc-api/v(.*)|/(index.php/)?(.*)wp-json(/.*|$))$ [NC]
+RewriteCond %{HTTP_USER_AGENT} !^(facebookexternalhit|WhatsApp).* [NC]
+RewriteCond "%{DOCUMENT_ROOT}/wp-content/cache/wp-rocket/%{HTTP_HOST}%{REQUEST_URI}/index%{ENV:WPR_SSL}%{ENV:WPR_WEBP}.html%{ENV:WPR_ENC}" -f
+RewriteRule .* "/wp-content/cache/wp-rocket/%{HTTP_HOST}%{REQUEST_URI}/index%{ENV:WPR_SSL}%{ENV:WPR_WEBP}.html%{ENV:WPR_ENC}" [L]
+</IfModule>
+# END WP Rocket
+
+# This file was updated by Duplicator on 2023-11-10 13:01:47.
+# See the original_files_ folder for the original source_site_htaccess file.
+# BEGIN WordPress
+# Директивы (строки) между `BEGIN WordPress` и `END WordPress`
+# созданы автоматически и подлежат изменению только через фильтры WordPress.
+# Сделанные вручную изменения между этими маркерами будут перезаписаны.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>
+
+# END WordPress
+# BEGIN WPvivid Rewrite Rule for Webp
+# Директивы (строки) между `BEGIN WPvivid Rewrite Rule for Webp` и `END WPvivid Rewrite Rule for Webp`
+# созданы автоматически и подлежат изменению только через фильтры WordPress.
+# Сделанные вручную изменения между этими маркерами будут перезаписаны.
+
+# END WPvivid Rewrite Rule for Webp
+
+# Begin AIOWPSEC Firewall
+<IfModule mod_php5.c>
+php_value auto_prepend_file '/home/s/slavab1j/mosritual.net/public_html/aios-bootstrap.php'
+</IfModule>
+<IfModule mod_php7.c>
+php_value auto_prepend_file '/home/s/slavab1j/mosritual.net/public_html/aios-bootstrap.php'
+</IfModule>
+<IfModule mod_php.c>
+php_value auto_prepend_file '/home/s/slavab1j/mosritual.net/public_html/aios-bootstrap.php'
+</IfModule>
+# End AIOWPSEC Firewall
+
+
+# Extra Security Headers
+<IfModule mod_headers.c>
+Header set X-XSS-Protection "1; mode=block"
+Header always append X-Frame-Options SAMEORIGIN
+Header set X-Content-Type-Options nosniff
+Header set Strict-Transport-Security "max-age=31536000; includeSubDomains;"
+Header set Referrer-Policy "no-referrer-when-downgrade"
+Header always set Permissions-Policy "geolocation=(), midi=(),sync-xhr=(),accelerometer=(), gyroscope=(), magnetometer=(), camera=(), fullscreen=(self)"
+Header always unset X-Powered-By
+Header always unset server
+Header unset X-Powered-By
+Header unset server
+Header append Vary "Accept-Encoding, User-Agent, Referer"
+</IfModule>
+# Extra Security Headers End
+
+
+# BEGIN Hide My Links
+<IfModule mod_setenvif.c>
+	BrowserMatchNoCase "SemrushBot" hml_agent
+	BrowserMatchNoCase "AhrefsBot" hml_agent
+	BrowserMatchNoCase "MJ12bot" hml_agent
+	BrowserMatchNoCase "grub-client" hml_agent
+	BrowserMatchNoCase "grub" hml_agent
+	BrowserMatchNoCase "looksmart" hml_agent
+	BrowserMatchNoCase "b2w/0.1" hml_agent
+	BrowserMatchNoCase "Python-urllib" hml_agent
+	BrowserMatchNoCase "URL_Spider_Pro" hml_agent
+	BrowserMatchNoCase "EmailCollector" hml_agent
+	BrowserMatchNoCase "EmailSiphon" hml_agent
+	BrowserMatchNoCase "EmailWolf" hml_agent
+	BrowserMatchNoCase "Riddler" hml_agent
+	BrowserMatchNoCase "aiHitBot" hml_agent
+	BrowserMatchNoCase "trovitBot" hml_agent
+	BrowserMatchNoCase "Detectify" hml_agent
+	BrowserMatchNoCase "BLEXBot" hml_agent
+	BrowserMatchNoCase "LinkpadBot" hml_agent
+	BrowserMatchNoCase "dotbot" hml_agent
+	BrowserMatchNoCase "FlipboardProxy" hml_agent
+	BrowserMatchNoCase "Twice" hml_agent
+	BrowserMatchNoCase "Voil" hml_agent
+	BrowserMatchNoCase "libw" hml_agent
+	BrowserMatchNoCase "Java" hml_agent
+	BrowserMatchNoCase "Sogou" hml_agent
+	BrowserMatchNoCase "psbot" hml_agent
+	BrowserMatchNoCase "ajSitemap" hml_agent
+	BrowserMatchNoCase "Rankivabot" hml_agent
+	BrowserMatchNoCase "DBLBot" hml_agent
+	BrowserMatchNoCase "MJ1" hml_agent
+	BrowserMatchNoCase "ask" hml_agent
+	BrowserMatchNoCase "rogerbot" hml_agent
+	BrowserMatchNoCase "exabot" hml_agent
+	BrowserMatchNoCase "xenu" hml_agent
+	BrowserMatchNoCase "MegaIndex\.ru/2\.0" hml_agent
+	BrowserMatchNoCase "ia_archiver" hml_agent
+	BrowserMatchNoCase "ia_archiver/1.6" hml_agent
+	BrowserMatchNoCase "Baiduspider" hml_agent
+	BrowserMatchNoCase "archive\.org_bot" hml_agent
+	BrowserMatchNoCase "spbot" hml_agent
+	BrowserMatchNoCase "Serpstatbot" hml_agent
+	BrowserMatchNoCase "boitho" hml_agent
+	BrowserMatchNoCase "Slurp" hml_agent
+	BrowserMatchNoCase "360Spider" hml_agent
+	BrowserMatchNoCase "404checker" hml_agent
+	BrowserMatchNoCase "404enemy" hml_agent
+	BrowserMatchNoCase "80legs" hml_agent
+	BrowserMatchNoCase "Abonti" hml_agent
+	BrowserMatchNoCase "Aboundex" hml_agent
+	BrowserMatchNoCase "Aboundexbot" hml_agent
+	BrowserMatchNoCase "Acunetix" hml_agent
+	BrowserMatchNoCase "ADmantX" hml_agent
+	BrowserMatchNoCase "AfD-Verbotsverfahren" hml_agent
+	BrowserMatchNoCase "AIBOT" hml_agent
+	BrowserMatchNoCase "Aipbot" hml_agent
+	BrowserMatchNoCase "Alexibot" hml_agent
+	BrowserMatchNoCase "Alligator" hml_agent
+	BrowserMatchNoCase "AllSubmitter" hml_agent
+	BrowserMatchNoCase "AlphaBot" hml_agent
+	BrowserMatchNoCase "Anarchie" hml_agent
+	BrowserMatchNoCase "Apexoo" hml_agent
+	BrowserMatchNoCase "archive.org_bot" hml_agent
+	BrowserMatchNoCase "arquivo.pt" hml_agent
+	BrowserMatchNoCase "arquivo-web-crawler" hml_agent
+	BrowserMatchNoCase "ASPSeek" hml_agent
+	BrowserMatchNoCase "Asterias" hml_agent
+	BrowserMatchNoCase "Attach" hml_agent
+	BrowserMatchNoCase "autoemailspider" hml_agent
+	BrowserMatchNoCase "AwarioRssBot" hml_agent
+	BrowserMatchNoCase "AwarioSmartBot" hml_agent
+	BrowserMatchNoCase "BackDoorBot" hml_agent
+	BrowserMatchNoCase "Backlink-Ceck" hml_agent
+	BrowserMatchNoCase "backlink-check" hml_agent
+	BrowserMatchNoCase "BacklinkCrawler" hml_agent
+	BrowserMatchNoCase "BackStreet" hml_agent
+	BrowserMatchNoCase "BackWeb" hml_agent
+	BrowserMatchNoCase "Badass" hml_agent
+	BrowserMatchNoCase "Bandit" hml_agent
+	BrowserMatchNoCase "Barkrowler" hml_agent
+	BrowserMatchNoCase "BatchFTP" hml_agent
+	BrowserMatchNoCase "Battleztar\ Bazinga" hml_agent
+	BrowserMatchNoCase "BBBike" hml_agent
+	BrowserMatchNoCase "BDCbot" hml_agent
+	BrowserMatchNoCase "BDFetch" hml_agent
+	BrowserMatchNoCase "BetaBot" hml_agent
+	BrowserMatchNoCase "Bigfoot" hml_agent
+	BrowserMatchNoCase "Bitacle" hml_agent
+	BrowserMatchNoCase "Blackboard" hml_agent
+	BrowserMatchNoCase "Black\ Hole" hml_agent
+	BrowserMatchNoCase "BlackWidow" hml_agent
+	BrowserMatchNoCase "Blow" hml_agent
+	BrowserMatchNoCase "BlowFish" hml_agent
+	BrowserMatchNoCase "Boardreader" hml_agent
+	BrowserMatchNoCase "Bolt" hml_agent
+	BrowserMatchNoCase "BotALot" hml_agent
+	BrowserMatchNoCase "Brandprotect" hml_agent
+	BrowserMatchNoCase "Brandwatch" hml_agent
+	BrowserMatchNoCase "Buddy" hml_agent
+	BrowserMatchNoCase "BuiltBotTough" hml_agent
+	BrowserMatchNoCase "BuiltWith" hml_agent
+	BrowserMatchNoCase "Bullseye" hml_agent
+	BrowserMatchNoCase "BunnySlippers" hml_agent
+	BrowserMatchNoCase "BuzzSumo" hml_agent
+	BrowserMatchNoCase "Calculon" hml_agent
+	BrowserMatchNoCase "CATExplorador" hml_agent
+	BrowserMatchNoCase "CazoodleBot" hml_agent
+	BrowserMatchNoCase "CCBot" hml_agent
+	BrowserMatchNoCase "Cegbfeieh" hml_agent
+	BrowserMatchNoCase "CheeseBot" hml_agent
+	BrowserMatchNoCase "CherryPicker" hml_agent
+	BrowserMatchNoCase "CheTeam" hml_agent
+	BrowserMatchNoCase "ChinaClaw" hml_agent
+	BrowserMatchNoCase "Chlooe" hml_agent
+	BrowserMatchNoCase "Claritybot" hml_agent
+	BrowserMatchNoCase "Cliqzbot" hml_agent
+	BrowserMatchNoCase "Cloud\ mapping" hml_agent
+	BrowserMatchNoCase "coccocbot-web" hml_agent
+	BrowserMatchNoCase "Cogentbot" hml_agent
+	BrowserMatchNoCase "cognitiveseo" hml_agent
+	BrowserMatchNoCase "Collector" hml_agent
+	BrowserMatchNoCase "com.plumanalytics" hml_agent
+	BrowserMatchNoCase "Copier" hml_agent
+	BrowserMatchNoCase "CopyRightCheck" hml_agent
+	BrowserMatchNoCase "Copyscape" hml_agent
+	BrowserMatchNoCase "Cosmos" hml_agent
+	BrowserMatchNoCase "Craftbot" hml_agent
+	BrowserMatchNoCase "crawler4j" hml_agent
+	BrowserMatchNoCase "crawler.feedback" hml_agent
+	BrowserMatchNoCase "crawl.sogou.com" hml_agent
+	BrowserMatchNoCase "CrazyWebCrawler" hml_agent
+	BrowserMatchNoCase "Crescent" hml_agent
+	BrowserMatchNoCase "CrunchBot" hml_agent
+	BrowserMatchNoCase "CSHttp" hml_agent
+	BrowserMatchNoCase "Curious" hml_agent
+	BrowserMatchNoCase "Custo" hml_agent
+	BrowserMatchNoCase "DatabaseDriverMysqli" hml_agent
+	BrowserMatchNoCase "DataCha0s" hml_agent
+	BrowserMatchNoCase "demandbase-bot" hml_agent
+	BrowserMatchNoCase "Demon" hml_agent
+	BrowserMatchNoCase "Deusu" hml_agent
+	BrowserMatchNoCase "Devil" hml_agent
+	BrowserMatchNoCase "Digincore" hml_agent
+	BrowserMatchNoCase "DigitalPebble" hml_agent
+	BrowserMatchNoCase "DIIbot" hml_agent
+	BrowserMatchNoCase "Dirbuster" hml_agent
+	BrowserMatchNoCase "Disco" hml_agent
+	BrowserMatchNoCase "Discobot" hml_agent
+	BrowserMatchNoCase "Discoverybot" hml_agent
+	BrowserMatchNoCase "Dispatch" hml_agent
+	BrowserMatchNoCase "DittoSpyder" hml_agent
+	BrowserMatchNoCase "DnyzBot" hml_agent
+	BrowserMatchNoCase "DomainAppender" hml_agent
+	BrowserMatchNoCase "DomainCrawler" hml_agent
+	BrowserMatchNoCase "DomainSigmaCrawler" hml_agent
+	BrowserMatchNoCase "DomainStatsBot" hml_agent
+	BrowserMatchNoCase "Download\ Wonder" hml_agent
+	BrowserMatchNoCase "Dragonfly" hml_agent
+	BrowserMatchNoCase "Drip" hml_agent
+	BrowserMatchNoCase "DSearch" hml_agent
+	BrowserMatchNoCase "DTS\ Agent" hml_agent
+	BrowserMatchNoCase "EasyDL" hml_agent
+	BrowserMatchNoCase "Ebingbong" hml_agent
+	BrowserMatchNoCase "eCatch" hml_agent
+	BrowserMatchNoCase "ECCP/1.0" hml_agent
+	BrowserMatchNoCase "Ecxi" hml_agent
+	BrowserMatchNoCase "EirGrabber" hml_agent
+	BrowserMatchNoCase "EMail\ Siphon" hml_agent
+	BrowserMatchNoCase "EMail\ Wolf" hml_agent
+	BrowserMatchNoCase "EroCrawler" hml_agent
+	BrowserMatchNoCase "evc-batch" hml_agent
+	BrowserMatchNoCase "Evil" hml_agent
+	BrowserMatchNoCase "Express\ WebPictures" hml_agent
+	BrowserMatchNoCase "ExtLinksBot" hml_agent
+	BrowserMatchNoCase "Extractor" hml_agent
+	BrowserMatchNoCase "ExtractorPro" hml_agent
+	BrowserMatchNoCase "Extreme\ Picture\ Finder" hml_agent
+	BrowserMatchNoCase "EyeNetIE" hml_agent
+	BrowserMatchNoCase "Ezooms" hml_agent
+	BrowserMatchNoCase "facebookscraper" hml_agent
+	BrowserMatchNoCase "FDM" hml_agent
+	BrowserMatchNoCase "FemtosearchBot" hml_agent
+	BrowserMatchNoCase "FHscan" hml_agent
+	BrowserMatchNoCase "Fimap" hml_agent
+	BrowserMatchNoCase "Firefox/7.0" hml_agent
+	BrowserMatchNoCase "FlashGet" hml_agent
+	BrowserMatchNoCase "Flunky" hml_agent
+	BrowserMatchNoCase "Foobot" hml_agent
+	BrowserMatchNoCase "Freeuploader" hml_agent
+	BrowserMatchNoCase "FrontPage" hml_agent
+	BrowserMatchNoCase "FyberSpider" hml_agent
+	BrowserMatchNoCase "Fyrebot" hml_agent
+	BrowserMatchNoCase "GalaxyBot" hml_agent
+	BrowserMatchNoCase "Genieo" hml_agent
+	BrowserMatchNoCase "GermCrawler" hml_agent
+	BrowserMatchNoCase "Getintent" hml_agent
+	BrowserMatchNoCase "GetRight" hml_agent
+	BrowserMatchNoCase "GetWeb" hml_agent
+	BrowserMatchNoCase "Gigablast" hml_agent
+	BrowserMatchNoCase "Gigabot" hml_agent
+	BrowserMatchNoCase "G-i-g-a-b-o-t" hml_agent
+	BrowserMatchNoCase "Go-Ahead-Got-It" hml_agent
+	BrowserMatchNoCase "Gotit" hml_agent
+	BrowserMatchNoCase "GoZilla" hml_agent
+	BrowserMatchNoCase "Go!Zilla" hml_agent
+	BrowserMatchNoCase "Grabber" hml_agent
+	BrowserMatchNoCase "GrabNet" hml_agent
+	BrowserMatchNoCase "Grafula" hml_agent
+	BrowserMatchNoCase "GrapeFX" hml_agent
+	BrowserMatchNoCase "GrapeshotCrawler" hml_agent
+	BrowserMatchNoCase "GridBot" hml_agent
+	BrowserMatchNoCase "GT::WWW" hml_agent
+	BrowserMatchNoCase "Haansoft" hml_agent
+	BrowserMatchNoCase "HaosouSpider" hml_agent
+	BrowserMatchNoCase "Harvest" hml_agent
+	BrowserMatchNoCase "Havij" hml_agent
+	BrowserMatchNoCase "HEADMasterSEO" hml_agent
+	BrowserMatchNoCase "heritrix" hml_agent
+	BrowserMatchNoCase "Hloader" hml_agent
+	BrowserMatchNoCase "HMView" hml_agent
+	BrowserMatchNoCase "HTMLparser" hml_agent
+	BrowserMatchNoCase "HTTP::Lite" hml_agent
+	BrowserMatchNoCase "HTTrack" hml_agent
+	BrowserMatchNoCase "Humanlinks" hml_agent
+	BrowserMatchNoCase "HybridBot" hml_agent
+	BrowserMatchNoCase "Iblog" hml_agent
+	BrowserMatchNoCase "IDBot" hml_agent
+	BrowserMatchNoCase "Id-search" hml_agent
+	BrowserMatchNoCase "IlseBot" hml_agent
+	BrowserMatchNoCase "Image\ Fetch" hml_agent
+	BrowserMatchNoCase "Image\ Sucker" hml_agent
+	BrowserMatchNoCase "IndeedBot" hml_agent
+	BrowserMatchNoCase "Indy\ Library" hml_agent
+	BrowserMatchNoCase "InfoNaviRobot" hml_agent
+	BrowserMatchNoCase "InfoTekies" hml_agent
+	BrowserMatchNoCase "instabid" hml_agent
+	BrowserMatchNoCase "Intelliseek" hml_agent
+	BrowserMatchNoCase "InterGET" hml_agent
+	BrowserMatchNoCase "Internet\ Ninja" hml_agent
+	BrowserMatchNoCase "InternetSeer" hml_agent
+	BrowserMatchNoCase "internetVista\ monitor" hml_agent
+	BrowserMatchNoCase "ips-agent" hml_agent
+	BrowserMatchNoCase "Iria" hml_agent
+	BrowserMatchNoCase "IRLbot" hml_agent
+	BrowserMatchNoCase "Iskanie" hml_agent
+	BrowserMatchNoCase "IstellaBot" hml_agent
+	BrowserMatchNoCase "JamesBOT" hml_agent
+	BrowserMatchNoCase "Jbrofuzz" hml_agent
+	BrowserMatchNoCase "JennyBot" hml_agent
+	BrowserMatchNoCase "JetCar" hml_agent
+	BrowserMatchNoCase "Jetty" hml_agent
+	BrowserMatchNoCase "JikeSpider" hml_agent
+	BrowserMatchNoCase "JOC\ Web\ Spider" hml_agent
+	BrowserMatchNoCase "Joomla" hml_agent
+	BrowserMatchNoCase "Jorgee" hml_agent
+	BrowserMatchNoCase "JustView" hml_agent
+	BrowserMatchNoCase "Jyxobot" hml_agent
+	BrowserMatchNoCase "Kenjin\ Spider" hml_agent
+	BrowserMatchNoCase "Keyword\ Density" hml_agent
+	BrowserMatchNoCase "Kozmosbot" hml_agent
+	BrowserMatchNoCase "Lanshanbot" hml_agent
+	BrowserMatchNoCase "Larbin" hml_agent
+	BrowserMatchNoCase "LeechFTP" hml_agent
+	BrowserMatchNoCase "LeechGet" hml_agent
+	BrowserMatchNoCase "LexiBot" hml_agent
+	BrowserMatchNoCase "Lftp" hml_agent
+	BrowserMatchNoCase "LibWeb" hml_agent
+	BrowserMatchNoCase "Libwhisker" hml_agent
+	BrowserMatchNoCase "Lightspeedsystems" hml_agent
+	BrowserMatchNoCase "Likse" hml_agent
+	BrowserMatchNoCase "Linkdexbot" hml_agent
+	BrowserMatchNoCase "LinkextractorPro" hml_agent
+	BrowserMatchNoCase "LinkScan" hml_agent
+	BrowserMatchNoCase "LinksManager" hml_agent
+	BrowserMatchNoCase "LinkWalker" hml_agent
+	BrowserMatchNoCase "LinqiaMetadataDownloaderBot" hml_agent
+	BrowserMatchNoCase "LinqiaRSSBot" hml_agent
+	BrowserMatchNoCase "LinqiaScrapeBot" hml_agent
+	BrowserMatchNoCase "Lipperhey" hml_agent
+	BrowserMatchNoCase "Lipperhey\ Spider" hml_agent
+	BrowserMatchNoCase "Litemage_walker" hml_agent
+	BrowserMatchNoCase "Lmspider" hml_agent
+	BrowserMatchNoCase "LNSpiderguy" hml_agent
+	BrowserMatchNoCase "Ltx71" hml_agent
+	BrowserMatchNoCase "lwp-request" hml_agent
+	BrowserMatchNoCase "LWP::Simple" hml_agent
+	BrowserMatchNoCase "lwp-trivial" hml_agent
+	BrowserMatchNoCase "Magnet" hml_agent
+	BrowserMatchNoCase "Mag-Net" hml_agent
+	BrowserMatchNoCase "magpie-crawler" hml_agent
+	BrowserMatchNoCase "Mail.RU_Bot" hml_agent
+	BrowserMatchNoCase "Majestic12" hml_agent
+	BrowserMatchNoCase "Majestic-SEO" hml_agent
+	BrowserMatchNoCase "Majestic\ SEO" hml_agent
+	BrowserMatchNoCase "MarkMonitor" hml_agent
+	BrowserMatchNoCase "MarkWatch" hml_agent
+	BrowserMatchNoCase "Masscan" hml_agent
+	BrowserMatchNoCase "Mass\ Downloader" hml_agent
+	BrowserMatchNoCase "Mata\ Hari" hml_agent
+	BrowserMatchNoCase "MauiBot" hml_agent
+	BrowserMatchNoCase "meanpathbot" hml_agent
+	BrowserMatchNoCase "MeanPath\ Bot" hml_agent
+	BrowserMatchNoCase "Mediatoolkitbot" hml_agent
+	BrowserMatchNoCase "mediawords" hml_agent
+	BrowserMatchNoCase "MegaIndex.ru" hml_agent
+	BrowserMatchNoCase "Metauri" hml_agent
+	BrowserMatchNoCase "MFC_Tear_Sample" hml_agent
+	BrowserMatchNoCase "Microsoft\ Data\ Access" hml_agent
+	BrowserMatchNoCase "Microsoft\ URL\ Control" hml_agent
+	BrowserMatchNoCase "MIDown\ tool" hml_agent
+	BrowserMatchNoCase "MIIxpc" hml_agent
+	BrowserMatchNoCase "Mister\ PiX" hml_agent
+	BrowserMatchNoCase "Mojeek" hml_agent
+	BrowserMatchNoCase "Mojolicious" hml_agent
+	BrowserMatchNoCase "moget/2.1" hml_agent
+	BrowserMatchNoCase "Morfeus\ Fucking\ Scanner" hml_agent
+	BrowserMatchNoCase "Mr.4x3" hml_agent
+	BrowserMatchNoCase "MSFrontPage" hml_agent
+	BrowserMatchNoCase "MSIECrawler" hml_agent
+	BrowserMatchNoCase "Msrabot" hml_agent
+	BrowserMatchNoCase "muhstik-scan" hml_agent
+	BrowserMatchNoCase "Musobot" hml_agent
+	BrowserMatchNoCase "Name\ Intelligence" hml_agent
+	BrowserMatchNoCase "Nameprotect" hml_agent
+	BrowserMatchNoCase "Navroad" hml_agent
+	BrowserMatchNoCase "NearSite" hml_agent
+	BrowserMatchNoCase "Needle" hml_agent
+	BrowserMatchNoCase "Nessus" hml_agent
+	BrowserMatchNoCase "NetAnts" hml_agent
+	BrowserMatchNoCase "Netcraft" hml_agent
+	BrowserMatchNoCase "netEstate\ NE\ Crawler" hml_agent
+	BrowserMatchNoCase "NetLyzer" hml_agent
+	BrowserMatchNoCase "NetMechanic" hml_agent
+	BrowserMatchNoCase "NetSpider" hml_agent
+	BrowserMatchNoCase "Nettrack" hml_agent
+	BrowserMatchNoCase "Net\ Vampire" hml_agent
+	BrowserMatchNoCase "Netvibes" hml_agent
+	BrowserMatchNoCase "NetZIP" hml_agent
+	BrowserMatchNoCase "NextGenSearchBot" hml_agent
+	BrowserMatchNoCase "Nibbler" hml_agent
+	BrowserMatchNoCase "NICErsPRO" hml_agent
+	BrowserMatchNoCase "Niki-bot" hml_agent
+	BrowserMatchNoCase "Nikto" hml_agent
+	BrowserMatchNoCase "NimbleCrawler" hml_agent
+	BrowserMatchNoCase "Nimbostratus" hml_agent
+	BrowserMatchNoCase "Ninja" hml_agent
+	BrowserMatchNoCase "Nmap" hml_agent
+	BrowserMatchNoCase "NPbot" hml_agent
+	BrowserMatchNoCase "Nutch" hml_agent
+	BrowserMatchNoCase "oBot" hml_agent
+	BrowserMatchNoCase "Octopus" hml_agent
+	BrowserMatchNoCase "Offline\ Explorer" hml_agent
+	BrowserMatchNoCase "Offline\ Navigator" hml_agent
+	BrowserMatchNoCase "OnCrawl" hml_agent
+	BrowserMatchNoCase "Openfind" hml_agent
+	BrowserMatchNoCase "OpenLinkProfiler" hml_agent
+	BrowserMatchNoCase "Openvas" hml_agent
+	BrowserMatchNoCase "OrangeBot" hml_agent
+	BrowserMatchNoCase "OrangeSpider" hml_agent
+	BrowserMatchNoCase "OutclicksBot" hml_agent
+	BrowserMatchNoCase "OutfoxBot" hml_agent
+	BrowserMatchNoCase "PageAnalyzer" hml_agent
+	BrowserMatchNoCase "Page\ Analyzer" hml_agent
+	BrowserMatchNoCase "PageGrabber" hml_agent
+	BrowserMatchNoCase "page\ scorer" hml_agent
+	BrowserMatchNoCase "PageScorer" hml_agent
+	BrowserMatchNoCase "Pandalytics" hml_agent
+	BrowserMatchNoCase "Panscient" hml_agent
+	BrowserMatchNoCase "Papa\ Foto" hml_agent
+	BrowserMatchNoCase "Pavuk" hml_agent
+	BrowserMatchNoCase "pcBrowser" hml_agent
+	BrowserMatchNoCase "PECL::HTTP" hml_agent
+	BrowserMatchNoCase "PeoplePal" hml_agent
+	BrowserMatchNoCase "PHPCrawl" hml_agent
+	BrowserMatchNoCase "Picscout" hml_agent
+	BrowserMatchNoCase "Picsearch" hml_agent
+	BrowserMatchNoCase "PictureFinder" hml_agent
+	BrowserMatchNoCase "Pimonster" hml_agent
+	BrowserMatchNoCase "Pi-Monster" hml_agent
+	BrowserMatchNoCase "Pixray" hml_agent
+	BrowserMatchNoCase "PleaseCrawl" hml_agent
+	BrowserMatchNoCase "plumanalytics" hml_agent
+	BrowserMatchNoCase "Pockey" hml_agent
+	BrowserMatchNoCase "POE-Component-Client-HTTP" hml_agent
+	BrowserMatchNoCase "Probethenet" hml_agent
+	BrowserMatchNoCase "ProPowerBot" hml_agent
+	BrowserMatchNoCase "ProWebWalker" hml_agent
+	BrowserMatchNoCase "Pump" hml_agent
+	BrowserMatchNoCase "PxBroker" hml_agent
+	BrowserMatchNoCase "PyCurl" hml_agent
+	BrowserMatchNoCase "QueryN\ Metasearch" hml_agent
+	BrowserMatchNoCase "Quick-Crawler" hml_agent
+	BrowserMatchNoCase "RankActive" hml_agent
+	BrowserMatchNoCase "RankActiveLinkBot" hml_agent
+	BrowserMatchNoCase "RankFlex" hml_agent
+	BrowserMatchNoCase "RankingBot" hml_agent
+	BrowserMatchNoCase "RankingBot2" hml_agent
+	BrowserMatchNoCase "RankurBot" hml_agent
+	BrowserMatchNoCase "RealDownload" hml_agent
+	BrowserMatchNoCase "Reaper" hml_agent
+	BrowserMatchNoCase "RebelMouse" hml_agent
+	BrowserMatchNoCase "Recorder" hml_agent
+	BrowserMatchNoCase "RedesScrapy" hml_agent
+	BrowserMatchNoCase "ReGet" hml_agent
+	BrowserMatchNoCase "RepoMonkey" hml_agent
+	BrowserMatchNoCase "Ripper" hml_agent
+	BrowserMatchNoCase "RocketCrawler" hml_agent
+	BrowserMatchNoCase "RSSingBot" hml_agent
+	BrowserMatchNoCase "s1z.ru" hml_agent
+	BrowserMatchNoCase "SalesIntelligent" hml_agent
+	BrowserMatchNoCase "SBIder" hml_agent
+	BrowserMatchNoCase "ScanAlert" hml_agent
+	BrowserMatchNoCase "Scanbot" hml_agent
+	BrowserMatchNoCase "scan.lol" hml_agent
+	BrowserMatchNoCase "ScoutJet" hml_agent
+	BrowserMatchNoCase "Scrapy" hml_agent
+	BrowserMatchNoCase "Screaming" hml_agent
+	BrowserMatchNoCase "ScreenerBot" hml_agent
+	BrowserMatchNoCase "Searchestate" hml_agent
+	BrowserMatchNoCase "SearchmetricsBot" hml_agent
+	BrowserMatchNoCase "Semrush" hml_agent
+	BrowserMatchNoCase "SEOkicks" hml_agent
+	BrowserMatchNoCase "SEOkicks-Robot" hml_agent
+	BrowserMatchNoCase "SEOlyticsCrawler" hml_agent
+	BrowserMatchNoCase "Seomoz" hml_agent
+	BrowserMatchNoCase "SEOprofiler" hml_agent
+	BrowserMatchNoCase "seoscanners" hml_agent
+	BrowserMatchNoCase "SeoSiteCheckup" hml_agent
+	BrowserMatchNoCase "SEOstats" hml_agent
+	BrowserMatchNoCase "sexsearcher" hml_agent
+	BrowserMatchNoCase "Shodan" hml_agent
+	BrowserMatchNoCase "Siphon" hml_agent
+	BrowserMatchNoCase "SISTRIX" hml_agent
+	BrowserMatchNoCase "Sitebeam" hml_agent
+	BrowserMatchNoCase "SiteExplorer" hml_agent
+	BrowserMatchNoCase "Siteimprove" hml_agent
+	BrowserMatchNoCase "SiteLockSpider" hml_agent
+	BrowserMatchNoCase "SiteSnagger" hml_agent
+	BrowserMatchNoCase "SiteSucker" hml_agent
+	BrowserMatchNoCase "Site\ Sucker" hml_agent
+	BrowserMatchNoCase "Sitevigil" hml_agent
+	BrowserMatchNoCase "SlySearch" hml_agent
+	BrowserMatchNoCase "SmartDownload" hml_agent
+	BrowserMatchNoCase "SMTBot" hml_agent
+	BrowserMatchNoCase "Snake" hml_agent
+	BrowserMatchNoCase "Snapbot" hml_agent
+	BrowserMatchNoCase "Snoopy" hml_agent
+	BrowserMatchNoCase "SocialRankIOBot" hml_agent
+	BrowserMatchNoCase "Sociscraper" hml_agent
+	BrowserMatchNoCase "sogouspider" hml_agent
+	BrowserMatchNoCase "Sogou\ web\ spider" hml_agent
+	BrowserMatchNoCase "Sosospider" hml_agent
+	BrowserMatchNoCase "Sottopop" hml_agent
+	BrowserMatchNoCase "SpaceBison" hml_agent
+	BrowserMatchNoCase "Spammen" hml_agent
+	BrowserMatchNoCase "SpankBot" hml_agent
+	BrowserMatchNoCase "Spanner" hml_agent
+	BrowserMatchNoCase "sp_auditbot" hml_agent
+	BrowserMatchNoCase "Spinn3r" hml_agent
+	BrowserMatchNoCase "SputnikBot" hml_agent
+	BrowserMatchNoCase "spyfu" hml_agent
+	BrowserMatchNoCase "Sqlmap" hml_agent
+	BrowserMatchNoCase "Sqlworm" hml_agent
+	BrowserMatchNoCase "Sqworm" hml_agent
+	BrowserMatchNoCase "Steeler" hml_agent
+	BrowserMatchNoCase "Stripper" hml_agent
+	BrowserMatchNoCase "Sucker" hml_agent
+	BrowserMatchNoCase "Sucuri" hml_agent
+	BrowserMatchNoCase "SuperBot" hml_agent
+	BrowserMatchNoCase "SuperHTTP" hml_agent
+	BrowserMatchNoCase "Surfbot" hml_agent
+	BrowserMatchNoCase "SurveyBot" hml_agent
+	BrowserMatchNoCase "Suzuran" hml_agent
+	BrowserMatchNoCase "Swiftbot" hml_agent
+	BrowserMatchNoCase "sysscan" hml_agent
+	BrowserMatchNoCase "Szukacz" hml_agent
+	BrowserMatchNoCase "T0PHackTeam" hml_agent
+	BrowserMatchNoCase "T8Abot" hml_agent
+	BrowserMatchNoCase "tAkeOut" hml_agent
+	BrowserMatchNoCase "Teleport" hml_agent
+	BrowserMatchNoCase "TeleportPro" hml_agent
+	BrowserMatchNoCase "Telesoft" hml_agent
+	BrowserMatchNoCase "Telesphoreo" hml_agent
+	BrowserMatchNoCase "Telesphorep" hml_agent
+	BrowserMatchNoCase "The\ Intraformant" hml_agent
+	BrowserMatchNoCase "TheNomad" hml_agent
+	BrowserMatchNoCase "Thumbor" hml_agent
+	BrowserMatchNoCase "TightTwatBot" hml_agent
+	BrowserMatchNoCase "Titan" hml_agent
+	BrowserMatchNoCase "Toata" hml_agent
+	BrowserMatchNoCase "Toweyabot" hml_agent
+	BrowserMatchNoCase "Tracemyfile" hml_agent
+	BrowserMatchNoCase "Trendiction" hml_agent
+	BrowserMatchNoCase "Trendictionbot" hml_agent
+	BrowserMatchNoCase "trendiction.com" hml_agent
+	BrowserMatchNoCase "trendiction.de" hml_agent
+	BrowserMatchNoCase "True_Robot" hml_agent
+	BrowserMatchNoCase "Turingos" hml_agent
+	BrowserMatchNoCase "Turnitin" hml_agent
+	BrowserMatchNoCase "TurnitinBot" hml_agent
+	BrowserMatchNoCase "TwengaBot" hml_agent
+	BrowserMatchNoCase "Typhoeus" hml_agent
+	BrowserMatchNoCase "UnisterBot" hml_agent
+	BrowserMatchNoCase "Upflow" hml_agent
+	BrowserMatchNoCase "URLy.Warning" hml_agent
+	BrowserMatchNoCase "URLy\ Warning" hml_agent
+	BrowserMatchNoCase "Vacuum" hml_agent
+	BrowserMatchNoCase "Vagabondo" hml_agent
+	BrowserMatchNoCase "VB\ Project" hml_agent
+	BrowserMatchNoCase "VCI" hml_agent
+	BrowserMatchNoCase "VeriCiteCrawler" hml_agent
+	BrowserMatchNoCase "VidibleScraper" hml_agent
+	BrowserMatchNoCase "Virusdie" hml_agent
+	BrowserMatchNoCase "VoidEYE" hml_agent
+	BrowserMatchNoCase "Voltron" hml_agent
+	BrowserMatchNoCase "Wallpapers/3.0" hml_agent
+	BrowserMatchNoCase "WallpapersHD" hml_agent
+	BrowserMatchNoCase "WASALive-Bot" hml_agent
+	BrowserMatchNoCase "WBSearchBot" hml_agent
+	BrowserMatchNoCase "Webalta" hml_agent
+	BrowserMatchNoCase "WebAuto" hml_agent
+	BrowserMatchNoCase "Web\ Auto" hml_agent
+	BrowserMatchNoCase "WebBandit" hml_agent
+	BrowserMatchNoCase "WebCollage" hml_agent
+	BrowserMatchNoCase "Web\ Collage" hml_agent
+	BrowserMatchNoCase "WebCopier" hml_agent
+	BrowserMatchNoCase "WEBDAV" hml_agent
+	BrowserMatchNoCase "WebEnhancer" hml_agent
+	BrowserMatchNoCase "Web\ Enhancer" hml_agent
+	BrowserMatchNoCase "WebFetch" hml_agent
+	BrowserMatchNoCase "Web\ Fetch" hml_agent
+	BrowserMatchNoCase "WebFuck" hml_agent
+	BrowserMatchNoCase "Web\ Fuck" hml_agent
+	BrowserMatchNoCase "WebGo\ IS" hml_agent
+	BrowserMatchNoCase "WebImageCollector" hml_agent
+	BrowserMatchNoCase "WebLeacher" hml_agent
+	BrowserMatchNoCase "WebmasterWorldForumBot" hml_agent
+	BrowserMatchNoCase "webmeup-crawler" hml_agent
+	BrowserMatchNoCase "WebPix" hml_agent
+	BrowserMatchNoCase "Web\ Pix" hml_agent
+	BrowserMatchNoCase "WebReaper" hml_agent
+	BrowserMatchNoCase "WebSauger" hml_agent
+	BrowserMatchNoCase "Website\ Quester" hml_agent
+	BrowserMatchNoCase "Web\ Sauger" hml_agent
+	BrowserMatchNoCase "Webshag" hml_agent
+	BrowserMatchNoCase "WebsiteExtractor" hml_agent
+	BrowserMatchNoCase "WebsiteQuester" hml_agent
+	BrowserMatchNoCase "Website\ Quester" hml_agent
+	BrowserMatchNoCase "Webster" hml_agent
+	BrowserMatchNoCase "WebStripper" hml_agent
+	BrowserMatchNoCase "WebSucker" hml_agent
+	BrowserMatchNoCase "Web\ Sucker" hml_agent
+	BrowserMatchNoCase "WebWhacker" hml_agent
+	BrowserMatchNoCase "WebZIP" hml_agent
+	BrowserMatchNoCase "WeSEE" hml_agent
+	BrowserMatchNoCase "Whack" hml_agent
+	BrowserMatchNoCase "Whacker" hml_agent
+	BrowserMatchNoCase "Whatweb" hml_agent
+	BrowserMatchNoCase "Who.is\ Bot" hml_agent
+	BrowserMatchNoCase "Widow" hml_agent
+	BrowserMatchNoCase "WinHTTrack" hml_agent
+	BrowserMatchNoCase "WiseGuys\ Robot" hml_agent
+	BrowserMatchNoCase "WISENutbot" hml_agent
+	BrowserMatchNoCase "Wonderbot" hml_agent
+	BrowserMatchNoCase "Woobot" hml_agent
+	BrowserMatchNoCase "Wotbox" hml_agent
+	BrowserMatchNoCase "Wprecon" hml_agent
+	BrowserMatchNoCase "WPScan" hml_agent
+	BrowserMatchNoCase "WWW-Collector-E" hml_agent
+	BrowserMatchNoCase "WWW-Mechanize" hml_agent
+	BrowserMatchNoCase "WWW::Mechanize" hml_agent
+	BrowserMatchNoCase "WWWOFFLE" hml_agent
+	BrowserMatchNoCase "x09Mozilla" hml_agent
+	BrowserMatchNoCase "x22Mozilla" hml_agent
+	BrowserMatchNoCase "Xaldon_WebSpider" hml_agent
+	BrowserMatchNoCase "Xaldon\ WebSpider" hml_agent
+	BrowserMatchNoCase "xpymep1.exe" hml_agent
+	BrowserMatchNoCase "YoudaoBot" hml_agent
+	BrowserMatchNoCase "Zade" hml_agent
+	BrowserMatchNoCase "Zauba" hml_agent
+	BrowserMatchNoCase "zauba.io" hml_agent
+	BrowserMatchNoCase "Zermelo" hml_agent
+	BrowserMatchNoCase "Zeus" hml_agent
+	BrowserMatchNoCase "zgrab" hml_agent
+	BrowserMatchNoCase "Zitebot" hml_agent
+	BrowserMatchNoCase "ZmEu" hml_agent
+	BrowserMatchNoCase "ZumBot" hml_agent
+	BrowserMatchNoCase "ZyBorg" hml_agent
+	BrowserMatchNoCase "python-requests/2.24.0" hml_agent
+	BrowserMatchNoCase "CensysInspect/1.1" hml_agent
+	BrowserMatchNoCase "Go-http-client/2.0" hml_agent
+	SetEnvIfExpr "-T reqenv('hml_agent')" hml_block
+	Order Allow,Deny
+	Allow from all
+	Deny from env=hml_block
+</IfModule>
+# END Hide My Links

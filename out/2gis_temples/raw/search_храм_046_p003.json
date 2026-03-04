@@ -1,0 +1,605 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076477024371",
+          "components": [
+            {
+              "comment": "Кольчугинский район",
+              "type": "location"
+            }
+          ]
+        },
+        "building_name": "Знаменская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Знаменская церковь",
+        "id": "70000001104567986",
+        "name": "Знаменская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104567985",
+          "name": "Знаменская церковь",
+          "primary": "Знаменская церковь"
+        },
+        "point": {
+          "lat": 56.317515,
+          "lon": 39.129773
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076273092309",
+          "components": [
+            {
+              "comment": "Юрьев-Польский",
+              "type": "location"
+            }
+          ],
+          "postcode": "601800"
+        },
+        "building_name": "Церковь Святого великомученика Никиты",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Юрьев-Польский, Церковь Святого великомученика Никиты",
+        "id": "70000001104568434",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030077026850566",
+              "name": "Церковь Святого великомученика Никиты",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Святого великомученика Никиты",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104568433",
+          "name": "Церковь Святого великомученика Никиты",
+          "primary": "Церковь Святого великомученика Никиты"
+        },
+        "point": {
+          "lat": 56.496875,
+          "lon": 39.672981
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "4504235283281378",
+          "components": [
+            {
+              "number": "11",
+              "street": "Набережная улица",
+              "street_id": "4504338361871694",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601010"
+        },
+        "address_name": "Набережная улица, 11",
+        "building_name": "Свято-Никольский Собор",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Киржач (Город Киржач ГП, Киржачский район, Владимирская обл.), Набережная улица, 11",
+        "full_name": "Киржач, Свято-Никольский Собор",
+        "id": "70000001028368667",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.076611 55.533796,38.861119 56.153916)"
+                ],
+                "points": [
+                  "POINT(38.861118741852856 56.153915800778385)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.861026 56.153842,38.861119 56.153916)"
+                ]
+              },
+              "id": "70030076139256975",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076482339616"
+            },
+            {
+              "id": "70030076143280322"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 50,
+              "id": "70030076143209016",
+              "name": "Калинина",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Свято-Никольский собор на Селивановой горе",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001028368666",
+          "name": "Свято-Никольский собор на Селивановой горе",
+          "primary": "Свято-Никольский собор на Селивановой горе"
+        },
+        "point": {
+          "lat": 56.154035,
+          "lon": 38.86129
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "religioznye_tovary",
+            "id": "12249",
+            "kind": "additional",
+            "name": "Религиозные товары",
+            "parent_id": "4",
+            "short_id": 12249
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076143788335",
+          "components": [
+            {
+              "number": "27 ст2",
+              "street": "улица Гагарина",
+              "street_id": "4504338361875895",
+              "type": "street_number"
+            }
+          ],
+          "landmark_name": "Свято-Благовещенский женский монастырь",
+          "postcode": "601010"
+        },
+        "address_name": "улица Гагарина, 27 ст2",
+        "building_name": "Церковь Спаса Всемилостивого",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Киржач (Город Киржач ГП, Киржачский район, Владимирская обл.), улица Гагарина, 27 ст2",
+        "full_name": "Киржач, Церковь Спаса Всемилостивого",
+        "id": "70000001028932179",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.790317 56.552587,38.869715 56.162085)"
+                ],
+                "points": [
+                  "POINT(38.869715080132707 56.1620851369409)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.869843 56.162139,38.869715 56.162085)"
+                ]
+              },
+              "id": "70030076493435485",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076493435514"
+            },
+            {
+              "id": "70030076493435069"
+            },
+            {
+              "id": "70030076143721830"
+            },
+            {
+              "id": "70030076493435068"
+            },
+            {
+              "id": "70030077115106663"
+            },
+            {
+              "id": "70030076327324651"
+            },
+            {
+              "id": "70030076493086349"
+            },
+            {
+              "id": "70030076241874692"
+            },
+            {
+              "id": "70030076144028989"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 240,
+              "id": "70030076142834676",
+              "name": "Центр",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Спаса Всемилостивого, Свято-Благовещенский женский монастырь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001028932178",
+          "name": "Церковь Спаса Всемилостивого, Свято-Благовещенский женский монастырь",
+          "primary": "Церковь Спаса Всемилостивого"
+        },
+        "point": {
+          "lat": 56.161997,
+          "lon": 38.86947
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "4504235283313803",
+          "components": [
+            {
+              "number": "27",
+              "street": "улица Гагарина",
+              "street_id": "4504338361875895",
+              "type": "street_number"
+            }
+          ],
+          "landmark_name": "Свято-Благовещенский женский монастырь",
+          "postcode": "601010"
+        },
+        "address_name": "улица Гагарина, 27",
+        "building_name": "Церковь Всех Святых",
+        "flags": {
+          "photos": true,
+          "temporary_closed": "unknown"
+        },
+        "full_address_name": "Киржач (Город Киржач ГП, Киржачский район, Владимирская обл.), улица Гагарина, 27",
+        "full_name": "Киржач, Церковь Всех Святых",
+        "id": "70000001028932128",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.955205 55.757412,38.869857 56.161653)"
+                ],
+                "points": [
+                  "POINT(38.86985728344218 56.161652590277974)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.869731 56.161597,38.869857 56.161653)"
+                ]
+              },
+              "id": "70030076493435489",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076327324651"
+            },
+            {
+              "id": "70030076241874692"
+            },
+            {
+              "id": "70030076493435514"
+            },
+            {
+              "id": "70030076493435069"
+            },
+            {
+              "id": "70030076143721830"
+            },
+            {
+              "id": "70030076493435068"
+            },
+            {
+              "id": "70030077115106663"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 190,
+              "id": "70030076142834676",
+              "name": "Центр",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ],
+          "providers": {
+            "count": 4
+          },
+          "servicing": {
+            "count": 1,
+            "items": [
+              {
+                "additional_info": "Почта",
+                "contacts": [
+                  {
+                    "code": "70000001109627614",
+                    "print_text": "pochta.ru/offices/601010",
+                    "text": "pochta.ru",
+                    "type": "website",
+                    "value": "pochta.ru/offices/601010"
+                  }
+                ],
+                "id": "70000001026073641",
+                "name": "Почта России, отделение почтовой связи",
+                "org_id": "70000001083250784"
+              }
+            ]
+          }
+        },
+        "name": "Церковь Всех Святых, Свято-Благовещенский женский монастырь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001028932127",
+          "name": "Церковь Всех Святых, Свято-Благовещенский женский монастырь",
+          "primary": "Церковь Всех Святых"
+        },
+        "point": {
+          "lat": 56.161732,
+          "lon": 38.870255
+        },
+        "purpose_name": "Ремонтируемое здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 25
+  }
+}

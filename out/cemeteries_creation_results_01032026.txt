@@ -1,0 +1,29 @@
+CREATED	11499	bolshevolzhskoe-municipalnoe-kladbishhe	Большеволжское муниципальное кладбище
+CREATED	11500	domodedovskoe-gorodskoe-kladbishhe	Домодедовское городское кладбище
+CREATED	11501	domodedovskoe-kladbishhe	Домодедовское
+CREATED	11502	municipalnoe-ivanovskoe-kladbishhe	Муниципальное Ивановское кладбище
+CREATED	11503	kuncevskoe-kladbishhe	Кунцевское кладбище
+CREATED	11504	malakhovskoe-municipalnoe-kladbishhe	Малаховское муниципальное кладбище
+CREATED	11505	novaya-derevnya-kladbishhe	Новая деревня
+CREATED	11506	novodeviche-kladbishhe	Новодевичье кладбище
+CREATED	11507	novoderevenskoe-kladbishhe	Новодеревенское кладбище
+CREATED	11508	novoskhodnenskoe-kladbishhe	Новосходненское кладбище
+CREATED	11509	novofryazinskoe-municipalnoe-kladbishhe	Новофрязинское муниципальное кладбище
+CREATED	11510	novskoe-kladbishhe	Новское кладбище
+CREATED	11511	ozereckoe-kladbishhe	Озерецкое кладбище
+CREATED	11512	orekhovskoe-kladbishhe	Ореховское кладбище
+CREATED	11513	orlovskoe-municipalnoe-kladbishhe	Орловское муниципальное кладбище
+CREATED	11514	peredelkinskoe-kladbishhe	Переделкинское кладбище
+CREATED	11515	rodnikovskoe-municipalnoe-kladbishhe	Родниковское муниципальное кладбище
+CREATED	11516	rozhdestvenskoe-kladbishhe	Рождественское кладбище
+CREATED	11517	rublevskoe-kladbishhe	Рублевское кладбище
+CREATED	11518	spasskoe-municipalnoe-kladbishhe	Спасское муниципальное кладбище
+CREATED	11519	spasskoe-kladbishhe	Спасское кладбище
+CREATED	11520	staro-markovskoe-kladbishhe	Старо-Марковское кладбище
+CREATED	11521	tokarevskoe-kladbishhe	Токаревское кладбище
+CREATED	11522	troice-lykovskoe-kladbishhe	Троице-Лыковское кладбище
+CREATED	11523	feninskoe-kladbishhe	Фенинское кладбище
+CREATED	11524	cherkizovskoe-kladbishhe	Черкизовское кладбище
+CREATED	11525	chernevskoe-kladbishhe	Черневское кладбище
+CREATED	11526	yasenevskoe-kladbishhe	Ясеневское кладбище
+SUMMARY	created=28	skipped=0	errors=0

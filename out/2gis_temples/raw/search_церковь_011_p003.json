@@ -1,0 +1,544 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076438499848",
+          "components": [
+            {
+              "number": "6а",
+              "street": "Первомайская улица",
+              "street_id": "70030076134264126",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301000"
+        },
+        "address_name": "Первомайская улица, 6а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167969",
+            "name": "Заокский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128015178",
+            "name": "рп. Заокский",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Архангела Михаила",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Заокский (рабочий посёлок Заокский ГП, Заокский муниципальный район), Первомайская улица, 6а",
+        "full_name": "Заокский, Церковь Архангела Михаила",
+        "id": "70000001105424136",
+        "name": "Церковь Архангела Михаила",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105424135",
+          "name": "Церковь Архангела Михаила",
+          "primary": "Церковь Архангела Михаила"
+        },
+        "point": {
+          "lat": 54.732172,
+          "lon": 37.395594
+        },
+        "purpose_name": "Административное здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076594422296",
+          "components": [
+            {
+              "comment": "с. Новое Павшино",
+              "type": "location"
+            }
+          ],
+          "postcode": "301174"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167967",
+            "name": "Дубенский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128015701",
+            "name": "с. Новое Павшино",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Новое Павшино, Религиозное сооружение",
+        "id": "70000001105454861",
+        "name": "Церковь Воздвижения Честного Креста Господня в Новом Павшино",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105454860",
+          "name": "Церковь Воздвижения Честного Креста Господня в Новом Павшино",
+          "primary": "Церковь Воздвижения Честного Креста Господня в Новом Павшино"
+        },
+        "point": {
+          "lat": 54.252291,
+          "lon": 37.129425
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236008499",
+          "components": [
+            {
+              "number": "6Б",
+              "street": "улица Механизаторов",
+              "street_id": "5067288315170567",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301130"
+        },
+        "address_name": "улица Механизаторов, 6Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073745",
+            "name": "Тула городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "5067172351049907",
+            "name": "рп. Ленинский",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм во имя святого великомученика Георгия Победоносца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Ленинский, улица Механизаторов, 6Б",
+        "full_name": "Ленинский, Храм во имя святого великомученика Георгия Победоносца",
+        "id": "5067078861850549",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.447618 54.279339,37.447534 54.292345)"
+                ],
+                "points": [
+                  "POINT(37.447533763349625 54.292344971611712)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.44738 54.292343,37.447534 54.292345)"
+                ]
+              },
+              "id": "70030076444877528",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076444877557"
+            },
+            {
+              "id": "70030076444877565"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 240,
+              "id": "5067335596143607",
+              "name": "Больница",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм во имя святого великомученика Георгия Победоносца",
+        "org": {
+          "branch_count": 1,
+          "id": "5067087551755536",
+          "name": "Храм во имя святого великомученика Георгия Победоносца",
+          "primary": "Храм во имя святого великомученика Георгия Победоносца"
+        },
+        "point": {
+          "lat": 54.292349,
+          "lon": 37.447657
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236035342",
+          "components": [
+            {
+              "number": "2Б",
+              "street": "улица Фёдорова",
+              "street_id": "5067288315170655",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301111"
+        },
+        "address_name": "улица Фёдорова, 2Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073745",
+            "name": "Тула городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "5067172351049915",
+            "name": "пос. Рождественский",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Православный храм Рождества Христова",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рождественский, улица Фёдорова, 2Б",
+        "full_name": "Рождественский, Православный храм Рождества Христова",
+        "id": "70000001031394661",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.607769 54.053336,37.578392 54.29394)"
+                ],
+                "points": [
+                  "POINT(37.578391979608014 54.293940006320533)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.578251 54.293905,37.578392 54.29394)"
+                ]
+              },
+              "id": "70030076158288995",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076149490436"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 200,
+              "id": "70030076963764328",
+              "name": "Храм Рождества Христова",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Православный храм Рождества Христова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001031394660",
+          "name": "Православный храм Рождества Христова",
+          "primary": "Православный храм Рождества Христова"
+        },
+        "point": {
+          "lat": 54.293983,
+          "lon": 37.578545
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076243925551",
+          "components": [
+            {
+              "number": "33",
+              "street": "Садовая улица",
+              "street_id": "70030076323260270",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301132"
+        },
+        "address_name": "Садовая улица, 33",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073745",
+            "name": "Тула городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "70030076157297083",
+            "name": "с. Обидимо",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true,
+          "temporary_closed": "unknown"
+        },
+        "full_address_name": "Обидимо, Садовая улица, 33",
+        "full_name": "Обидимо, Садовая улица, 33",
+        "id": "70000001078986644",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.420718 54.107716,37.403152 54.29433)"
+                ],
+                "points": [
+                  "POINT(37.403151688253942 54.294329703913959)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.403006 54.294302,37.403152 54.29433)"
+                ]
+              },
+              "id": "70030076677147263",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "providers": {
+            "count": 4
+          }
+        },
+        "name": "Храм Рождества Пресвятой Богородицы, пос. Обидимо",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001078974368",
+          "name": "Храм Рождества Пресвятой Богородицы, пос. Обидимо",
+          "primary": "Храм Рождества Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.294431,
+          "lon": 37.403342
+        },
+        "purpose_name": "Ремонтируемое здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 25
+  }
+}

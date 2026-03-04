@@ -1,0 +1,63 @@
+{
+  "files_total": 4,
+  "files_passed": 4,
+  "files_failed": 0,
+  "results": [
+    {
+      "file": "C:\\SEO\\out\\pass2_crematoria_html\\domodedovskiy-krematoriy.html",
+      "passed": true,
+      "checks": {
+        "h1_exact_1": true,
+        "services_exact_1": true,
+        "faq_exact_1": true,
+        "faq_json_ld_exact_1": true,
+        "nearby_headings_present": true,
+        "nearby_cards_min_9": true,
+        "order_ok": true
+      },
+      "missing_order_markers": []
+    },
+    {
+      "file": "C:\\SEO\\out\\pass2_crematoria_html\\khovanskiy-krematoriy.html",
+      "passed": true,
+      "checks": {
+        "h1_exact_1": true,
+        "services_exact_1": true,
+        "faq_exact_1": true,
+        "faq_json_ld_exact_1": true,
+        "nearby_headings_present": true,
+        "nearby_cards_min_9": true,
+        "order_ok": true
+      },
+      "missing_order_markers": []
+    },
+    {
+      "file": "C:\\SEO\\out\\pass2_crematoria_html\\mitinskiy-krematoriy.html",
+      "passed": true,
+      "checks": {
+        "h1_exact_1": true,
+        "services_exact_1": true,
+        "faq_exact_1": true,
+        "faq_json_ld_exact_1": true,
+        "nearby_headings_present": true,
+        "nearby_cards_min_9": true,
+        "order_ok": true
+      },
+      "missing_order_markers": []
+    },
+    {
+      "file": "C:\\SEO\\out\\pass2_crematoria_html\\nikolo-arhangelskiy-krematoriy.html",
+      "passed": true,
+      "checks": {
+        "h1_exact_1": true,
+        "services_exact_1": true,
+        "faq_exact_1": true,
+        "faq_json_ld_exact_1": true,
+        "nearby_headings_present": true,
+        "nearby_cards_min_9": true,
+        "order_ok": true
+      },
+      "missing_order_markers": []
+    }
+  ]
+}

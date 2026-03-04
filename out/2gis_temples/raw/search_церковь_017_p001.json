@@ -1,0 +1,829 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076301949051",
+          "components": [
+            {
+              "number": "12а",
+              "street": "улица Красный Октябрь",
+              "street_id": "70030076134121105",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249833"
+        },
+        "address_name": "улица Красный Октябрь, 12а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167186",
+            "name": "Дзержинский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kondrovo",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126046",
+            "name": "Кондрово",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Троицы Живоначальной",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Кондрово (Город Кондрово ГП, Дзержинский район), улица Красный Октябрь, 12а",
+        "full_name": "Кондрово, Церковь Троицы Живоначальной",
+        "id": "70000001050649082",
+        "name": "Церковь Троицы Живоначальной в Кондрово",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050649081",
+          "name": "Церковь Троицы Живоначальной в Кондрово",
+          "primary": "Церковь Троицы Живоначальной в Кондрово"
+        },
+        "point": {
+          "lat": 54.798419,
+          "lon": 35.94196
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076301464709",
+          "components": [
+            {
+              "number": "вл1",
+              "street": "деревня Боболи",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249062"
+        },
+        "address_name": "деревня Боболи, вл1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956947",
+            "name": "Малоярославецкий район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128124418",
+            "name": "д. Боболи",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Николая Чудотворца, церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Боболи (Село Ильинское СП, Малоярославецкий район), деревня Боболи, вл1",
+        "full_name": "Боболи, Николая Чудотворца, церковь",
+        "id": "70000001054817025",
+        "name": "Церковь Николая Чудотворца, д. Боболи",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001054817024",
+          "name": "Церковь Николая Чудотворца, д. Боболи",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 55.065341,
+          "lon": 36.098119
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076335156433",
+          "components": [
+            {
+              "comment": "Медынский район",
+              "type": "location"
+            }
+          ]
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167194",
+            "name": "Медынский район",
+            "type": "district_area"
+          }
+        ],
+        "building_name": "Церковь Георгия Победоносца",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Церковь Георгия Победоносца",
+        "id": "70000001064716568",
+        "name": "Церковь Георгия Победоносца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001064716567",
+          "name": "Церковь Георгия Победоносца",
+          "primary": "Церковь Георгия Победоносца"
+        },
+        "point": {
+          "lat": 54.974901,
+          "lon": 35.771562
+        },
+        "purpose_name": "Административное здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076302553839",
+          "components": [
+            {
+              "number": "24",
+              "street": "улица Володарского",
+              "street_id": "70030076133675891",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249951"
+        },
+        "address_name": "улица Володарского, 24",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167194",
+            "name": "Медынский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "medyn",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126048",
+            "name": "Медынь",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Медынь (Город Медынь ГП, Медынский район), улица Володарского, 24",
+        "full_name": "Медынь, улица Володарского, 24",
+        "id": "70000001066453855",
+        "name": "Церковь Казанской иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001066453854",
+          "name": "Церковь Казанской иконы Божией Матери",
+          "primary": "Церковь Казанской иконы Божией Матери"
+        },
+        "point": {
+          "lat": 54.971108,
+          "lon": 35.850978
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076258590566",
+          "components": [
+            {
+              "comment": "д. Никола-Ленивец",
+              "type": "location"
+            }
+          ],
+          "postcode": "249866"
+        },
+        "address_comment": "1 этаж",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167186",
+            "name": "Дзержинский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128126073",
+            "name": "д. Никола-Ленивец",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Святой Живоначальной Троицы",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Никола-Ленивец, Храм Святой Живоначальной Троицы",
+        "id": "70000001078562897",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в 1802 г. Реконструирован в 2000-2003 гг.",
+              "description": "Православный каменный храм в честь Святой Троицы. В 1802 году возвели каменный храм благодаря помещику Никите Алексеевичу Муромцеву.",
+              "id": "70030076347071969",
+              "name": "Храм в честь Святой Живоначальной Троицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.598748 54.708183,35.597956 54.747969)"
+                ],
+                "points": [
+                  "POINT(35.597956222769987 54.747968536008379)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.597801 54.747962,35.597956 54.747969)"
+                ]
+              },
+              "id": "70030076659471536",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ]
+        },
+        "name": "Храм Святой Живоначальной Троицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001078562896",
+          "name": "Храм Святой Живоначальной Троицы",
+          "primary": "Храм Святой Живоначальной Троицы"
+        },
+        "point": {
+          "lat": 54.74798,
+          "lon": 35.598251
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076556536218",
+          "components": [
+            {
+              "comment": "д. Дерново",
+              "type": "location"
+            }
+          ],
+          "postcode": "249892"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167189",
+            "name": "Износковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128123461",
+            "name": "д. Дерново",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Покрова Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Дерново, Храм Покрова Пресвятой Богородицы",
+        "id": "70000001104500839",
+        "links": {
+          "branches": {
+            "count": 1
+          }
+        },
+        "name": "Храм Покрова Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104500838",
+          "name": "Храм Покрова Пресвятой Богородицы",
+          "primary": "Храм Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.844763,
+          "lon": 35.54202
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076302544382",
+          "components": [
+            {
+              "number": "35а",
+              "street": "улица Кирова",
+              "street_id": "70030076134118284",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249950"
+        },
+        "address_name": "улица Кирова, 35а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167194",
+            "name": "Медынский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "medyn",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126048",
+            "name": "Медынь",
+            "type": "city"
+          }
+        ],
+        "building_name": "Собор Константина и Елены",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Медынь (Город Медынь ГП, Медынский район), улица Кирова, 35а",
+        "full_name": "Медынь, Собор Константина и Елены",
+        "id": "70000001104560456",
+        "name": "Собор Константина и Елены",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104560455",
+          "name": "Собор Константина и Елены",
+          "primary": "Собор Константина и Елены"
+        },
+        "point": {
+          "lat": 54.968209,
+          "lon": 35.853939
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076556473845",
+          "components": [
+            {
+              "comment": "д. Сергиево",
+              "type": "location"
+            }
+          ],
+          "postcode": "249903"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167201",
+            "name": "Юхновский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128194307",
+            "name": "д. Сергиево",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Троицы Живоначальной",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Сергиево, Церковь Троицы Живоначальной",
+        "id": "70000001104562468",
+        "links": {
+          "attractions": [
+            {
+              "description": "Храм является лучшим памятником зрелого классицизма в&nbsp;Калужской области. В&nbsp;настоящее время не&nbsp;используется и&nbsp;разрушается. Около церкви&nbsp;&mdash; старинный некрополь.",
+              "id": "70030076640675128",
+              "name": "Церковь Троицы Живоначальной",
+              "subtype_name": "руины"
+            }
+          ]
+        },
+        "name": "Церковь Троицы Живоначальной",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104562467",
+          "name": "Церковь Троицы Живоначальной",
+          "primary": "Церковь Троицы Живоначальной"
+        },
+        "point": {
+          "lat": 54.743658,
+          "lon": 35.516137
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "ruiny",
+            "id": "112907",
+            "kind": "geo",
+            "name": "Руины",
+            "parent_id": "112663",
+            "short_id": 112907
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076556536218",
+          "components": [
+            {
+              "comment": "д. Дерново",
+              "type": "location"
+            }
+          ],
+          "postcode": "249892"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167189",
+            "name": "Износковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128123461",
+            "name": "д. Дерново",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "id": "70000001104568875",
+        "name": "Церковь Покрова Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104568874",
+          "name": "Церковь Покрова Пресвятой Богородицы",
+          "primary": "Церковь Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.844763,
+          "lon": 35.54202
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076338764714",
+          "components": [
+            {
+              "comment": "Дзержинский район",
+              "type": "location"
+            }
+          ]
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167186",
+            "name": "Дзержинский район",
+            "type": "district_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Религиозное сооружение",
+        "id": "70000001104682893",
+        "name": "Церковь Рождества Христова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104682892",
+          "name": "Церковь Рождества Христова",
+          "primary": "Церковь Рождества Христова"
+        },
+        "point": {
+          "lat": 54.768736,
+          "lon": 36.119439
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 15
+  }
+}

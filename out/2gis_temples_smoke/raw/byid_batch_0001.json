@@ -1,0 +1,617 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076350839031",
+          "components": [
+            {
+              "number": "5/3",
+              "street": "Монастырская улица",
+              "street_id": "70030076416415606",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "Монастырская улица, 5/3",
+        "building_name": "Церковь Новомучеников и Исповедников",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Искра (город Мещовск ГП, Мещовский район), Монастырская улица, 5/3",
+        "full_name": "Искра, Церковь Новомучеников и Исповедников",
+        "id": "70000001063024810",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076413014565",
+              "name": "Церковь Новомучеников и Исповедников",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Новомученников и Исповедников",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063024809",
+          "name": "Церковь Новомученников и Исповедников",
+          "primary": "Церковь Новомученников и Исповедников"
+        },
+        "point": {
+          "lat": 54.330924,
+          "lon": 35.26958
+        },
+        "purpose_name": "Религиозное сооружение",
+        "reviews": {
+          "is_reviewable": false,
+          "is_reviewable_on_flamp": true,
+          "items": [
+            {
+              "is_reviewable": true,
+              "tag": "2gis_reviews"
+            }
+          ]
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076350838967",
+          "components": [
+            {
+              "number": "5/1",
+              "street": "Монастырская улица",
+              "street_id": "70030076416415606",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "Монастырская улица, 5/1",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Искра (город Мещовск ГП, Мещовский район), Монастырская улица, 5/1",
+        "full_name": "Искра, Монастырская улица, 5/1",
+        "id": "70000001063027156",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076413013858",
+              "name": "Храм Петра и Павла",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Храм Петра и Павла",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063027155",
+          "name": "Храм Петра и Павла",
+          "primary": "Храм Петра и Павла"
+        },
+        "point": {
+          "lat": 54.330553,
+          "lon": 35.269133
+        },
+        "purpose_name": "Религиозное сооружение",
+        "reviews": {
+          "general_review_count_with_stars": 2,
+          "is_reviewable": false,
+          "is_reviewable_on_flamp": true,
+          "items": [
+            {
+              "is_reviewable": true,
+              "tag": "2gis_reviews"
+            }
+          ],
+          "org_review_count_with_stars": 2
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076350837263",
+          "components": [
+            {
+              "number": "5/2",
+              "street": "Монастырская улица",
+              "street_id": "70030076416415606",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "Монастырская улица, 5/2",
+        "building_name": "Храм Георгия Победоносца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Искра (город Мещовск ГП, Мещовский район), Монастырская улица, 5/2",
+        "full_name": "Искра, Храм Георгия Победоносца",
+        "id": "70000001063027209",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076413014169",
+              "name": "Храм Георгия Победоносца",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          }
+        },
+        "name": "Храм Георгия Победоносца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063027208",
+          "name": "Храм Георгия Победоносца",
+          "primary": "Храм Георгия Победоносца"
+        },
+        "point": {
+          "lat": 54.33077,
+          "lon": 35.26862
+        },
+        "purpose_name": "Религиозное сооружение",
+        "reviews": {
+          "is_reviewable": false,
+          "is_reviewable_on_flamp": true,
+          "items": [
+            {
+              "is_reviewable": true,
+              "tag": "2gis_reviews"
+            }
+          ]
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076553238616",
+          "components": [
+            {
+              "number": "34а",
+              "street": "Брынь село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249277"
+        },
+        "address_name": "Брынь село, 34а",
+        "building_name": "Храм Рождества Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Брынь (Село Брынь СП, Сухиничский район), Брынь село, 34а",
+        "full_name": "Брынь, Храм Рождества Пресвятой Богородицы",
+        "id": "70000001071199869",
+        "name": "Храм Рождества Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071199868",
+          "name": "Храм Рождества Пресвятой Богородицы",
+          "primary": "Храм Рождества Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.090009,
+          "lon": 35.177058
+        },
+        "purpose_name": "Религиозное сооружение",
+        "reviews": {
+          "is_reviewable": false,
+          "is_reviewable_on_flamp": true,
+          "items": [
+            {
+              "is_reviewable": true,
+              "tag": "2gis_reviews"
+            }
+          ]
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076552242057",
+          "components": [
+            {
+              "number": "18",
+              "street": "деревня Усты",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249342"
+        },
+        "address_name": "деревня Усты, 18",
+        "building_name": "Церковь Воскресения Христова",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Усты (Деревня Буда СП, Думиничский район), деревня Усты, 18",
+        "full_name": "Усты, Церковь Воскресения Христова",
+        "id": "70000001071207318",
+        "name": "Церковь Воскресения Христова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071207317",
+          "name": "Церковь Воскресения Христова",
+          "primary": "Церковь Воскресения Христова"
+        },
+        "point": {
+          "lat": 53.886301,
+          "lon": 34.953669
+        },
+        "purpose_name": "Религиозное сооружение",
+        "reviews": {
+          "is_reviewable": false,
+          "is_reviewable_on_flamp": true,
+          "items": [
+            {
+              "is_reviewable": true,
+              "tag": "2gis_reviews"
+            }
+          ]
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076303109963",
+          "components": [
+            {
+              "number": "51",
+              "street": "улица Мира",
+              "street_id": "70030076134257276",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "улица Мира, 51",
+        "building_name": "Церковь Спаса Преображения",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мещовск (город Мещовск ГП, Мещовский район), улица Мира, 51",
+        "full_name": "Мещовск, Церковь Спаса Преображения",
+        "id": "70000001104559288",
+        "name": "Церковь Спаса Преображения",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104559287",
+          "name": "Церковь Спаса Преображения",
+          "primary": "Церковь Спаса Преображения"
+        },
+        "point": {
+          "lat": 54.327442,
+          "lon": 35.289403
+        },
+        "purpose_name": "Религиозное сооружение",
+        "reviews": {
+          "is_reviewable": false,
+          "is_reviewable_on_flamp": true,
+          "items": [
+            {
+              "is_reviewable": true,
+              "tag": "2gis_reviews"
+            }
+          ]
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292208009",
+          "components": [
+            {
+              "number": "5",
+              "street": "улица Кравченко",
+              "street_id": "70030076134120456",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249275"
+        },
+        "address_name": "улица Кравченко, 5",
+        "building_name": "Собор Смоленской иконы Божией Матери в Сухиничах",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Сухиничи (Город Сухиничи ГП, Сухиничский район), улица Кравченко, 5",
+        "full_name": "Сухиничи, Собор Смоленской иконы Божией Матери в Сухиничах",
+        "id": "70000001104561356",
+        "name": "Собор Смоленской иконы Божией Матери в Сухиничах",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104561355",
+          "name": "Собор Смоленской иконы Божией Матери в Сухиничах",
+          "primary": "Собор Смоленской иконы Божией Матери в Сухиничах"
+        },
+        "point": {
+          "lat": 54.102703,
+          "lon": 35.337087
+        },
+        "purpose_name": "Религиозное сооружение",
+        "reviews": {
+          "general_review_count_with_stars": 1,
+          "is_reviewable": false,
+          "is_reviewable_on_flamp": true,
+          "items": [
+            {
+              "is_reviewable": true,
+              "tag": "2gis_reviews"
+            }
+          ],
+          "org_review_count_with_stars": 1
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292213281",
+          "components": [
+            {
+              "number": "4",
+              "street": "улица Ф. Энгельса",
+              "street_id": "70030076137916466",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "улица Ф. Энгельса, 4",
+        "building_name": "Церковь Благовещения Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мещовск (город Мещовск ГП, Мещовский район), улица Ф. Энгельса, 4",
+        "full_name": "Мещовск, Церковь Благовещения Пресвятой Богородицы",
+        "id": "70000001104563120",
+        "name": "Церковь Благовещения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104563119",
+          "name": "Церковь Благовещения Пресвятой Богородицы",
+          "primary": "Церковь Благовещения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.323476,
+          "lon": 35.277891
+        },
+        "purpose_name": "Религиозное сооружение",
+        "reviews": {
+          "is_reviewable": false,
+          "is_reviewable_on_flamp": true,
+          "items": [
+            {
+              "is_reviewable": true,
+              "tag": "2gis_reviews"
+            }
+          ]
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292213496",
+          "components": [
+            {
+              "number": "3",
+              "street": "улица Декабристов",
+              "street_id": "70030076134098313",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "улица Декабристов, 3",
+        "building_name": "Церковь Петра и Павла",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мещовск (город Мещовск ГП, Мещовский район), улица Декабристов, 3",
+        "full_name": "Мещовск, Церковь Петра и Павла",
+        "id": "70000001104564443",
+        "name": "Церковь Петра и Павла",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104564442",
+          "name": "Церковь Петра и Павла",
+          "primary": "Церковь Петра и Павла"
+        },
+        "point": {
+          "lat": 54.32448,
+          "lon": 35.283463
+        },
+        "purpose_name": "Религиозное сооружение",
+        "reviews": {
+          "is_reviewable": false,
+          "is_reviewable_on_flamp": true,
+          "items": [
+            {
+              "is_reviewable": true,
+              "tag": "2gis_reviews"
+            }
+          ]
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076438912813",
+          "components": [
+            {
+              "number": "6",
+              "street": "Центральная улица",
+              "street_id": "70030076263511961",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "Центральная улица, 6",
+        "building_name": "Церковь Успения Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Серебряно (город Мещовск ГП, Мещовский район), Центральная улица, 6",
+        "full_name": "Серебряно, Церковь Успения Пресвятой Богородицы",
+        "id": "70000001104564784",
+        "name": "Церковь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104564783",
+          "name": "Церковь Успения Пресвятой Богородицы",
+          "primary": "Церковь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.336484,
+          "lon": 35.253988
+        },
+        "purpose_name": "Религиозное сооружение",
+        "reviews": {
+          "is_reviewable": false,
+          "is_reviewable_on_flamp": true,
+          "items": [
+            {
+              "is_reviewable": true,
+              "tag": "2gis_reviews"
+            }
+          ]
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 10
+  }
+}

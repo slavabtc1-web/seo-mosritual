@@ -1,0 +1,1227 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076259779210",
+          "components": [
+            {
+              "number": "39",
+              "street": "Гавриловское село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140531"
+        },
+        "address_name": "Гавриловское село, 39",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129367300",
+            "name": "с. Гавриловское",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Гавриловское (Луховицы муниципальный округ), Гавриловское село, 39",
+        "full_name": "Гавриловское, Гавриловское село, 39",
+        "id": "70000001097028483",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1901-1916 гг.",
+              "id": "70030076973806933",
+              "name": "Церковь Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 390,
+              "id": "70030076311965838",
+              "name": "Гавриловское-1",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Покрова Пресвятой Богородицы в Гавриловском",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001097028481",
+          "name": "Церковь Покрова Пресвятой Богородицы в Гавриловском",
+          "primary": "Церковь Покрова Пресвятой Богородицы в Гавриловском"
+        },
+        "point": {
+          "lat": 54.856539,
+          "lon": 39.217167
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "15:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263935996",
+          "components": [
+            {
+              "number": "20Б",
+              "street": "улица Мира",
+              "street_id": "70030076134257327",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140520"
+        },
+        "address_name": "улица Мира, 20Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365903",
+            "name": "пгт Белоомут",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Трёхсвятительская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Белоомут (Луховицы муниципальный округ), улица Мира, 20Б",
+        "full_name": "Белоомут, Трёхсвятительская церковь",
+        "id": "70000001104560350",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.508684 53.965406,39.329642 54.949247)"
+                ],
+                "points": [
+                  "POINT(39.329642354639191 54.949246989867014)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.329659 54.949158,39.329642 54.949247)"
+                ]
+              },
+              "id": "70030077109171228",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076345417057"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 750,
+              "id": "70030076307433252",
+              "name": "Магазин №7",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Трех Святителей",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104560349",
+          "name": "Церковь Трех Святителей",
+          "primary": "Церковь Трех Святителей"
+        },
+        "point": {
+          "lat": 54.949333,
+          "lon": 39.329615
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263444973",
+          "components": [
+            {
+              "number": "98",
+              "street": "Большая Огарёвская улица",
+              "street_id": "70030076133674662",
+              "type": "street_number"
+            }
+          ]
+        },
+        "address_name": "Большая Огарёвская улица, 98",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365903",
+            "name": "пгт Белоомут",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Белоомут (Луховицы муниципальный округ), Большая Огарёвская улица, 98",
+        "full_name": "Белоомут, Большая Огарёвская улица, 98",
+        "id": "70000001105605994",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.342081 55.128448,39.327152 54.956303)"
+                ],
+                "points": [
+                  "POINT(39.327152314503145 54.956303284823463)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.327003 54.956329,39.327152 54.956303)"
+                ]
+              },
+              "id": "70030077109171055",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077109169294"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 90,
+              "id": "70030076311969941",
+              "name": "Новое кладбище",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм",
+        "org": {
+          "branch_count": 1,
+          "extension": "Храм",
+          "id": "70000001105605993",
+          "name": "Храм"
+        },
+        "point": {
+          "lat": 54.956295,
+          "lon": 39.327197
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "comment": "по предварительному звонку"
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259758719",
+          "components": [
+            {
+              "comment": "Зарайск муниципальный округ",
+              "type": "location"
+            }
+          ]
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652358",
+            "name": "Зарайск муниципальный округ",
+            "type": "district_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Религиозное сооружение",
+        "id": "70000001109909356",
+        "name": "Храм Святых Царственных Страстотерпцев",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001109909355",
+          "name": "Храм Святых Царственных Страстотерпцев",
+          "primary": "Храм Святых Царственных Страстотерпцев"
+        },
+        "point": {
+          "lat": 54.746565,
+          "lon": 38.918915
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259797421",
+          "components": [
+            {
+              "number": "75",
+              "street": "Большая площадь",
+              "street_id": "70030076133674695",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140520"
+        },
+        "address_name": "Большая площадь, 75",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365903",
+            "name": "пгт Белоомут",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Преображения Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Белоомут (Луховицы муниципальный округ), Большая площадь, 75",
+        "full_name": "Белоомут, Храм Преображения Господня",
+        "id": "70000001110207612",
+        "links": {
+          "attractions": [
+            {
+              "authors": "Архитектор: И.Ф. Русско.",
+              "dates": "Построена в 1797-1802 гг.",
+              "id": "70030077012106491",
+              "name": "Церковь Преображения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.332115 55.070356,39.323846 54.942025)"
+                ],
+                "points": [
+                  "POINT(39.323846334594528 54.942024947213426)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.323694 54.942045,39.323846 54.942025)"
+                ]
+              },
+              "id": "70030077109520840",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 100,
+              "id": "70030076307433425",
+              "name": "Стадион",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Преображения Господня, пгт. Белоомут",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001110207611",
+          "name": "Храм Преображения Господня, пгт. Белоомут",
+          "primary": "Храм Преображения Господня"
+        },
+        "point": {
+          "lat": 54.941996,
+          "lon": 39.324056
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142825238",
+          "components": [
+            {
+              "number": "27Б",
+              "street": "Базарная улица",
+              "street_id": "6193188222013656",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391110"
+        },
+        "address_name": "Базарная улица, 27Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "rybnoe",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "6193072257892558",
+            "name": "Рыбное",
+            "type": "city"
+          }
+        ],
+        "building_name": "Никольский храм",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рыбное (Рыбновское СП, Рыбновский район), Базарная улица, 27Б",
+        "full_name": "Рыбное, Никольский храм",
+        "id": "6192977768775072",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.528415 54.903569,39.51336 54.730705)"
+                ],
+                "points": [
+                  "POINT(39.513360406655615 54.730704594457571)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.513212 54.730731,39.51336 54.730705)"
+                ]
+              },
+              "id": "6193493164693647",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "6193506078673739"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 360,
+              "id": "6193235466650011",
+              "name": "Базарная",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Никольский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358639546",
+          "name": "Никольский храм",
+          "primary": "Никольский храм"
+        },
+        "point": {
+          "lat": 54.730701,
+          "lon": 39.513673
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142812963",
+          "components": [
+            {
+              "number": "97а",
+              "street": "Набережная улица",
+              "street_id": "6193188222009489",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391134"
+        },
+        "address_name": "Набережная улица, 97а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892560",
+            "name": "с. Городище",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм в честь великомученика Георгия Победоносца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Городище (Ходынинское СП, Рыбновский район), Набережная улица, 97а",
+        "full_name": "Городище, Храм в честь великомученика Георгия Победоносца",
+        "id": "6192977768779384",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.607715 54.829022,39.600151 54.706263)"
+                ],
+                "points": [
+                  "POINT(39.60015104799929 54.706263156582835)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.599999 54.706282,39.600151 54.706263)"
+                ]
+              },
+              "id": "6193493164693908",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 70,
+              "id": "6193235466650007",
+              "name": "Церковь",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь великомученика Георгия Победоносца",
+        "org": {
+          "branch_count": 2,
+          "id": "6192986358641222",
+          "name": "Храм в честь великомученика Георгия Победоносца",
+          "primary": "Храм в честь великомученика Георгия Победоносца"
+        },
+        "point": {
+          "lat": 54.706205,
+          "lon": 39.600625
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142841172",
+          "components": [
+            {
+              "number": "30",
+              "street": "село Новосёлки",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391133"
+        },
+        "address_name": "село Новосёлки, 30",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892550",
+            "name": "с. Новоселки",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Введения во храм Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Новоселки (Пощуповское СП, Рыбновский район), село Новосёлки, 30",
+        "full_name": "Новоселки, Храм Введения во храм Пресвятой Богородицы",
+        "id": "6192977768859919",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.785373 54.952731,39.779546 54.844928)"
+                ],
+                "points": [
+                  "POINT(39.779545598384765 54.844927521480713)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.779393 54.844944,39.779546 54.844928)"
+                ]
+              },
+              "id": "6193493164693893",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076166593677"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 550,
+              "id": "6193235466650052",
+              "name": "с. Новосёлки",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Введения во Храм Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358667607",
+          "name": "Храм Введения во Храм Пресвятой Богородицы",
+          "primary": "Храм Введения во Храм Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.844908,
+          "lon": 39.779693
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "11:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142841333",
+          "components": [
+            {
+              "number": "101а",
+              "street": "Кузьминское село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391103"
+        },
+        "address_name": "Кузьминское село, 101а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892865",
+            "name": "с. Кузьминское",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Святых благоверных князя Петра и княгини Февронии",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Кузьминское (Кузьминское СП, Рыбновский район), Кузьминское село, 101а",
+        "full_name": "Кузьминское, Церковь Святых благоверных князя Петра и княгини Февронии",
+        "id": "6192977768861559",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.65661 54.890446,39.656339 54.867156)"
+                ],
+                "points": [
+                  "POINT(39.656339141884985 54.867155922194556)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.656183 54.86716,39.656339 54.867156)"
+                ]
+              },
+              "id": "6193493164693816",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 500,
+              "id": "6193235466650075",
+              "name": "Магазин",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Святых благоверных князя Петра и княгини Февронии",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358668278",
+          "name": "Церковь Святых благоверных князя Петра и княгини Февронии",
+          "primary": "Церковь Святых благоверных князя Петра и княгини Февронии"
+        },
+        "point": {
+          "lat": 54.867159,
+          "lon": 39.656457
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142841175",
+          "components": [
+            {
+              "number": "105а",
+              "street": "Константиново село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391103"
+        },
+        "address_name": "Константиново село, 105а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892863",
+            "name": "с. Константиново",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь иконы Казанской Божией Матери",
+        "flags": {
+          "has_model": {},
+          "photos": true
+        },
+        "full_address_name": "Константиново (Кузьминское СП, Рыбновский район), Константиново село, 105а",
+        "full_name": "Константиново, Церковь иконы Казанской Божией Матери",
+        "id": "6192977768863491",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.598999 54.877825,39.598906 54.86418)"
+                ],
+                "points": [
+                  "POINT(39.598905623689383 54.8641799893441)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.59875 54.864182,39.598906 54.86418)"
+                ]
+              },
+              "id": "6193493164693794",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 700,
+              "id": "6193235466650077",
+              "name": "с. Константиново",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Казанской иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358669268",
+          "name": "Церковь Казанской иконы Божией Матери",
+          "primary": "Церковь Казанской иконы Божией Матери"
+        },
+        "point": {
+          "lat": 54.864178,
+          "lon": 39.599157
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 49
+  }
+}

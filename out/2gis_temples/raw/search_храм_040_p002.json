@@ -1,0 +1,518 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076336449444",
+          "components": [
+            {
+              "comment": "Старица",
+              "type": "location"
+            }
+          ],
+          "postcode": "171361"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "starica",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145284925",
+            "name": "Старица",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Введения во храм Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Старица, Церковь Введения во храм Пресвятой Богородицы",
+        "id": "70000001104566262",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1570 г.",
+              "id": "70030076336449476",
+              "name": "Церковь Введения во храм Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Введения во храм Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104566261",
+          "name": "Церковь Введения во храм Пресвятой Богородицы",
+          "primary": "Церковь Введения во храм Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 56.513202,
+          "lon": 34.928407
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076336448918",
+          "components": [
+            {
+              "comment": "Старица",
+              "type": "location"
+            }
+          ],
+          "postcode": "171361"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "starica",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145284925",
+            "name": "Старица",
+            "type": "city"
+          }
+        ],
+        "building_name": "Собор Троицы Живоначальной",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Старица, Собор Троицы Живоначальной",
+        "id": "70000001104566458",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в 1819 г.",
+              "id": "70030076336448983",
+              "name": "Собор Троицы Живоначальной",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Собор Троицы Живоначальной",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104566457",
+          "name": "Собор Троицы Живоначальной",
+          "primary": "Собор Троицы Живоначальной"
+        },
+        "point": {
+          "lat": 56.513838,
+          "lon": 34.928886
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076336443992",
+          "components": [
+            {
+              "comment": "Старица",
+              "type": "location"
+            }
+          ],
+          "postcode": "171361"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "starica",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145284925",
+            "name": "Старица",
+            "type": "city"
+          }
+        ],
+        "building_name": "Надвратная церковь во имя святого Иоанна Богослова",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Старица, Надвратная церковь во имя святого Иоанна Богослова",
+        "id": "70000001104566464",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1694 г.",
+              "id": "70030076336444028",
+              "name": "Надвратная церковь во имя святого Иоанна Богослова",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Надвратная церковь во имя святого Иоанна Богослова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104566463",
+          "name": "Надвратная церковь во имя святого Иоанна Богослова",
+          "primary": "Надвратная церковь во имя святого Иоанна Богослова"
+        },
+        "point": {
+          "lat": 56.513349,
+          "lon": 34.927865
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076540963387",
+          "components": [
+            {
+              "comment": "д. Иванищи",
+              "type": "location"
+            }
+          ],
+          "postcode": "171371"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128020503",
+            "name": "д. Иванищи",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Иванищи, Религиозное сооружение",
+        "id": "70000001105439021",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076750031879",
+              "name": "Церковь Успения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Успения Пресвятой Богородицы в Иванищах",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105439020",
+          "name": "Церковь Успения Пресвятой Богородицы в Иванищах",
+          "primary": "Церковь Успения Пресвятой Богородицы в Иванищах"
+        },
+        "point": {
+          "lat": 56.592147,
+          "lon": 35.212778
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076275995263",
+          "components": [
+            {
+              "comment": "д. Нестерово (Верхневолжское сп)",
+              "type": "location"
+            }
+          ],
+          "postcode": "170558"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982351",
+            "name": "Калининский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076144254986",
+            "name": "д. Нестерово (Верхневолжское сп)",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Нестерово (Верхневолжское сп), Сооружение",
+        "id": "70000001105452914",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076299243866",
+              "name": "Троицкая церковь",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Троицы Живоначальной",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105452913",
+          "name": "Церковь Троицы Живоначальной",
+          "primary": "Церковь Троицы Живоначальной"
+        },
+        "point": {
+          "lat": 56.462775,
+          "lon": 35.49347
+        },
+        "purpose_name": "Сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076281657412",
+          "components": [
+            {
+              "comment": "Старица",
+              "type": "location"
+            }
+          ],
+          "postcode": "171360"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "starica",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076145284925",
+            "name": "Старица",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Старица, Религиозное сооружение",
+        "id": "70000001111399011",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076547720421",
+              "name": "Вознесенская церковь",
+              "subtype_name": "религиозный объект"
+            }
+          ]
+        },
+        "name": "Церковь Вознесения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001111399010",
+          "name": "Церковь Вознесения Господня",
+          "primary": "Церковь Вознесения Господня"
+        },
+        "point": {
+          "lat": 56.507246,
+          "lon": 34.937401
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "religioznye_obekty",
+            "id": "113291",
+            "kind": "geo",
+            "name": "Религиозные объекты",
+            "parent_id": "112663",
+            "short_id": 113291
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 16
+  }
+}

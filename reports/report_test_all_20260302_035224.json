@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "total": 1,
+    "avg_before": 81.0,
+    "avg_after": 81.0,
+    "pct_ge_97": 0.0
+  },
+  "pages": [
+    {
+      "slug": "alabushevskoe-kladbishhe-5",
+      "url": "https://mosritual.net/cemeteries/alabushevskoe-kladbishhe-5/",
+      "score_before": 81,
+      "score_after": 81,
+      "status": "needs_generation_dry_run",
+      "attempts": 0,
+      "model": "openai/gpt-4o",
+      "changed_blocks": [
+        "title_length_50_60",
+        "meta_description_150_160",
+        "h2_h6_hierarchy",
+        "img_alt_tags"
+      ],
+      "created_from_scratch": false,
+      "backup_file": "C:\\SEO\\backups\\2026-03-02\\alabushevskoe-kladbishhe-5_backup_20260302_035224.json",
+      "technical_score": 64,
+      "live_score": 81,
+      "remediation_attempts": 0
+    }
+  ]
+}

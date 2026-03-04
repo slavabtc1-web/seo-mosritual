@@ -1,0 +1,1658 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "6193085185702475",
+          "components": [
+            {
+              "number": "12а",
+              "street": "Баграмово деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391121"
+        },
+        "address_name": "Баграмово деревня, 12а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892555",
+            "name": "д. Баграмово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Баграмово (Баграмовское СП, Рыбновский район), Баграмово деревня, 12а",
+        "full_name": "Баграмово, Баграмово деревня, 12а",
+        "id": "70000001006737775",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.454462 54.723185,39.454462 54.723185)"
+                ],
+                "points": [
+                  "POINT(39.45446155656856 54.723185208559016)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.454306 54.723185,39.454462 54.723185)"
+                ]
+              },
+              "id": "70030076502109526",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076289306741"
+            },
+            {
+              "id": "70030076289306739"
+            },
+            {
+              "id": "70030076289306752"
+            },
+            {
+              "id": "70030076289306743"
+            },
+            {
+              "id": "70030076289306750"
+            },
+            {
+              "id": "70030076289306745"
+            },
+            {
+              "id": "70030076289306754"
+            },
+            {
+              "id": "70030076289306735"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 390,
+              "id": "6193235466650010",
+              "name": "д. Баграмово",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Святителя Спиридона Тримифунтского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001006737776",
+          "name": "Храм Святителя Спиридона Тримифунтского",
+          "primary": "Храм Святителя Спиридона Тримифунтского"
+        },
+        "point": {
+          "lat": 54.723253,
+          "lon": 39.454738
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142896680",
+          "components": [
+            {
+              "number": "63Б",
+              "street": "Октябрьская улица",
+              "street_id": "6193188222009412",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "390010"
+        },
+        "address_comment": "рядом с бассейном Чайка",
+        "address_name": "Октябрьская улица, 63Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167681",
+            "name": "Рязань городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6193072257892359",
+            "is_default": true,
+            "name": "Рязань",
+            "type": "city"
+          },
+          {
+            "id": "6193059372990548",
+            "name": "Московский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6193110912598032",
+            "name": "Приокский м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Храм во имя Георгия Победоносца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рязань, Октябрьская улица, 63Б",
+        "full_name": "Рязань, Храм во имя Георгия Победоносца",
+        "id": "70000001018313108",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.075368 53.841318,39.664279 54.649515)"
+                ],
+                "points": [
+                  "POINT(39.664278721860612 54.649515472296812)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.664218 54.649433,39.664279 54.649515)"
+                ]
+              },
+              "id": "6193493192507466",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "6193506049589696"
+            },
+            {
+              "id": "70030076284438974"
+            },
+            {
+              "id": "70030076257490588"
+            },
+            {
+              "id": "70030077126561300"
+            },
+            {
+              "id": "70030076126628156"
+            },
+            {
+              "id": "70030076249469329"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 120,
+              "id": "6193235466649675",
+              "name": "Спорткомплекс Чайка",
+              "route_types": [
+                "bus",
+                "trolleybus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм во имя Георгия Победоносца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001018313107",
+          "name": "Храм во имя Георгия Победоносца",
+          "primary": "Храм во имя Георгия Победоносца"
+        },
+        "point": {
+          "lat": 54.649577,
+          "lon": 39.664328
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142821992",
+          "components": [
+            {
+              "number": "19Б",
+              "street": "Центральная улица",
+              "street_id": "6193188222009586",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "390535"
+        },
+        "address_name": "Центральная улица, 19Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916368",
+            "name": "Рязанский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892446",
+            "name": "с. Тюшево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тюшево (Тюшевское СП, Рязанский район), Центральная улица, 19Б",
+        "full_name": "Тюшево, Центральная улица, 19Б",
+        "id": "70000001024100140",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.547685 54.623452,39.549031 54.675329)"
+                ],
+                "points": [
+                  "POINT(39.549031248946591 54.675328761964749)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.549186 54.675321,39.549031 54.675329)"
+                ]
+              },
+              "id": "6193493207658890",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076167129963"
+            },
+            {
+              "id": "70030076289306766"
+            },
+            {
+              "id": "70030076640652128"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 450,
+              "id": "6193235466650029",
+              "name": "с/х Рязанский",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Илии пророка, с. Тюшево",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001024100139",
+          "name": "Храм Илии пророка, с. Тюшево",
+          "primary": "Храм Илии пророка"
+        },
+        "point": {
+          "lat": 54.675336,
+          "lon": 39.548939
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085186935719",
+          "components": [
+            {
+              "number": "1а",
+              "street": "Княжье Поле",
+              "street_id": "6193188222009539",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "390039"
+        },
+        "address_name": "Княжье Поле, 1а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167681",
+            "name": "Рязань городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6193072257892359",
+            "is_default": true,
+            "name": "Рязань",
+            "type": "city"
+          },
+          {
+            "id": "6193059372990548",
+            "name": "Московский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6193110912598038",
+            "name": "Семчино м-н",
+            "type": "living_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рязань, Княжье Поле, 1а",
+        "full_name": "Рязань, Княжье Поле, 1а",
+        "id": "70000001024833961",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.652248 54.682959,39.652247 54.681952)"
+                ],
+                "points": [
+                  "POINT(39.652247225934289 54.681951925880568)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.652092 54.681952,39.652247 54.681952)"
+                ]
+              },
+              "id": "6193493208828889",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076377043890"
+            },
+            {
+              "id": "70030076166943359"
+            },
+            {
+              "id": "6193506077216245"
+            },
+            {
+              "id": "70030076377043806"
+            },
+            {
+              "id": "6193506077216237"
+            },
+            {
+              "id": "70030076377040940"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 160,
+              "id": "6193235466649633",
+              "name": "Перинатальный центр",
+              "route_types": [
+                "bus",
+                "trolleybus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Святого Преподобного Пимена Угрешского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001024833960",
+          "name": "Храм Святого Преподобного Пимена Угрешского",
+          "primary": "Храм Святого Преподобного Пимена Угрешского"
+        },
+        "point": {
+          "lat": 54.681954,
+          "lon": 39.652387
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142830019",
+          "components": [
+            {
+              "number": "25в",
+              "street": "Забайкальская улица",
+              "street_id": "6193188222009580",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "390015"
+        },
+        "address_name": "Забайкальская улица, 25в",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167681",
+            "name": "Рязань городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6193072257892359",
+            "is_default": true,
+            "name": "Рязань",
+            "type": "city"
+          },
+          {
+            "id": "6193059372990548",
+            "name": "Московский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6193110948946821",
+            "name": "Дягилево Военное м-н",
+            "type": "living_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рязань, Забайкальская улица, 25в",
+        "full_name": "Рязань, Забайкальская улица, 25в",
+        "id": "70000001024987795",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.572372 54.628002,39.57282 54.657936)"
+                ],
+                "points": [
+                  "POINT(39.572820074974537 54.657935631155411)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.572975 54.657931,39.57282 54.657936)"
+                ]
+              },
+              "id": "70030076131536583",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076284430149"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 220,
+              "id": "6193235466649796",
+              "name": "Забайкальская",
+              "route_types": [
+                "bus",
+                "trolleybus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь Пророка Божия Илии",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001024987794",
+          "name": "Храм в честь Пророка Божия Илии",
+          "primary": "Храм в честь Пророка Божия Илии"
+        },
+        "point": {
+          "lat": 54.657945,
+          "lon": 39.572656
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142815005",
+          "components": [
+            {
+              "number": "12а",
+              "street": "улица Военных Автомобилистов",
+              "street_id": "6193188222010407",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "390007"
+        },
+        "address_comment": "1 этаж",
+        "address_name": "улица Военных Автомобилистов, 12а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167681",
+            "name": "Рязань городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6193072257892359",
+            "is_default": true,
+            "name": "Рязань",
+            "type": "city"
+          },
+          {
+            "id": "6193059372990547",
+            "name": "Железнодорожный район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6193110912598019",
+            "name": "Дашки м-н",
+            "type": "living_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рязань, улица Военных Автомобилистов, 12а",
+        "full_name": "Рязань, улица Военных Автомобилистов, 12а",
+        "id": "70000001025368823",
+        "links": {
+          "attractions": [
+            {
+              "description": "<p>Наш Воинский храм «Воскресения Словущего» был построен в 1914 году. В 2002 году был отреставрирован при генерал-майоре Невдах М. А. и освящён 5 июня 2002 года Митрополитом Рязанским и Касимовским Симоном. 29 июня 2002 года храм посетил Святейший Патриарх Московский и всея Руси Алексий II.</p>",
+              "id": "70030076866557704",
+              "name": "Памятная доска Храма Воскресения Словущего (Воскресенского)",
+              "subtype_name": "памятная доска"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.657163 54.425107,39.674536 54.610698)"
+                ],
+                "points": [
+                  "POINT(39.6745356857747 54.610698314415018)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.674683 54.610671,39.674536 54.610698)"
+                ]
+              },
+              "id": "70030076127149916",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077121406724"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 130,
+              "id": "6193235466649838",
+              "name": "Автомобильный институт",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Воскресения Словущего (Воскресенского)",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001025368822",
+          "name": "Храм Воскресения Словущего (Воскресенского)",
+          "primary": "Храм Воскресения Словущего (Воскресенского)"
+        },
+        "point": {
+          "lat": 54.61058,
+          "lon": 39.674292
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "pamyatnye_doski",
+            "id": "112901",
+            "kind": "geo",
+            "name": "Памятные доски",
+            "parent_id": "112663",
+            "short_id": 112901
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              },
+              {
+                "from": "14:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              },
+              {
+                "from": "14:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142814121",
+          "components": [
+            {
+              "number": "27Б",
+              "street": "улица Новаторов",
+              "street_id": "6193188222009895",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "390044"
+        },
+        "address_comment": "2 этаж",
+        "address_name": "улица Новаторов, 27Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167681",
+            "name": "Рязань городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6193072257892359",
+            "is_default": true,
+            "name": "Рязань",
+            "type": "city"
+          },
+          {
+            "id": "6193059372990548",
+            "name": "Московский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6193110912598030",
+            "name": "Московский м-н",
+            "type": "living_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рязань, улица Новаторов, 27Б",
+        "id": "70000001025589227",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.650873 54.662675,39.650433 54.633025)"
+                ],
+                "points": [
+                  "POINT(39.650433168049538 54.633025308022312)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.650279 54.63303,39.650433 54.633025)"
+                ]
+              },
+              "id": "70030076127871767",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076256138775"
+            },
+            {
+              "id": "70030076351650017"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 320,
+              "id": "6193235466649730",
+              "name": "Мальшинская богадельня",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Святого Великомученика и Целителя Пантелеимона",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001025589226",
+          "name": "Храм Святого Великомученика и Целителя Пантелеимона",
+          "primary": "Храм Святого Великомученика и Целителя Пантелеимона"
+        },
+        "point": {
+          "lat": 54.633025,
+          "lon": 39.650449
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142812007",
+          "components": [
+            {
+              "number": "3а",
+              "street": "Интернациональная улица",
+              "street_id": "6193188222009541",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "390039"
+        },
+        "address_comment": "C блок; 4 этаж",
+        "address_name": "Интернациональная улица, 3а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167681",
+            "name": "Рязань городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "6193072257892359",
+            "is_default": true,
+            "name": "Рязань",
+            "type": "city"
+          },
+          {
+            "id": "6193059372990548",
+            "name": "Московский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "6193110912598033",
+            "name": "Канищево м-н",
+            "type": "living_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рязань, Интернациональная улица, 3а",
+        "id": "70000001029131125",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.567438 55.08344,39.652721 54.679345)"
+                ],
+                "points": [
+                  "POINT(39.652721356741253 54.679345130694564)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.652845 54.6794,39.652721 54.679345)"
+                ]
+              },
+              "id": "6193493164695193",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076199424323"
+            },
+            {
+              "id": "70030076188813904"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 370,
+              "id": "6193235466649635",
+              "name": "Больничный комплекс",
+              "route_types": [
+                "bus",
+                "trolleybus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Космы и Дамиана",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001029131124",
+          "name": "Храм Космы и Дамиана",
+          "primary": "Храм Космы и Дамиана"
+        },
+        "point": {
+          "lat": 54.67934,
+          "lon": 39.652709
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076172356192",
+          "components": [
+            {
+              "number": "3Б",
+              "street": "Берёзовая улица",
+              "street_id": "6193188222013386",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391111"
+        },
+        "address_name": "Берёзовая улица, 3Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "rybnoe",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "6193072257892558",
+            "name": "Рыбное",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рыбное (Рыбновское СП, Рыбновский район), Берёзовая улица, 3Б",
+        "full_name": "Рыбное, Берёзовая улица, 3Б",
+        "id": "70000001030279829",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.457016 53.714484,39.50696 54.713236)"
+                ],
+                "points": [
+                  "POINT(39.506960000087794 54.71323642598901)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.506956 54.713147,39.50696 54.713236)"
+                ]
+              },
+              "id": "70030076323679890",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076270065236"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 650,
+              "id": "6193235466649999",
+              "name": "Школа",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм иконы Божией Матери Скоропослушницы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001030279828",
+          "name": "Храм иконы Божией Матери Скоропослушницы",
+          "primary": "Храм иконы Божией Матери Скоропослушницы"
+        },
+        "point": {
+          "lat": 54.713327,
+          "lon": 39.506945
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "17:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142830043",
+          "components": [
+            {
+              "number": "2",
+              "street": "Весенняя улица",
+              "street_id": "70030076358460066",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "390540"
+        },
+        "address_name": "Весенняя улица, 2",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916368",
+            "name": "Рязанский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892388",
+            "name": "с. Затишье",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Вознесения Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Затишье (Турлатовское СП, Рязанский район), Весенняя улица, 2",
+        "full_name": "Затишье, Храм Вознесения Господня",
+        "id": "70000001038834020",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.404397 53.723207,39.771728 54.497629)"
+                ],
+                "points": [
+                  "POINT(39.771728099456247 54.497628941700732)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.771794 54.497548,39.771728 54.497629)"
+                ]
+              },
+              "id": "70030076501831186",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ]
+        },
+        "name": "Храм Вознесения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001038834019",
+          "name": "Храм Вознесения Господня",
+          "primary": "Храм Вознесения Господня"
+        },
+        "point": {
+          "lat": 54.497733,
+          "lon": 39.771954
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "10:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "10:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 62
+  }
+}

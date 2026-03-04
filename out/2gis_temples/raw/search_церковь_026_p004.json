@@ -1,0 +1,1422 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076198822275",
+          "components": [
+            {
+              "number": "1а",
+              "street": "улица Герасимова",
+              "street_id": "70030076198010360",
+              "type": "street_number"
+            }
+          ],
+          "landmark_name": "Можайский Лужецкий Богородицкий Ферапонтов монастырь",
+          "postcode": "143200"
+        },
+        "address_name": "улица Герасимова, 1а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652524",
+            "name": "Можайский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "mozhajsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129366272",
+            "name": "Можайск",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Можайск (Можайский муниципальный округ), улица Герасимова, 1а",
+        "full_name": "Можайск, улица Герасимова, 1а",
+        "id": "70000001044063321",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в 1520 г.",
+              "id": "70030076994375709",
+              "name": "Собор Рождества Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.007974 55.510429,36.007914 55.521369)"
+                ],
+                "points": [
+                  "POINT(36.007914440102745 55.5213694867395)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.007756 55.521368,36.007914 55.521369)"
+                ]
+              },
+              "id": "70030076320258387",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076309103215"
+            },
+            {
+              "id": "70030076310851748"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 900,
+              "id": "70030076307434046",
+              "name": "Москва-река",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ],
+          "parking": [
+            {
+              "capacity": "15",
+              "id": "70030076310851748",
+              "is_paid": false,
+              "name": "Парковка собора Рождества Пресвятой Богородицы",
+              "purpose": "car"
+            }
+          ]
+        },
+        "name": "Собор Рождества Пресвятой Богородицы в Лужецком Ферапонтовом монастыре",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001044063320",
+          "name": "Собор Рождества Пресвятой Богородицы в Лужецком Ферапонтовом монастыре",
+          "primary": "Собор Рождества Пресвятой Богородицы в Лужецком Ферапонтовом монастыре"
+        },
+        "point": {
+          "lat": 55.521321,
+          "lon": 36.008033
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076265203035",
+          "components": [
+            {
+              "number": "ст12",
+              "street": "посёлок Дубки",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143131"
+        },
+        "address_name": "посёлок Дубки, ст12",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479940",
+            "name": "Одинцовский городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076159209945",
+            "name": "пос. Дубки",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Преображения Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Дубки (Одинцовский городской округ), посёлок Дубки, ст12",
+        "full_name": "Дубки, Храм Преображения Господня",
+        "id": "70000001063379062",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076297728881",
+              "name": "Храм Преображения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.536585 55.350495,36.512696 55.567765)"
+                ],
+                "points": [
+                  "POINT(36.512696303544352 55.5677651717661)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.512549 55.567732,36.512696 55.567765)"
+                ]
+              },
+              "id": "70030076475492850",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076475492896"
+            },
+            {
+              "id": "70030076475492895"
+            },
+            {
+              "id": "70030076475492897"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 120,
+              "id": "70030076307431358",
+              "name": "пос. Дубки",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Прeображения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063379061",
+          "name": "Церковь Прeображения Господня",
+          "primary": "Церковь Прeображения Господня"
+        },
+        "point": {
+          "lat": 55.567807,
+          "lon": 36.512855
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "19703884061035052",
+          "building_name": "Храм Святителя Луки",
+          "components": [
+            {
+              "number": "4а",
+              "street": "улица Королёва",
+              "street_id": "19703987138340288",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249031"
+        },
+        "address_name": "улица Королёва, 4а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167181",
+            "name": "Обнинск городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "obninsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "19703871174223278",
+            "name": "Обнинск",
+            "type": "city"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "70030076335242534",
+            "name": "45-й м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Храм Святителя Луки",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Обнинск (Обнинск городской округ), улица Королёва, 4а",
+        "full_name": "Обнинск, Храм Святителя Луки",
+        "id": "70000001022936116",
+        "links": {
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.624267 55.253591,36.614307 55.112802)"
+                ],
+                "points": [
+                  "POINT(36.6143069012878 55.112802375164151)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.614155 55.112824,36.614307 55.112802)"
+                ]
+              },
+              "id": "70030076169599976",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 650,
+              "id": "19704034391775399",
+              "name": "ТЦ Коробейники",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Святителя Луки",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001022936115",
+          "name": "Храм Святителя Луки",
+          "primary": "Храм Святителя Луки"
+        },
+        "point": {
+          "lat": 55.112794,
+          "lon": 36.6144
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259976622",
+          "components": [
+            {
+              "comment": "Рузский муниципальный округ",
+              "type": "location"
+            }
+          ]
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479922",
+            "name": "Рузский муниципальный округ",
+            "type": "district_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Религиозное сооружение",
+        "id": "70000001067007959",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.209072 56.090323,36.31356 55.645286)"
+                ],
+                "points": [
+                  "POINT(36.313559747654367 55.645285955205217)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.313679 55.645345,36.31356 55.645286)"
+                ]
+              },
+              "id": "70030076482807161",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076509591716"
+            },
+            {
+              "id": "70030076502357088"
+            },
+            {
+              "id": "70030076509595030"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 200,
+              "id": "70030076307462582",
+              "name": "Санаторная",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм святого великомученика Пантелеимона",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001067007958",
+          "name": "Храм святого великомученика Пантелеимона",
+          "primary": "Храм святого великомученика Пантелеимона"
+        },
+        "point": {
+          "lat": 55.645261,
+          "lon": 36.313554
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263473292",
+          "components": [
+            {
+              "number": "23",
+              "street": "Центральная улица",
+              "street_id": "70030076137934948",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143316"
+        },
+        "address_name": "Центральная улица, 23",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652526",
+            "name": "Наро-Фоминский городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129366815",
+            "name": "д. Таширово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Таширово (Наро-Фоминский городской округ), Центральная улица, 23",
+        "full_name": "Таширово, Центральная улица, 23",
+        "id": "70000001065014263",
+        "links": {
+          "attractions": [
+            {
+              "description": "Ранее в селе существовала каменная церковь в стиле классицизма, выстроенная на средства князя А. Н. Голицына.  В настоящее время выстроен новый кирпичный храм простой архитектуры с низкой шатровой кровлей.",
+              "id": "70030076298789343",
+              "name": "Церковь Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076350409838"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 490,
+              "id": "70030076307434523",
+              "name": "д. Таширово",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Покрова Пресвятой Богородицы, д. Таширово",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001065014262",
+          "name": "Храм Покрова Пресвятой Богородицы, д. Таширово",
+          "primary": "Храм Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.427105,
+          "lon": 36.657622
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076280252900",
+          "components": [
+            {
+              "number": "70",
+              "street": "Борисоглебская улица",
+              "street_id": "70030076128740449",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249034"
+        },
+        "address_name": "Борисоглебская улица, 70",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167181",
+            "name": "Обнинск городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "obninsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "19703871174223278",
+            "name": "Обнинск",
+            "type": "city"
+          },
+          {
+            "detailed_subtype": "derevnja",
+            "id": "70030077011907656",
+            "name": "Белкино д.",
+            "type": "living_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Обнинск (Обнинск городской округ), Борисоглебская улица, 70",
+        "full_name": "Обнинск, Борисоглебская улица, 70",
+        "id": "70000001022936108",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.329276 55.802431,36.592552 55.126237)"
+                ],
+                "points": [
+                  "POINT(36.592552130557692 55.126237297619625)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.592635 55.126313,36.592552 55.126237)"
+                ]
+              },
+              "id": "70030077134108358",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076432280840"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 100,
+              "id": "70030076283065089",
+              "name": "д. Белкино",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ],
+          "providers": {
+            "count": 5
+          }
+        },
+        "name": "Храм в честь Бориса и Глеба в Белкино",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001022936107",
+          "name": "Храм в честь Бориса и Глеба в Белкино",
+          "primary": "Храм в честь Бориса и Глеба в Белкино"
+        },
+        "point": {
+          "lat": 55.126197,
+          "lon": 36.592517
+        },
+        "purpose_name": "Частный дом",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "18:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "10:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "19703884058883834",
+          "building_name": "Церковь Пантелеимона Целителя",
+          "components": [
+            {
+              "number": "вл85",
+              "street": "проспект Ленина",
+              "street_id": "19703987138064737",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249037"
+        },
+        "address_name": "проспект Ленина, вл85",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167181",
+            "name": "Обнинск городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "obninsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "19703871174223278",
+            "name": "Обнинск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Пантелеимона Целителя",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Обнинск (Обнинск городской округ), проспект Ленина, вл85",
+        "full_name": "Обнинск, Церковь Пантелеимона Целителя",
+        "id": "70000001029383808",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.601915 55.095636,36.601911 55.098597)"
+                ],
+                "points": [
+                  "POINT(36.6019109588507 55.098596886580495)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.601754 55.098596,36.601911 55.098597)"
+                ]
+              },
+              "id": "70030076149039873",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076228174524"
+            },
+            {
+              "id": "70030076228174344"
+            },
+            {
+              "id": "70030076228174540"
+            },
+            {
+              "id": "70030076228174451"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 1800,
+              "id": "70030076128292164",
+              "name": "Обнинское",
+              "route_logo": "suburban_train",
+              "route_types": [
+                "suburban_train"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь Святого Пантелеймона",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001029383807",
+          "name": "Храм в честь Святого Пантелеймона",
+          "primary": "Храм в честь Святого Пантелеймона"
+        },
+        "point": {
+          "lat": 55.098619,
+          "lon": 36.602067
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076552756779",
+          "components": [
+            {
+              "number": "1/1",
+              "street": "Нагорная улица",
+              "street_id": "70030076469588159",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249013"
+        },
+        "address_name": "Нагорная улица, 1/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167184",
+            "name": "Боровский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128126042",
+            "name": "д. Красное",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Архангела Михаила",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Красное (Деревня Асеньевское СП, Боровский район), Нагорная улица, 1/1",
+        "full_name": "Красное, Церковь Архангела Михаила",
+        "id": "70000001076237966",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076696646399",
+              "name": "Храм Михаила Архангела",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Архангела Михаила в д. Красное",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076237965",
+          "name": "Церковь Архангела Михаила в д. Красное",
+          "primary": "Церковь Архангела Михаила в д. Красное"
+        },
+        "point": {
+          "lat": 55.20797,
+          "lon": 36.446569
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292264737",
+          "components": [
+            {
+              "number": "102",
+              "street": "Коммунистическая улица",
+              "street_id": "70030076134119306",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249010"
+        },
+        "address_name": "Коммунистическая улица, 102",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167184",
+            "name": "Боровский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "borovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128124644",
+            "name": "Боровск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Бориса и Глеба",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Боровск (Город Боровск ГП, Боровский район), Коммунистическая улица, 102",
+        "full_name": "Боровск, Церковь Бориса и Глеба",
+        "id": "70000001076260463",
+        "name": "Церковь Бориса и Глеба",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076260462",
+          "name": "Церковь Бориса и Глеба",
+          "primary": "Церковь Бориса и Глеба"
+        },
+        "point": {
+          "lat": 55.214095,
+          "lon": 36.504976
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076143185082",
+          "building_name": "Молитвенный дом в честь святых равноапостольных вел.кн. Владимира и вел. кн. Ольги",
+          "components": [
+            {
+              "number": "23 ст1",
+              "street": "проспект Ленина",
+              "street_id": "19703987138064737",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249033"
+        },
+        "address_name": "проспект Ленина, 23 ст1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167181",
+            "name": "Обнинск городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "obninsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "19703871174223278",
+            "name": "Обнинск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Молитвенный дом в честь святых равноапостольных вел.кн. Владимира и вел. кн. Ольги",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Обнинск (Обнинск городской округ), проспект Ленина, 23 ст1",
+        "full_name": "Обнинск, Молитвенный дом в честь святых равноапостольных вел.кн. Владимира и вел. кн. Ольги",
+        "id": "70000001022940363",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.813926 54.111929,36.606984 55.090283)"
+                ],
+                "points": [
+                  "POINT(36.6069842842493 55.090282711509516)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.607003 55.090194,36.606984 55.090283)"
+                ]
+              },
+              "id": "70030076169049784",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076286779238"
+            },
+            {
+              "id": "70030076904811755"
+            },
+            {
+              "id": "70030077024582034"
+            },
+            {
+              "id": "70030077024278953"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 1300,
+              "id": "70030076128292164",
+              "name": "Обнинское",
+              "route_logo": "suburban_train",
+              "route_types": [
+                "suburban_train"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в Честь Святых Равноапостольных Великого Князя Владимира и Великой Княгини Ольги",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001022940362",
+          "name": "Храм в Честь Святых Равноапостольных Великого Князя Владимира и Великой Княгини Ольги",
+          "primary": "Храм в Честь Святых Равноапостольных Великого Князя Владимира и Великой Княгини Ольги"
+        },
+        "point": {
+          "lat": 55.090372,
+          "lon": 36.606966
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 88
+  }
+}

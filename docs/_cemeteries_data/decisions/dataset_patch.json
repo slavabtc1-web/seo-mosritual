@@ -1,0 +1,17 @@
+[
+  {
+    "id": "override-akulovskoe",
+    "name": "Акуловское кладбище",
+    "address": null,
+    "metro": null,
+    "contacts": "+7 (495) 291-33-51",
+    "workTime": null,
+    "type": "cemetery",
+    "region": null,
+    "city": null,
+    "lat": null,
+    "lon": null,
+    "metroTimes": null,
+    "note": "needs_geo,needs_address,needs_worktime"
+  }
+]

@@ -1,0 +1,1050 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076552279022",
+          "components": [
+            {
+              "number": "46а",
+              "street": "Березичи село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249730"
+        },
+        "address_name": "Березичи село, 46а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167191",
+            "name": "Козельский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128124229",
+            "name": "с. Березичи",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Николая Чудотворца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Березичи (Деревня Дешовки СП, Козельский район), Березичи село, 46а",
+        "full_name": "Березичи, Храм Николая Чудотворца",
+        "id": "70000001071203149",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076693104767",
+              "name": "Храм Николая Чудотворца",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071203148",
+          "name": "Церковь Николая Чудотворца",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 53.983967,
+          "lon": 35.795225
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076554247803",
+          "components": [
+            {
+              "comment": "с. Ильинское",
+              "type": "location"
+            }
+          ],
+          "postcode": "249703"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167191",
+            "name": "Козельский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128123854",
+            "name": "с. Ильинское",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Илии Пророка в Ильинском",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Ильинское, Церковь Илии Пророка в Ильинском",
+        "id": "70000001071203591",
+        "name": "Церковь Илии Пророка",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071203590",
+          "name": "Церковь Илии Пророка",
+          "primary": "Церковь Илии Пророка"
+        },
+        "point": {
+          "lat": 54.238779,
+          "lon": 35.679978
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076553346404",
+          "components": [
+            {
+              "number": "19",
+              "street": "Курыничи деревня",
+              "type": "street_number"
+            }
+          ]
+        },
+        "address_name": "Курыничи деревня, 19",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167191",
+            "name": "Козельский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128125627",
+            "name": "д. Курыничи",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Спаса Нерукотворного Образа",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Курыничи (Деревня Каменка СП, Козельский район), Курыничи деревня, 19",
+        "full_name": "Курыничи, Церковь Спаса Нерукотворного Образа",
+        "id": "70000001071206339",
+        "name": "Храм Спаса Нерукотворного",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071206338",
+          "name": "Храм Спаса Нерукотворного",
+          "primary": "Храм Спаса Нерукотворного"
+        },
+        "point": {
+          "lat": 54.22112,
+          "lon": 35.811909
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076550449792",
+          "components": [
+            {
+              "comment": "с. Озерское",
+              "type": "location"
+            }
+          ],
+          "postcode": "249705"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167191",
+            "name": "Козельский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128194880",
+            "name": "с. Озерское",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Озерское, Религиозное сооружение",
+        "id": "70000001071208236",
+        "name": "Церковь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071208235",
+          "name": "Церковь Успения Пресвятой Богородицы",
+          "primary": "Церковь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.182297,
+          "lon": 35.925098
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "is_24x7": true
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076552128490",
+          "components": [
+            {
+              "comment": "д. Сенино-Первое",
+              "type": "location"
+            }
+          ],
+          "postcode": "249726"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167191",
+            "name": "Козельский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076281755542",
+            "name": "д. Сенино-Первое",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "id": "70000001071210126",
+        "name": "Храм Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071210125",
+          "name": "Храм Успения Пресвятой Богородицы",
+          "primary": "Храм Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 53.974698,
+          "lon": 36.021056
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076552128490",
+          "components": [
+            {
+              "comment": "д. Сенино-Первое",
+              "type": "location"
+            }
+          ],
+          "postcode": "249726"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167191",
+            "name": "Козельский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076281755542",
+            "name": "д. Сенино-Первое",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм святой первомученицы Фёклы",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Сенино-Первое, Храм святой первомученицы Фёклы",
+        "id": "70000001071210512",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076607601234",
+              "name": "Храм святой первомученицы Фёклы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          }
+        },
+        "name": "Храм святой первомученицы равноапостольной Феклы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001071210511",
+          "name": "Храм святой первомученицы равноапостольной Феклы",
+          "primary": "Храм святой первомученицы равноапостольной Феклы"
+        },
+        "point": {
+          "lat": 53.974698,
+          "lon": 36.021056
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "21:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292186161",
+          "components": [
+            {
+              "number": "25",
+              "street": "Красноармейская улица",
+              "street_id": "70030076134120767",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249722"
+        },
+        "address_name": "Красноармейская улица, 25",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167191",
+            "name": "Козельский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kozelsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126045",
+            "name": "Козельск",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Козельск (Город Козельск ГП, Козельский район), Красноармейская улица, 25",
+        "full_name": "Козельск, Красноармейская улица, 25",
+        "id": "70000001098493883",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030077017559213",
+              "name": "Храм Благовещения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Храм в честь Благовещения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001098493882",
+          "name": "Храм в честь Благовещения Пресвятой Богородицы",
+          "primary": "Храм в честь Благовещения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.037119,
+          "lon": 35.790312
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076301836539",
+          "components": [
+            {
+              "number": "1",
+              "street": "Лесная улица",
+              "street_id": "70030076134243062",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249723"
+        },
+        "address_name": "Лесная улица, 1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167191",
+            "name": "Козельский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "kozelsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126045",
+            "name": "Козельск",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Козельск (Город Козельск ГП, Козельский район), Лесная улица, 1",
+        "full_name": "Козельск, Лесная улица, 1",
+        "id": "70000001103505702",
+        "name": "Храм Богоявления Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001103505701",
+          "name": "Храм Богоявления Господня",
+          "primary": "Храм Богоявления Господня"
+        },
+        "point": {
+          "lat": 54.025877,
+          "lon": 35.818169
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292208009",
+          "components": [
+            {
+              "number": "5",
+              "street": "улица Кравченко",
+              "street_id": "70030076134120456",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249275"
+        },
+        "address_name": "улица Кравченко, 5",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167197",
+            "name": "Сухиничский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "suhinichi",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128195464",
+            "name": "Сухиничи",
+            "type": "city"
+          }
+        ],
+        "building_name": "Собор Смоленской иконы Божией Матери в Сухиничах",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Сухиничи (Город Сухиничи ГП, Сухиничский район), улица Кравченко, 5",
+        "full_name": "Сухиничи, Собор Смоленской иконы Божией Матери в Сухиничах",
+        "id": "70000001104561356",
+        "name": "Собор Смоленской иконы Божией Матери в Сухиничах",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104561355",
+          "name": "Собор Смоленской иконы Божией Матери в Сухиничах",
+          "primary": "Собор Смоленской иконы Божией Матери в Сухиничах"
+        },
+        "point": {
+          "lat": 54.102703,
+          "lon": 35.337087
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292191061",
+          "components": [
+            {
+              "number": "4",
+              "street": "улица Ломоносова",
+              "street_id": "70030076134243828",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249710"
+        },
+        "address_name": "улица Ломоносова, 4",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167191",
+            "name": "Козельский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "sosenskij",
+            "id": "70030076128195438",
+            "name": "Сосенский",
+            "type": "city"
+          }
+        ],
+        "building_name": "Серафимовская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Сосенский (Город Сосенский ГП, Козельский район), улица Ломоносова, 4",
+        "full_name": "Сосенский, Серафимовская церковь",
+        "id": "70000001104564055",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076777007828",
+              "name": "Серафимовская церковь",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Серафимовская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104564054",
+          "name": "Серафимовская церковь",
+          "primary": "Серафимовская церковь"
+        },
+        "point": {
+          "lat": 54.056598,
+          "lon": 35.959641
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 25
+  }
+}

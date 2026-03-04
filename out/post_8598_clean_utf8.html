@@ -1,0 +1,185 @@
+<!-- wp:html -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;900&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "primary": "#8F3F3A",
+        "background-light": "#F7F6F6",
+        "border-gray": "#D9D9D9"
+      },
+      fontFamily: { "display": ["Public Sans", "sans-serif"] }
+    }
+  }
+}
+</script>
+<style>
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+</style>
+
+<div class="flex-1 max-w-7xl mx-auto w-full px-4 md:px-6 py-2 lg:py-4 font-display">
+  <h1 class="text-3xl md:text-5xl font-black text-slate-900 mb-8 tracking-tight">Акуловское кладбище</h1>
+
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+    <div class="bg-white p-6 md:p-8 rounded-xl border border-border-gray shadow-sm flex flex-col justify-between">
+      <div>
+        <div class="flex items-center gap-2 text-primary font-bold mb-4">
+          <span aria-hidden="true">●</span>
+          <span>Официальная информация</span>
+        </div>
+        <ul class="space-y-4">
+          <li class="flex gap-4">
+            <span class="text-slate-400" aria-hidden="true">📍</span>
+            <div>
+              <p class="text-sm text-slate-500">Адрес</p>
+              <p class="font-medium">Московская область, Одинцово, поселок Акулово</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="text-slate-400" aria-hidden="true">🕘</span>
+            <div>
+              <p class="text-sm text-slate-500">Часы работы</p>
+              <p class="font-medium">Ежедневно 09:00-19:00 (май-сентябрь)<br/>10:00-17:00 (октябрь-апрель)</p>
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <span class="text-slate-400" aria-hidden="true">🚌</span>
+            <div>
+              <p class="text-sm text-slate-500">Как добраться</p>
+              <p class="font-medium text-sm">От МЦД Одинцово с пересадкой на наземный транспорт до остановки «Акулово», далее пешком.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="mt-8 pt-6 border-t border-border-gray flex items-center justify-between text-xs text-slate-400 uppercase tracking-widest">
+        <span>Статус: открытое</span>
+        <span>Обновлено: 02.03.2026</span>
+      </div>
+    </div>
+
+    <div class="relative group rounded-xl overflow-hidden aspect-video lg:aspect-auto h-full min-h-[300px] border border-border-gray">
+      <img id="hero-slide" class="absolute inset-0 w-full h-full object-cover" src="https://mosritual.net/wp-content/uploads/2023/08/562f1b49-gubczevo1_200x170_c84.jpg" alt="Акуловское кладбище, фото"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+      <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+        <div class="w-2 h-2 rounded-full bg-white shadow-sm"></div>
+        <div class="w-2 h-2 rounded-full bg-white/50 shadow-sm"></div>
+        <div class="w-2 h-2 rounded-full bg-white/50 shadow-sm"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mb-12">
+    <details class="group bg-primary/5 rounded-xl border border-primary/20 overflow-hidden">
+      <summary class="flex items-center justify-between p-6 cursor-pointer hover:bg-primary/10 transition-colors">
+        <div class="flex items-center gap-4">
+          <span class="text-primary text-3xl" aria-hidden="true">🛒</span>
+          <div>
+            <h3 class="font-bold text-lg text-primary">Купить место (доступно 3)</h3>
+            <p class="text-sm text-slate-600">Официальные лоты через Департамент торговли и услуг</p>
+          </div>
+        </div>
+        <span class="group-open:rotate-180 transition-transform" aria-hidden="true">▾</span>
+      </summary>
+      <div class="p-6 pt-0 border-t border-primary/10">
+        <div class="bg-white p-4 rounded-lg border border-border-gray flex flex-col md:flex-row md:items-center justify-between gap-4 mt-4">
+          <div>
+            <p class="font-bold">Участок №4, площадь 2.0 м²</p>
+            <p class="text-xs text-slate-500">Вид захоронения: смешанный</p>
+          </div>
+          <div class="flex items-center gap-6">
+            <span class="text-lg font-black">214 500 ₽</span>
+            <button class="px-6 py-2 bg-primary text-white rounded-lg text-sm font-bold">Оформить</button>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="mb-16">
+    <h3 class="text-2xl font-black mb-8">Объекты поблизости</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="space-y-4"><h4 class="text-sm font-bold text-slate-400 uppercase tracking-widest border-b border-border-gray pb-2">Храмы и церкви</h4><p class="text-sm">Храм Покрова — 400 м, 5 мин пешком</p></div>
+      <div class="space-y-4"><h4 class="text-sm font-bold text-slate-400 uppercase tracking-widest border-b border-border-gray pb-2">Морги</h4><p class="text-sm">Морг ГКБ №40 — 12 км, 20 мин на авто</p></div>
+      <div class="space-y-4"><h4 class="text-sm font-bold text-slate-400 uppercase tracking-widest border-b border-border-gray pb-2">Крематории</h4><p class="text-sm">Хованский крематорий — 18 км, 35 мин на авто</p></div>
+    </div>
+  </div>
+
+  <div class="mb-16 grid grid-cols-1 lg:grid-cols-3 gap-12">
+    <div class="lg:col-span-2 space-y-6 text-slate-700 leading-relaxed">
+      <h3 class="text-2xl font-black text-slate-900">История и особенности</h3>
+      <p>Акуловское кладбище расположено в экологически чистом районе Новой Москвы. Территория имеет упорядоченную структуру с секторами, удобными подъездами и входной группой.</p>
+      <p>На территории предусмотрены точки набора технической воды, контейнеры для сбора мусора и базовая инфраструктура для ухода за захоронениями.</p>
+      <div class="bg-white p-6 rounded-xl border border-border-gray">
+        <h4 class="font-bold mb-4">Доступные услуги сегодня:</h4>
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-y-3 gap-x-6 text-sm">
+          <li>Подзахоронение в родственную могилу</li>
+          <li>Захоронение урн в колумбарии</li>
+          <li>Покос травы и уборка участка</li>
+          <li>Установка и реставрация памятников</li>
+        </ul>
+      </div>
+    </div>
+    <div class="lg:col-span-1">
+      <div class="bg-white rounded-xl border border-border-gray divide-y divide-border-gray overflow-hidden">
+        <div class="p-6 bg-slate-50">
+          <h4 class="font-bold">Варианты сопровождения</h4>
+          <p class="text-xs text-slate-500 mt-1">Помощь в оформлении документов и организации</p>
+        </div>
+        <details class="group"><summary class="p-5 flex justify-between items-center cursor-pointer hover:bg-slate-50"><span class="font-medium text-sm">Базовый пакет</span><span>▾</span></summary><div class="p-5 pt-0 text-sm text-slate-600">Консультация, сбор справок, базовая логистика.</div></details>
+        <details class="group"><summary class="p-5 flex justify-between items-center cursor-pointer hover:bg-slate-50"><span class="font-medium text-sm">Расширенный пакет</span><span>▾</span></summary><div class="p-5 pt-0 text-sm text-slate-600">Дополнительно сопровождение церемонии и координация услуг.</div></details>
+        <details class="group"><summary class="p-5 flex justify-between items-center cursor-pointer hover:bg-slate-50"><span class="font-medium text-sm">ВИП-сопровождение</span><span>▾</span></summary><div class="p-5 pt-0 text-sm text-slate-600">Полный цикл с персональным сопровождением.</div></details>
+      </div>
+    </div>
+  </div>
+
+  <div class="mb-16">
+    <h3 class="text-2xl font-black mb-8">Ритуальные услуги</h3>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+      <a class="p-6 bg-white border border-border-gray rounded-xl hover:shadow-md transition-shadow group" href="#"><p class="font-bold text-primary group-hover:underline">Отпевание</p></a>
+      <a class="p-6 bg-white border border-border-gray rounded-xl hover:shadow-md transition-shadow group" href="#"><p class="font-bold text-primary group-hover:underline">Поминки</p></a>
+      <a class="p-6 bg-white border border-border-gray rounded-xl hover:shadow-md transition-shadow group" href="#"><p class="font-bold text-primary group-hover:underline">Груз 200</p></a>
+      <a class="p-6 bg-white border border-border-gray rounded-xl hover:shadow-md transition-shadow group" href="#"><p class="font-bold text-primary group-hover:underline">Уборка могил</p></a>
+    </div>
+  </div>
+
+  <div class="mb-16">
+    <h3 class="text-2xl font-black mb-8">Памятники и аксессуары</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white rounded-xl border border-border-gray overflow-hidden"><img src="https://mosritual.net/wp-content/uploads/2023/08/pamyatnik-1.jpg" alt="Памятник" style="width:100%;height:180px;object-fit:cover;"><div class="p-4"><p class="font-bold">Вертикальный памятник</p><p class="text-xl font-black">24 900 ₽</p></div></div>
+      <div class="bg-white rounded-xl border border-border-gray overflow-hidden"><img src="https://mosritual.net/wp-content/uploads/2023/08/venok-1.jpg" alt="Венок" style="width:100%;height:180px;object-fit:cover;"><div class="p-4"><p class="font-bold">Траурный венок</p><p class="text-xl font-black">4 500 ₽</p></div></div>
+      <div class="bg-white rounded-xl border border-border-gray overflow-hidden"><img src="https://mosritual.net/wp-content/uploads/2023/08/grob-1.jpg" alt="Гроб" style="width:100%;height:180px;object-fit:cover;"><div class="p-4"><p class="font-bold">Гроб лакированный</p><p class="text-xl font-black">18 200 ₽</p></div></div>
+      <div class="bg-white rounded-xl border border-border-gray overflow-hidden"><img src="https://mosritual.net/wp-content/uploads/2023/08/ograda-1.jpg" alt="Ограда" style="width:100%;height:180px;object-fit:cover;"><div class="p-4"><p class="font-bold">Ограда сварная</p><p class="text-xl font-black">7 800 ₽/пм</p></div></div>
+    </div>
+  </div>
+
+  <div class="mb-16">
+    <h3 class="text-2xl font-black mb-8">Частые вопросы</h3>
+    <div class="bg-white rounded-xl border border-border-gray overflow-hidden">
+      <details class="group border-b border-border-gray"><summary class="p-6 flex justify-between items-center cursor-pointer"><span class="font-bold">Можно ли купить место?</span><span aria-hidden="true">▾</span></summary><div class="px-6 pb-6 text-slate-600 text-sm">Да, через официальный аукцион или по факту смерти по регламенту.</div></details>
+      <details class="group border-b border-border-gray"><summary class="p-6 flex justify-between items-center cursor-pointer"><span class="font-bold">Как оформить подзахоронение?</span><span aria-hidden="true">▾</span></summary><div class="px-6 pb-6 text-slate-600 text-sm">Нужны документы заявителя, свидетельство о смерти и подтверждение родства.</div></details>
+      <details class="group"><summary class="p-6 flex justify-between items-center cursor-pointer"><span class="font-bold">Есть ли колумбарий?</span><span aria-hidden="true">▾</span></summary><div class="px-6 pb-6 text-slate-600 text-sm">Да, доступен формат захоронения урн по действующим правилам.</div></details>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var img = document.getElementById('hero-slide');
+  if(!img) return;
+  var slides = [
+    'https://mosritual.net/wp-content/uploads/2023/08/562f1b49-gubczevo1_200x170_c84.jpg',
+    'https://mosritual.net/wp-content/uploads/2023/08/562f1b21-gubczevo2_200x170_c84.jpg',
+    'https://mosritual.net/wp-content/uploads/2023/08/562f1b28-gubczevo3_200x170_c84.jpg'
+  ];
+  var i = 0;
+  setInterval(function(){
+    i = (i + 1) % slides.length;
+    img.src = slides[i];
+  }, 3000);
+})();
+</script>
+<!-- /wp:html -->

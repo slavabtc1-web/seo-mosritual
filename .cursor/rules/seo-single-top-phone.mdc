@@ -1,0 +1,17 @@
+﻿---
+description: Prevent duplicate top phone in SEO pages
+alwaysApply: true
+---
+
+# Single Phone Rule For Top Block
+
+For morgue and other SEO pages, enforce this before publish and in audits:
+
+1. In the top region (from `<h1` up to `Схема проезда`), `+7 (495) 291-33-51` must appear exactly once.
+2. Keep the number in the map/route call-to-action block (`Вызов агента`).
+3. Do not duplicate the same number in the top `block-about` description near the photo.
+4. If duplicate is found, rebuild only the top `block-about` text and re-apply page.
+5. Post-publish verification is mandatory:
+   - count in top region equals `1`
+   - no mojibake
+   - required SEO blocks still present

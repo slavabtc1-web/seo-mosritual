@@ -1,0 +1,272 @@
+{
+  "timestamp": "2026-02-25T10:51:32.231663+00:00",
+  "sitemaps": [
+    {
+      "sitemap": "https://mosritual.net/page-sitemap1.xml",
+      "url_count": 200
+    },
+    {
+      "sitemap": "https://mosritual.net/page-sitemap2.xml",
+      "url_count": 5
+    },
+    {
+      "sitemap": "https://mosritual.net/product-sitemap1.xml",
+      "url_count": 201
+    },
+    {
+      "sitemap": "https://mosritual.net/product-sitemap2.xml",
+      "url_count": 200
+    },
+    {
+      "sitemap": "https://mosritual.net/product-sitemap3.xml",
+      "url_count": 200
+    },
+    {
+      "sitemap": "https://mosritual.net/product-sitemap4.xml",
+      "url_count": 200
+    },
+    {
+      "sitemap": "https://mosritual.net/product-sitemap5.xml",
+      "url_count": 153
+    },
+    {
+      "sitemap": "https://mosritual.net/services-sitemap.xml",
+      "url_count": 30
+    },
+    {
+      "sitemap": "https://mosritual.net/reviews-sitemap.xml",
+      "url_count": 43
+    },
+    {
+      "sitemap": "https://mosritual.net/cemeteries-sitemap.xml",
+      "url_count": 88
+    },
+    {
+      "sitemap": "https://mosritual.net/product_cat-sitemap.xml",
+      "url_count": 31
+    }
+  ],
+  "counts_by_page_type": {
+    "page": 205,
+    "product": 953,
+    "service": 30,
+    "review": 43,
+    "cemetery": 88,
+    "product_category": 31
+  },
+  "status_code_histogram": {
+    "200": 1350
+  },
+  "redirects_count": 1,
+  "errors_count": 0,
+  "word_count_stats": {
+    "min": 157,
+    "max": 8650,
+    "avg": 481.4,
+    "median": 410.5
+  },
+  "top_20_by_word_count": [
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/khramy/",
+      "page_type": "page",
+      "word_count_text": 8650
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/gorodskie-uchrezhdeniya/polikliniki-moskvy/",
+      "page_type": "page",
+      "word_count_text": 3232
+    },
+    {
+      "url": "https://mosritual.net/services/ritualnyjj-agent/",
+      "page_type": "service",
+      "word_count_text": 2369
+    },
+    {
+      "url": "https://mosritual.net/",
+      "page_type": "page",
+      "word_count_text": 2214
+    },
+    {
+      "url": "https://mosritual.net/services/organizaciya-pokhoron-v-mosvke-i-moskovskojj-oblasti/",
+      "page_type": "service",
+      "word_count_text": 2089
+    },
+    {
+      "url": "https://mosritual.net/services/mus-pokh/",
+      "page_type": "service",
+      "word_count_text": 2001
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy/",
+      "page_type": "page",
+      "word_count_text": 1984
+    },
+    {
+      "url": "https://mosritual.net/services/ritual-transport/",
+      "page_type": "service",
+      "word_count_text": 1785
+    },
+    {
+      "url": "https://mosritual.net/services/socialnye-pokhorony/",
+      "page_type": "service",
+      "word_count_text": 1784
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/gorodskie-uchrezhdeniya/ovd-moskvy/",
+      "page_type": "page",
+      "word_count_text": 1760
+    },
+    {
+      "url": "https://mosritual.net/about/",
+      "page_type": "page",
+      "word_count_text": 1730
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/mesto-na-kladbishhe/",
+      "page_type": "page",
+      "word_count_text": 1564
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/gorodskie-uchrezhdeniya/adresa-pfr-moskvy/",
+      "page_type": "page",
+      "word_count_text": 1432
+    },
+    {
+      "url": "https://mosritual.net/cemeteries/troekurovskoe-kladbishhe/",
+      "page_type": "cemetery",
+      "word_count_text": 1339
+    },
+    {
+      "url": "https://mosritual.net/services/ustanovka-pamyatnika/",
+      "page_type": "service",
+      "word_count_text": 1270
+    },
+    {
+      "url": "https://mosritual.net/cemeteries/perepechinskoe-centralnaya-territoriya-kladbishhe/",
+      "page_type": "cemetery",
+      "word_count_text": 1262
+    },
+    {
+      "url": "https://mosritual.net/services/izgotovlenie-pamyatnikov/",
+      "page_type": "service",
+      "word_count_text": 1231
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy/morg-goroda-odincovo/",
+      "page_type": "page",
+      "word_count_text": 1224
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/gorodskie-uchrezhdeniya/zagsy-moskvy/",
+      "page_type": "page",
+      "word_count_text": 1222
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy/morg-goroda-shhelkovo/",
+      "page_type": "page",
+      "word_count_text": 1192
+    }
+  ],
+  "top_20_shortest_by_word_count": [
+    {
+      "url": "https://mosritual.net/cart/",
+      "page_type": "page",
+      "word_count_text": 157
+    },
+    {
+      "url": "https://mosritual.net/checkout/",
+      "page_type": "page",
+      "word_count_text": 157
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/gorodskie-uchrezhdeniya/",
+      "page_type": "page",
+      "word_count_text": 162
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/",
+      "page_type": "page",
+      "word_count_text": 163
+    },
+    {
+      "url": "https://mosritual.net/my-account/",
+      "page_type": "page",
+      "word_count_text": 163
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/konfessionalnye-obryady/",
+      "page_type": "page",
+      "word_count_text": 164
+    },
+    {
+      "url": "https://mosritual.net/shop/",
+      "page_type": "page",
+      "word_count_text": 164
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/",
+      "page_type": "page",
+      "word_count_text": 165
+    },
+    {
+      "url": "https://mosritual.net/poleznaya-informaciya/dopolnitelnaya-informaciya/",
+      "page_type": "page",
+      "word_count_text": 170
+    },
+    {
+      "url": "https://mosritual.net/reviews/eremina-aleksandra/",
+      "page_type": "review",
+      "word_count_text": 171
+    },
+    {
+      "url": "https://mosritual.net/reviews/stanislav/",
+      "page_type": "review",
+      "word_count_text": 176
+    },
+    {
+      "url": "https://mosritual.net/reviews/semya-shaposhnikovykh/",
+      "page_type": "review",
+      "word_count_text": 177
+    },
+    {
+      "url": "https://mosritual.net/product/traurnaya-lenta/",
+      "page_type": "product",
+      "word_count_text": 179
+    },
+    {
+      "url": "https://mosritual.net/reviews/belokrinickaya-alla/",
+      "page_type": "review",
+      "word_count_text": 181
+    },
+    {
+      "url": "https://mosritual.net/reviews/smirnova-ekaterina-valerevna/",
+      "page_type": "review",
+      "word_count_text": 181
+    },
+    {
+      "url": "https://mosritual.net/reviews/julia-melnikova/",
+      "page_type": "review",
+      "word_count_text": 182
+    },
+    {
+      "url": "https://mosritual.net/reviews/lyudmila-vostrikova/",
+      "page_type": "review",
+      "word_count_text": 183
+    },
+    {
+      "url": "https://mosritual.net/product/ritualnaya-postel/",
+      "page_type": "product",
+      "word_count_text": 185
+    },
+    {
+      "url": "https://mosritual.net/reviews/tatyana-tikhonova/",
+      "page_type": "review",
+      "word_count_text": 185
+    },
+    {
+      "url": "https://mosritual.net/reviews/irina-2/",
+      "page_type": "review",
+      "word_count_text": 185
+    }
+  ]
+}

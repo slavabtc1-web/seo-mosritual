@@ -1,0 +1,22 @@
+wp_id,slug,title,classification,notes
+8424,danilovskoe-kladbishhe,Даниловское кладбище,hold,from_review_csv:decision=hold
+8469,armyanskoe-kladbishhe,Армянское кладбище,hold,from_review_csv:decision=hold
+8534,pokrovskoe-kladbishhe,Покровское кладбище,hold,from_review_csv:decision=hold
+8540,kladbishhe-veshki,Кладбище Вешки,hold,from_review_csv:decision=hold
+8566,malakhovskoe-kladbishhe,Малаховское кладбище,hold,from_review_csv:decision=hold
+8603,bykovskoe-kladbishhe-bykovo,Быковское кладбище (Быково),hold,from_review_csv:decision=hold
+8606,vasilevskoe-staroobryadcheskoe-kladbishhe,Васильевское старообрядческое кладбище,hold,from_review_csv:decision=hold
+8612,vinogradovskoe-kladbishhe,Виноградовское кладбище,hold,from_review_csv:decision=hold
+8649,pushkinskoe-kladbishhe,Пушкинское кладбище,hold,from_review_csv:decision=hold
+8670,kladbishhe-matvejjkovo,Кладбище Матвейково,hold,from_review_csv:decision=hold
+8696,kladbishhe-kiovo,"Кладбище ""Киово""",hold,from_review_csv:decision=hold
+8700,krasnopolyanskoe-kladbishhe,Краснополянское кладбище,hold,from_review_csv:decision=hold
+8702,novoselkovskoe-kladbishhe,Новоселковское кладбище,hold,from_review_csv:decision=hold
+8704,novofryazinskoe-kladbishhe,Новофрязинское кладбище,hold,from_review_csv:decision=hold
+8851,ivanovskoe-kladbishhe-2,Ивановское кладбище,skip,from_review_csv:decision=skip
+11059,kladbishhe,Кладбища Москвы и Московской области,not_in_review_csv,absent_in_review_csv
+11187,nikolo-arkhangelskoe-kladbishhe-2,Николо-Архангельское кладбище,skip,from_review_csv:decision=skip
+11193,novoe-kladbishhe,Новое кладбище,hold,from_review_csv:decision=hold
+11205,noginskoe-gorodskoe-kladbishhe-2,Ногинское городское кладбище №2,skip,from_review_csv:decision=skip
+11257,staroe-kladbishhe-2,Старое кладбище,skip,from_review_csv:decision=skip
+11538,noginskoe-gorodskoe-kladbishhe-2-kladbishhe,Ногинское городское кладбище №2,skip,from_review_csv:decision=skip

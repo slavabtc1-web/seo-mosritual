@@ -1,0 +1,1618 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "5067185236001339",
+          "components": [
+            {
+              "number": "120",
+              "street": "село 1-я Ильинка",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301651"
+        },
+        "address_name": "село 1-я Ильинка, 120",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073749",
+            "name": "Новомосковск городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "5067172351050265",
+            "name": "с. Ильинка 1-я",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Свято-Ильинский храм, пос. Ильинка 1",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Ильинка 1-я (Новомосковск городской округ), село 1-я Ильинка, 120",
+        "full_name": "Ильинка 1-я, Свято-Ильинский храм, пос. Ильинка 1",
+        "id": "5067078862043606",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1891 г.",
+              "id": "5067245404041367",
+              "name": "Церковь Ильи Пророка",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.201018 53.934621,38.192908 54.061715)"
+                ],
+                "points": [
+                  "POINT(38.192908355065008 54.061714720318079)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.192759 54.061696,38.192908 54.061715)"
+                ]
+              },
+              "id": "70030076189312708",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 90,
+              "id": "5067335559807562",
+              "name": "д. Ильинка",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Свято-Ильинский храм, с. Ильинка 1-я",
+        "org": {
+          "branch_count": 1,
+          "id": "5067087551879171",
+          "name": "Свято-Ильинский храм, с. Ильинка 1-я",
+          "primary": "Свято-Ильинский храм"
+        },
+        "point": {
+          "lat": 54.061782,
+          "lon": 38.193089
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "religioznye_tovary",
+            "id": "12249",
+            "kind": "additional",
+            "name": "Религиозные товары",
+            "parent_id": "4",
+            "short_id": 12249
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236006585",
+          "components": [
+            {
+              "number": "6",
+              "street": "Парковый проезд",
+              "street_id": "5067288315173173",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301650"
+        },
+        "address_name": "Парковый проезд, 6",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073749",
+            "name": "Новомосковск городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "novomoskovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "5067172351049980",
+            "name": "Новомосковск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Свято-успенский мужской монастырь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Новомосковск (Новомосковск городской округ), Парковый проезд, 6",
+        "full_name": "Новомосковск, Свято-успенский мужской монастырь",
+        "id": "5067077861934215",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Основан в 1995 г.",
+              "id": "5067245365494923",
+              "name": "Свято-Успенский мужской епархиальный монастырь",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.463683 53.484406,38.309352 54.018113)"
+                ],
+                "points": [
+                  "POINT(38.309352473768996 54.018113357993869)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.309248 54.018048,38.309352 54.018113)"
+                ]
+              },
+              "id": "70030076239044483",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "5067606142746775"
+            },
+            {
+              "id": "70030076289379737"
+            },
+            {
+              "id": "70030076138585130"
+            },
+            {
+              "id": "5067606142746774"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 270,
+              "id": "5067335608992870",
+              "name": "Монастырь",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Свято-успенский мужской монастырь",
+        "org": {
+          "branch_count": 1,
+          "id": "5067086451810073",
+          "name": "Свято-успенский мужской монастырь",
+          "primary": "Свято-успенский мужской монастырь"
+        },
+        "point": {
+          "lat": 54.018197,
+          "lon": 38.309402
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185235989070",
+          "components": [
+            {
+              "number": "63",
+              "street": "посёлок Супонь",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301608"
+        },
+        "address_name": "посёлок Супонь, 63",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073747",
+            "name": "Узловский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "5067172351050128",
+            "name": "с. Супонь",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Свято-Троицкий храм",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Супонь (Шахтёрское СП, Узловский муниципальный район), посёлок Супонь, 63",
+        "full_name": "Супонь, Свято-Троицкий храм",
+        "id": "5067078862052741",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1805 г.",
+              "id": "5067245404039972",
+              "name": "Церковь Троицы Живоначальной",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.149784 54.134942,38.137004 53.975577)"
+                ],
+                "points": [
+                  "POINT(38.137004128809089 53.97557722238269)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.136857 53.975601,38.137004 53.975577)"
+                ]
+              },
+              "id": "5067593285200088",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 240,
+              "id": "5067335559807773",
+              "name": "Свято-Троицкий храм",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Свято-Троицкий храм",
+        "org": {
+          "branch_count": 1,
+          "id": "5067087551885050",
+          "name": "Свято-Троицкий храм",
+          "primary": "Свято-Троицкий храм"
+        },
+        "point": {
+          "lat": 53.97556,
+          "lon": 38.137115
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236004374",
+          "components": [
+            {
+              "number": "44",
+              "street": "Транспортная улица",
+              "street_id": "5067288315174120",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301657"
+        },
+        "address_name": "Транспортная улица, 44",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073749",
+            "name": "Новомосковск городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "novomoskovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "5067172351049980",
+            "name": "Новомосковск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Храм Всех Святых",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Новомосковск (Новомосковск городской округ), Транспортная улица, 44",
+        "full_name": "Новомосковск, Храм Всех Святых",
+        "id": "70000001006151744",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.306326 53.724456,38.268764 53.995957)"
+                ],
+                "points": [
+                  "POINT(38.26876425361273 53.995957435501978)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.268627 53.995919,38.268764 53.995957)"
+                ]
+              },
+              "id": "5067593257855357",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076605629820"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 440,
+              "id": "5067335596112857",
+              "name": "Кладбище",
+              "route_types": [
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Всех Святых",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001006151745",
+          "name": "Храм Всех Святых",
+          "primary": "Храм Всех Святых"
+        },
+        "point": {
+          "lat": 53.996033,
+          "lon": 38.268999
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236006374",
+          "components": [
+            {
+              "number": "74а",
+              "street": "село Высоцкое",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301638"
+        },
+        "address_name": "село Высоцкое, 74а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073747",
+            "name": "Узловский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "5067172351050176",
+            "name": "с. Высоцкое",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Высоцкое (Шахтёрское СП, Узловский муниципальный район), село Высоцкое, 74а",
+        "full_name": "Высоцкое, село Высоцкое, 74а",
+        "id": "70000001058695652",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Основан в XVIII в.",
+              "id": "5067245365494928",
+              "name": "Свято-Никольский храм",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.943653 54.50843,38.143614 53.908481)"
+                ],
+                "points": [
+                  "POINT(38.143614381827291 53.908481263546079)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.143709 53.908552,38.143614 53.908481)"
+                ]
+              },
+              "id": "70030076330880578",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 50,
+              "id": "5067335609617863",
+              "name": "Высоцкое",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца, Высоцкое село",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001058695651",
+          "name": "Церковь Николая Чудотворца, Высоцкое село",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 53.908378,
+          "lon": 38.143391
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236005850",
+          "components": [
+            {
+              "number": "5",
+              "street": "Советская площадь",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301761"
+        },
+        "address_name": "Советская площадь, 5",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167959",
+            "name": "Донской городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "donskoj",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "5067172351049940",
+            "name": "Донской",
+            "type": "city"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "5067211005755516",
+            "name": "Центральный м-н",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Храм Преображения Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Донской (Донской городской округ), Советская площадь, 5",
+        "full_name": "Донской, Храм Преображения Господня",
+        "id": "5067077861972100",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Основана в 1778 г.",
+              "id": "5067245365494899",
+              "name": "Спасская церковь",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.502501 53.49505,38.373387 53.986534)"
+                ],
+                "points": [
+                  "POINT(38.373387171998417 53.986533861970244)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.373277 53.986472,38.373387 53.986534)"
+                ]
+              },
+              "id": "5067593257855621",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 290,
+              "id": "5067335559807534",
+              "name": "Бобрик-Гора",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Преображения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "5067086451824527",
+          "name": "Храм Преображения Господня",
+          "primary": "Храм Преображения Господня"
+        },
+        "point": {
+          "lat": 53.986608,
+          "lon": 38.373494
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076150374744",
+          "components": [
+            {
+              "number": "15 к1",
+              "street": "Парковая улица",
+              "street_id": "70030076136340896",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301686"
+        },
+        "address_name": "Парковая улица, 15 ст1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073749",
+            "name": "Новомосковск городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "70030076128016627",
+            "name": "с. Спасское",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Спасское (Новомосковск городской округ), Парковая улица, 15 ст1",
+        "full_name": "Спасское, Парковая улица, 15 к1",
+        "id": "70000001058786219",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.470093 54.013553,38.467776 54.081589)"
+                ],
+                "points": [
+                  "POINT(38.467776213172819 54.0815887105526)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.467624 54.081578,38.467776 54.081589)"
+                ]
+              },
+              "id": "70030076336232777",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076228148684"
+            },
+            {
+              "id": "70030076228148685"
+            },
+            {
+              "id": "70030076228148696"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 250,
+              "id": "70030076151159171",
+              "name": "с. Спасское",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Спиридона Тримифунтского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001058786218",
+          "name": "Церковь Спиридона Тримифунтского",
+          "primary": "Церковь Спиридона Тримифунтского"
+        },
+        "point": {
+          "lat": 54.081596,
+          "lon": 38.467883
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185235989292",
+          "components": [
+            {
+              "number": "22",
+              "street": "улица Мира",
+              "street_id": "5067288315173528",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301665"
+        },
+        "address_name": "улица Мира, 22",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073749",
+            "name": "Новомосковск городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "novomoskovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "5067172351049980",
+            "name": "Новомосковск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Храм в честь иконы Божией Матери Нечаянная радость",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Новомосковск (Новомосковск городской округ), улица Мира, 22",
+        "full_name": "Новомосковск, Храм в честь иконы Божией Матери Нечаянная радость",
+        "id": "5067077861934167",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.333699 53.657031,38.265458 54.020108)"
+                ],
+                "points": [
+                  "POINT(38.265457914378011 54.020107800599085)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.265331 54.020058,38.265458 54.020108)"
+                ]
+              },
+              "id": "5067593257854799",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077121374047"
+            },
+            {
+              "id": "70030076169572762"
+            },
+            {
+              "id": "70030076217975715"
+            },
+            {
+              "id": "70030076165420811"
+            },
+            {
+              "id": "5067606176837532"
+            },
+            {
+              "id": "70030076217946764"
+            },
+            {
+              "id": "70030076217996463"
+            },
+            {
+              "id": "70030076218157766"
+            },
+            {
+              "id": "5067606142747860"
+            },
+            {
+              "id": "70030076217887546"
+            },
+            {
+              "id": "70030076217946763"
+            },
+            {
+              "id": "70030076217946762"
+            },
+            {
+              "id": "70030076168131534"
+            },
+            {
+              "id": "70030076217936002"
+            },
+            {
+              "id": "70030076166617240"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 120,
+              "id": "5067335559807491",
+              "name": "Храм Нечаянная радость",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь иконы Божией Матери Нечаянная радость",
+        "org": {
+          "branch_count": 1,
+          "id": "5067086451810025",
+          "name": "Храм в честь иконы Божией Матери Нечаянная радость",
+          "primary": "Храм в честь иконы Божией Матери Нечаянная радость"
+        },
+        "point": {
+          "lat": 54.020158,
+          "lon": 38.265491
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236009725",
+          "components": [
+            {
+              "number": "12",
+              "street": "Успенская улица",
+              "street_id": "5067288315175857",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301600"
+        },
+        "address_comment": "1 этаж",
+        "address_name": "Успенская улица, 12",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073747",
+            "name": "Узловский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "uzlovaya",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "5067172351050074",
+            "name": "Узловая",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Узловая (город Узловая ГП, Узловский муниципальный район), Успенская улица, 12",
+        "full_name": "Узловая, Успенская улица, 12",
+        "id": "5067077861934305",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1899 г.",
+              "id": "5067245404038605",
+              "name": "Церковь Успения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            },
+            {
+              "description": "Надпись на мемориальной доске: \"По благословению Высокопреосвященнейшего Серапиона, митрополита Тульского и Белёвского, храм был вновь открыт в 1995 г. и освящен 9/22 декабря 2000 г. Преосвященнейшем Кириллом епископом Тульским и Белёвским\".",
+              "id": "5067245365494687",
+              "name": "Мемориальная доска в честь открытия храма в 1995 г.",
+              "subtype_name": "памятная доска"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.231256 53.62259,38.164551 53.981703)"
+                ],
+                "points": [
+                  "POINT(38.16455069750203 53.981703065581272)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.164423 53.981654,38.164551 53.981703)"
+                ]
+              },
+              "id": "5067593257854398",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076212095299"
+            },
+            {
+              "id": "70030076213327598"
+            },
+            {
+              "id": "70030076142751425"
+            },
+            {
+              "id": "70030076282878349"
+            },
+            {
+              "id": "70030076432027483"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 600,
+              "id": "5067335559807739",
+              "name": "Паспортный",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Свято-успенский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "5067086451810163",
+          "name": "Свято-успенский храм",
+          "primary": "Свято-успенский храм"
+        },
+        "point": {
+          "lat": 53.982066,
+          "lon": 38.164613
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:30"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "5067185236007431",
+          "components": [
+            {
+              "number": "20",
+              "street": "Молодёжная улица",
+              "street_id": "5067288315172199",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301318"
+        },
+        "address_name": "Молодёжная улица, 20",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073750",
+            "name": "Веневский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tula",
+            "id": "5067172351049966",
+            "name": "пгт Грицовский",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Грицовский (Грицовское СП, Веневский муниципальный район), Молодёжная улица, 20",
+        "full_name": "Грицовский, Молодёжная улица, 20",
+        "id": "5067077861991340",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.162908 54.161,38.162694 54.140306)"
+                ],
+                "points": [
+                  "POINT(38.16269352048365 54.140305957154425)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.162541 54.140309,38.162694 54.140306)"
+                ]
+              },
+              "id": "70030076242509976",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 30,
+              "id": "5067335602669108",
+              "name": "Школьная",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь иконы Божией Матери Целительница",
+        "org": {
+          "branch_count": 1,
+          "id": "5067086451833370",
+          "name": "Храм в честь иконы Божией Матери Целительница",
+          "primary": "Храм в честь иконы Божией Матери Целительница"
+        },
+        "point": {
+          "lat": 54.140292,
+          "lon": 38.162766
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 24
+  }
+}

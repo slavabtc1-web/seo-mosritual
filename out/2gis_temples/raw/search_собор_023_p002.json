@@ -1,0 +1,1069 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "6193085142841175",
+          "components": [
+            {
+              "number": "105а",
+              "street": "Константиново село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391103"
+        },
+        "address_name": "Константиново село, 105а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892863",
+            "name": "с. Константиново",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь иконы Казанской Божией Матери",
+        "flags": {
+          "has_model": {},
+          "photos": true
+        },
+        "full_address_name": "Константиново (Кузьминское СП, Рыбновский район), Константиново село, 105а",
+        "full_name": "Константиново, Церковь иконы Казанской Божией Матери",
+        "id": "6192977768863491",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.598999 54.877825,39.598906 54.86418)"
+                ],
+                "points": [
+                  "POINT(39.598905623689383 54.8641799893441)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.59875 54.864182,39.598906 54.86418)"
+                ]
+              },
+              "id": "6193493164693794",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 700,
+              "id": "6193235466650077",
+              "name": "с. Константиново",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Казанской иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358669268",
+          "name": "Церковь Казанской иконы Божией Матери",
+          "primary": "Церковь Казанской иконы Божией Матери"
+        },
+        "point": {
+          "lat": 54.864178,
+          "lon": 39.599157
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142840039",
+          "components": [
+            {
+              "number": "1 к3",
+              "street": "Монастырская улица",
+              "street_id": "70030076222165887",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391132"
+        },
+        "address_name": "Монастырская улица, 1 к3",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892554",
+            "name": "с. Пощупово",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь в честь Тихвинской Иконы Божьей Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Пощупово (Пощуповское СП, Рыбновский район), Монастырская улица, 1 к3",
+        "full_name": "Пощупово, Церковь в честь Тихвинской Иконы Божьей Матери",
+        "id": "6192977769008916",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076445582761",
+              "name": "Малая колокольня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.866906 54.289542,39.716018 54.817755)"
+                ],
+                "points": [
+                  "POINT(39.716017909301705 54.817755063163929)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.715912 54.817689,39.716018 54.817755)"
+                ]
+              },
+              "id": "6193493193929469",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076137595168"
+            },
+            {
+              "id": "70030077120127458"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 210,
+              "id": "70030077105312029",
+              "name": "с. Пощупово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Николо-Тихвинский соборный храм",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358692319",
+          "name": "Николо-Тихвинский соборный храм",
+          "primary": "Николо-Тихвинский соборный храм"
+        },
+        "point": {
+          "lat": 54.817793,
+          "lon": 39.716167
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142829730",
+          "components": [
+            {
+              "number": "1 к1",
+              "street": "Монастырская улица",
+              "street_id": "70030076222165887",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391132"
+        },
+        "address_name": "Монастырская улица, 1 к1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892554",
+            "name": "с. Пощупово",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм иконы Божьей Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Пощупово (Пощуповское СП, Рыбновский район), Монастырская улица, 1 к1",
+        "full_name": "Пощупово, Храм иконы Божьей Матери",
+        "id": "6192977769008918",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в середине XVII в.",
+              "id": "70030076217587740",
+              "name": "Палаты игумена",
+              "subtype_name": "интересное здание"
+            },
+            {
+              "dates": "Конец XIX в.",
+              "id": "70030076217587912",
+              "name": "Братский корпус",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.679275 55.083845,39.715357 54.817645)"
+                ],
+                "points": [
+                  "POINT(39.715356928915654 54.817644777077987)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.715497 54.817684,39.715357 54.817645)"
+                ]
+              },
+              "id": "6193493164693962",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076137595168"
+            },
+            {
+              "id": "70030077120127458"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 200,
+              "id": "70030077105312029",
+              "name": "с. Пощупово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм иконы Божьей Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358692321",
+          "name": "Храм иконы Божьей Матери",
+          "primary": "Храм иконы Божьей Матери"
+        },
+        "point": {
+          "lat": 54.817491,
+          "lon": 39.715303
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "6193085142829730",
+          "components": [
+            {
+              "number": "1 к1",
+              "street": "Монастырская улица",
+              "street_id": "70030076222165887",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391132"
+        },
+        "address_name": "Монастырская улица, 1 к1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892554",
+            "name": "с. Пощупово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Пощупово (Пощуповское СП, Рыбновский район), Монастырская улица, 1 к1",
+        "id": "6192977769008939",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(40.679275 55.083845,39.715357 54.817645)"
+                ],
+                "points": [
+                  "POINT(39.715356928915654 54.817644777077987)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.715497 54.817684,39.715357 54.817645)"
+                ]
+              },
+              "id": "6193493164693962",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076137595168"
+            },
+            {
+              "id": "70030077120127458"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 200,
+              "id": "70030077105312029",
+              "name": "с. Пощупово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Успенский собор, с. Пощупово",
+        "org": {
+          "branch_count": 1,
+          "id": "6192986358692332",
+          "name": "Успенский собор, с. Пощупово",
+          "primary": "Успенский собор"
+        },
+        "point": {
+          "lat": 54.817641,
+          "lon": 39.715343
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "05:30",
+                "to": "22:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076127672802",
+          "components": [
+            {
+              "number": "1Б",
+              "street": "Школьная улица",
+              "street_id": "6193188222010091",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "390527"
+        },
+        "address_name": "Школьная улица, 1Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916368",
+            "name": "Рязанский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "ryazan",
+            "id": "6193072257892363",
+            "name": "с. Дубровичи",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Дубровичи (Дубровическое СП, Рязанский район), Школьная улица, 1Б",
+        "full_name": "Дубровичи, Школьная улица, 1Б",
+        "id": "70000001047956163",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.933645 55.649889,39.932645 54.64989)"
+                ],
+                "points": [
+                  "POINT(39.932645023099617 54.649889957577379)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.932645 54.64998,39.932645 54.64989)"
+                ]
+              },
+              "id": "70030076611203391",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 200,
+              "id": "6193235466649989",
+              "name": "с. Дубровичи-2",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм святителя Николая Чудотворца, с. Дубровичи",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001047956162",
+          "name": "Храм святителя Николая Чудотворца, с. Дубровичи",
+          "primary": "Храм святителя Николая Чудотворца"
+        },
+        "point": {
+          "lat": 54.649845,
+          "lon": 39.932562
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076311993531",
+          "components": [
+            {
+              "number": "175",
+              "street": "Бусаево село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391003"
+        },
+        "address_name": "Бусаево село, 175",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167689",
+            "name": "Клепиковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076127902020",
+            "name": "с. Бусаево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Бусаево (Бусаевское СП, Клепиковский район), Бусаево село, 175",
+        "full_name": "Бусаево, Бусаево село, 175",
+        "id": "70000001050718039",
+        "name": "Церковь Казанской иконы Божией Матери в Бусаево",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050718038",
+          "name": "Церковь Казанской иконы Божией Матери в Бусаево",
+          "primary": "Церковь Казанской иконы Божией Матери в Бусаево"
+        },
+        "point": {
+          "lat": 55.084048,
+          "lon": 40.399267
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076312206764",
+          "components": [
+            {
+              "number": "16а",
+              "street": "Стружаны село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391040"
+        },
+        "address_name": "Стружаны село, 16а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167689",
+            "name": "Клепиковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076127902236",
+            "name": "с. Стружаны",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Стружаны (Болоньское СП, Клепиковский район), Стружаны село, 16а",
+        "full_name": "Стружаны, Стружаны село, 16а",
+        "id": "70000001056599986",
+        "name": "Церковь Успения Пресвятой Богородицы в Стружанах",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001056599985",
+          "name": "Церковь Успения Пресвятой Богородицы в Стружанах",
+          "primary": "Церковь Успения Пресвятой Богородицы в Стружанах"
+        },
+        "point": {
+          "lat": 55.170515,
+          "lon": 40.01979
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              },
+              {
+                "from": "16:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076306688858",
+          "components": [
+            {
+              "number": "99",
+              "street": "Сельцы село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391101"
+        },
+        "address_name": "Сельцы село, 99",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916369",
+            "name": "Рыбновский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076127901980",
+            "name": "с. Сельцы",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Сельцы (Селецкое СП, Рыбновский район), Сельцы село, 99",
+        "full_name": "Сельцы, Сельцы село, 99",
+        "id": "70000001075218869",
+        "name": "Церковь Покрова Пресвятой Богородицы с приделами Петропавловским и Космодамианским",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001075218868",
+          "name": "Церковь Покрова Пресвятой Богородицы с приделами Петропавловским и Космодамианским",
+          "primary": "Церковь Покрова Пресвятой Богородицы с приделами Петропавловским и Космодамианским"
+        },
+        "point": {
+          "lat": 54.907106,
+          "lon": 39.519162
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076310861595",
+          "components": [
+            {
+              "comment": "с. Борисково",
+              "type": "location"
+            }
+          ],
+          "postcode": "390545"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "6193463099916368",
+            "name": "Рязанский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076127902227",
+            "name": "с. Борисково",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Борисково, Религиозное сооружение",
+        "id": "70000001077825128",
+        "name": "Церковь Введения во храм Пресвятой Богородицы в Борисково",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001077825127",
+          "name": "Церковь Введения во храм Пресвятой Богородицы в Борисково",
+          "primary": "Церковь Введения во храм Пресвятой Богородицы в Борисково"
+        },
+        "point": {
+          "lat": 54.774334,
+          "lon": 40.208698
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076312186348",
+          "components": [
+            {
+              "number": "40",
+              "street": "деревня Колычево",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "391030"
+        },
+        "address_name": "деревня Колычево, 40",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167689",
+            "name": "Клепиковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076130176759",
+            "name": "с. Колычево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "деревня Колычево, 40",
+        "full_name": "Колычево, деревня Колычево, 40",
+        "id": "70000001101708102",
+        "name": "Храм Тихвинской Иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001101708101",
+          "name": "Храм Тихвинской Иконы Божией Матери",
+          "primary": "Храм Тихвинской Иконы Божией Матери"
+        },
+        "point": {
+          "lat": 55.177553,
+          "lon": 39.885453
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 20
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "date": "2026-03-03",
+  "target_count": 28,
+  "input_error_count": 0,
+  "updated_ok": 28,
+  "updated_failed": 0,
+  "verified_ok_count": 28,
+  "failed_items": [],
+  "verify_failed_items": [],
+  "input_errors": [],
+  "total_with_meta_before": 315,
+  "total_with_meta_after": 343,
+  "backup_path": "docs/_cemeteries_data/backups/cemetery_dataset_id_before_wave2_2026-03-03.json",
+  "updated_ok_items": [
+    {
+      "wp_id": 11542,
+      "wp_slug": "centralnoe-gorodskoe-kladbishhe-ramenskogo-gorodskogo-okruga-kladbishhe",
+      "dataset_id": "override-wp-11542"
+    },
+    {
+      "wp_id": 11541,
+      "wp_slug": "khovrino-kladbishhe",
+      "dataset_id": "override-wp-11541"
+    },
+    {
+      "wp_id": 11540,
+      "wp_slug": "stolichnoe-kladbishhe-domashnikh-zhivotnykh-kladbishhe",
+      "dataset_id": "override-wp-11540"
+    },
+    {
+      "wp_id": 11539,
+      "wp_slug": "peselencheskoe-kladbishhe-derevni-grebnevo-kladbishhe",
+      "dataset_id": "override-wp-11539"
+    },
+    {
+      "wp_id": 11537,
+      "wp_slug": "misailovskoe-municipalnoe-kladbishhe",
+      "dataset_id": "override-wp-11537"
+    },
+    {
+      "wp_id": 11536,
+      "wp_slug": "laikovskoe-kladbishhe",
+      "dataset_id": "override-wp-11536"
+    },
+    {
+      "wp_id": 11535,
+      "wp_slug": "krasnaya-gorka-kladbishhe",
+      "dataset_id": "override-wp-11535"
+    },
+    {
+      "wp_id": 11534,
+      "wp_slug": "izmailovskoe-kladbishhe",
+      "dataset_id": "override-wp-11534"
+    },
+    {
+      "wp_id": 11533,
+      "wp_slug": "zaraiskoe-kladbishhe",
+      "dataset_id": "override-wp-11533"
+    },
+    {
+      "wp_id": 11291,
+      "wp_slug": "centralnoe-gorodskoe-kladbishhe-ramenskogo-gorodskogo-okruga",
+      "dataset_id": "override-wp-11291"
+    },
+    {
+      "wp_id": 11277,
+      "wp_slug": "tikhaya-roshha-kladbishhe",
+      "dataset_id": "override-wp-11277"
+    },
+    {
+      "wp_id": 11273,
+      "wp_slug": "stolichnoe-kladbishhe-domashnikh-zhivotnykh",
+      "dataset_id": "override-wp-11273"
+    },
+    {
+      "wp_id": 11256,
+      "wp_slug": "staroe-kladbishhe",
+      "dataset_id": "override-wp-11256"
+    },
+    {
+      "wp_id": 11248,
+      "wp_slug": "seleckoe-kladbishhe-2",
+      "dataset_id": "override-wp-11248"
+    },
+    {
+      "wp_id": 11247,
+      "wp_slug": "seleckoe-kladbishhe",
+      "dataset_id": "override-wp-11247"
+    },
+    {
+      "wp_id": 11218,
+      "wp_slug": "peselencheskoe-kladbishhe-derevni-grebnevo",
+      "dataset_id": "override-wp-11218"
+    },
+    {
+      "wp_id": 11194,
+      "wp_slug": "novoe-voskresenskoe-kladbishhe",
+      "dataset_id": "override-wp-11194"
+    },
+    {
+      "wp_id": 11180,
+      "wp_slug": "misajlovskoe-municipalnoe-kladbishhe",
+      "dataset_id": "override-wp-11180"
+    },
+    {
+      "wp_id": 11131,
+      "wp_slug": "zarajskoe-kladbishhe",
+      "dataset_id": "override-wp-11131"
+    },
+    {
+      "wp_id": 11128,
+      "wp_slug": "zaman-kladbishhe",
+      "dataset_id": "override-wp-11128"
+    },
+    {
+      "wp_id": 8690,
+      "wp_slug": "kladbishhe-krasnaya-gorka",
+      "dataset_id": "override-wp-8690"
+    },
+    {
+      "wp_id": 8618,
+      "wp_slug": "lajjkovskoe-kladbishhe",
+      "dataset_id": "override-wp-8618"
+    },
+    {
+      "wp_id": 8614,
+      "wp_slug": "voskresenskoe-kladbishhe",
+      "dataset_id": "override-wp-8614"
+    },
+    {
+      "wp_id": 8560,
+      "wp_slug": "kladbishhe-khovrino",
+      "dataset_id": "override-wp-8560"
+    },
+    {
+      "wp_id": 8509,
+      "wp_slug": "izmajjlovskoe-kladbishhe",
+      "dataset_id": "override-wp-8509"
+    },
+    {
+      "wp_id": 8450,
+      "wp_slug": "nikolo-arkhangelskoe-kladbishhe-vostochnoe",
+      "dataset_id": "override-wp-8450"
+    },
+    {
+      "wp_id": 8446,
+      "wp_slug": "nikolo-arkhangelskoe-kladbishhe",
+      "dataset_id": "override-wp-8446"
+    },
+    {
+      "wp_id": 8412,
+      "wp_slug": "ivanovskoe-kladbishhe",
+      "dataset_id": "override-wp-8412"
+    }
+  ]
+}

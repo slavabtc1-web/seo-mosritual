@@ -1,0 +1,1395 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Храмы Москвы и Московской области — каталог с поиском и картой</title>
+  <meta name="description" content="Каталог храмов, церквей и соборов Москвы и Московской области: поиск по названию и адресу, фильтр по алфавиту, карта и быстрый маршрут в Яндекс Картах.">
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #1d4ed8;
+      --line: #e5e7eb;
+      --ok: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.45;
+    }
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 20px 16px 36px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      line-height: 1.2;
+    }
+    .lead {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+    .catalog-title {
+      margin: 0 0 8px;
+      font-size: 30px;
+      line-height: 1.2;
+    }
+    .seo-block {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .seo-block h2 {
+      margin: 0 0 8px;
+      font-size: 22px;
+    }
+    .seo-block p {
+      margin: 0 0 8px;
+      font-size: 15px;
+    }
+    .seo-links a {
+      margin-right: 10px;
+      white-space: nowrap;
+    }
+    .top-static-list {
+      margin-top: 8px;
+      columns: 2;
+      column-gap: 24px;
+    }
+    .top-static-list ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .top-static-list li {
+      break-inside: avoid;
+      margin: 0 0 6px;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .quick-link {
+      border: 1px solid #d1d5db;
+      border-radius: 999px;
+      background: #fff;
+      color: #111827;
+      padding: 6px 10px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    .controls {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .filters-row {
+      display: grid;
+      grid-template-columns: minmax(280px, 2fr) repeat(3, minmax(160px, 1fr)) auto auto;
+      gap: 8px;
+      align-items: center;
+    }
+    .row:last-child { margin-bottom: 0; }
+    input[type="search"], select {
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 15px;
+      background: #fff;
+    }
+    input[type="search"] {
+      flex: 1 1 350px;
+      min-width: 240px;
+    }
+    select { min-width: 170px; }
+    button, .btn {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      background: #fff;
+      color: #111827;
+      padding: 10px 12px;
+      font-size: 14px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    button.primary, .btn.primary {
+      border-color: var(--primary);
+      color: #fff;
+      background: var(--primary);
+    }
+    .alpha button {
+      padding: 7px 9px;
+      min-width: 34px;
+      font-size: 13px;
+    }
+    .alpha .active {
+      background: #111827;
+      color: #fff;
+      border-color: #111827;
+    }
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(315px, 1fr));
+      gap: 12px;
+    }
+    .load-more-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .card .card-title {
+      margin: 0 0 8px;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+    .card p {
+      margin: 6px 0;
+      font-size: 14px;
+    }
+    .tag {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: #ecfeff;
+      color: var(--ok);
+      border: 1px solid #a5f3fc;
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .map-section {
+      margin-top: 18px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .map-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    #map {
+      width: 100%;
+      height: 560px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+    .hidden { display: none; }
+    .modal.hidden { display: none; }
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      z-index: 1000;
+    }
+    .modal-card {
+      width: min(760px, 100%);
+      max-height: 88vh;
+      overflow: auto;
+      background: #fff;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      padding: 14px;
+    }
+    .station-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .station-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      align-items: center;
+    }
+    .station-search {
+      flex: 1 1 260px;
+      min-width: 220px;
+    }
+    .station-mode.active {
+      background: #111827;
+      color: #fff;
+      border-color: #111827;
+    }
+    .station-section-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #374151;
+      margin: 12px 0 6px;
+      padding-top: 6px;
+      border-top: 1px solid #e5e7eb;
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .station-line-swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(0,0,0,0.12);
+      flex: 0 0 auto;
+    }
+    .station-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: flex-start;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid #e5e7eb;
+      background: #fff;
+    }
+    .station-item.active {
+      border-color: #111827;
+      background: #f9fafb;
+    }
+    .station-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      min-width: 20px;
+    }
+    .station-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(0,0,0,0.08);
+      display: inline-block;
+      flex: 0 0 auto;
+    }
+    .station-check {
+      width: 18px;
+      height: 18px;
+      border-radius: 5px;
+      border: 1px solid #d1d5db;
+      background: #f3f4f6;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 auto;
+      color: #111827;
+      font-size: 12px;
+      line-height: 1;
+    }
+    .station-item.active .station-check {
+      border-color: #111827;
+      background: #111827;
+      color: #fff;
+    }
+    .station-lines-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+      grid-column: 1 / -1;
+    }
+    .line-block {
+      border-top: 1px solid #e5e7eb;
+      padding-top: 8px;
+    }
+    .line-title {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 0;
+      background: transparent;
+      font-size: 17px;
+      font-weight: 700;
+      padding: 4px 0;
+      cursor: pointer;
+      text-align: left;
+    }
+    .line-caret {
+      margin-left: auto;
+      color: #6b7280;
+      font-size: 16px;
+    }
+    .line-stations {
+      margin-top: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .station {
+      text-align: left;
+      width: 100%;
+    }
+    @media (max-width: 980px) {
+      .station-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .station-lines-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .station-grid { grid-template-columns: 1fr; }
+      .station-lines-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      h1 { font-size: 24px; }
+      #map { height: 380px; }
+    }
+    @media (max-width: 1100px) {
+      .filters-row {
+        grid-template-columns: minmax(260px, 1fr) repeat(3, minmax(150px, 1fr));
+      }
+      .filters-row button {
+        width: 100%;
+      }
+    }
+    @media (max-width: 760px) {
+      .filters-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h2 class="catalog-title">Храмы Москвы и Московской области — каталог</h2>
+    <p class="lead">Найдите храм, церковь или собор по названию, адресу, городу и алфавиту. Доступна карта объектов и быстрый переход к маршруту в Яндекс Картах.</p>
+
+    <section class="controls">
+      <div class="row filters-row">
+        <input id="searchInput" type="search" placeholder="Поиск по названию, адресу, станции метро...">
+        <select id="regionSelect">
+          <option value="">Регион: все</option>
+          <option value="Москва">Москва</option>
+          <option value="Московская область">Московская область</option>
+        </select>
+        <select id="citySelect">
+          <option value="">Город: все</option>
+        </select>
+        <select id="typeSelect">
+          <option value="">Тип: все</option>
+          <option value="Храм">Храмы</option>
+          <option value="Церковь">Церкви</option>
+          <option value="Собор">Соборы</option>
+          <option value="Часовня">Часовни</option>
+        </select>
+        <button id="metroBtn" type="button">Поиск по карте метро</button>
+        <button id="metroResetBtn" type="button">Сброс метро</button>
+      </div>
+      <div class="row alpha" id="alphaRow"></div>
+      <div class="row">
+        <p class="meta" id="resultMeta">Найдено: 0</p>
+      </div>
+    </section>
+
+    
+    <section class="seo-block" id="seoIntro">
+      <h2>Каталог храмов Москвы и МО</h2>
+      <p>В каталоге собраны действующие храмы, церкви и соборы Москвы и Московской области. Используйте строку поиска, фильтр по региону и алфавитный указатель, чтобы быстро найти нужный объект.</p>
+      <p>Для каждой записи доступны адрес, контакты, время работы (если указано в источнике), отметка на карте и кнопка быстрого перехода к маршруту в Яндекс Картах.</p>
+    </section>
+    <section class="cards" id="cards"></section>
+    <div class="load-more-wrap">
+      <button id="loadMoreBtn" type="button" class="primary hidden">Показать еще</button>
+    </div>
+
+    <section class="map-section" id="mapSection">
+      <div class="map-header">
+        <h2 style="margin:0;font-size:22px;">Храмы на карте</h2>
+        <button id="showAllOnMap" type="button">Показать найденные на карте</button>
+      </div>
+      <div id="map"></div>
+    </section>
+    <section class="seo-block" id="seoTopStatic">
+      <h2>Топ-100 храмов в каталоге</h2>
+      <p class="meta">Статический список для быстрого обзора и индексации ключевых объектов.</p>
+      <!-- STATIC_TOP100_START -->
+      <div class="top-static-list"><ul>
+<li><strong>12 апостолов</strong> — Московская область, Рыбхоз, 142451. <a href="https://yandex.ru/maps/?rtext=~55.788057,38.134692&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Александро-Невский храм</strong> — Москва, 140222, Невское село, 1. <a href="https://yandex.ru/maps/?rtext=~55.281006,38.541718&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Александро-Невский храм в микрорайоне Новокуркино</strong> — Московская область, Химки, 125466, Новокуркинское шоссе, 36. <a href="https://yandex.ru/maps/?rtext=~55.902643,37.393058&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Англиканская церковь Святого Андрея</strong> — Москва, 125009, Вознесенский переулок, 8/5 ст3. <a href="https://yandex.ru/maps/?rtext=~55.757915,37.60535&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Андреевская церковь</strong> — Московская область, Андреевское, 143216. <a href="https://yandex.ru/maps/?rtext=~55.388553,35.996984&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Анно-Зачатьевская церковь</strong> — Московская область, Чехов, 142306, улица Пушкина, 7. <a href="https://yandex.ru/maps/?rtext=~55.139032,37.447825&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Армянская апостольская часовня Вознесения</strong> — Московская область, Химки, 141401, Коммунальный проезд, вл1. <a href="https://yandex.ru/maps/?rtext=~55.906164,37.425248&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Благая весть</strong> — Москва, 125239, Коптевская улица, 30а. <a href="https://yandex.ru/maps/?rtext=~55.837505,37.523568&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Благовещенский храм</strong> — Москва, 142153, деревня Матвеевское, 31а. <a href="https://yandex.ru/maps/?rtext=~55.326038,37.606195&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Благовещенский храм</strong> — Москва, 140168, Степановское село, 45а. <a href="https://yandex.ru/maps/?rtext=~55.298936,38.423913&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Благовещенский храм в Сальково</strong> — Москва, 108829, село Сальково, вл1. <a href="https://yandex.ru/maps/?rtext=~55.323881,37.400455&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богородице-Рождественская церковь</strong> — Москва, 142061, Кузовлево село, вл1. <a href="https://yandex.ru/maps/?rtext=~55.274165,38.073413&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богородицерождественский храм</strong> — Московская область, 140513, Бригадная улица, 1а. <a href="https://yandex.ru/maps/?rtext=~55.055261,39.112962&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богородицерождественский храм</strong> — Московская область, Королёв, 141080, Калининградская улица, 1. <a href="https://yandex.ru/maps/?rtext=~55.913139,37.852434&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богородицерождественский храм</strong> — Москва, 142855, Новая улица, 22. <a href="https://yandex.ru/maps/?rtext=~55.196437,38.357593&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богородицерождественский храм</strong> — Москва, 140142, Центральная улица, вл74. <a href="https://yandex.ru/maps/?rtext=~55.683031,38.128318&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богородицерождественский храм</strong> — Москва, 142326, Васькино деревня, вл1. <a href="https://yandex.ru/maps/?rtext=~55.133274,37.596477&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богородицерождественский храм</strong> — Москва, 142718, Советская улица, 2д. <a href="https://yandex.ru/maps/?rtext=~55.564362,37.662853&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богородицерождественский храм</strong> — Москва, 141142, Центральная улица, 21. <a href="https://yandex.ru/maps/?rtext=~55.908251,38.100824&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богородицкая часовня</strong> — Московская область, Клин, 141607. <a href="https://yandex.ru/maps/?rtext=~56.332123,36.711671&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богоявленский Кафедральный Собор</strong> — Москва, 105066, Спартаковская улица, 15. <a href="https://yandex.ru/maps/?rtext=~55.772465,37.67453&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богоявленский Кафедральный Собор</strong> — Москва, 105066, Спартаковская улица, 15 ст2, 2 этаж. <a href="https://yandex.ru/maps/?rtext=~55.772547,37.674011&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богоявленский собор</strong> — Московская область, Ногинск, 142400, Рабочая улица, 16Б. <a href="https://yandex.ru/maps/?rtext=~55.857455,38.439408&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богоявленский храм</strong> — Московская область, Луговой, 141834. <a href="https://yandex.ru/maps/?rtext=~56.455672,37.23003&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богоявленский храм</strong> — Московская область, Коломна, 140415, Гончарная улица, 8 ст1. <a href="https://yandex.ru/maps/?rtext=~55.104021,38.778274&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богоявленский храм</strong> — Москва, 143020, Лесная улица, 9/2. <a href="https://yandex.ru/maps/?rtext=~55.646444,37.104971&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богоявленский храм</strong> — Москва, 141031, Богоявленская улица, 7. <a href="https://yandex.ru/maps/?rtext=~55.927563,37.652714&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богоявленский храм</strong> — Москва, 142451, Центральная улица, 14а. <a href="https://yandex.ru/maps/?rtext=~55.78017,38.116392&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Богоявленский храм</strong> — Москва, 142541, Спортивная улица, 15/2. <a href="https://yandex.ru/maps/?rtext=~55.812754,38.647287&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Больничный храм блаженной Матроны Московской</strong> — Московская область, Троицк, 108828, Октябрьский проспект, 5, 3 этаж. <a href="https://yandex.ru/maps/?rtext=~55.475069,37.294297&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Больничный храм Покрова Пресвятой Богородицы</strong> — Москва, 119049. <a href="https://yandex.ru/maps/?rtext=~55.726257,37.61968&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Больничный храм Святителя Исповедника Луки</strong> — Московская область, 142970, Школьная улица, 4. <a href="https://yandex.ru/maps/?rtext=~54.469574,38.718191&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Больничный храм Святителя Николая</strong> — Москва, 125047, 1-й Тверской-Ямской переулок, 13/5, 1 этаж. <a href="https://yandex.ru/maps/?rtext=~55.774242,37.598049&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Больничный храмовый корпус во имя Святителя ЛукиВойно-Ясенецкого</strong> — Москва, 123098. <a href="https://yandex.ru/maps/?rtext=~55.80542,37.459587&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Борисо-Глебский храм</strong> — Московская область, Раменское, 140108, Первомайская улица, 2 ст2. <a href="https://yandex.ru/maps/?rtext=~55.573376,38.229429&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Введенский храм</strong> — Московская область, Кашира, 142900, Советская улица, 16, 1 этаж. <a href="https://yandex.ru/maps/?rtext=~54.835181,38.150077&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Введенский храм</strong> — Московская область, Сергиев Посад, 141300, проспект Красной Армии, 127 к1. <a href="https://yandex.ru/maps/?rtext=~56.308409,38.132847&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Введенский храм погост Черная Грязь</strong> — Московская область, 141825, Очево деревня, 200. <a href="https://yandex.ru/maps/?rtext=~56.470411,37.523289&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Верхоспасский Собор</strong> — Москва, 109012. <a href="https://yandex.ru/maps/?rtext=~55.750687,37.616378&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Владимирский храм</strong> — Москва, 141031, Богоявленская улица, 7а. <a href="https://yandex.ru/maps/?rtext=~55.926848,37.653135&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Владимирский храм</strong> — Москва, 140237, Осташово село, 64а. <a href="https://yandex.ru/maps/?rtext=~55.364702,38.79884&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Во имя Святого Преподобного Сергия Радонежского храм</strong> — Москва, 143540, Центральная улица, 10а. <a href="https://yandex.ru/maps/?rtext=~55.883107,36.901645&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Водосвятная часовня</strong> — Москва, 143084, село Усово, 101 ст4. <a href="https://yandex.ru/maps/?rtext=~55.728188,37.209519&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Водосвятная часовня в честь пророка Иоанна Крестителя</strong> — Москва, 129337, Ярославское шоссе, 61 к4. <a href="https://yandex.ru/maps/?rtext=~55.865569,37.69929&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Водосвятная часовня Донского монастыря</strong> — Москва, 115419, Донская площадь, 1 ст26. <a href="https://yandex.ru/maps/?rtext=~55.713868,37.601623&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Вознесенская церковь</strong> — Московская область, Бачурино, 108801. <a href="https://yandex.ru/maps/?rtext=~55.566621,37.502452&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Вознесенский собор</strong> — Московская область, Звенигород, 143180, Московская улица, 2а. <a href="https://yandex.ru/maps/?rtext=~55.730338,36.851245&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Вознесенский храм</strong> — Московская область, Сергиев Посад, 141300, проспект Красной Армии, 88а. <a href="https://yandex.ru/maps/?rtext=~56.303465,38.131044&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Вознесенский храм</strong> — Московская область, 141656, Тархово деревня, 20. <a href="https://yandex.ru/maps/?rtext=~56.203817,36.320262&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Вознесенский храм</strong> — Московская область, Жуковский, 140182, СНТ Прохоровка, ст1. <a href="https://yandex.ru/maps/?rtext=~55.597104,38.080536&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Воскресенская церковь</strong> — Москва, 143988, деревня Павлино, 56 ст1. <a href="https://yandex.ru/maps/?rtext=~55.72608,37.95757&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Воскресенский храм</strong> — Московская область, Серпухов, 142200, Калужская улица, 3а. <a href="https://yandex.ru/maps/?rtext=~54.916899,37.409597&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Воскресенский храм</strong> — Московская область, 143716, Колхозная улица, 2а. <a href="https://yandex.ru/maps/?rtext=~56.151837,35.489556&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Воскресенский храм</strong> — Московская область, 140478, Озёрная улица, 11. <a href="https://yandex.ru/maps/?rtext=~54.961232,38.752451&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Воскресенский храм</strong> — Московская область, 143715, Заречная улица, 1. <a href="https://yandex.ru/maps/?rtext=~56.093149,35.663622&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Воскресенский храм</strong> — Москва, 142856, Воскресенская улица, 43. <a href="https://yandex.ru/maps/?rtext=~55.171256,38.401187&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Воскресенское подворье Свято-Троицкой Сергиевой Лавры</strong> — Московская область, Сергиев Посад, 141310, улица 1-й Ударной Армии, 17а. <a href="https://yandex.ru/maps/?rtext=~56.315435,38.130827&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Временный храм в честь царя страстотерпца Николая II в Аннино</strong> — Москва, 117405. <a href="https://yandex.ru/maps/?rtext=~55.582482,37.594847&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Всеxсвятское подворье</strong> — Московская область, Сергиев Посад, 141310, Северный тупик, 16. <a href="https://yandex.ru/maps/?rtext=~56.320468,38.122757&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Всех скорбящих радость</strong> — Московская область, 140633, Центральная улица, 19. <a href="https://yandex.ru/maps/?rtext=~54.669925,39.115085&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Всехсвятская часовня</strong> — Москва, 117545, 2-я Покровская улица, 24/1 ст2. <a href="https://yandex.ru/maps/?rtext=~55.604397,37.62659&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Всехсвятский храм</strong> — Московская область, Мытищи, 141006, Силикатная улица, 12Б. <a href="https://yandex.ru/maps/?rtext=~55.926202,37.772721&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Всехсвятский Храм</strong> — Москва, 142305, Ивановское село, 1а. <a href="https://yandex.ru/maps/?rtext=~55.155806,37.37062&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Всехсвятский храм</strong> — Московская область, Ликино-Дулёво, 142671, улица Северная окраина, 1. <a href="https://yandex.ru/maps/?rtext=~55.740474,38.962037&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Всецарица</strong> — Московская область, пгт Нахабино, 143432. <a href="https://yandex.ru/maps/?rtext=~55.840782,37.172853&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Георгиевский храм</strong> — Московская область, 141644, Озёрная улица, 30/1. <a href="https://yandex.ru/maps/?rtext=~56.516442,36.90874&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Георгиевский храм</strong> — Москва, 140009, деревня Машково, 1а. <a href="https://yandex.ru/maps/?rtext=~55.690167,37.975402&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Георгиевский храм</strong> — Москва, 142717, Мамоново деревня, вл1. <a href="https://yandex.ru/maps/?rtext=~55.587896,37.813983&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Георгиевский храм</strong> — Московская область, Нефедьево, 143430. <a href="https://yandex.ru/maps/?rtext=~55.893748,37.153984&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Георгиевский храм</strong> — Московская область, Павловский Посад, 142507, улица Щорса, 3. <a href="https://yandex.ru/maps/?rtext=~55.768672,38.665633&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Главный храм Вооруженных Сил России</strong> — Москва, 143070, Парк Патриот, 1. <a href="https://yandex.ru/maps/?rtext=~55.579119,36.821647&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Голгофа</strong> — Москва, 127349, улица Лескова, 11. <a href="https://yandex.ru/maps/?rtext=~55.898871,37.602443&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Димитрие-Солунский храм</strong> — Московская область, Домодедово, 142050, улица Шебанцево, 33а. <a href="https://yandex.ru/maps/?rtext=~55.310491,37.813177&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Дмитриевская часовня</strong> — Москва, 143590, Ленино деревня, 2а. <a href="https://yandex.ru/maps/?rtext=~55.880812,37.056347&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Дом молитвы Евангельских христиан</strong> — Московская область, Любучаны, 142380. <a href="https://yandex.ru/maps/?rtext=~55.244866,37.53339&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Домовой храм священномученика Иоанна Артоболевского</strong> — Москва, 127434, Тимирязевская улица, 56. <a href="https://yandex.ru/maps/?rtext=~55.834063,37.550795&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Домовый храм в честь Святой равноапостольной Великой княгини Ольги</strong> — Москва, 119192, Мичуринский проспект, 8 ст1, 15 этаж. <a href="https://yandex.ru/maps/?rtext=~55.705632,37.511209&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Домовый храм великомученика Пантелеймона</strong> — Московская область, Подольск, 142184, Серпуховская улица, 1Б к2. <a href="https://yandex.ru/maps/?rtext=~55.356187,37.538043&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Домовый Храм Мученицы Татианы</strong> — Москва, 125009, Моховая улица, 9 ст2, 1 этаж. <a href="https://yandex.ru/maps/?rtext=~55.754542,37.611638&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Домовый храм при библиотеке в честь иконы Божией Матери Избавительница</strong> — Москва, 141250, Василёво деревня, 34/1. <a href="https://yandex.ru/maps/?rtext=~56.192411,37.95853&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Домовый храм Трех Святителей</strong> — Москва, 108803. <a href="https://yandex.ru/maps/?rtext=~55.520973,37.424203&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Донской монастырь</strong> — Москва, 115419. <a href="https://yandex.ru/maps/?rtext=~55.714227,37.603876&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Донской храм</strong> — Московская область, Мытищи, 141014, улица Селезнёва, 32. <a href="https://yandex.ru/maps/?rtext=~55.892876,37.728797&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Достойно Есть</strong> — Москва, 115404, 6-я Радиальная улица, 24Б. <a href="https://yandex.ru/maps/?rtext=~55.608664,37.652616&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Евангелическо-лютеранский кафедральный собор святых Петра и Павла</strong> — Москва, 101000, Старосадский переулок, 7/10. <a href="https://yandex.ru/maps/?rtext=~55.756736,37.640853&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Евангелическо-лютеранский кафедральный собор святых Петра и Павла</strong> — Москва, 101000, Старосадский переулок, 7/10 ст6. <a href="https://yandex.ru/maps/?rtext=~55.756555,37.640291&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Евангелическо-лютеранский Храм Святой Троицы</strong> — Москва, 111020, Наличная улица, 1 ст1. <a href="https://yandex.ru/maps/?rtext=~55.76672,37.70952&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Единство</strong> — Москва, 115088, Шарикоподшипниковская улица, 34, 1 этаж. <a href="https://yandex.ru/maps/?rtext=~55.716654,37.674783&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Елизаветинский храм</strong> — Московская область, Королёв, 141074, Пионерская улица, 41Б. <a href="https://yandex.ru/maps/?rtext=~55.914112,37.819766&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Живой камень</strong> — Московская область, Люберцы, 140000, Котельническая улица, 2. <a href="https://yandex.ru/maps/?rtext=~55.67289,37.902877&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Зачатьевский собор</strong> — Московская область, Серпухов, 142206, Калужская улица, 5/3 к5. <a href="https://yandex.ru/maps/?rtext=~54.901762,37.419063&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Зимняя церковь Николая Чудотворца</strong> — Москва, 141196, деревня Гребнево, 28. <a href="https://yandex.ru/maps/?rtext=~55.949447,38.081134&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Знамение</strong> — Московская область, 141891, Матвейково деревня, 57. <a href="https://yandex.ru/maps/?rtext=~56.268458,37.182383&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Знаменская церковь</strong> — Москва, 143512, Холмы деревня, вл1. <a href="https://yandex.ru/maps/?rtext=~55.974797,36.976589&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Знаменский крестильный храм</strong> — Москва, 141551, Голубое посёлок городского типа, 1 вл1, 1 этаж. <a href="https://yandex.ru/maps/?rtext=~55.981935,37.096842&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Знаменский храм</strong> — Московская область, Красногорск, 143404, улица Райцентр, 4, 1 этаж. <a href="https://yandex.ru/maps/?rtext=~55.820482,37.322078&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Знаменский Храм</strong> — Москва, 143442, Центральная улица, 2а. <a href="https://yandex.ru/maps/?rtext=~55.866313,37.308995&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Знаменский храм</strong> — Москва, 141551, улица Парковая, 83. <a href="https://yandex.ru/maps/?rtext=~55.98493,37.111093&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Знаменский храм</strong> — Москва, 141140, Центральная улица, 35в. <a href="https://yandex.ru/maps/?rtext=~55.909218,38.146414&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Знаменский храм</strong> — Москва, 142060, Кузьминское село, вл2. <a href="https://yandex.ru/maps/?rtext=~55.245831,37.887366&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+</ul></div>
+      <!-- STATIC_TOP100_END -->
+    </section>
+
+    <section class="seo-block" id="seoFaq">
+      <h2>Часто задаваемые вопросы</h2>
+      <h3>Как найти храм рядом с нужным адресом?</h3>
+      <p>Введите часть адреса в строку поиска или выберите объект на карте — выдача отфильтруется автоматически.</p>
+      <h3>Можно ли отобрать только храмы Московской области?</h3>
+      <p>Да, используйте фильтр «Регион» и выберите «Московская область».</p>
+      <h3>Как быстро построить маршрут?</h3>
+      <p>Нажмите кнопку «Маршрут в Яндекс Картах» в карточке нужного объекта.</p>
+      <h3>Можно ли выбрать сразу несколько станций метро?</h3>
+      <p>Да, в разделе метро доступен мультивыбор: отметьте несколько станций, и каталог покажет объекты, подходящие под любой выбранный пункт.</p>
+      <h3>Как найти храмы по конкретному городу Московской области?</h3>
+      <p>Используйте фильтры «Регион» и «Город», затем при необходимости уточните выбор типом объекта и строкой поиска.</p>
+    </section>
+    <section class="seo-block seo-links" id="seoLinks">
+      <h2>Полезные разделы</h2>
+      <p><a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy/">Морги Москвы</a> <a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/">Крематории Москвы</a> <a href="https://mosritual.net/poleznaya-informaciya/kladbishha-moskvy/">Кладбища Москвы</a></p>
+    </section>
+    <section class="seo-block" id="seoPopularMetro">
+      <h2>Популярные станции и линии метро</h2>
+      <p class="meta">Быстрый переход к частым фильтрам каталога.</p>
+      <div id="popularStationsLinks" class="quick-links"></div>
+      <div id="popularLinesLinks" class="quick-links"></div>
+    </section>
+    <section class="seo-block" id="seoPopularCities">
+      <h2>Популярные города Московской области</h2>
+      <p class="meta">Переход к подборкам по самым частым городам.</p>
+      <div id="popularCitiesLinks" class="quick-links"></div>
+    </section>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как найти храм рядом с нужным адресом?","acceptedAnswer":{"@type":"Answer","text":"Введите часть адреса в строку поиска или выберите объект на карте — выдача отфильтруется автоматически."}},{"@type":"Question","name":"Можно ли отобрать только храмы Московской области?","acceptedAnswer":{"@type":"Answer","text":"Да, используйте фильтр «Регион» и выберите «Московская область»."}},{"@type":"Question","name":"Как быстро построить маршрут?","acceptedAnswer":{"@type":"Answer","text":"Нажмите кнопку «Маршрут в Яндекс Картах» в карточке нужного объекта."}},{"@type":"Question","name":"Можно ли выбрать сразу несколько станций метро?","acceptedAnswer":{"@type":"Answer","text":"Да, в разделе метро доступен мультивыбор: отметьте несколько станций, и каталог покажет объекты по любой выбранной станции."}},{"@type":"Question","name":"Как найти храмы по конкретному городу Московской области?","acceptedAnswer":{"@type":"Answer","text":"Используйте фильтры «Регион» и «Город», затем при необходимости уточните выбор типом объекта и строкой поиска."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://mosritual.net/"},{"@type":"ListItem","position":2,"name":"Полезная информация","item":"https://mosritual.net/poleznaya-informaciya/"},{"@type":"ListItem","position":3,"name":"Ритуальная инфраструктура","item":"https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/"},{"@type":"ListItem","position":4,"name":"Храмы","item":"https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/khramy/"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Храмы Москвы и Московской области","url":"https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/khramy/","about":["Храмы","Церкви","Соборы","Часовни"],"isPartOf":{"@type":"WebSite","name":"Мосритуал","url":"https://mosritual.net/"}}</script>
+    <script type="application/ld+json" id="itemListSchemaStatic">{"@context": "https://schema.org", "@type": "ItemList", "name": "Топ-100 храмов Москвы и Московской области", "numberOfItems": 100, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Place", "name": "12 апостолов", "address": "Московская область, Рыбхоз, 142451"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Place", "name": "Александро-Невский храм", "address": "Москва, 140222, Невское село, 1"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Place", "name": "Александро-Невский храм в микрорайоне Новокуркино", "address": "Московская область, Химки, 125466, Новокуркинское шоссе, 36"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Place", "name": "Англиканская церковь Святого Андрея", "address": "Москва, 125009, Вознесенский переулок, 8/5 ст3"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Place", "name": "Андреевская церковь", "address": "Московская область, Андреевское, 143216"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Place", "name": "Анно-Зачатьевская церковь", "address": "Московская область, Чехов, 142306, улица Пушкина, 7"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Place", "name": "Армянская апостольская часовня Вознесения", "address": "Московская область, Химки, 141401, Коммунальный проезд, вл1"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Place", "name": "Благая весть", "address": "Москва, 125239, Коптевская улица, 30а"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Place", "name": "Благовещенский храм", "address": "Москва, 142153, деревня Матвеевское, 31а"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Place", "name": "Благовещенский храм", "address": "Москва, 140168, Степановское село, 45а"}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Place", "name": "Благовещенский храм в Сальково", "address": "Москва, 108829, село Сальково, вл1"}}, {"@type": "ListItem", "position": 12, "item": {"@type": "Place", "name": "Богородице-Рождественская церковь", "address": "Москва, 142061, Кузовлево село, вл1"}}, {"@type": "ListItem", "position": 13, "item": {"@type": "Place", "name": "Богородицерождественский храм", "address": "Московская область, 140513, Бригадная улица, 1а"}}, {"@type": "ListItem", "position": 14, "item": {"@type": "Place", "name": "Богородицерождественский храм", "address": "Московская область, Королёв, 141080, Калининградская улица, 1"}}, {"@type": "ListItem", "position": 15, "item": {"@type": "Place", "name": "Богородицерождественский храм", "address": "Москва, 142855, Новая улица, 22"}}, {"@type": "ListItem", "position": 16, "item": {"@type": "Place", "name": "Богородицерождественский храм", "address": "Москва, 140142, Центральная улица, вл74"}}, {"@type": "ListItem", "position": 17, "item": {"@type": "Place", "name": "Богородицерождественский храм", "address": "Москва, 142326, Васькино деревня, вл1"}}, {"@type": "ListItem", "position": 18, "item": {"@type": "Place", "name": "Богородицерождественский храм", "address": "Москва, 142718, Советская улица, 2д"}}, {"@type": "ListItem", "position": 19, "item": {"@type": "Place", "name": "Богородицерождественский храм", "address": "Москва, 141142, Центральная улица, 21"}}, {"@type": "ListItem", "position": 20, "item": {"@type": "Place", "name": "Богородицкая часовня", "address": "Московская область, Клин, 141607"}}, {"@type": "ListItem", "position": 21, "item": {"@type": "Place", "name": "Богоявленский Кафедральный Собор", "address": "Москва, 105066, Спартаковская улица, 15"}}, {"@type": "ListItem", "position": 22, "item": {"@type": "Place", "name": "Богоявленский Кафедральный Собор", "address": "Москва, 105066, Спартаковская улица, 15 ст2, 2 этаж"}}, {"@type": "ListItem", "position": 23, "item": {"@type": "Place", "name": "Богоявленский собор", "address": "Московская область, Ногинск, 142400, Рабочая улица, 16Б"}}, {"@type": "ListItem", "position": 24, "item": {"@type": "Place", "name": "Богоявленский храм", "address": "Московская область, Луговой, 141834"}}, {"@type": "ListItem", "position": 25, "item": {"@type": "Place", "name": "Богоявленский храм", "address": "Московская область, Коломна, 140415, Гончарная улица, 8 ст1"}}, {"@type": "ListItem", "position": 26, "item": {"@type": "Place", "name": "Богоявленский храм", "address": "Москва, 143020, Лесная улица, 9/2"}}, {"@type": "ListItem", "position": 27, "item": {"@type": "Place", "name": "Богоявленский храм", "address": "Москва, 141031, Богоявленская улица, 7"}}, {"@type": "ListItem", "position": 28, "item": {"@type": "Place", "name": "Богоявленский храм", "address": "Москва, 142451, Центральная улица, 14а"}}, {"@type": "ListItem", "position": 29, "item": {"@type": "Place", "name": "Богоявленский храм", "address": "Москва, 142541, Спортивная улица, 15/2"}}, {"@type": "ListItem", "position": 30, "item": {"@type": "Place", "name": "Больничный храм блаженной Матроны Московской", "address": "Московская область, Троицк, 108828, Октябрьский проспект, 5, 3 этаж"}}, {"@type": "ListItem", "position": 31, "item": {"@type": "Place", "name": "Больничный храм Покрова Пресвятой Богородицы", "address": "Москва, 119049"}}, {"@type": "ListItem", "position": 32, "item": {"@type": "Place", "name": "Больничный храм Святителя Исповедника Луки", "address": "Московская область, 142970, Школьная улица, 4"}}, {"@type": "ListItem", "position": 33, "item": {"@type": "Place", "name": "Больничный храм Святителя Николая", "address": "Москва, 125047, 1-й Тверской-Ямской переулок, 13/5, 1 этаж"}}, {"@type": "ListItem", "position": 34, "item": {"@type": "Place", "name": "Больничный храмовый корпус во имя Святителя ЛукиВойно-Ясенецкого", "address": "Москва, 123098"}}, {"@type": "ListItem", "position": 35, "item": {"@type": "Place", "name": "Борисо-Глебский храм", "address": "Московская область, Раменское, 140108, Первомайская улица, 2 ст2"}}, {"@type": "ListItem", "position": 36, "item": {"@type": "Place", "name": "Введенский храм", "address": "Московская область, Кашира, 142900, Советская улица, 16, 1 этаж"}}, {"@type": "ListItem", "position": 37, "item": {"@type": "Place", "name": "Введенский храм", "address": "Московская область, Сергиев Посад, 141300, проспект Красной Армии, 127 к1"}}, {"@type": "ListItem", "position": 38, "item": {"@type": "Place", "name": "Введенский храм погост Черная Грязь", "address": "Московская область, 141825, Очево деревня, 200"}}, {"@type": "ListItem", "position": 39, "item": {"@type": "Place", "name": "Верхоспасский Собор", "address": "Москва, 109012"}}, {"@type": "ListItem", "position": 40, "item": {"@type": "Place", "name": "Владимирский храм", "address": "Москва, 141031, Богоявленская улица, 7а"}}, {"@type": "ListItem", "position": 41, "item": {"@type": "Place", "name": "Владимирский храм", "address": "Москва, 140237, Осташово село, 64а"}}, {"@type": "ListItem", "position": 42, "item": {"@type": "Place", "name": "Во имя Святого Преподобного Сергия Радонежского храм", "address": "Москва, 143540, Центральная улица, 10а"}}, {"@type": "ListItem", "position": 43, "item": {"@type": "Place", "name": "Водосвятная часовня", "address": "Москва, 143084, село Усово, 101 ст4"}}, {"@type": "ListItem", "position": 44, "item": {"@type": "Place", "name": "Водосвятная часовня в честь пророка Иоанна Крестителя", "address": "Москва, 129337, Ярославское шоссе, 61 к4"}}, {"@type": "ListItem", "position": 45, "item": {"@type": "Place", "name": "Водосвятная часовня Донского монастыря", "address": "Москва, 115419, Донская площадь, 1 ст26"}}, {"@type": "ListItem", "position": 46, "item": {"@type": "Place", "name": "Вознесенская церковь", "address": "Московская область, Бачурино, 108801"}}, {"@type": "ListItem", "position": 47, "item": {"@type": "Place", "name": "Вознесенский собор", "address": "Московская область, Звенигород, 143180, Московская улица, 2а"}}, {"@type": "ListItem", "position": 48, "item": {"@type": "Place", "name": "Вознесенский храм", "address": "Московская область, Сергиев Посад, 141300, проспект Красной Армии, 88а"}}, {"@type": "ListItem", "position": 49, "item": {"@type": "Place", "name": "Вознесенский храм", "address": "Московская область, 141656, Тархово деревня, 20"}}, {"@type": "ListItem", "position": 50, "item": {"@type": "Place", "name": "Вознесенский храм", "address": "Московская область, Жуковский, 140182, СНТ Прохоровка, ст1"}}, {"@type": "ListItem", "position": 51, "item": {"@type": "Place", "name": "Воскресенская церковь", "address": "Москва, 143988, деревня Павлино, 56 ст1"}}, {"@type": "ListItem", "position": 52, "item": {"@type": "Place", "name": "Воскресенский храм", "address": "Московская область, Серпухов, 142200, Калужская улица, 3а"}}, {"@type": "ListItem", "position": 53, "item": {"@type": "Place", "name": "Воскресенский храм", "address": "Московская область, 143716, Колхозная улица, 2а"}}, {"@type": "ListItem", "position": 54, "item": {"@type": "Place", "name": "Воскресенский храм", "address": "Московская область, 140478, Озёрная улица, 11"}}, {"@type": "ListItem", "position": 55, "item": {"@type": "Place", "name": "Воскресенский храм", "address": "Московская область, 143715, Заречная улица, 1"}}, {"@type": "ListItem", "position": 56, "item": {"@type": "Place", "name": "Воскресенский храм", "address": "Москва, 142856, Воскресенская улица, 43"}}, {"@type": "ListItem", "position": 57, "item": {"@type": "Place", "name": "Воскресенское подворье Свято-Троицкой Сергиевой Лавры", "address": "Московская область, Сергиев Посад, 141310, улица 1-й Ударной Армии, 17а"}}, {"@type": "ListItem", "position": 58, "item": {"@type": "Place", "name": "Временный храм в честь царя страстотерпца Николая II в Аннино", "address": "Москва, 117405"}}, {"@type": "ListItem", "position": 59, "item": {"@type": "Place", "name": "Всеxсвятское подворье", "address": "Московская область, Сергиев Посад, 141310, Северный тупик, 16"}}, {"@type": "ListItem", "position": 60, "item": {"@type": "Place", "name": "Всех скорбящих радость", "address": "Московская область, 140633, Центральная улица, 19"}}, {"@type": "ListItem", "position": 61, "item": {"@type": "Place", "name": "Всехсвятская часовня", "address": "Москва, 117545, 2-я Покровская улица, 24/1 ст2"}}, {"@type": "ListItem", "position": 62, "item": {"@type": "Place", "name": "Всехсвятский храм", "address": "Московская область, Мытищи, 141006, Силикатная улица, 12Б"}}, {"@type": "ListItem", "position": 63, "item": {"@type": "Place", "name": "Всехсвятский Храм", "address": "Москва, 142305, Ивановское село, 1а"}}, {"@type": "ListItem", "position": 64, "item": {"@type": "Place", "name": "Всехсвятский храм", "address": "Московская область, Ликино-Дулёво, 142671, улица Северная окраина, 1"}}, {"@type": "ListItem", "position": 65, "item": {"@type": "Place", "name": "Всецарица", "address": "Московская область, пгт Нахабино, 143432"}}, {"@type": "ListItem", "position": 66, "item": {"@type": "Place", "name": "Георгиевский храм", "address": "Московская область, 141644, Озёрная улица, 30/1"}}, {"@type": "ListItem", "position": 67, "item": {"@type": "Place", "name": "Георгиевский храм", "address": "Москва, 140009, деревня Машково, 1а"}}, {"@type": "ListItem", "position": 68, "item": {"@type": "Place", "name": "Георгиевский храм", "address": "Москва, 142717, Мамоново деревня, вл1"}}, {"@type": "ListItem", "position": 69, "item": {"@type": "Place", "name": "Георгиевский храм", "address": "Московская область, Нефедьево, 143430"}}, {"@type": "ListItem", "position": 70, "item": {"@type": "Place", "name": "Георгиевский храм", "address": "Московская область, Павловский Посад, 142507, улица Щорса, 3"}}, {"@type": "ListItem", "position": 71, "item": {"@type": "Place", "name": "Главный храм Вооруженных Сил России", "address": "Москва, 143070, Парк Патриот, 1"}}, {"@type": "ListItem", "position": 72, "item": {"@type": "Place", "name": "Голгофа", "address": "Москва, 127349, улица Лескова, 11"}}, {"@type": "ListItem", "position": 73, "item": {"@type": "Place", "name": "Димитрие-Солунский храм", "address": "Московская область, Домодедово, 142050, улица Шебанцево, 33а"}}, {"@type": "ListItem", "position": 74, "item": {"@type": "Place", "name": "Дмитриевская часовня", "address": "Москва, 143590, Ленино деревня, 2а"}}, {"@type": "ListItem", "position": 75, "item": {"@type": "Place", "name": "Дом молитвы Евангельских христиан", "address": "Московская область, Любучаны, 142380"}}, {"@type": "ListItem", "position": 76, "item": {"@type": "Place", "name": "Домовой храм священномученика Иоанна Артоболевского", "address": "Москва, 127434, Тимирязевская улица, 56"}}, {"@type": "ListItem", "position": 77, "item": {"@type": "Place", "name": "Домовый храм в честь Святой равноапостольной Великой княгини Ольги", "address": "Москва, 119192, Мичуринский проспект, 8 ст1, 15 этаж"}}, {"@type": "ListItem", "position": 78, "item": {"@type": "Place", "name": "Домовый храм великомученика Пантелеймона", "address": "Московская область, Подольск, 142184, Серпуховская улица, 1Б к2"}}, {"@type": "ListItem", "position": 79, "item": {"@type": "Place", "name": "Домовый Храм Мученицы Татианы", "address": "Москва, 125009, Моховая улица, 9 ст2, 1 этаж"}}, {"@type": "ListItem", "position": 80, "item": {"@type": "Place", "name": "Домовый храм при библиотеке в честь иконы Божией Матери Избавительница", "address": "Москва, 141250, Василёво деревня, 34/1"}}, {"@type": "ListItem", "position": 81, "item": {"@type": "Place", "name": "Домовый храм Трех Святителей", "address": "Москва, 108803"}}, {"@type": "ListItem", "position": 82, "item": {"@type": "Place", "name": "Донской монастырь", "address": "Москва, 115419"}}, {"@type": "ListItem", "position": 83, "item": {"@type": "Place", "name": "Донской храм", "address": "Московская область, Мытищи, 141014, улица Селезнёва, 32"}}, {"@type": "ListItem", "position": 84, "item": {"@type": "Place", "name": "Достойно Есть", "address": "Москва, 115404, 6-я Радиальная улица, 24Б"}}, {"@type": "ListItem", "position": 85, "item": {"@type": "Place", "name": "Евангелическо-лютеранский кафедральный собор святых Петра и Павла", "address": "Москва, 101000, Старосадский переулок, 7/10"}}, {"@type": "ListItem", "position": 86, "item": {"@type": "Place", "name": "Евангелическо-лютеранский кафедральный собор святых Петра и Павла", "address": "Москва, 101000, Старосадский переулок, 7/10 ст6"}}, {"@type": "ListItem", "position": 87, "item": {"@type": "Place", "name": "Евангелическо-лютеранский Храм Святой Троицы", "address": "Москва, 111020, Наличная улица, 1 ст1"}}, {"@type": "ListItem", "position": 88, "item": {"@type": "Place", "name": "Единство", "address": "Москва, 115088, Шарикоподшипниковская улица, 34, 1 этаж"}}, {"@type": "ListItem", "position": 89, "item": {"@type": "Place", "name": "Елизаветинский храм", "address": "Московская область, Королёв, 141074, Пионерская улица, 41Б"}}, {"@type": "ListItem", "position": 90, "item": {"@type": "Place", "name": "Живой камень", "address": "Московская область, Люберцы, 140000, Котельническая улица, 2"}}, {"@type": "ListItem", "position": 91, "item": {"@type": "Place", "name": "Зачатьевский собор", "address": "Московская область, Серпухов, 142206, Калужская улица, 5/3 к5"}}, {"@type": "ListItem", "position": 92, "item": {"@type": "Place", "name": "Зимняя церковь Николая Чудотворца", "address": "Москва, 141196, деревня Гребнево, 28"}}, {"@type": "ListItem", "position": 93, "item": {"@type": "Place", "name": "Знамение", "address": "Московская область, 141891, Матвейково деревня, 57"}}, {"@type": "ListItem", "position": 94, "item": {"@type": "Place", "name": "Знаменская церковь", "address": "Москва, 143512, Холмы деревня, вл1"}}, {"@type": "ListItem", "position": 95, "item": {"@type": "Place", "name": "Знаменский крестильный храм", "address": "Москва, 141551, Голубое посёлок городского типа, 1 вл1, 1 этаж"}}, {"@type": "ListItem", "position": 96, "item": {"@type": "Place", "name": "Знаменский храм", "address": "Московская область, Красногорск, 143404, улица Райцентр, 4, 1 этаж"}}, {"@type": "ListItem", "position": 97, "item": {"@type": "Place", "name": "Знаменский Храм", "address": "Москва, 143442, Центральная улица, 2а"}}, {"@type": "ListItem", "position": 98, "item": {"@type": "Place", "name": "Знаменский храм", "address": "Москва, 141551, улица Парковая, 83"}}, {"@type": "ListItem", "position": 99, "item": {"@type": "Place", "name": "Знаменский храм", "address": "Москва, 141140, Центральная улица, 35в"}}, {"@type": "ListItem", "position": 100, "item": {"@type": "Place", "name": "Знаменский храм", "address": "Москва, 142060, Кузьминское село, вл2"}}]}</script>
+    <script type="application/ld+json" id="itemListSchema"></script>
+    <noscript>
+      <section class="seo-block">
+        <h2>Каталог храмов без JavaScript</h2>
+        <p>На странице доступен каталог храмов, церквей, соборов и часовен Москвы и Московской области. Для расширенного поиска используйте версию страницы с включенным JavaScript.</p>
+        <!-- NOSCRIPT_LIST_START -->
+<ul>
+<li><strong>Православный приход Вознесенского Храма</strong> — Московская область, 141932, Центральная улица, 44 (Храм, Московская область) <a href="https://yandex.ru/maps/?rtext=~56.565078,37.533642&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Православный Приход Никольского Храма пос. Серебряные пруды Серебряно-Прудского района Московской области Московской Епархии Русской Православной Церкви</strong> — Московская область, 142970, улица Петра Романова, 38 (Храм, Московская область) <a href="https://yandex.ru/maps/?rtext=~54.488543,38.727288&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Магазин религиозных товаров от храма святого Пантелеимона</strong> — Московская область, Дубна, 141981, улица Приборостроителей, 2а (Храм, Московская область, Дубна) <a href="https://yandex.ru/maps/?rtext=~56.72661,37.176405&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Успенский собор</strong> — Московская область, Сергиев Посад, 141300, проспект Красной Армии, 127 к7 (Собор, Московская область, Сергиев Посад) <a href="https://yandex.ru/maps/?rtext=~56.310381,38.130267&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Троицкий собор</strong> — Московская область, Сергиев Посад, 141300, проспект Красной Армии, 127 к5 (Собор, Московская область, Сергиев Посад) <a href="https://yandex.ru/maps/?rtext=~56.309738,38.129698&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Воскресенское подворье Свято-Троицкой Сергиевой Лавры</strong> — Московская область, Сергиев Посад, 141310, улица 1-й Ударной Армии, 17а (Храм, Московская область, Сергиев Посад) <a href="https://yandex.ru/maps/?rtext=~56.315435,38.130827&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Святого Николая Чудотворца</strong> — Московская область, 143354, Каменское село, 272а (Храм, Московская область) <a href="https://yandex.ru/maps/?rtext=~55.268283,36.8279&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Воскресения Христова</strong> — Московская область, Клин, 141601, Советская площадь, 16 ст1 (Храм, Московская область, Клин) <a href="https://yandex.ru/maps/?rtext=~56.336287,36.732952&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Бориса и Глеба</strong> — Московская область, 143514, Старосельская улица, 9а (Храм, Московская область) <a href="https://yandex.ru/maps/?rtext=~56.054748,36.729938&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Церковь Олега Брянского, Серафима Саровского и Игоря Черниговского</strong> — Московская область, 143623, Советская улица, 6 (Церковь, Московская область) <a href="https://yandex.ru/maps/?rtext=~55.854057,35.86193&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Преподобного Сергия</strong> — Московская область, Сергиев Посад, 141300, проспект Красной Армии, 127 к2, 2 этаж (Храм, Московская область, Сергиев Посад) <a href="https://yandex.ru/maps/?rtext=~56.309573,38.130478&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Никольский Храм</strong> — Московская область, Наро-Фоминск, 143302, улица Ефремова, 2 (Храм, Московская область, Наро-Фоминск) <a href="https://yandex.ru/maps/?rtext=~55.387291,36.739304&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Церковь Всех Святых</strong> — Московская область, Серпухов, 142206 (Церковь, Московская область, Серпухов) <a href="https://yandex.ru/maps/?rtext=~54.901909,37.420147&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Ново-Никольский собор</strong> — Московская область, Можайск, 143200, Бородинская улица, 8 (Собор, Московская область, Можайск) <a href="https://yandex.ru/maps/?rtext=~55.509122,36.01031&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Похвалы Богородицы</strong> — Московская область, Дубна, 141980, улица Ратмино, 49 (Храм, Московская область, Дубна) <a href="https://yandex.ru/maps/?rtext=~56.782324,37.238469&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Церковь Георгия Победоносца</strong> — Московская область, Сергиев Посад, 141308, Центральный проезд, 1 (Церковь, Московская область, Сергиев Посад) <a href="https://yandex.ru/maps/?rtext=~56.285069,38.060317&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Святого Духа Утешителя (Параклита) в пустыни Параклита</strong> — Московская область, Сергиево-Посадский (Храм, Московская область, Сергиево-Посадский) <a href="https://yandex.ru/maps/?rtext=~56.318209,38.237141&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Подворье Новоспасского монастыря храма собора Иоанна Предтечи в Сумароково</strong> — Московская область, 143118, Сумароково деревня, 50 (Собор, Московская область) <a href="https://yandex.ru/maps/?rtext=~55.762451,35.91273&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Троицкий собор</strong> — Московская область, Клин, 141601, Советская площадь, 18 (Собор, Московская область, Клин) <a href="https://yandex.ru/maps/?rtext=~56.335993,36.733463&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Вознесенский храм</strong> — Московская область, Сергиев Посад, 141300, проспект Красной Армии, 88а (Храм, Московская область, Сергиев Посад) <a href="https://yandex.ru/maps/?rtext=~56.303465,38.131044&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Казанской Иконы Божией Матери</strong> — Московская область, 143517, Глебово деревня, вл1 (Храм, Московская область) <a href="https://yandex.ru/maps/?rtext=~55.951648,36.700387&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Церковь Спаса Всемилостивого</strong> — Московская область, Дмитров, 141801, Ковригинское шоссе, 7Б (Церковь, Московская область, Дмитров) <a href="https://yandex.ru/maps/?rtext=~56.366052,37.541718&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Смоленской иконы Божией Матери</strong> — Московская область, Дубна, 141983, улица Макаренко, 42, 1 этаж (Храм, Московская область, Дубна) <a href="https://yandex.ru/maps/?rtext=~56.754684,37.151969&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Ильи Пророка</strong> — Московская область, Серпухов, 142200, улица Володарского, 2а (Храм, Московская область, Серпухов) <a href="https://yandex.ru/maps/?rtext=~54.917615,37.405128&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм в честь Казанской иконы Божией Матери д. Каменки</strong> — Московская область, Каменки, 141366 (Храм, Московская область, Каменки) <a href="https://yandex.ru/maps/?rtext=~56.437733,37.887742&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм в честь иконы Божией Матери Всех скорбящих Радость</strong> — Московская область, Клин, 141607, Литейная улица, 19 (Храм, Московская область, Клин) <a href="https://yandex.ru/maps/?rtext=~56.331679,36.72638&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Собор Николая Чудотворца</strong> — Московская область, Волоколамск, 143600, улица Горвал, 1 (Собор, Московская область, Волоколамск) <a href="https://yandex.ru/maps/?rtext=~56.037906,35.957068&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Православный приход Тихвинского храма</strong> — Московская область, Ступино, 142804, Первая улица, 3Б (Храм, Московская область, Ступино) <a href="https://yandex.ru/maps/?rtext=~54.870949,38.143122&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Новомучеников и исповедников Церкви Русской</strong> — Московская область, Наро-Фоминск, 143301, улица Шибанкова, 4Б (Храм, Московская область, Наро-Фоминск) <a href="https://yandex.ru/maps/?rtext=~55.409652,36.724274&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Рождества Иоанна Предтечи</strong> — Московская область, Дубна, 141981, Церковный проезд, 1 (Храм, Московская область, Дубна) <a href="https://yandex.ru/maps/?rtext=~56.730845,37.141883&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Церковь Входа Господня в Иерусалим в Верее</strong> — Московская область, Верея, 143330, Лесная улица, 3 (Церковь, Московская область, Верея) <a href="https://yandex.ru/maps/?rtext=~55.355324,36.208749&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Церковь Константина и Елены</strong> — Московская область, Верея, 143330, Кировская улица, 46/28 (Церковь, Московская область, Верея) <a href="https://yandex.ru/maps/?rtext=~55.347015,36.173514&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Церковь Лазаря Праведного на Благовещенском кладбище</strong> — Московская область, Сергиев Посад, Гражданская улица, 50 (Церковь, Московская область, Сергиев Посад) <a href="https://yandex.ru/maps/?rtext=~56.334508,38.099296&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Введенский храм</strong> — Московская область, Кашира, 142900, Советская улица, 16, 1 этаж (Храм, Московская область, Кашира) <a href="https://yandex.ru/maps/?rtext=~54.835181,38.150077&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Церковь апостолов Петра и Павла</strong> — Московская область, Наро-Фоминский (Церковь, Московская область, Наро-Фоминский) <a href="https://yandex.ru/maps/?rtext=~55.35887,36.550263&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Сергиевская церковь</strong> — Московская область, Сергиево-Посадский (Церковь, Московская область, Сергиево-Посадский) <a href="https://yandex.ru/maps/?rtext=~56.271982,38.341564&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Церковь Серафима Саровского</strong> — Московская область, Серпухов, 142204, улица Пушкина, 45/1 (Церковь, Московская область, Серпухов) <a href="https://yandex.ru/maps/?rtext=~54.933427,37.38953&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Храм Архангела Михаила</strong> — Московская область, Можайск, 143200, улица 20 Января, 31 (Храм, Московская область, Можайск) <a href="https://yandex.ru/maps/?rtext=~55.508415,36.033342&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Церковь Татианы Мученицы в Новоселках</strong> — Московская область, 142941, Центральная улица, 12а (Церковь, Московская область) <a href="https://yandex.ru/maps/?rtext=~54.829693,38.285234&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+<li><strong>Андреевская церковь</strong> — Московская область, Андреевское, 143216 (Церковь, Московская область, Андреевское) <a href="https://yandex.ru/maps/?rtext=~55.388553,35.996984&rtt=auto&z=16" rel="nofollow">Маршрут</a></li>
+</ul>
+        <!-- NOSCRIPT_LIST_END -->
+      </section>
+    </noscript>
+  </div>
+
+  <div id="metroModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+        <h3 style="margin:0;">Выберите станцию метро</h3>
+        <button id="closeMetroModal" type="button">Закрыть</button>
+      </div>
+      <p class="meta" style="margin-top:8px;">Выберите станцию из полного списка: по алфавиту или по линиям метро.</p>
+      <div class="station-toolbar">
+        <input id="stationSearchInput" class="station-search" type="search" placeholder="Поиск станции...">
+        <button id="stationModeAlphabet" type="button" class="station-mode active">По алфавиту</button>
+        <button id="stationModeLines" type="button" class="station-mode">По линиям</button>
+      </div>
+      <div class="station-grid" id="stationGrid"></div>
+    </div>
+  </div>
+
+  <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU"></script>
+  <script>
+    const DATA_URL = "https://mosritual.net/out/khramy_dataset.json";
+    const METRO_CATALOG_URL = "https://mosritual.net/out/moscow_metro_catalog.json";
+    let temples = [];
+    let metroCatalog = [];
+    let metroStations = [];
+
+    const alphabet = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯ".split("");
+
+    const searchInput = document.getElementById("searchInput");
+    const regionSelect = document.getElementById("regionSelect");
+    const citySelect = document.getElementById("citySelect");
+    const typeSelect = document.getElementById("typeSelect");
+    const cardsNode = document.getElementById("cards");
+    const resultMeta = document.getElementById("resultMeta");
+    const alphaRow = document.getElementById("alphaRow");
+    const metroBtn = document.getElementById("metroBtn");
+    const metroModal = document.getElementById("metroModal");
+    const closeMetroModal = document.getElementById("closeMetroModal");
+    const stationGrid = document.getElementById("stationGrid");
+    const stationSearchInput = document.getElementById("stationSearchInput");
+    const stationModeAlphabet = document.getElementById("stationModeAlphabet");
+    const stationModeLines = document.getElementById("stationModeLines");
+    const showAllOnMap = document.getElementById("showAllOnMap");
+    const metroResetBtn = document.getElementById("metroResetBtn");
+    const loadMoreBtn = document.getElementById("loadMoreBtn");
+    const popularStationsLinks = document.getElementById("popularStationsLinks");
+    const popularLinesLinks = document.getElementById("popularLinesLinks");
+    const popularCitiesLinks = document.getElementById("popularCitiesLinks");
+    const itemListSchemaNode = document.getElementById("itemListSchema");
+
+    let selectedLetter = "";
+    let selectedStations = [];
+    let map;
+    let clusterer;
+    let stationPlacemarks = [];
+    let mapInitializing = false;
+    let visibleLimit = 0;
+    let stationViewMode = "alphabet";
+    let expandedMetroLine = "";
+    const LINE_ORDER = [
+      "Сокольническая",
+      "Замоскворецкая",
+      "Арбатско-Покровская",
+      "Филёвская",
+      "Кольцевая",
+      "Калужско-Рижская",
+      "Таганско-Краснопресненская",
+      "Калининская",
+      "Солнцевская",
+      "Калининско-Солнцевская",
+      "Серпуховско-Тимирязевская",
+      "Люблинско-Дмитровская",
+      "Большая кольцевая",
+      "Бутовская",
+      "Некрасовская",
+      "Троицкая",
+      "МЦК",
+      "МЦД-1",
+      "МЦД-2",
+      "МЦД-3",
+      "МЦД-4"
+    ];
+
+    async function loadTemplesData() {
+      resultMeta.textContent = "Загрузка каталога...";
+      try {
+        const resp = await fetch(DATA_URL, { cache: "no-store" });
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        temples = await resp.json();
+      } catch (e) {
+        resultMeta.textContent = "Ошибка загрузки данных каталога";
+        temples = [];
+      }
+    }
+
+    async function loadMetroCatalog() {
+      try {
+        const resp = await fetch(METRO_CATALOG_URL, { cache: "no-store" });
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        metroCatalog = await resp.json();
+      } catch (e) {
+        metroCatalog = [];
+      }
+    }
+
+    function normalizeStationName(name) {
+      return (name || "")
+        .toLowerCase()
+        .replace(/ё/g, "е")
+        .replace(/[().,]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function parseTransportTokens(transport) {
+      const src = (transport || "").trim();
+      if (!src) return [];
+      return src.split(";")
+        .map((x) => x.trim())
+        .filter(Boolean)
+        .map((x) => x.replace(/\s*\([^)]*\)\s*$/i, "").trim());
+    }
+
+    function buildTransportStationIndex(items) {
+      const mapByName = new Map();
+      items.forEach((item) => {
+        parseTransportTokens(item.metro).forEach((token) => {
+          if (!token) return;
+          const key = normalizeStationName(token);
+          if (!key) return;
+          if (!mapByName.has(key)) {
+            mapByName.set(key, {
+              latSum: 0,
+              lonSum: 0,
+              count: 0
+            });
+          }
+          const rec = mapByName.get(key);
+          rec.latSum += Number(item.lat) || 0;
+          rec.lonSum += Number(item.lon) || 0;
+          rec.count += 1;
+        });
+      });
+      return mapByName;
+    }
+
+    function buildMetroStations(catalog, items) {
+      const idx = buildTransportStationIndex(items);
+      return (catalog || []).map((s) => {
+        const key = normalizeStationName(s.name);
+        const rec = idx.get(key);
+        return {
+          name: s.name,
+          lines: s.lines || [],
+          line: (s.lines && s.lines[0] && s.lines[0].line) || "Без линии",
+          lineColor: (s.lines && s.lines[0] && s.lines[0].color) || "#9CA3AF",
+          lat: rec ? rec.latSum / rec.count : null,
+          lon: rec ? rec.lonSum / rec.count : null
+        };
+      }).sort((a, b) => a.name.localeCompare(b.name, "ru"));
+    }
+
+    function buildAlpha() {
+      const allBtn = document.createElement("button");
+      allBtn.textContent = "Все";
+      allBtn.className = "active";
+      allBtn.onclick = () => {
+        selectedLetter = "";
+        selectedStations = [];
+        updateAlphaState();
+        render(true);
+      };
+      alphaRow.appendChild(allBtn);
+
+      alphabet.forEach((ch) => {
+        const b = document.createElement("button");
+        b.textContent = ch;
+        b.onclick = () => {
+          selectedLetter = ch;
+          selectedStations = [];
+          updateAlphaState();
+          render(true);
+        };
+        alphaRow.appendChild(b);
+      });
+    }
+
+    function updateAlphaState() {
+      const buttons = alphaRow.querySelectorAll("button");
+      buttons.forEach((b) => b.classList.remove("active"));
+      if (!selectedLetter) {
+        buttons[0].classList.add("active");
+        return;
+      }
+      buttons.forEach((b) => {
+        if (b.textContent === selectedLetter) {
+          b.classList.add("active");
+        }
+      });
+    }
+
+    function yandexRouteUrl(item) {
+      return "https://yandex.ru/maps/?rtext=~" + item.lat + "," + item.lon + "&rtt=auto&z=16";
+    }
+
+    function formatDisplayAddress(item) {
+      let address = (item.address || "").trim();
+      if (!address) return "—";
+      if (item.region === "Москва") {
+        address = address.replace(/^Москва,\s*Москва,\s*/i, "Москва, ");
+      }
+      if (item.region === "Московская область") {
+        address = address.replace(/^Московская область,\s*Московская область,\s*/i, "Московская область, ");
+      }
+      return address.replace(/\s{2,}/g, " ").trim();
+    }
+
+    function distanceKm(aLat, aLon, bLat, bLon) {
+      const toRad = (deg) => deg * Math.PI / 180;
+      const R = 6371;
+      const dLat = toRad(bLat - aLat);
+      const dLon = toRad(bLon - aLon);
+      const x = Math.sin(dLat / 2) * Math.sin(dLat / 2)
+        + Math.cos(toRad(aLat)) * Math.cos(toRad(bLat))
+        * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+      const c = 2 * Math.atan2(Math.sqrt(x), Math.sqrt(1 - x));
+      return R * c;
+    }
+
+    function itemHasSelectedStation(item, stationName) {
+      const n = normalizeStationName(stationName);
+      if (!n) return false;
+      return parseTransportTokens(item.metro).some((token) => {
+        const t = normalizeStationName(token);
+        return t === n || t.includes(n) || n.includes(t);
+      });
+    }
+
+    function isStationSelected(station) {
+      const key = normalizeStationName(station.name);
+      return selectedStations.some((s) => normalizeStationName(s.name) === key);
+    }
+
+    function toggleStationSelection(station) {
+      const key = normalizeStationName(station.name);
+      if (isStationSelected(station)) {
+        selectedStations = selectedStations.filter((s) => normalizeStationName(s.name) !== key);
+      } else {
+        selectedStations = [...selectedStations, station];
+      }
+    }
+
+    function lineSortWeight(lineName) {
+      const n = (lineName || "").toLowerCase();
+      const idx = LINE_ORDER.findIndex((x) => n.includes(x.toLowerCase()));
+      return idx === -1 ? 999 : idx;
+    }
+
+    function updateCityFilterOptions() {
+      if (!citySelect) return;
+      const selectedRegion = regionSelect.value;
+      const selectedCity = citySelect.value;
+      const citySet = new Set();
+      temples.forEach((item) => {
+        if (!item.city) return;
+        if (!selectedRegion || item.region === selectedRegion) {
+          citySet.add(item.city);
+        }
+      });
+      const cities = [...citySet].sort((a, b) => a.localeCompare(b, "ru"));
+      citySelect.innerHTML = '<option value="">Город: все</option>';
+      cities.forEach((city) => {
+        const opt = document.createElement("option");
+        opt.value = city;
+        opt.textContent = city;
+        citySelect.appendChild(opt);
+      });
+      if (selectedCity && cities.includes(selectedCity)) {
+        citySelect.value = selectedCity;
+      }
+    }
+
+    function updateItemListSchema(items) {
+      if (!itemListSchemaNode) return;
+      const list = (items || []).slice(0, 20).map((item, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        item: {
+          "@type": "Place",
+          name: item.name,
+          address: formatDisplayAddress(item)
+        }
+      }));
+      const payload = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: "Храмы Москвы и Московской области",
+        numberOfItems: items.length,
+        itemListElement: list
+      };
+      itemListSchemaNode.textContent = JSON.stringify(payload);
+    }
+
+    function renderPopularMetroLinks() {
+      if (!popularStationsLinks || !popularLinesLinks) return;
+      const stationCount = new Map();
+      const lineCount = new Map();
+
+      temples.forEach((item) => {
+        parseTransportTokens(item.metro).forEach((st) => {
+          const key = normalizeStationName(st);
+          if (!key) return;
+          if (!stationCount.has(key)) stationCount.set(key, { name: st, count: 0 });
+          stationCount.get(key).count += 1;
+        });
+      });
+
+      metroStations.forEach((st) => {
+        (st.lines || []).forEach((ln) => {
+          const key = ln.line || "Без линии";
+          if (!lineCount.has(key)) lineCount.set(key, { line: key, color: ln.color || "#9CA3AF", count: 0 });
+          lineCount.get(key).count += 1;
+        });
+      });
+
+      const topStations = [...stationCount.values()]
+        .sort((a, b) => b.count - a.count)
+        .slice(0, 10);
+      const topLines = [...lineCount.values()]
+        .sort((a, b) => b.count - a.count)
+        .slice(0, 10);
+
+      popularStationsLinks.innerHTML = "";
+      topStations.forEach((s) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "quick-link";
+        btn.textContent = `${s.name} (${s.count})`;
+        btn.onclick = () => {
+          const station = metroStations.find((x) => normalizeStationName(x.name) === normalizeStationName(s.name));
+          if (station) {
+            selectedStations = [station];
+            render(true);
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        };
+        popularStationsLinks.appendChild(btn);
+      });
+
+      popularLinesLinks.innerHTML = "";
+      topLines.forEach((l) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "quick-link";
+        btn.style.borderColor = l.color;
+        btn.textContent = l.line;
+        btn.onclick = () => {
+          const lineStations = metroStations.filter((x) => (x.lines || []).some((ln) => (ln.line || "") === l.line));
+          selectedStations = lineStations.slice(0, 15);
+          render(true);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        };
+        popularLinesLinks.appendChild(btn);
+      });
+    }
+
+    function renderPopularCityLinks() {
+      if (!popularCitiesLinks) return;
+      const cityCount = new Map();
+      temples
+        .filter((x) => x.region === "Московская область" && x.city)
+        .forEach((item) => {
+          const key = item.city;
+          cityCount.set(key, (cityCount.get(key) || 0) + 1);
+        });
+      const topCities = [...cityCount.entries()]
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 12);
+      popularCitiesLinks.innerHTML = "";
+      topCities.forEach(([city, count]) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "quick-link";
+        btn.textContent = `${city} (${count})`;
+        btn.onclick = () => {
+          regionSelect.value = "Московская область";
+          updateCityFilterOptions();
+          citySelect.value = city;
+          render(true);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        };
+        popularCitiesLinks.appendChild(btn);
+      });
+    }
+
+    function getFiltered(options = {}) {
+      const ignoreType = options.ignoreType === true;
+      const q = searchInput.value.trim().toLowerCase();
+      const region = regionSelect.value;
+      const city = citySelect.value;
+      const objectType = typeSelect.value;
+
+      let base = temples.filter((item) => {
+        const hay = (item.name + " " + item.address + " " + item.metro).toLowerCase();
+        const byQ = !q || hay.includes(q);
+        const byRegion = !region || item.region === region;
+        const byCity = !city || item.city === city;
+        const byType = ignoreType || !objectType || item.type === objectType;
+        const byLetter = !selectedLetter || item.name.toUpperCase().startsWith(selectedLetter);
+        return byQ && byRegion && byCity && byType && byLetter;
+      });
+
+      if (!selectedStations.length) return base;
+      const filtered = base.filter((item) =>
+        selectedStations.some((station) => itemHasSelectedStation(item, station.name))
+      );
+      if (selectedStations.length === 1 && selectedStations[0].lat != null && selectedStations[0].lon != null) {
+        const st = selectedStations[0];
+        return filtered
+          .map((item) => ({
+            ...item,
+            _distanceKm: distanceKm(st.lat, st.lon, item.lat, item.lon)
+          }))
+          .sort((a, b) => a._distanceKm - b._distanceKm);
+      }
+      return filtered;
+    }
+
+    function updateTypeFilterCounts() {
+      const base = getFiltered({ ignoreType: true });
+      const counts = { "Храм": 0, "Церковь": 0, "Собор": 0, "Часовня": 0 };
+      base.forEach((item) => {
+        const t = item.type || "Храм";
+        if (counts[t] != null) counts[t] += 1;
+      });
+
+      const allOpt = typeSelect.querySelector('option[value=""]');
+      const hramOpt = typeSelect.querySelector('option[value="Храм"]');
+      const cerkOpt = typeSelect.querySelector('option[value="Церковь"]');
+      const soborOpt = typeSelect.querySelector('option[value="Собор"]');
+      const chasOpt = typeSelect.querySelector('option[value="Часовня"]');
+
+      if (allOpt) allOpt.textContent = `Тип: все (${base.length})`;
+      if (hramOpt) hramOpt.textContent = `Храмы (${counts["Храм"]})`;
+      if (cerkOpt) cerkOpt.textContent = `Церкви (${counts["Церковь"]})`;
+      if (soborOpt) soborOpt.textContent = `Соборы (${counts["Собор"]})`;
+      if (chasOpt) chasOpt.textContent = `Часовни (${counts["Часовня"]})`;
+    }
+
+    function getColumnsCount() {
+      const template = window.getComputedStyle(cardsNode).gridTemplateColumns || "";
+      const count = template.split(" ").filter(Boolean).length;
+      return Math.max(1, count || 1);
+    }
+
+    function getBatchSize() {
+      return getColumnsCount() * 3;
+    }
+
+    function renderCards(items) {
+      cardsNode.innerHTML = "";
+      if (!items.length) {
+        cardsNode.innerHTML = "<div class='card'><p style='margin:0'>Ничего не найдено. Измените фильтр или строку поиска.</p></div>";
+        return;
+      }
+
+      items.forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "card";
+        const displayAddress = formatDisplayAddress(item);
+        card.innerHTML = `
+          <span class="tag">${item.region}</span>
+          <p><strong>Тип:</strong> ${item.type || "Храм"}</p>
+          <h3 class="card-title">${item.name}</h3>
+          <p><strong>Адрес:</strong> ${displayAddress}</p>
+          <p><strong>Метро/остановка:</strong> ${item.metro || "—"}</p>
+          ${item.contacts ? `<p><strong>Телефон:</strong> ${item.contacts}</p>` : ""}
+          ${item.workTime ? `<p><strong>Время работы:</strong> ${item.workTime}</p>` : ""}
+          ${selectedStations.length === 1 && item._distanceKm != null ? `<p><strong>До станции ${selectedStations[0].name}:</strong> ${item._distanceKm.toFixed(1)} км</p>` : ""}
+          <div class="card-actions">
+            <button type="button" data-focus-map="${item.id}" class="primary">Показать на карте</button>
+            <a class="btn" target="_blank" rel="noopener noreferrer" href="${yandexRouteUrl(item)}">Маршрут в Яндекс Картах</a>
+          </div>
+        `;
+        cardsNode.appendChild(card);
+      });
+    }
+
+    function renderMapPoints(items) {
+      if (!map || !clusterer) return;
+      clusterer.removeAll();
+      stationPlacemarks.forEach((p) => map.geoObjects.remove(p));
+      stationPlacemarks = [];
+      const marks = items.map((item) => {
+        const displayAddress = formatDisplayAddress(item);
+        const balloon = `
+          <div style="max-width:280px">
+            <strong>${item.name}</strong><br>
+            Тип: ${item.type || "Храм"}<br>
+            ${displayAddress}<br>
+            Метро/остановка: ${item.metro || "—"}<br>
+            ${item.contacts ? `Телефон: ${item.contacts}<br>` : ""}
+            ${item.workTime ? `Время работы: ${item.workTime}<br>` : ""}<br>
+            <a href="${yandexRouteUrl(item)}" target="_blank" rel="noopener noreferrer">Проложить маршрут</a>
+          </div>
+        `;
+        return new ymaps.Placemark([item.lat, item.lon], {
+          balloonContent: balloon,
+          hintContent: item.name
+        });
+      });
+      clusterer.add(marks);
+      map.geoObjects.add(clusterer);
+      selectedStations
+        .filter((s) => s.lat != null && s.lon != null)
+        .forEach((s) => {
+          const mark = new ymaps.Placemark(
+            [s.lat, s.lon],
+            { hintContent: "Станция: " + s.name, balloonContent: "Станция метро: " + s.name },
+            { preset: "islands#redIcon" }
+          );
+          stationPlacemarks.push(mark);
+          map.geoObjects.add(mark);
+        });
+      if (marks.length) {
+        map.setBounds(clusterer.getBounds(), { checkZoomRange: true, zoomMargin: 20 });
+      }
+    }
+
+    function openMapById(id) {
+      const item = temples.find((x) => x.id === id);
+      if (!item) return;
+      const section = document.getElementById("mapSection");
+      section.scrollIntoView({ behavior: "smooth", block: "start" });
+      initMap(() => {
+        map.setCenter([item.lat, item.lon], 15, { duration: 300 });
+      });
+    }
+
+    function render(resetLimit = false) {
+      const raw = getFiltered();
+      const data = selectedStations.length ? raw : raw.sort((a, b) => a.name.localeCompare(b.name, "ru"));
+      updateTypeFilterCounts();
+      if (resetLimit || visibleLimit <= 0) {
+        visibleLimit = getBatchSize();
+      }
+      const shown = data.slice(0, visibleLimit);
+      renderCards(shown);
+      updateItemListSchema(data);
+      resultMeta.textContent =
+        "Показано: " + shown.length + " из " + data.length +
+        (selectedStations.length ? " (выбрано станций: " + selectedStations.length + ")" : "");
+      loadMoreBtn.classList.toggle("hidden", shown.length >= data.length);
+      renderMapPoints(shown);
+    }
+
+    function initMetroModal() {
+      const q = stationSearchInput.value.trim().toLowerCase();
+      const list = metroStations.filter((s) => !q || s.name.toLowerCase().includes(q));
+      stationGrid.innerHTML = "";
+
+      const dotsHTML = (station) => {
+        const lines = station.lines || [];
+        if (!lines.length) {
+          return '<span class="station-dots"><span class="station-dot" style="background:#9CA3AF"></span></span>';
+        }
+        return '<span class="station-dots">' + lines.slice(0, 4).map((l) => `<span class="station-dot" style="background:${l.color || "#9CA3AF"}"></span>`).join("") + "</span>";
+      };
+
+      const isSelected = (station) => isStationSelected(station);
+
+      const renderStationButton = (station, holder = stationGrid) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "station station-item" + (isSelected(station) ? " active" : "");
+        btn.innerHTML = `<span class="station-check">${isSelected(station) ? "✓" : ""}</span>${dotsHTML(station)}<span class="station-name">${station.name}</span>`;
+        btn.onclick = () => {
+          toggleStationSelection(station);
+          initMetroModal();
+          render(true);
+        };
+        holder.appendChild(btn);
+      };
+
+      if (stationViewMode === "alphabet") {
+        list.sort((a, b) => a.name.localeCompare(b.name, "ru")).forEach((station) => renderStationButton(station));
+      } else {
+        const groups = new Map();
+        list.forEach((station) => {
+          (station.lines || [{ line: "Без линии", color: "#9CA3AF" }]).forEach((lineObj) => {
+            const line = lineObj.line || "Без линии";
+            if (!groups.has(line)) groups.set(line, { color: lineObj.color || "#9CA3AF", stations: [] });
+            const g = groups.get(line);
+            if (!g.stations.some((x) => x.name === station.name)) {
+              g.stations.push(station);
+            }
+          });
+        });
+        const linesGrid = document.createElement("div");
+        linesGrid.className = "station-lines-grid";
+        stationGrid.appendChild(linesGrid);
+
+        [...groups.keys()].sort((a, b) => {
+          const aw = lineSortWeight(a);
+          const bw = lineSortWeight(b);
+          if (aw !== bw) return aw - bw;
+          return a.localeCompare(b, "ru");
+        }).forEach((line) => {
+          const block = document.createElement("div");
+          block.className = "line-block";
+          const color = groups.get(line).color || "#9CA3AF";
+          const opened = expandedMetroLine ? expandedMetroLine === line : lineSortWeight(line) === 0;
+          block.innerHTML = `<button type="button" class="line-title"><span class="station-line-swatch" style="background:${color}"></span><span>${line}</span><span class="line-caret">${opened ? "▾" : "▸"}</span></button>`;
+
+          const listWrap = document.createElement("div");
+          listWrap.className = "line-stations";
+          if (!opened) listWrap.classList.add("hidden");
+          const allBtn = document.createElement("button");
+          allBtn.type = "button";
+          allBtn.className = "station station-item";
+          allBtn.innerHTML = `<span class="station-check"></span><span class="station-name">Все станции</span>`;
+          allBtn.onclick = () => {
+            selectedStations = [];
+            initMetroModal();
+            render(true);
+          };
+          listWrap.appendChild(allBtn);
+
+          groups.get(line).stations
+            .sort((x, y) => x.name.localeCompare(y.name, "ru"))
+            .forEach((station) => renderStationButton(station, listWrap));
+
+          const titleBtn = block.querySelector(".line-title");
+          titleBtn.onclick = () => {
+            expandedMetroLine = expandedMetroLine === line ? "" : line;
+            initMetroModal();
+          };
+          block.appendChild(listWrap);
+          linesGrid.appendChild(block);
+        });
+      }
+
+      metroBtn.onclick = () => metroModal.classList.remove("hidden");
+      closeMetroModal.onclick = () => metroModal.classList.add("hidden");
+      metroModal.onclick = (e) => {
+        if (e.target === metroModal) metroModal.classList.add("hidden");
+      };
+      stationSearchInput.oninput = () => initMetroModal();
+      stationModeAlphabet.onclick = () => {
+        stationViewMode = "alphabet";
+        stationModeAlphabet.classList.add("active");
+        stationModeLines.classList.remove("active");
+        initMetroModal();
+      };
+      stationModeLines.onclick = () => {
+        stationViewMode = "lines";
+        stationModeLines.classList.add("active");
+        stationModeAlphabet.classList.remove("active");
+        if (!expandedMetroLine) {
+          expandedMetroLine = "Сокольническая";
+        }
+        initMetroModal();
+      };
+    }
+
+    function bindEvents() {
+      searchInput.addEventListener("input", () => render(true));
+      regionSelect.addEventListener("change", () => {
+        updateCityFilterOptions();
+        render(true);
+      });
+      citySelect.addEventListener("change", () => render(true));
+      typeSelect.addEventListener("change", () => render(true));
+      metroResetBtn.addEventListener("click", () => {
+        selectedStations = [];
+        initMetroModal();
+        render(true);
+      });
+
+      cardsNode.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-focus-map]");
+        if (!btn) return;
+        const id = Number(btn.getAttribute("data-focus-map"));
+        openMapById(id);
+      });
+
+      showAllOnMap.addEventListener("click", () => {
+        const section = document.getElementById("mapSection");
+        section.scrollIntoView({ behavior: "smooth", block: "start" });
+        initMap(() => renderMapPoints(getFiltered()));
+      });
+      loadMoreBtn.addEventListener("click", () => {
+        visibleLimit += getBatchSize();
+        render(false);
+      });
+      window.addEventListener("resize", () => {
+        render(true);
+      });
+    }
+
+    function initMap(onReady) {
+      if (map) {
+        if (typeof onReady === "function") onReady();
+        return;
+      }
+      if (mapInitializing) return;
+      if (!window.ymaps) {
+        document.getElementById("map").innerHTML = "<p style='padding:12px'>Карта временно недоступна. Используйте кнопки маршрута в карточках.</p>";
+        return;
+      }
+      mapInitializing = true;
+      ymaps.ready(() => {
+        map = new ymaps.Map("map", {
+          center: [55.751244, 37.618423],
+          zoom: 10,
+          controls: ["zoomControl", "fullscreenControl", "typeSelector"]
+        });
+        clusterer = new ymaps.Clusterer({
+          preset: "islands#blueClusterIcons",
+          groupByCoordinates: false
+        });
+        mapInitializing = false;
+        render();
+        if (typeof onReady === "function") onReady();
+      });
+    }
+
+    function setupLazyMap() {
+      const section = document.getElementById("mapSection");
+      if (!section) return;
+      if (!("IntersectionObserver" in window)) {
+        initMap();
+        return;
+      }
+      const observer = new IntersectionObserver((entries) => {
+        const hit = entries.some((entry) => entry.isIntersecting);
+        if (hit) {
+          initMap();
+          observer.disconnect();
+        }
+      }, { root: null, rootMargin: "150px 0px", threshold: 0.05 });
+      observer.observe(section);
+    }
+
+    async function bootstrap() {
+      buildAlpha();
+      bindEvents();
+      await Promise.all([loadTemplesData(), loadMetroCatalog()]);
+      metroStations = buildMetroStations(metroCatalog, temples);
+      updateCityFilterOptions();
+      renderPopularMetroLinks();
+      renderPopularCityLinks();
+      initMetroModal();
+      render(true);
+      setupLazyMap();
+    }
+
+    bootstrap();
+  </script>
+</body>
+</html>

@@ -1,0 +1,991 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076262736292",
+          "components": [
+            {
+              "number": "32",
+              "street": "Советская улица",
+              "street_id": "70030076137903621",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143570"
+        },
+        "address_name": "Советская улица, 33",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Новопетровское (Истра муниципальный округ), Советская улица, 33",
+        "full_name": "Новопетровское, Советская улица, 32",
+        "id": "70000001050648868",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1834-1843 гг.",
+              "id": "70030077021070884",
+              "name": "Церковь Петра и Павла (Троицы Живоначальной)",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.525277 56.293197,36.478816 55.991925)"
+                ],
+                "points": [
+                  "POINT(36.478815713783092 55.99192542302287)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.478676 55.99197,36.478816 55.991925)"
+                ]
+              },
+              "id": "70030077007368665",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076843375247"
+            },
+            {
+              "id": "70030076843375255"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 190,
+              "id": "70030076312256767",
+              "name": "с. Новопетровское",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Святых Апостолов Петра и Павла",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050648867",
+          "name": "Церковь Святых Апостолов Петра и Павла",
+          "primary": "Церковь Святых Апостолов Петра и Павла"
+        },
+        "point": {
+          "lat": 55.991893,
+          "lon": 36.478912
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260240598",
+          "components": [
+            {
+              "number": "30",
+              "street": "Высоково деревня",
+              "type": "street_number"
+            }
+          ]
+        },
+        "address_name": "Высоково деревня, 30",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Высоково, Высоково деревня, 30",
+        "full_name": "Высоково, Высоково деревня, 30",
+        "id": "70000001050649157",
+        "name": "Церковь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 6,
+          "id": "70000001050649132",
+          "name": "Церковь Успения Пресвятой Богородицы",
+          "primary": "Церковь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 56.375856,
+          "lon": 36.225022
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260140241",
+          "components": [
+            {
+              "comment": "с. Покровское",
+              "type": "location"
+            }
+          ]
+        },
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Покровское, Религиозное сооружение",
+        "id": "70000001050718097",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1792 г.",
+              "id": "70030077089814936",
+              "name": "Церковь Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 180,
+              "id": "70030076307450196",
+              "name": "Покровское-2",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Покрова Пресвятой Богородицы",
+        "org": {
+          "branch_count": 2,
+          "id": "70000001050718096",
+          "name": "Храм Покрова Пресвятой Богородицы",
+          "primary": "Храм Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 56.167039,
+          "lon": 36.167576
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076191165881",
+          "components": [
+            {
+              "number": "4",
+              "street": "Угловой переулок",
+              "street_id": "70030076184225912",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141601"
+        },
+        "address_name": "Угловой переулок, 4",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Клин, Угловой переулок, 4",
+        "id": "70000001053000516",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.660994 56.733758,36.742735 56.337777)"
+                ],
+                "points": [
+                  "POINT(36.742735264534176 56.3377771710054)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.742863 56.337832,36.742735 56.337777)"
+                ]
+              },
+              "id": "70030076285971045",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 250,
+              "id": "70030076307432991",
+              "name": "Завод Химлаборприбор",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь евангельских христиан",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001053000515",
+          "name": "Церковь евангельских христиан",
+          "primary": "Церковь евангельских христиан"
+        },
+        "point": {
+          "lat": 56.337772,
+          "lon": 36.742722
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260201785",
+          "components": [
+            {
+              "number": "3а",
+              "street": "Лесная улица",
+              "street_id": "70030076308633928",
+              "type": "street_number"
+            }
+          ]
+        },
+        "address_name": "Лесная улица, 3а",
+        "building_name": "Церковь Иоанна Предтечи",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Грибаново (Лотошино муниципальный округ), Лесная улица, 3а",
+        "full_name": "Грибаново, Церковь Иоанна Предтечи",
+        "id": "70000001055425196",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1864-1901 гг.",
+              "id": "70030077011214277",
+              "name": "Церковь Иоанна Предтечи",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 270,
+              "id": "70030076307427291",
+              "name": "д. Грибаново",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Иоанна Предтечи",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001055425195",
+          "name": "Церковь Иоанна Предтечи",
+          "primary": "Церковь Иоанна Предтечи"
+        },
+        "point": {
+          "lat": 56.29903,
+          "lon": 35.976352
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "comment": "по предварительному звонку: пн-вс"
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263865457",
+          "components": [
+            {
+              "number": "37а",
+              "street": "Доршево деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141642"
+        },
+        "address_name": "Доршево деревня, 37а",
+        "building_name": "Церковь Преображения Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Доршево, Доршево деревня, 37а",
+        "full_name": "Доршево, Церковь Преображения Господня",
+        "id": "70000001055425233",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1778 г.",
+              "id": "70030077021080228",
+              "name": "Церковь Преображения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 320,
+              "id": "70030076307430987",
+              "name": "д. Доршево",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Преображения Господня в Доршево",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001055425232",
+          "name": "Церковь Преображения Господня в Доршево",
+          "primary": "Церковь Преображения Господня в Доршево"
+        },
+        "point": {
+          "lat": 56.422091,
+          "lon": 37.000938
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076264833429",
+          "components": [
+            {
+              "comment": "с. Селинское",
+              "type": "location"
+            }
+          ],
+          "postcode": "141601"
+        },
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Селинское, Религиозное сооружение",
+        "id": "70000001056946207",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1823-1831 гг.",
+              "id": "70030077021318747",
+              "name": "Церковь Преображения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 140,
+              "id": "70030076307432582",
+              "name": "Селинское-1",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Преображения Господня",
+        "org": {
+          "branch_count": 3,
+          "id": "70000001050648627",
+          "name": "Церковь Преображения Господня, МРО Православный Приход Преображенского Храма Рп. Запрудня Талдомского округа Сергиево-Посадской Епархии Русской Православной Церкви",
+          "primary": "Церковь Преображения Господня"
+        },
+        "point": {
+          "lat": 56.311589,
+          "lon": 36.631301
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263216666",
+          "components": [
+            {
+              "number": "30/1",
+              "street": "Озёрная улица",
+              "street_id": "70030076134261691",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141644"
+        },
+        "address_name": "Озёрная улица, 30/1",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Подтеребово, Озёрная улица, 30/1",
+        "full_name": "Подтеребово, Озёрная улица, 30/1",
+        "id": "70000001057049706",
+        "links": {
+          "attractions": [
+            {
+              "description": "Каменный храм возведен рядом с не сохранившимся старым деревянным храмом. Здание церкви является примером церковного зодчества, течение которого возрождает национальные формы.",
+              "id": "70030076322396898",
+              "name": "Церковь Георгия Победоносца на Георгиевском погосте",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 750,
+              "id": "70030076307432572",
+              "name": "Подтеребово-2",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Георгиевский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001057049705",
+          "name": "Георгиевский храм",
+          "primary": "Георгиевский храм"
+        },
+        "point": {
+          "lat": 56.516442,
+          "lon": 36.90874
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076264187382",
+          "components": [
+            {
+              "number": "32/1",
+              "street": "Тараканово деревня",
+              "type": "street_number"
+            }
+          ],
+          "landmark_name": "Музей-заповедник Д.И. Менделеева и А.А. Блока"
+        },
+        "address_name": "Тараканово деревня, 32/1",
+        "building_name": "Церковь Архангела Михаила",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тараканово (Солнечногорск городской округ), Тараканово деревня, 32/1",
+        "full_name": "Тараканово, Церковь Архангела Михаила",
+        "id": "70000001062909389",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Освящена в 1695 г.",
+              "description": "Первоначально была построена деревянная церковь. Капитан Иван Васильевич Тараканов в 1755-1764 гг. перестроил церковь на каменную. Знаменательным событием стало венчание Александра Александровича Блока и Любовь Дмитриевны Менделеевой в 1903 г. В 1928 г. храм был закрыт, а с 2016 г. начались работы по восстановлению церкви. В настоящее время идёт реконструкция здания.",
+              "id": "70030076298775875",
+              "name": "Церковь Архангела Михаила",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.448264 55.534248,37.046374 56.335663)"
+                ],
+                "points": [
+                  "POINT(37.04637364590954 56.335662555116258)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.046312 56.33558,37.046374 56.335663)"
+                ]
+              },
+              "id": "70030077008107714",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 750,
+              "id": "70030076995242442",
+              "name": "д. Тарканово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Архангела Михаила",
+        "org": {
+          "branch_count": 6,
+          "id": "70000001062909388",
+          "name": "Церковь Архангела Михаила",
+          "primary": "Церковь Архангела Михаила"
+        },
+        "point": {
+          "lat": 56.335791,
+          "lon": 37.046308
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260251101",
+          "components": [
+            {
+              "number": "8а",
+              "street": "Воронино деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141642"
+        },
+        "address_comment": "1 этаж",
+        "address_name": "Воронино деревня, 8а",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Воронино, Воронино деревня, 8а",
+        "full_name": "Воронино, Воронино деревня, 8а",
+        "id": "70000001065014764",
+        "links": {
+          "nearest_stations": [
+            {
+              "distance": 130,
+              "id": "70030076307424040",
+              "name": "д. Воронино",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Смоленской иконы Божией матери, д. Воронино",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001065014763",
+          "name": "Церковь Смоленской иконы Божией матери, д. Воронино",
+          "primary": "Церковь Смоленской иконы Божией матери"
+        },
+        "point": {
+          "lat": 56.402904,
+          "lon": 36.865344
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "17:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "06:30",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 50
+  }
+}

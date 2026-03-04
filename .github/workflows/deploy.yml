@@ -1,0 +1,43 @@
+name: Deploy cemetery pages
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'out/*.html'
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Start SSH agent
+        uses: webfactory/ssh-agent@v0.9.0
+        with:
+          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+
+      - name: Add host to known_hosts
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+        run: |
+          mkdir -p ~/.ssh
+          ssh-keyscan -p 22 "$DEPLOY_HOST" >> ~/.ssh/known_hosts
+
+      - name: Deploy cemetery pages
+        env:
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+        run: |
+          set -e
+          for file in out/*.html; do
+            [ -e "$file" ] || continue
+            slug=$(basename "$file" .html)
+            echo "Deploying $slug ..."
+            ssh -p 22 "$DEPLOY_USER@$DEPLOY_HOST" "mkdir -p \"$DEPLOY_PATH/$slug\""
+            scp -P 22 "$file" "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH/$slug/index.html"
+          done
+

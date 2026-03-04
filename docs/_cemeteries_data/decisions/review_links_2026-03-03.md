@@ -1,0 +1,34 @@
+# Review Links (2026-03-03)
+
+- `8400` `novobogorodskoe-kladbishhe` - https://mosritual.net/cemeteries/novobogorodskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8403` `perepechinskoe-centralnaya-territoriya-kladbishhe` - https://mosritual.net/cemeteries/perepechinskoe-centralnaya-territoriya-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8408` `khovanskoe-kladbishhe-centralnoe` - https://mosritual.net/cemeteries/khovanskoe-kladbishhe-centralnoe/ - vyberi kandidata po adresu/gorodu
+- `8424` `danilovskoe-kladbishhe` - https://mosritual.net/cemeteries/danilovskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8469` `armyanskoe-kladbishhe` - https://mosritual.net/cemeteries/armyanskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8530` `leonovskoe-kladbishhe` - https://mosritual.net/cemeteries/leonovskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8534` `pokrovskoe-kladbishhe` - https://mosritual.net/cemeteries/pokrovskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8540` `kladbishhe-veshki` - https://mosritual.net/cemeteries/kladbishhe-veshki/ - vyberi kandidata po adresu/gorodu
+- `8566` `malakhovskoe-kladbishhe` - https://mosritual.net/cemeteries/malakhovskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8603` `bykovskoe-kladbishhe-bykovo` - https://mosritual.net/cemeteries/bykovskoe-kladbishhe-bykovo/ - vyberi kandidata po adresu/gorodu
+- `8606` `vasilevskoe-staroobryadcheskoe-kladbishhe` - https://mosritual.net/cemeteries/vasilevskoe-staroobryadcheskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8612` `vinogradovskoe-kladbishhe` - https://mosritual.net/cemeteries/vinogradovskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8649` `pushkinskoe-kladbishhe` - https://mosritual.net/cemeteries/pushkinskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8670` `kladbishhe-matvejjkovo` - https://mosritual.net/cemeteries/kladbishhe-matvejjkovo/ - vyberi kandidata po adresu/gorodu
+- `8679` `penyaginskogo-kladbishha` - https://mosritual.net/cemeteries/penyaginskogo-kladbishha/ - vyberi kandidata po adresu/gorodu
+- `8685` `novoe-dzerzhinskoe-kladbishhe` - https://mosritual.net/cemeteries/novoe-dzerzhinskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8688` `staroe-dzerzhinskoe-kladbishhe` - https://mosritual.net/cemeteries/staroe-dzerzhinskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8696` `kladbishhe-kiovo` - https://mosritual.net/cemeteries/kladbishhe-kiovo/ - vyberi kandidata po adresu/gorodu
+- `8700` `krasnopolyanskoe-kladbishhe` - https://mosritual.net/cemeteries/krasnopolyanskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8702` `novoselkovskoe-kladbishhe` - https://mosritual.net/cemeteries/novoselkovskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8704` `novofryazinskoe-kladbishhe` - https://mosritual.net/cemeteries/novofryazinskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `8851` `ivanovskoe-kladbishhe-2` - https://mosritual.net/cemeteries/ivanovskoe-kladbishhe-2/ - proverit: skip ili otdelnyy obekt
+  - base candidate: https://mosritual.net/cemeteries/ivanovskoe-kladbishhe/
+- `11154` `krasnoarmejskoe-kladbishhe` - https://mosritual.net/cemeteries/krasnoarmejskoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `11187` `nikolo-arkhangelskoe-kladbishhe-2` - https://mosritual.net/cemeteries/nikolo-arkhangelskoe-kladbishhe-2/ - proverit: skip ili otdelnyy obekt
+  - base candidate: https://mosritual.net/cemeteries/nikolo-arkhangelskoe-kladbishhe/
+- `11193` `novoe-kladbishhe` - https://mosritual.net/cemeteries/novoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `11205` `noginskoe-gorodskoe-kladbishhe-2` - https://mosritual.net/cemeteries/noginskoe-gorodskoe-kladbishhe-2/ - proverit: skip ili otdelnyy obekt
+- `11257` `staroe-kladbishhe-2` - https://mosritual.net/cemeteries/staroe-kladbishhe-2/ - proverit: skip ili otdelnyy obekt
+  - base candidate: https://mosritual.net/cemeteries/staroe-kladbishhe/
+- `11281` `troickoe-kladbishhe` - https://mosritual.net/cemeteries/troickoe-kladbishhe/ - vyberi kandidata po adresu/gorodu
+- `11538` `noginskoe-gorodskoe-kladbishhe-2-kladbishhe` - https://mosritual.net/cemeteries/noginskoe-gorodskoe-kladbishhe-2-kladbishhe/ - proverit: skip ili otdelnyy obekt

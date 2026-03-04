@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076292213496",
+          "components": [
+            {
+              "number": "3",
+              "street": "улица Декабристов",
+              "street_id": "70030076134098313",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "улица Декабристов, 3",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167195",
+            "name": "Мещовский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "meshchovsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126094",
+            "name": "Мещовск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Петра и Павла",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мещовск (город Мещовск ГП, Мещовский район), улица Декабристов, 3",
+        "full_name": "Мещовск, Церковь Петра и Павла",
+        "id": "70000001104564443",
+        "name": "Церковь Петра и Павла",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104564442",
+          "name": "Церковь Петра и Павла",
+          "primary": "Церковь Петра и Павла"
+        },
+        "point": {
+          "lat": 54.32448,
+          "lon": 35.283463
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076438912813",
+          "components": [
+            {
+              "number": "6",
+              "street": "Центральная улица",
+              "street_id": "70030076263511961",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249240"
+        },
+        "address_name": "Центральная улица, 6",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167195",
+            "name": "Мещовский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128194840",
+            "name": "с. Серебряно",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Успения Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Серебряно (город Мещовск ГП, Мещовский район), Центральная улица, 6",
+        "full_name": "Серебряно, Церковь Успения Пресвятой Богородицы",
+        "id": "70000001104564784",
+        "name": "Церковь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104564783",
+          "name": "Церковь Успения Пресвятой Богородицы",
+          "primary": "Церковь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.336484,
+          "lon": 35.253988
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076302826705",
+          "components": [
+            {
+              "number": "34",
+              "street": "улица Братьев Луканиных",
+              "street_id": "70030076133674883",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249930"
+        },
+        "address_name": "улица Братьев Луканиных, 34",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167196",
+            "name": "Мосальский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "mosalsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128126049",
+            "name": "Мосальск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Бориса и Глеба",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мосальск (Город Мосальск ГП, Мосальский район), улица Братьев Луканиных, 34",
+        "full_name": "Мосальск, Церковь Бориса и Глеба",
+        "id": "70000001104567873",
+        "name": "Церковь Бориса и Глеба",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104567872",
+          "name": "Церковь Бориса и Глеба",
+          "primary": "Церковь Бориса и Глеба"
+        },
+        "point": {
+          "lat": 54.49086,
+          "lon": 34.963769
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 13
+  }
+}

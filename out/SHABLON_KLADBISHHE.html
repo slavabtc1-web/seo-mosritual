@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>{{NAME}} — Мосритуал</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+/* ============================================================
+   БАЗОВЫЙ CSS — НЕ МЕНЯТЬ. Скопировать 1 в 1 в каждый шаблон.
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Public Sans',sans-serif;font-size:14px;color:#1e293b;background:#f1f1f1;line-height:1.5}
+
+.page-wrap{max-width:900px;margin:0 auto;padding:24px 16px 60px}
+
+/* H1 */
+.page-title{font-size:22px;font-weight:900;color:#1e293b;margin-bottom:20px;letter-spacing:-0.3px}
+
+/* Двухколоночная сетка (секция 2) */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+@media(max-width:600px){.info-grid{grid-template-columns:1fr}}
+
+/* Карточка официальной информации */
+.card-info{background:#fff;border:1px solid #D9D9D9;border-radius:12px;padding:24px 28px;display:flex;flex-direction:column;justify-content:space-between;min-height:220px}
+.official-header{display:flex;align-items:center;gap:8px;margin-bottom:16px}
+.dot-red{width:9px;height:9px;border-radius:50%;background:#8F3F3A;flex-shrink:0}
+.official-label{font-size:13px;font-weight:700;color:#8F3F3A}
+.info-rows{display:flex;flex-direction:column;gap:12px}
+.info-row{display:flex;gap:10px;align-items:flex-start}
+.info-icon{font-size:14px;margin-top:1px;flex-shrink:0;width:16px;text-align:center}
+.info-label{font-size:11px;color:#94a3b8;margin-bottom:1px}
+.info-value{font-size:13px;color:#1e293b;font-weight:500;line-height:1.4}
+.info-value a{color:inherit;text-decoration:none}
+.info-footer{margin-top:20px;padding-top:14px;border-top:1px solid #D9D9D9;display:flex;justify-content:space-between;align-items:center}
+.status-text{font-size:10px;color:#8F3F3A;font-weight:600;text-transform:uppercase;letter-spacing:0.8px}
+.updated-text{font-size:10px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.5px}
+
+/* Фото слайдер */
+.photo-wrap{border-radius:12px;overflow:hidden;border:1px solid #D9D9D9;position:relative;min-height:220px;background:#e2e8f0}
+.photo-wrap img{width:100%;height:100%;object-fit:cover;display:block;min-height:220px}
+.photo-gradient{position:absolute;bottom:0;left:0;right:0;height:60px;background:linear-gradient(to top,rgba(0,0,0,0.35),transparent)}
+.photo-dots{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:5px}
+.photo-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,0.5)}
+.photo-dot.active{background:#fff}
+
+/* Универсальная карточка с рамкой */
+.section-card{background:#fff;border:1px solid #D9D9D9;border-radius:12px;padding:24px 28px;margin-bottom:16px}
+.section-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:14px}
+.section-h4{font-size:13px;font-weight:700;color:#1e293b;margin-bottom:4px}
+.section-p{font-size:13px;color:#475569;line-height:1.6;margin-bottom:8px}
+.section-p:last-child{margin-bottom:0}
+.transport-block{margin-bottom:12px}
+
+/* Секция карты */
+.map-section{background:#fff;border:1px solid #D9D9D9;border-radius:12px;padding:24px 28px;margin-bottom:16px}
+.map-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.map-coords{font-size:11px;color:#64748b;margin-top:3px}
+.map-btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn-primary{background:#8F3F3A;color:#fff;border:none;border-radius:7px;padding:7px 14px;font-size:12px;font-weight:700;font-family:inherit;cursor:pointer;white-space:nowrap}
+.btn-outline{background:#fff;color:#1e293b;border:1px solid #D9D9D9;border-radius:7px;padding:7px 14px;font-size:12px;font-weight:600;font-family:inherit;cursor:pointer;white-space:nowrap}
+.map-frame-wrap{border-radius:10px;overflow:hidden;border:1px solid #D9D9D9}
+.map-frame-wrap iframe{display:block;width:100%;height:360px;border:none}
+
+/* Полезные особенности */
+.facts-section{background:#fff;border:1px solid #D9D9D9;border-radius:12px;padding:24px 28px;margin-bottom:16px}
+.facts-ul{list-style:disc;padding-left:18px;display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.facts-ul li{font-size:13px;color:#1e293b;line-height:1.5}
+.facts-note{font-size:12px;color:#64748b;line-height:1.5}
+
+/* Объекты поблизости — БЕЗ рамки */
+.nearby-section{margin-bottom:24px}
+.nearby-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:16px}
+.nearby-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+@media(max-width:600px){.nearby-grid{grid-template-columns:1fr}}
+.nearby-cat{font-size:10px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:0.8px;border-bottom:1px solid #D9D9D9;padding-bottom:7px;margin-bottom:10px}
+.nearby-item{font-size:12px;color:#1e293b;margin-bottom:8px;line-height:1.45}
+
+/* Основной текст 2/3 + пакеты 1/3 */
+.content-grid{display:grid;grid-template-columns:2fr 1fr;gap:28px;margin-bottom:24px}
+@media(max-width:660px){.content-grid{grid-template-columns:1fr}}
+.main-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:10px;margin-top:22px}
+.main-h3:first-child{margin-top:0}
+.main-p{font-size:13px;color:#475569;line-height:1.65;margin-bottom:0}
+.main-ol{padding-left:20px;margin-top:8px}
+.main-ol li{font-size:13px;color:#475569;line-height:1.6;margin-bottom:6px;padding-left:4px}
+
+/* Блок «Доступные услуги сегодня» */
+.services-box{background:#fff;border:1px solid #D9D9D9;border-radius:10px;padding:16px 20px;margin-top:20px}
+.services-box h4{font-size:13px;font-weight:700;margin-bottom:12px;color:#1e293b}
+.services-grid-2col{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;list-style:none}
+.services-grid-2col li{font-size:12px;color:#475569}
+
+/* Пакеты услуг (sidebar) */
+.packages-wrap{border:1px solid #D9D9D9;border-radius:12px;overflow:hidden}
+.packages-header{background:#f8f9fa;padding:14px 16px;border-bottom:1px solid #D9D9D9}
+.packages-title{font-size:13px;font-weight:700;color:#1e293b}
+.packages-sub{font-size:11px;color:#94a3b8;margin-top:2px}
+.pkg-details{border-bottom:1px solid #D9D9D9}
+.pkg-details:last-child{border-bottom:none}
+.pkg-summary{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;cursor:pointer;list-style:none;font-size:13px;font-weight:500;color:#1e293b;user-select:none}
+.pkg-summary::-webkit-details-marker{display:none}
+.pkg-summary::marker{display:none}
+.pkg-summary:hover{background:#fafafa}
+.pkg-chevron{font-size:11px;color:#94a3b8;transition:transform 0.15s}
+details[open] .pkg-chevron{transform:rotate(180deg)}
+.pkg-body{padding:0 16px 14px;font-size:12px;color:#64748b}
+.pkg-body ul{list-style:disc;padding-left:14px;display:flex;flex-direction:column;gap:3px}
+.pkg-footer{display:flex;align-items:center;justify-content:space-between;margin-top:10px;padding-top:10px;border-top:1px solid #D9D9D9}
+.pkg-price{font-size:14px;font-weight:900;color:#8F3F3A}
+.pkg-btn{background:#8F3F3A;color:#fff;border:none;border-radius:6px;padding:6px 12px;font-size:11px;font-weight:700;font-family:inherit;cursor:pointer}
+
+/* Ритуальные услуги */
+.ritual-section{margin-bottom:24px}
+.ritual-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:14px}
+.ritual-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:600px){.ritual-grid{grid-template-columns:1fr 1fr}}
+.ritual-card{background:#fff;border:1px solid #D9D9D9;border-radius:10px;padding:16px;font-size:13px;font-weight:600;color:#8F3F3A;text-decoration:none;display:block}
+.ritual-card:hover{box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+
+/* Товары — горизонтальный скроллер */
+.products-section{margin-bottom:28px}
+.products-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:14px}
+.products-scroller{position:relative}
+.products-track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-ms-overflow-style:none;scrollbar-width:none;padding-bottom:4px}
+.products-track::-webkit-scrollbar{display:none}
+.product-card{flex:0 0 110px;border:1px solid #D9D9D9;border-radius:10px;background:#fff;overflow:hidden;scroll-snap-align:start}
+.product-img{width:100%;height:80px;object-fit:cover;display:block;background:#e2e8f0}
+.product-body{padding:8px}
+.product-cat{font-size:9px;color:#94a3b8;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:2px}
+.product-name{font-size:11px;font-weight:600;color:#1e293b;line-height:1.3;margin-bottom:6px;min-height:28px}
+.product-price{font-size:11px;color:#8F3F3A;font-weight:700;margin-bottom:6px}
+.product-btn{display:block;width:100%;background:#8F3F3A;color:#fff;border:none;border-radius:5px;padding:5px 0;font-size:11px;font-weight:700;font-family:inherit;cursor:pointer;text-align:center}
+.scroll-arrow{position:absolute;top:50%;transform:translateY(-50%);background:#fff;border:1px solid #D9D9D9;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:11px;z-index:2;color:#475569}
+.scroll-arrow.left{left:-6px}
+.scroll-arrow.right{right:-6px}
+.scroll-bar-wrap{margin-top:10px;height:4px;background:#e2e8f0;border-radius:2px}
+.scroll-bar{height:4px;background:#94a3b8;border-radius:2px;width:50%}
+
+/* FAQ */
+.faq-section{margin-bottom:16px}
+.faq-h3{font-size:17px;font-weight:900;color:#1e293b;margin-bottom:14px}
+.faq-wrap{background:#fff;border:1px solid #D9D9D9;border-radius:12px;overflow:hidden}
+.faq-item{border-bottom:1px solid #D9D9D9}
+.faq-item:last-child{border-bottom:none}
+.faq-summary{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;cursor:pointer;list-style:none;user-select:none}
+.faq-summary::-webkit-details-marker{display:none}
+.faq-summary::marker{display:none}
+.faq-q{font-size:13px;font-weight:600;color:#1e293b}
+.faq-chevron{font-size:12px;color:#94a3b8;flex-shrink:0;margin-left:8px}
+.faq-body{padding:0 20px 14px;font-size:12px;color:#64748b;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+<!-- ============================================================
+  СЕКЦИЯ 1: H1 — ПОДСТАВИТЬ {{NAME}}
+  Правило: только ОДНА H1 на странице. Выводится темой WordPress.
+  ============================================================ -->
+<h1 class="page-title">{{NAME}}</h1>
+
+
+<!-- ============================================================
+  СЕКЦИЯ 2: ОФИЦИАЛЬНАЯ ИНФОРМАЦИЯ + ФОТО
+  Левая карточка: данные из датасета.
+  Правая: слайдер фото из медиатеки WP.
+  Правило: строки с пустыми полями — НЕ выводить совсем.
+  ============================================================ -->
+<div class="info-grid">
+
+  <!-- Карточка данных -->
+  <div class="card-info">
+    <div>
+      <div class="official-header">
+        <div class="dot-red"></div>
+        <span class="official-label">Официальная информация</span>
+      </div>
+      <div class="info-rows">
+
+        <!-- СТРОКА: Адрес — показывать только если {{ADDRESS}} не пустой -->
+        <div class="info-row">
+          <span class="info-icon">📍</span>
+          <div>
+            <div class="info-label">Адрес</div>
+            <div class="info-value">{{ADDRESS}}</div>
+          </div>
+        </div>
+
+        <!-- СТРОКА: Часы работы — показывать только если {{WORK_TIME}} не пустой -->
+        <div class="info-row">
+          <span class="info-icon">🕘</span>
+          <div>
+            <div class="info-label">Часы работы</div>
+            <div class="info-value">{{WORK_TIME}}</div>
+          </div>
+        </div>
+
+        <!-- СТРОКА: Метро/остановка — показывать только если {{METRO}} не пустой -->
+        <div class="info-row">
+          <span class="info-icon">🚇</span>
+          <div>
+            <div class="info-label">Метро/остановка</div>
+            <div class="info-value">{{METRO}} — {{METRO_TIMES}}</div>
+          </div>
+        </div>
+
+        <!-- СТРОКА: Телефон — РОВНО ОДИН РАЗ на странице в этой зоне -->
+        <div class="info-row">
+          <span class="info-icon">📞</span>
+          <div>
+            <div class="info-label">Телефон</div>
+            <div class="info-value">
+              <a href="tel:+74952913351">+7 (495) 291-33-51</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="info-footer">
+      <span class="status-text">Статус: открытое</span>
+      <span class="updated-text">Обновлено: {{DATE}}</span>
+    </div>
+  </div>
+
+  <!-- Фото слайдер -->
+  <div class="photo-wrap">
+    <img id="hero-img"
+         src="{{PHOTO_1_URL}}"
+         alt="{{NAME}}, фото"/>
+    <div class="photo-gradient"></div>
+    <div class="photo-dots">
+      <div class="photo-dot active" id="dot0"></div>
+      <div class="photo-dot" id="dot1"></div>
+      <div class="photo-dot" id="dot2"></div>
+    </div>
+  </div>
+
+</div><!-- конец info-grid -->
+
+
+<!-- ============================================================
+  СЕКЦИЯ 3: КАК ДОБРАТЬСЯ
+  Генерируется ИИ по полям: address, metro, metroTimes, lat, lon.
+  Структура: три подзаголовка h4 + 5 строк с Bold-словом.
+  ============================================================ -->
+<div class="section-card">
+  <h3 class="section-h3">Как добраться</h3>
+
+  <div class="transport-block">
+    <h4 class="section-h4">На авто</h4>
+    <p class="section-p">{{TEXT_CAR}}</p>
+  </div>
+
+  <div class="transport-block">
+    <h4 class="section-h4">Общественным транспортом</h4>
+    <p class="section-p">{{TEXT_PUBLIC}}</p>
+  </div>
+
+  <div class="transport-block">
+    <h4 class="section-h4">Такси</h4>
+    <p class="section-p">{{TEXT_TAXI}}</p>
+  </div>
+
+  <p class="section-p"><strong>Ближайшие ориентиры:</strong> {{TEXT_LANDMARKS}}</p>
+  <p class="section-p"><strong>Где вход:</strong> {{TEXT_ENTRANCE}}</p>
+  <p class="section-p"><strong>Где парковка:</strong> {{TEXT_PARKING}}</p>
+  <p class="section-p"><strong>На что обратить внимание зимой:</strong> {{TEXT_WINTER}}</p>
+  <p class="section-p"><strong>Координаты входа:</strong> {{LAT}}, {{LON}}.</p>
+  <p class="section-p"><strong>Карты:</strong>
+    <a href="https://yandex.ru/maps/?ll={{LON}},{{LAT}}&z=16&pt={{LON}},{{LAT}},pm2rdm"
+       target="_blank" rel="nofollow noopener" style="color:#1e293b">Яндекс Карты</a>
+    и
+    <a href="https://www.google.com/maps/dir/?api=1&destination={{LAT}},{{LON}}"
+       target="_blank" rel="nofollow noopener" style="color:#1e293b">Google Maps</a>.
+  </p>
+</div>
+
+
+<!-- ============================================================
+  СЕКЦИЯ 4: СХЕМА ПРОЕЗДА
+  УСЛОВИЕ: показывать ТОЛЬКО если {{LAT}} и {{LON}} не пустые.
+  Если координат нет — удалить весь блок map-section.
+  ============================================================ -->
+<div class="map-section">
+  <div class="map-top">
+    <div>
+      <h3 class="section-h3" style="margin-bottom:0">Схема проезда</h3>
+      <div class="map-coords">Координаты входа: {{LAT}}, {{LON}}</div>
+    </div>
+    <div class="map-btns">
+      <button class="btn-primary"
+        onclick="window.open('https://yandex.ru/maps/?rtext=~{{LAT}},{{LON}}&rtt=auto','_blank')">
+        Проложить маршрут
+      </button>
+      <button class="btn-outline"
+        onclick="window.open('https://yandex.ru/maps/?ll={{LON}},{{LAT}}&z=16','_blank')">
+        Открыть на карте
+      </button>
+      <button class="btn-outline"
+        onclick="window.open('https://www.google.com/maps/dir/?api=1&destination={{LAT}},{{LON}}','_blank')">
+        Google Maps
+      </button>
+    </div>
+  </div>
+  <div class="map-frame-wrap">
+    <iframe
+      src="https://yandex.ru/map-widget/v1/?ll={{LON}}%2C{{LAT}}&z=16&pt={{LON}},{{LAT}},pm2rdm"
+      title="Карта проезда к {{NAME}}"
+      allowfullscreen="true"
+      loading="lazy">
+    </iframe>
+  </div>
+</div>
+
+
+<!-- ============================================================
+  СЕКЦИЯ 5: ПОЛЕЗНЫЕ ОСОБЕННОСТИ
+  Генерируется ИИ. 4–6 пунктов. Конкретные факты из датасета.
+  Обязательный атрибут: id="cemetery-unique-facts" на h3.
+  ============================================================ -->
+<div class="facts-section">
+  <h3 class="section-h3" id="cemetery-unique-facts">
+    Полезные особенности {{NAME_GEN}}
+    <!-- {{NAME_GEN}} = название в родительном падеже, напр. «Акуловского кладбища» -->
+  </h3>
+  <ul class="facts-ul">
+    <li>{{FACT_1}}</li>
+    <li>{{FACT_2}}</li>
+    <li>{{FACT_3}}</li>
+    <li>{{FACT_4}}</li>
+    <!-- Добавить {{FACT_5}}, {{FACT_6}} при наличии данных -->
+  </ul>
+  <p class="facts-note">Информацию по режиму и регламенту работ рекомендуем уточнять перед выездом по телефону и у администрации на месте.</p>
+</div>
+
+
+<!-- ============================================================
+  СЕКЦИЯ 6: КУПИТЬ МЕСТО (СКРЫТЫЙ БЛОК)
+  УСЛОВИЕ: скрыт по умолчанию. JS раскроет если лотов > 0.
+  Если в датасете нет ACF-блока с лотами — удалить секцию 6.
+  ============================================================ -->
+<div id="lots-sale-block" style="display:none;margin-bottom:20px">
+  <details style="background:#fdf5f5;border:1px solid rgba(143,63,58,0.2);border-radius:12px;overflow:hidden">
+    <summary style="display:flex;align-items:center;justify-content:space-between;padding:18px 24px;cursor:pointer;list-style:none">
+      <div style="display:flex;align-items:center;gap:12px">
+        <span style="font-size:24px">🛒</span>
+        <div>
+          <p style="font-weight:700;font-size:14px;color:#8F3F3A">
+            Купить место (доступно <span id="lots-sale-count">0</span>)
+          </p>
+          <p style="font-size:12px;color:#64748b">Официальные лоты через Департамент торговли и услуг</p>
+        </div>
+      </div>
+      <span style="color:#94a3b8;font-size:12px">▾</span>
+    </summary>
+    <div id="lots-sale-body" style="padding:0 24px 18px;border-top:1px solid rgba(143,63,58,0.1)">
+      <!-- JS заполняет из ACF-блока .wp-block-acf-block-place-layout-2 tbody tr -->
+    </div>
+  </details>
+</div>
+
+
+<!-- ============================================================
+  СЕКЦИЯ 7: ОБЪЕКТЫ ПОБЛИЗОСТИ
+  УСЛОВИЕ: показывать только если есть данные хотя бы в одной колонке.
+  Если данных нет — удалить весь блок nearby-section.
+  НЕТ рамки карточки — это просто три колонки на белом фоне страницы.
+  ============================================================ -->
+<div class="nearby-section">
+  <h3 class="nearby-h3">Объекты поблизости</h3>
+  <div class="nearby-grid">
+
+    <div>
+      <div class="nearby-cat">Храмы и церкви</div>
+      <!-- Добавить строки по шаблону: -->
+      <p class="nearby-item">{{TEMPLE_1_NAME}} — {{TEMPLE_1_DIST}}, {{TEMPLE_1_TIME}} на авто</p>
+      <p class="nearby-item">{{TEMPLE_2_NAME}} — {{TEMPLE_2_DIST}}, {{TEMPLE_2_TIME}} на авто</p>
+      <p class="nearby-item">{{TEMPLE_3_NAME}} — {{TEMPLE_3_DIST}}, {{TEMPLE_3_TIME}} на авто</p>
+    </div>
+
+    <div>
+      <div class="nearby-cat">Морги</div>
+      <p class="nearby-item">{{MORGUE_1_NAME}} — {{MORGUE_1_DIST}}, {{MORGUE_1_TIME}} на авто</p>
+      <p class="nearby-item">{{MORGUE_2_NAME}} — {{MORGUE_2_DIST}}, {{MORGUE_2_TIME}} на авто</p>
+      <p class="nearby-item">{{MORGUE_3_NAME}} — {{MORGUE_3_DIST}}, {{MORGUE_3_TIME}} на авто</p>
+    </div>
+
+    <div>
+      <div class="nearby-cat">Крематории</div>
+      <p class="nearby-item">{{CREM_1_NAME}} — {{CREM_1_DIST}}, {{CREM_1_TIME}} на авто</p>
+      <p class="nearby-item">{{CREM_2_NAME}} — {{CREM_2_DIST}}, {{CREM_2_TIME}} на авто</p>
+      <p class="nearby-item">{{CREM_3_NAME}} — {{CREM_3_DIST}}, {{CREM_3_TIME}} на авто</p>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- ============================================================
+  СЕКЦИЯ 8 + 9: ОСНОВНЫЕ ТЕКСТЫ (2/3) + ПАКЕТЫ УСЛУГ (1/3)
+  ============================================================ -->
+<div class="content-grid">
+
+  <!-- ── ЛЕВАЯ ЧАСТЬ: Основные тексты (генерируются ИИ) ── -->
+  <div>
+
+    <!-- 8а: Описание -->
+    <h3 class="main-h3">Описание {{NAME_GEN}}</h3>
+    <p class="main-p">{{TEXT_DESCRIPTION}}</p>
+
+    <!-- 8б: Услуги -->
+    <h3 class="main-h3">Услуги и виды захоронений</h3>
+    <p class="main-p">{{TEXT_SERVICES}}</p>
+
+    <!-- 8в: Как оформить -->
+    <h3 class="main-h3">Как оформить захоронение на {{NAME_PRED}}</h3>
+    <!-- {{NAME_PRED}} = название в предложном падеже, напр. «Акуловском кладбище» -->
+    <ol class="main-ol">
+      <li>{{STEP_1}}</li>
+      <li>{{STEP_2}}</li>
+      <li>{{STEP_3}}</li>
+      <li>{{STEP_4}}</li>
+      <!-- Добавить {{STEP_5}} при необходимости -->
+    </ol>
+
+    <!-- 8г: Тарифы -->
+    <h3 class="main-h3">Тарифы на услуги {{NAME_GEN}}</h3>
+    <p class="main-p">{{TEXT_TARIFFS}}</p>
+    <!-- ЗАПРЕЩЕНО: выдуманные суммы в рублях. Только описание принципа ценообразования. -->
+
+    <!-- 8д: Резюме по доезду -->
+    <h3 class="main-h3">Как добраться до {{NAME_GEN}}</h3>
+    <p class="main-p">{{TEXT_HOW_TO_GET}}</p>
+
+    <!-- 8е: Доступные услуги сегодня -->
+    <div class="services-box">
+      <h4>Доступные услуги сегодня:</h4>
+      <ul class="services-grid-2col">
+        <li>Подзахоронение в родственную могилу</li>
+        <li>Захоронение урн в колумбарии</li>
+        <li>Покос травы и уборка участка</li>
+        <li>Установка и реставрация памятников</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- ── ПРАВАЯ ЧАСТЬ: Пакеты услуг — ФИКСИРОВАННЫЙ БЛОК, НЕ МЕНЯТЬ ── -->
+  <div>
+    <div class="packages-wrap">
+      <div class="packages-header">
+        <div class="packages-title">Пакеты услуг Мосритуал</div>
+        <div class="packages-sub">Форматы сопровождения как на основных страницах услуг</div>
+      </div>
+
+      <details class="pkg-details">
+        <summary class="pkg-summary">
+          <span>Пакет «Эконом»</span>
+          <span class="pkg-chevron">▾</span>
+        </summary>
+        <div class="pkg-body">
+          <ul>
+            <li>Выезд ритуального агента.</li>
+            <li>Оформление заказа и базовых документов.</li>
+            <li>Гроб деревянный, обитый тканью.</li>
+            <li>Похоронный комплект (подушка и покрывало).</li>
+            <li>Катафальный автобус по часам.</li>
+            <li>Доставка ритуальных принадлежностей.</li>
+          </ul>
+          <div class="pkg-footer">
+            <span class="pkg-price">от 29 500 ₽</span>
+            <a href="tel:+74952913351"><button class="pkg-btn">Заказать</button></a>
+          </div>
+        </div>
+      </details>
+
+      <details class="pkg-details">
+        <summary class="pkg-summary">
+          <span>Пакет «Стандарт»</span>
+          <span class="pkg-chevron">▾</span>
+        </summary>
+        <div class="pkg-body">
+          <ul>
+            <li>Выезд агента и оформление заказа.</li>
+            <li>Гроб «Атлас Наполеон» и комплект принадлежностей.</li>
+            <li>Крест на крышку гроба, ручки, траурная лента.</li>
+            <li>Ритуальная композиция и базовая атрибутика.</li>
+            <li>Перевозка к месту захоронения (микроавтобус).</li>
+            <li>Доставка ритуальных принадлежностей.</li>
+          </ul>
+          <div class="pkg-footer">
+            <span class="pkg-price">от 47 250 ₽</span>
+            <a href="tel:+74952913351"><button class="pkg-btn">Заказать</button></a>
+          </div>
+        </div>
+      </details>
+
+      <details class="pkg-details">
+        <summary class="pkg-summary">
+          <span>Пакет «Стандарт +»</span>
+          <span class="pkg-chevron">▾</span>
+        </summary>
+        <div class="pkg-body">
+          <ul>
+            <li>Полное сопровождение оформления.</li>
+            <li>Гроб комбинированный и атласный комплект с кружевом.</li>
+            <li>Тапочки, траурная лента, венок-композиция.</li>
+            <li>Перевозка к месту захоронения.</li>
+            <li>Доставка принадлежностей на площадку.</li>
+          </ul>
+          <div class="pkg-footer">
+            <span class="pkg-price">от 76 850 ₽</span>
+            <a href="tel:+74952913351"><button class="pkg-btn">Заказать</button></a>
+          </div>
+        </div>
+      </details>
+
+      <details class="pkg-details">
+        <summary class="pkg-summary">
+          <span>Пакет «Бизнес»</span>
+          <span class="pkg-chevron">▾</span>
+        </summary>
+        <div class="pkg-body">
+          <ul>
+            <li>Гроб лакированный и расширенный атласный комплект.</li>
+            <li>Венок повышенного уровня и заказная траурная лента.</li>
+            <li>Перевозка к месту захоронения на микроавтобусе Mercedes.</li>
+            <li>Похоронная сервисная бригада.</li>
+            <li>Комплекс услуг распорядителя похорон.</li>
+          </ul>
+          <div class="pkg-footer">
+            <span class="pkg-price">от 151 650 ₽</span>
+            <a href="tel:+74952913351"><button class="pkg-btn">Заказать</button></a>
+          </div>
+        </div>
+      </details>
+
+      <details class="pkg-details">
+        <summary class="pkg-summary">
+          <span>Пакет «Элит»</span>
+          <span class="pkg-chevron">▾</span>
+        </summary>
+        <div class="pkg-body">
+          <ul>
+            <li>Максимальная комплектация ритуальных принадлежностей.</li>
+            <li>Авторский венок и дополнительные траурные элементы.</li>
+            <li>Перевозка на микроавтобусе Mercedes и катафалк легковой.</li>
+            <li>VIP-бригада сопровождения церемонии.</li>
+            <li>Распорядитель похорон и расширенная координация.</li>
+            <li>Предоставление ритуального лифта (по составу пакета).</li>
+          </ul>
+          <div class="pkg-footer">
+            <span class="pkg-price">от 385 150 ₽</span>
+            <a href="tel:+74952913351"><button class="pkg-btn">Заказать</button></a>
+          </div>
+        </div>
+      </details>
+
+    </div><!-- конец packages-wrap -->
+  </div>
+
+</div><!-- конец content-grid -->
+
+
+<!-- ============================================================
+  СЕКЦИЯ 10: РИТУАЛЬНЫЕ УСЛУГИ — ФИКСИРОВАННЫЙ БЛОК, НЕ МЕНЯТЬ
+  ============================================================ -->
+<div class="ritual-section">
+  <h3 class="ritual-h3">Ритуальные услуги</h3>
+  <div class="ritual-grid">
+    <a href="https://mosritual.net/services/ritualnyjj-agent/" class="ritual-card">Ритуальный агент</a>
+    <a href="https://mosritual.net/services/ritual-transport/" class="ritual-card">Ритуальный транспорт</a>
+    <a href="https://mosritual.net/services/ustanovka-pamyatnika/" class="ritual-card">Установка памятника</a>
+    <a href="https://mosritual.net/services/socialnye-pokhorony/" class="ritual-card">Социальные похороны</a>
+  </div>
+</div>
+
+
+<!-- ============================================================
+  СЕКЦИЯ 11: НАШИ ТОВАРЫ — выводится шорткодом WordPress
+  В HTML-шаблоне: оставить скроллер с заглушками,
+  в реальном шаблоне заменить содержимое products-track
+  на вывод [seo_random_products] через do_shortcode().
+  ============================================================ -->
+<div class="products-section">
+  <h3 class="products-h3">Наши товары</h3>
+  <div class="products-scroller">
+    <button class="scroll-arrow left" id="scroll-left" aria-label="Назад">&#8249;</button>
+    <div class="products-track" id="products-track">
+      <!-- WordPress: <?php echo do_shortcode('[seo_random_products]'); ?> -->
+      <!-- Заглушки для превью (удалить в WP-шаблоне): -->
+      <div class="product-card">
+        <div class="product-img" style="background:#2d5a27"></div>
+        <div class="product-body">
+          <div class="product-cat">Гробы</div>
+          <div class="product-name">Гроб мусульманский, обитый шелком</div>
+          <div class="product-price">от 15 300 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#3d7a3a"></div>
+        <div class="product-body">
+          <div class="product-cat">Венки</div>
+          <div class="product-name">Венок из живых цветов 23</div>
+          <div class="product-price">от 29 000 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#c084a0"></div>
+        <div class="product-body">
+          <div class="product-cat">Венки</div>
+          <div class="product-name">Композиция 7</div>
+          <div class="product-price">от 33 800 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#7c5c3a"></div>
+        <div class="product-body">
+          <div class="product-cat">Авторский венок</div>
+          <div class="product-name">Авторский венок 41</div>
+          <div class="product-price">от 11 500 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#8B5A2B"></div>
+        <div class="product-body">
+          <div class="product-cat">Гробы</div>
+          <div class="product-name">Гроб «ДВУХКРЫШЕЧНЫЙ РУСИЧ»</div>
+          <div class="product-price">от 164 000 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#4a7c59"></div>
+        <div class="product-body">
+          <div class="product-cat">Венки</div>
+          <div class="product-name">Корзина 18</div>
+          <div class="product-price">от 29 000 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="background:#1e3a5f"></div>
+        <div class="product-body">
+          <div class="product-cat">Венки</div>
+          <div class="product-name">Элитный венок</div>
+          <div class="product-price">от 6 600 руб.</div>
+          <button class="product-btn">Заказать</button>
+        </div>
+      </div>
+    </div><!-- конец products-track -->
+    <button class="scroll-arrow right" id="scroll-right" aria-label="Вперёд">&#8250;</button>
+  </div>
+  <div class="scroll-bar-wrap">
+    <div class="scroll-bar" id="scroll-bar"></div>
+  </div>
+</div>
+
+
+<!-- ============================================================
+  СЕКЦИЯ 12: ЧАСТЫЕ ВОПРОСЫ (FAQ)
+  Генерируется ИИ. 5–8 пар вопрос/ответ.
+  Обязательный атрибут: id="cemetery-faq" на внешнем div.
+  ПОСЛЕДНИЙ faq-item НЕ имеет border-bottom (класс уже убирает).
+  ============================================================ -->
+<div class="faq-section" id="cemetery-faq">
+  <h3 class="faq-h3">Частые вопросы</h3>
+  <div class="faq-wrap">
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">{{FAQ_Q1}}</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">{{FAQ_A1}}</div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">{{FAQ_Q2}}</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">{{FAQ_A2}}</div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">{{FAQ_Q3}}</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">{{FAQ_A3}}</div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">{{FAQ_Q4}}</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">{{FAQ_A4}}</div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">{{FAQ_Q5}}</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">{{FAQ_A5}}</div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">{{FAQ_Q6}}</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">{{FAQ_A6}}</div>
+    </details>
+
+    <details class="faq-item">
+      <summary class="faq-summary">
+        <span class="faq-q">{{FAQ_Q7}}</span>
+        <span class="faq-chevron">–</span>
+      </summary>
+      <div class="faq-body">{{FAQ_A7}}</div>
+    </details>
+
+  </div>
+</div>
+
+
+</div><!-- конец page-wrap -->
+
+<!-- ============================================================
+  INLINE JS — СКОПИРОВАТЬ 1 В 1, не менять
+  ============================================================ -->
+<script>
+(function(){
+
+  /* 1. Слайдер фото */
+  var slides = [
+    '{{PHOTO_1_URL}}',
+    '{{PHOTO_2_URL}}',
+    '{{PHOTO_3_URL}}'
+  ];
+  var idx = 0;
+  var heroImg = document.getElementById('hero-img');
+  function setSlide(n) {
+    idx = (n + slides.length) % slides.length;
+    if (heroImg) heroImg.src = slides[idx];
+    for (var i = 0; i < 3; i++) {
+      var d = document.getElementById('dot' + i);
+      if (d) d.className = 'photo-dot' + (i === idx ? ' active' : '');
+    }
+  }
+  if (slides[0]) setInterval(function(){ setSlide(idx + 1); }, 3000);
+
+  /* 2. Лоты: раскрыть блок если в ACF-блоке есть строки */
+  var lotsWrap    = document.getElementById('lots-sale-block');
+  var lotsBody    = document.getElementById('lots-sale-body');
+  var lotsCountEl = document.getElementById('lots-sale-count');
+  if (lotsWrap && lotsBody && lotsCountEl) {
+    var srcBlock = document.querySelector('.wp-block-acf-block-place-layout-2');
+    var rows     = srcBlock ? srcBlock.querySelectorAll('tbody tr') : [];
+    if (rows.length > 0) {
+      lotsCountEl.textContent = String(rows.length);
+      lotsWrap.style.display  = 'block';
+      var max = Math.min(rows.length, 3);
+      for (var r = 0; r < max; r++) {
+        var cols  = rows[r].querySelectorAll('td');
+        var title = cols[0] ? cols[0].textContent.trim() : 'Участок';
+        var kind  = cols[1] ? cols[1].textContent.trim() : '';
+        var price = cols[2] ? cols[2].textContent.trim() : '';
+        lotsBody.insertAdjacentHTML('beforeend',
+          '<div style="background:#fff;border:1px solid #D9D9D9;border-radius:8px;padding:12px 16px;' +
+          'display:flex;justify-content:space-between;align-items:center;margin-top:10px">' +
+          '<div><p style="font-weight:700;font-size:13px">' + title + '</p>' +
+          '<p style="font-size:11px;color:#64748b">' + kind + '</p></div>' +
+          '<span style="font-size:14px;font-weight:900;color:#8F3F3A">' + price + '</span>' +
+          '</div>'
+        );
+      }
+    }
+  }
+
+  /* 3. Скроллер товаров */
+  var track = document.getElementById('products-track');
+  var bar   = document.getElementById('scroll-bar');
+  var btnL  = document.getElementById('scroll-left');
+  var btnR  = document.getElementById('scroll-right');
+  if (track && btnL && btnR) {
+    btnL.addEventListener('click', function(){ track.scrollBy({left:-130, behavior:'smooth'}); });
+    btnR.addEventListener('click', function(){ track.scrollBy({left: 130, behavior:'smooth'}); });
+    track.addEventListener('scroll', function(){
+      if (!bar) return;
+      var ratio = track.scrollLeft / (track.scrollWidth - track.clientWidth) || 0;
+      bar.style.marginLeft = (ratio * 50) + '%';
+    });
+  }
+
+})();
+</script>
+
+</body>
+</html>

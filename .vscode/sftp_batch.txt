@@ -1,0 +1,4 @@
+pwd
+ls -la
+ls -la out 2>/dev/null || true
+bye

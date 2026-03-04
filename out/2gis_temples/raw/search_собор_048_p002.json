@@ -1,0 +1,825 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076540632548",
+          "components": [
+            {
+              "comment": "д. Юрьевское (Архангельское сп)",
+              "type": "location"
+            }
+          ],
+          "postcode": "171372"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076144258113",
+            "name": "д. Юрьевское (Архангельское сп)",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Юрьевское (Архангельское сп), Религиозное сооружение",
+        "id": "70000001074488660",
+        "name": "Храм в честь Святого Георгия Победоносца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001074488656",
+          "name": "Храм в честь Святого Георгия Победоносца",
+          "primary": "Храм в честь Святого Георгия Победоносца"
+        },
+        "point": {
+          "lat": 56.537249,
+          "lon": 35.092527
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076541644323",
+          "components": [
+            {
+              "comment": "д. Холохольня",
+              "type": "location"
+            }
+          ],
+          "postcode": "171351"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982352",
+            "name": "Старицкий муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128020442",
+            "name": "д. Холохольня",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Холохольня, Сооружение",
+        "id": "70000001074493759",
+        "name": "Церковь Преображения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001074493758",
+          "name": "Церковь Преображения Господня",
+          "primary": "Церковь Преображения Господня"
+        },
+        "point": {
+          "lat": 56.563271,
+          "lon": 34.950002
+        },
+        "purpose_name": "Сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "is_24x7": true
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076245229855",
+          "components": [
+            {
+              "number": "1а",
+              "street": "проезд Некрасова",
+              "street_id": "70030076219735822",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172002"
+        },
+        "address_name": "проезд Некрасова, 1а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "building_name": "Покровская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), проезд Некрасова, 1а",
+        "full_name": "Торжок, Покровская церковь",
+        "id": "70000001076228376",
+        "name": "Покровская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076228375",
+          "name": "Покровская церковь",
+          "primary": "Покровская церковь"
+        },
+        "point": {
+          "lat": 57.045165,
+          "lon": 34.954006
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076244913553",
+          "components": [
+            {
+              "number": "2",
+              "street": "Гражданская улица",
+              "street_id": "70030076219731773",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172002"
+        },
+        "address_name": "Гражданская улица, 2",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "building_name": "Георгиевская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), Гражданская улица, 2",
+        "full_name": "Торжок, Георгиевская церковь",
+        "id": "70000001076231650",
+        "name": "Георгиевская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076231649",
+          "name": "Георгиевская церковь",
+          "primary": "Георгиевская церковь"
+        },
+        "point": {
+          "lat": 57.038976,
+          "lon": 34.9539
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076244908659",
+          "components": [
+            {
+              "number": "5/1",
+              "street": "улица Медниковых",
+              "street_id": "70030076219734930",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172002"
+        },
+        "address_name": "улица Медниковых, 5/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "building_name": "Входо-Иерусалимская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), улица Медниковых, 5/1",
+        "full_name": "Торжок, Входо-Иерусалимская церковь",
+        "id": "70000001076231890",
+        "name": "Входо-Иерусалимская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076231889",
+          "name": "Входо-Иерусалимская церковь",
+          "primary": "Входо-Иерусалимская церковь"
+        },
+        "point": {
+          "lat": 57.038412,
+          "lon": 34.958531
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076244617675",
+          "components": [
+            {
+              "number": "7а",
+              "street": "Грузинская улица",
+              "street_id": "70030076219731821",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172006"
+        },
+        "address_name": "Грузинская улица, 7а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "building_name": "Воскресенская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), Грузинская улица, 7а",
+        "full_name": "Торжок, Воскресенская церковь",
+        "id": "70000001076234361",
+        "name": "Воскресенская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076234360",
+          "name": "Воскресенская церковь",
+          "primary": "Воскресенская церковь"
+        },
+        "point": {
+          "lat": 57.032064,
+          "lon": 34.95844
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076244616911",
+          "components": [
+            {
+              "number": "51а",
+              "street": "Старицкая улица",
+              "street_id": "70030076219738901",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172006"
+        },
+        "address_name": "Старицкая улица, 51а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "building_name": "Вознесенская церковь",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), Старицкая улица, 51а",
+        "full_name": "Торжок, Вознесенская церковь",
+        "id": "70000001076235548",
+        "name": "Вознесенская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076235547",
+          "name": "Вознесенская церковь",
+          "primary": "Вознесенская церковь"
+        },
+        "point": {
+          "lat": 57.028256,
+          "lon": 34.959169
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076244646197",
+          "components": [
+            {
+              "number": "12",
+              "street": "улица Бакунина",
+              "street_id": "70030076219730647",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172002"
+        },
+        "address_name": "улица Бакунина, 12",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Параскевы Пятницы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), улица Бакунина, 12",
+        "full_name": "Торжок, Церковь Параскевы Пятницы",
+        "id": "70000001076235623",
+        "name": "Церковь Параскевы Пятницы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076235622",
+          "name": "Церковь Параскевы Пятницы",
+          "primary": "Церковь Параскевы Пятницы"
+        },
+        "point": {
+          "lat": 57.037718,
+          "lon": 34.949515
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076244486430",
+          "components": [
+            {
+              "number": "74а",
+              "street": "улица Степана Разина",
+              "street_id": "70030076219738933",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172001"
+        },
+        "address_name": "улица Степана Разина, 74а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167903",
+            "name": "Торжок городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "torzhok",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142060198",
+            "name": "Торжок",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Торжок (Торжок городской округ), улица Степана Разина, 74а",
+        "full_name": "Торжок, улица Степана Разина, 74а",
+        "id": "70000001077247777",
+        "name": "Храм святителя Николая-Чудотворца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001077247776",
+          "name": "Храм святителя Николая-Чудотворца",
+          "primary": "Храм святителя Николая-Чудотворца"
+        },
+        "point": {
+          "lat": 57.032707,
+          "lon": 34.964455
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076275906010",
+          "components": [
+            {
+              "number": "13",
+              "street": "Новая улица",
+              "street_id": "70030076274973970",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "170552"
+        },
+        "address_name": "Новая улица, 13",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "6615675564982351",
+            "name": "Калининский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128021866",
+            "name": "д. Колталово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Колталово (Калининский муниципальный округ), Новая улица, 13",
+        "full_name": "Колталово, Новая улица, 13",
+        "id": "70000001081663330",
+        "name": "Георгиевская церковь",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001081663329",
+          "name": "Георгиевская церковь",
+          "primary": "Георгиевская церковь"
+        },
+        "point": {
+          "lat": 56.6808,
+          "lon": 35.506949
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 36
+  }
+}

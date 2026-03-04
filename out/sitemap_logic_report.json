@@ -1,0 +1,83 @@
+{
+  "sitemap_index_url": "https://mosritual.net/sitemap_index.xml",
+  "sitemap_index_count": 12,
+  "page_sitemaps_count": 2,
+  "cemeteries_sitemap_urls": [
+    "https://mosritual.net/cemeteries-sitemap1.xml",
+    "https://mosritual.net/cemeteries-sitemap2.xml"
+  ],
+  "counts": {
+    "page_urls_total": 205,
+    "cemeteries_urls_total": 334,
+    "page_legacy_cemetery_urls_total": 36,
+    "page_utility_urls_total": 4,
+    "duplicate_urls_across_sitemaps_total": 1,
+    "overlap_slugs_total": 0,
+    "cemeteries_only_slugs_total": 334,
+    "legacy_only_slugs_total": 35
+  },
+  "page_utility_urls": [
+    "https://mosritual.net/refund_returns/",
+    "https://mosritual.net/cart/",
+    "https://mosritual.net/checkout/",
+    "https://mosritual.net/my-account/"
+  ],
+  "duplicate_urls_across_sitemaps": {
+    "https://mosritual.net/shop/": [
+      "https://mosritual.net/page-sitemap1.xml",
+      "https://mosritual.net/product-sitemap1.xml"
+    ]
+  },
+  "overlap_slugs": [],
+  "cemeteries_only_slugs_sample_20": [
+    "achkasovskoe-kladbishhe",
+    "aksininskoe-kladbishhe",
+    "akulovskoe-kladbishhe",
+    "alabushevskoe-kladbishhe-5",
+    "alekseevskoe-kladbishhe",
+    "altufevskoe-kladbishhe",
+    "andreevskoe-kladbishhe",
+    "ankudinovo-kladbishhe",
+    "armyanskoe-kladbishhe",
+    "babushkinskoe-kladbishhe",
+    "bakovskoe-kladbishhe",
+    "balabanovskoe-kladbishhe",
+    "baryshi-kladbishhe",
+    "batyushkovskoe-kladbishhe",
+    "belavinskoe-kladbishhe",
+    "beloomutskoe-kladbishhe",
+    "belopesockoe-kladbishhe",
+    "belorastovskoe-kladbishhe",
+    "belousovo-kladbishhe",
+    "bochevinka-kladbishhe"
+  ],
+  "legacy_only_slugs_sample_20": [
+    "aprelevskoe-kladbishhe",
+    "bolshevolzhskogo-kladbishha",
+    "centralnoe-ramenskoe-kladbishhe",
+    "cherkizovskoe-kladbishhe",
+    "chernevskoe-kladbishhe",
+    "dementevskoe-kladbishhe",
+    "domodedovskoe-kladbishhe",
+    "feninskoe-kladbishhe",
+    "kladbishhe-novaya-derevnya",
+    "kuncevskoe-kladbishhe",
+    "levoberezhnoe-kladbishhe",
+    "noginskoe-kladbishhe",
+    "novoderevenskoe-kladbishhe",
+    "novodeviche-kladbishhe",
+    "novolyubereckoe-kladbishhe",
+    "novoskhodnenskoe-kladbishhe",
+    "novskoe-kladbishhe",
+    "orekhovskoe-kladbishhe",
+    "orlovskoe-kladbishhe",
+    "ozereckoe-kladbishhe"
+  ],
+  "logic_actions_recommended": [
+    "1) Оставить /cemeteries/ как основной SEO-кластер кладбищ в cemeteries-sitemap.xml",
+    "2) URL из legacy-кластера /mesto-na-kladbishhe/ использовать как справочные или переводить в noindex",
+    "3) Удалить utility URL (/cart/, /checkout/, /my-account/) из page-sitemap",
+    "4) Проверить и зафиксировать 1 canonical-стратегию между legacy и /cemeteries/",
+    "5) Догружать новые кладбища только в основной кластер, чтобы не множить дубль-структуры"
+  ]
+}

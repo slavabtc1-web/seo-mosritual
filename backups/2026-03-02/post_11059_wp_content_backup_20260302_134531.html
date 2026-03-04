@@ -1,0 +1,845 @@
+<!-- wp:html -->
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1f2937; --muted:#6b7280; --primary:#b3504b; --line:#e5e7eb; --ok:#0f766e; }
+  * { box-sizing:border-box; }
+  .cem-catalog-wrap { max-width:1180px; margin:0 auto; padding:20px 16px 24px; font-family:Arial,sans-serif; color:var(--text); background:var(--bg); line-height:1.45; }
+  .cem-catalog-title { margin:0 0 8px; font-size:30px; line-height:1.2; }
+  .cem-catalog-lead { margin:0 0 16px; color:var(--muted); font-size:15px; }
+  .cem-controls,.cem-map,.cem-card,.cem-faq,.cem-seo-text { background:var(--card); border:1px solid var(--line); border-radius:12px; }
+  .cem-controls,.cem-map,.cem-faq,.cem-seo-text { padding:14px; margin-bottom:16px; }
+  .cem-row { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px; }
+  .cem-row:last-child { margin-bottom:0; }
+  .cem-filters { display:grid; grid-template-columns:minmax(240px,2fr) repeat(3,minmax(140px,1fr)) minmax(156px,auto) minmax(120px,auto); gap:8px; align-items:center; }
+  .cem-filters > * { min-height:42px; }
+  .cem-controls input[type="search"],.cem-controls select,.cem-controls button,.cem-card .cem-btn { border:1px solid #d1d5db; border-radius:8px; min-height:42px; font-size:14px; background:#fff; color:#111827; }
+  .cem-controls input[type="search"],.cem-controls select { padding:10px 12px; }
+  .cem-controls button,.cem-card .cem-btn { padding:10px 12px; cursor:pointer; text-decoration:none; display:inline-block; white-space:nowrap; }
+  #cemMetroBtn { min-width:156px; }
+  #cemMetroResetBtn { min-width:120px; }
+  .cem-primary { border-color:var(--primary)!important; color:#fff!important; background:var(--primary)!important; }
+  .cem-alpha button { padding:6px 8px; min-height:34px; min-width:34px; font-size:12px; }
+  .cem-alpha .active { background:#111827; color:#fff; border-color:#111827; }
+  .cem-meta { margin:0; font-size:14px; color:var(--muted); }
+  .cem-cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(315px,1fr)); gap:12px; }
+  .cem-card { padding:14px; display:flex; flex-direction:column; height:100%; }
+  .cem-card-title { margin:0 0 8px; font-size:18px; line-height:1.3; }
+  .cem-card p { margin:6px 0; font-size:14px; }
+  .cem-tag { display:inline-flex; width:fit-content; max-width:100%; align-self:flex-start; padding:3px 8px; border-radius:999px; border:1px solid #a5f3fc; background:#ecfeff; color:var(--ok); font-size:12px; margin-bottom:8px; }
+  .cem-metro-tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:4px; }
+  .cem-metro-tag { display:inline-flex; align-items:center; gap:4px; padding:2px 8px; border:1px solid #d1d5db; border-radius:999px; font-size:12px; line-height:1.2; background:#fff; }
+  .cem-metro-dot { width:7px; height:7px; border-radius:999px; display:inline-block; flex:0 0 auto; }
+  .cem-metro-time { color:#6b7280; font-size:11px; margin-left:2px; white-space:nowrap; display:inline-flex; align-items:center; gap:6px; }
+  .cem-time-part { display:inline-flex; align-items:center; gap:2px; }
+  .cem-time-icon { width:12px; height:12px; display:inline-flex; align-items:center; justify-content:center; color:#111827; }
+  .cem-time-icon svg { width:12px; height:12px; stroke:currentColor; fill:none; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+  .cem-phone-link { color:var(--primary); text-decoration:underline; font-weight:700; }
+  .cem-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:10px; }
+  .cem-load-more-wrap { display:flex; justify-content:center; margin-top:14px; }
+  .cem-map-head { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; }
+  .cem-map-actions { display:flex; flex-wrap:wrap; gap:8px; justify-content:flex-end; }
+  #cemMap { width:100%; height:560px; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  .cem-hidden { display:none; }
+  .cem-modal { position:fixed; inset:0; background:rgba(17,24,39,.55); display:flex; align-items:center; justify-content:center; padding:14px; z-index:1000; }
+  .cem-modal.cem-hidden { display:none; }
+  .cem-modal-card { width:min(760px,100%); max-height:88vh; overflow:auto; background:#fff; border-radius:12px; border:1px solid var(--line); padding:14px; }
+  .cem-station-toolbar { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  .cem-station-search { flex:1 1 260px; min-width:220px; }
+  .cem-station-mode { padding:8px 10px; border:1px solid #d1d5db; border-radius:8px; background:#fff; cursor:pointer; font-size:14px; }
+  .cem-station-mode.active { background:#111827; border-color:#111827; color:#fff; }
+  .cem-station-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin-top:10px; }
+  .cem-station { border:1px solid #d1d5db; border-radius:8px; background:#fff; min-height:40px; text-align:left; padding:8px 10px; cursor:pointer; font-size:14px; line-height:1.2; display:flex; align-items:center; gap:8px; }
+  .cem-station.active { border-color:var(--primary); background:#eff6ff; }
+  .cem-station-check { width:16px; color:var(--primary); font-weight:700; text-align:center; flex:0 0 auto; }
+  .cem-station-dots { display:inline-flex; gap:3px; flex:0 0 auto; }
+  .cem-station-dot { width:8px; height:8px; border-radius:999px; display:inline-block; border:1px solid rgba(17,24,39,.08); }
+  .cem-station-name { min-width:0; }
+  .cem-station-lines-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; width:100%; margin-top:8px; grid-column:1 / -1; }
+  .cem-line-block { border-top:1px solid #e5e7eb; padding-top:8px; }
+  .cem-line-title { width:100%; display:flex; align-items:center; gap:8px; padding:4px 0; border:0; background:transparent; cursor:pointer; text-align:left; font-size:17px; font-weight:700; }
+  .cem-line-swatch { width:10px; height:10px; border-radius:999px; flex:0 0 auto; }
+  .cem-line-caret { margin-left:auto; color:#6b7280; font-size:16px; }
+  .cem-line-stations { margin-top:6px; display:flex; flex-direction:column; gap:6px; }
+  .cem-seo-text h2 { margin:0 0 10px; font-size:22px; line-height:1.3; }
+  .cem-seo-text p { margin:0 0 10px; font-size:15px; line-height:1.6; color:#1f2937; }
+  .cem-seo-text p:last-child { margin-bottom:0; }
+  .cem-faq h2 { margin:0 0 10px; font-size:22px; }
+  .cem-faq h3 { margin:12px 0 6px; font-size:17px; }
+  .cem-faq p { margin:0 0 8px; font-size:15px; }
+  @media (max-width:980px) { .cem-filters { grid-template-columns:repeat(2,minmax(0,1fr)); } .cem-station-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .cem-station-lines-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:640px) { .cem-station-grid { grid-template-columns:1fr; } .cem-station-lines-grid { grid-template-columns:1fr; } }
+  @media (max-width:760px) { .cem-catalog-title { font-size:24px; } .cem-filters { grid-template-columns:1fr; } #cemMap { height:380px; } }
+</style>
+<div class="cem-catalog-wrap">
+  <h2 class="cem-catalog-title">Кладбища Москвы и Московской области — каталог</h2>
+  <p class="cem-catalog-lead">Поиск кладбищ как на странице храмов: фильтры, выдача карточками и карта снизу. Можно быстро построить маршрут в Яндекс Картах.</p>
+  <section class="cem-controls">
+    <div class="cem-row cem-filters">
+      <input id="cemSearchInput" type="search" placeholder="Поиск по названию, адресу, метро/остановке...">
+      <select id="cemRegionSelect"><option value="">Регион: все</option><option value="Москва">Москва</option><option value="Московская область">Московская область</option></select>
+      <select id="cemCitySelect"><option value="">Город: все</option></select>
+      <select id="cemTypeSelect"><option value="">Тип: все</option><option value="Кладбище">Кладбище</option></select>
+      <button id="cemMetroBtn" type="button">Поиск по метро</button>
+      <button id="cemMetroResetBtn" type="button">Сброс метро</button>
+    </div>
+    <div class="cem-row cem-alpha" id="cemAlphaRow"></div>
+    <div class="cem-row"><p class="cem-meta" id="cemResultMeta">Показано: 24 из 361</p></div>
+  </section>
+  <section class="cem-cards" id="cemCards">
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Аксиньинское кладбище</h3><p><strong>Адрес:</strong> Одинцовский городской округ</p><p><strong>Метро/остановка:</strong> Кладбище</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/aksininskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.740321,36.990216&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Алабушевское кладбище</h3><p><strong>Адрес:</strong> Зеленоград, 5557-й проезд, 1</p><p><strong>Метро/остановка:</strong> Пятницкое шоссе</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/alabushevskoe-kladbishhe-5/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~56.01255,37.141216&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Алексеевское кладбище</h3><p><strong>Адрес:</strong> Москва, проспект Мира, 130 ст1</p><p><strong>Метро/остановка:</strong> ВДНХ; Алексеевская; Ботанический сад; Бутырская; Ростокино; Рижская</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/alekseevskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.818349,37.643471&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Алтуфьевское кладбище</h3><p><strong>Адрес:</strong> Москва</p><p><strong>Метро/остановка:</strong> Бабушкинская; Медведково; Свиблово; Алтуфьево; Бибирево; Отрадное</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/altufevskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.907074,37.594008&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Андреевское кладбище</h3><p><strong>Адрес:</strong> д. Астрецово</p><p><strong>Метро/остановка:</strong> Андреевское</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/andreevskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~56.301278,37.45613&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Анкудиново кладбище</h3><p><strong>Адрес:</strong> Москва</p><p><strong>Метро/остановка:</strong> Саларьево; Румянцево; Юго-Западная; Тропарёво; Беляево; Тёплый Стан</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/ankudinovo-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.568164,37.146068&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Ачкасовское кладбище</h3><p><strong>Адрес:</strong> Москва, Ачкасовское кладбище, 1</p><p><strong>Метро/остановка:</strong> Котельники</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/achkasovskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.259865,38.718049&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Бабушкинское кладбище</h3><p><strong>Адрес:</strong> Москва, Ярославское шоссе, 52</p><p><strong>Метро/остановка:</strong> Свиблово; Ростокино; Ботанический сад; ВДНХ; Бабушкинская; Владыкино</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/babushkinskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.863467,37.704497&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Баковское кладбище</h3><p><strong>Адрес:</strong> Одинцово</p><p><strong>Метро/остановка:</strong> Баковка</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/bakovskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.680182,37.299889&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Балабановское кладбище</h3><p><strong>Адрес:</strong> с. Балобаново</p><p><strong>Метро/остановка:</strong> —</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/balabanovskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.838756,38.235581&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Барыши кладбище</h3><p><strong>Адрес:</strong> Щербинка</p><p><strong>Метро/остановка:</strong> Бунинская аллея; Улица Горчакова; Бульвар Адмирала Ушакова; Улица Скобелевская; Улица Старокачаловская; Лесопарковая</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/baryshi-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.494167,37.534835&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Батюшковское кладбище</h3><p><strong>Адрес:</strong> с. Батюшково</p><p><strong>Метро/остановка:</strong> —</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/batyushkovskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~56.230843,37.544766&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Белавинское кладбище</h3><p><strong>Адрес:</strong> Клин, улица Дурыманова, вл55 к2</p><p><strong>Метро/остановка:</strong> Белавинское кладбище - 4-й км</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/belavinskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~56.355649,36.750277&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Белоомутское кладбище</h3><p><strong>Адрес:</strong> Московская область, улица Мира, уч20а</p><p><strong>Метро/остановка:</strong> Магазин №7</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/beloomutskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~54.948997,39.329969&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Белопесоцкое кладбище</h3><p><strong>Адрес:</strong> Ступино</p><p><strong>Метро/остановка:</strong> с. Среднее</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/belopesockoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~54.870166,38.141607&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Белорастовское кладбище</h3><p><strong>Адрес:</strong> с. Белый Раст</p><p><strong>Метро/остановка:</strong> с. Белый Раст</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/belorastovskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~56.133429,37.394007&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Белоусово кладбище</h3><p><strong>Адрес:</strong> Москва, деревня Белоусово, 3 ст3</p><p><strong>Метро/остановка:</strong> Саларьево</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/belousovo-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.411129,37.015491&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Богородское кладбище (Москва)</h3><p><strong>Адрес:</strong> Москва, Краснобогатырская улица, 81</p><p><strong>Метро/остановка:</strong> Преображенская площадь; Бульвар Рокоссовского; Сокольники; Семёновская; Черкизовская; Электрозаводская</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/bogorodskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.803914,37.708092&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Богородское кладбище (д. Богородское)</h3><p><strong>Адрес:</strong> д. Богородское</p><p><strong>Метро/остановка:</strong> д. Богородское</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/bogorodskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.213237,37.053361&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Богословское новое кладбище</h3><p><strong>Адрес:</strong> Москва, Богослово село, ст1</p><p><strong>Метро/остановка:</strong> Новокосино</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/bogoslovskoe-novoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.853987,38.571416&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Большеволжское муниципальное кладбище</h3><p><strong>Адрес:</strong> Дубна, улица Приборостроителей, 1а</p><p><strong>Метро/остановка:</strong> Большеволжское кладбище</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/bolshevolzhskoe-municipalnoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~56.723557,37.181402&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Большое Ивановское кладбище</h3><p><strong>Адрес:</strong> д. Большое Ивановское</p><p><strong>Метро/остановка:</strong> —</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/bolshoe-ivanovskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.309106,38.163711&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Москва</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Большое Покровское кладбище</h3><p><strong>Адрес:</strong> Москва, деревня Большое Покровское, вл1</p><p><strong>Метро/остановка:</strong> Саларьево; Румянцево; Юго-Западная; Тропарёво; Беляево; Тёплый Стан</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/bolshoe-pokrovskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.56259,37.232751&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+<article class="cem-card"><span class="cem-tag">Московская область</span><p><strong>Тип:</strong> Кладбище</p><h3 class="cem-card-title">Борисовское кладбище (Серпухов)</h3><p><strong>Адрес:</strong> Серпухов, Борисовское шоссе, вл48</p><p><strong>Метро/остановка:</strong> АТК Газопровода</p><div class="cem-actions"><button type="button" data-focus-map="0" class="cem-primary">Показать на карте</button><a class="cem-btn" href="/cemeteries/borisovskoe-kladbishhe/">Карточка кладбища</a><a class="cem-btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~54.914517,37.448573&amp;rtt=auto&amp;z=15">Маршрут в Яндекс Картах</a></div></article>
+</section>
+  <div class="cem-load-more-wrap"><button id="cemLoadMoreBtn" type="button" class="cem-primary cem-hidden">Показать еще</button></div>
+  <section class="cem-map" id="cemMapSection">
+    <div class="cem-map-head">
+      <h2 style="margin:0;font-size:22px;">Кладбища на карте</h2>
+      <div class="cem-map-actions">
+        <button id="cemShowFoundOnMapBtn" type="button" class="cem-primary">Показать найденные на карте</button>
+        <button id="cemShowAllOnMapBtn" type="button">Показать все на карте</button>
+      </div>
+    </div>
+    <div id="cemMap"></div>
+  </section>
+  <section class="cem-seo-text">
+    <h2>Как выбрать кладбище в Москве и области</h2>
+    <p id="cemRegionNote">Выбраны кладбища Москвы и Московской области без регионального ограничения.</p>
+    <p>Каталог помогает сравнить кладбища Москвы и Московской области в одном окне: фильтры сразу отсекают лишнее по региону, городу, типу и станции метро или остановке. Для первичного отбора начните с региона, затем уточните город и введите часть названия в поиск. Так вы быстро получите короткий список с адресами и без лишних переходов. В карточках уже показаны ключевые данные: расположение, транспортная доступность и ссылка на страницу кладбища.</p>
+    <p>На практике удобно проверять варианты через карту: режим «Показать найденные на карте» показывает текущую отфильтрованную выборку, а «Показать все на карте» — полную географию объектов. Это снижает риск ошибки, когда одинаковые названия встречаются в разных округах. В каталоге встречаются разные типы кладбищ: действующие, закрытые для новых захоронений, муниципальные и специализированные участки. Перед обращением лучше сверить режим работы администрации, актуальные правила посещения и доступные форматы захоронения, а маршрут построить заранее по кнопке Яндекс Карт.</p>
+  </section>
+  <section class="cem-faq">
+    <h2>Часто задаваемые вопросы</h2>
+    <h3>Как найти нужное кладбище?</h3>
+    <p>Введите название или часть адреса в строку поиска, затем уточните регион и город через фильтры.</p>
+    <h3>Можно ли сразу открыть маршрут?</h3>
+    <p>Да, в каждой карточке есть кнопка маршрута. Она открывает построение пути в Яндекс Картах по координатам кладбища.</p>
+    <h3>Есть ли карта найденных объектов?</h3>
+    <p>Да, блок карты находится сразу под выдачей и показывает найденные кладбища кластерами.</p>
+  </section>
+</div>
+<div id="cemMetroModal" class="cem-modal cem-hidden" role="dialog" aria-modal="true">
+  <div class="cem-modal-card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+      <h3 style="margin:0;">Выберите станцию метро</h3>
+      <button id="cemCloseMetroModal" type="button">Закрыть</button>
+    </div>
+    <p class="cem-meta" style="margin-top:8px;">Выберите станцию из полного списка: по алфавиту или по линиям метро.</p>
+    <div class="cem-station-toolbar">
+      <input id="cemStationSearchInput" class="cem-station-search" type="search" placeholder="Поиск станции/остановки...">
+      <button id="cemStationModeAlphabet" type="button" class="cem-station-mode active">По алфавиту</button>
+      <button id="cemStationModeLines" type="button" class="cem-station-mode">По линиям</button>
+    </div>
+    <div id="cemStationGrid" class="cem-station-grid"></div>
+  </div>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как найти нужное кладбище?","acceptedAnswer":{"@type":"Answer","text":"Введите название или часть адреса в строку поиска, затем уточните регион и город через фильтры."}},{"@type":"Question","name":"Можно ли сразу открыть маршрут?","acceptedAnswer":{"@type":"Answer","text":"Да, в каждой карточке есть кнопка маршрута. Она открывает построение пути в Яндекс Картах по координатам кладбища."}},{"@type":"Question","name":"Есть ли карта найденных объектов?","acceptedAnswer":{"@type":"Answer","text":"Да, блок карты находится сразу под выдачей и показывает найденные кладбища кластерами."}}]}</script>
+<script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU"></script>
+<script>
+(function () {
+  const DATA_URL = "https://mosritual.net/out/cemeteries_dataset.json";
+  const METRO_CATALOG_URL = "https://mosritual.net/out/moscow_metro_catalog.json";
+  const alphabet = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯ".split("");
+  const byId = (id) => document.getElementById(id);
+  let items = [];
+  let selectedLetter = "";
+  let visibleLimit = 0;
+  let map = null;
+  let clusterer = null;
+  let mapInitializing = false;
+  let ymapsLoadStarted = false;
+  let eventsBound = false;
+  let mapMode = "found";
+  let selectedStations = [];
+  let transportStations = [];
+  let metroStations = [];
+  let stationViewMode = "alphabet";
+  let expandedMetroLine = "";
+  const searchInput = byId("cemSearchInput");
+  const regionSelect = byId("cemRegionSelect");
+  const citySelect = byId("cemCitySelect");
+  const typeSelect = byId("cemTypeSelect");
+  const metroBtn = byId("cemMetroBtn");
+  const metroResetBtn = byId("cemMetroResetBtn");
+  const metroModal = byId("cemMetroModal");
+  const closeMetroModal = byId("cemCloseMetroModal");
+  const stationSearchInput = byId("cemStationSearchInput");
+  const stationModeAlphabet = byId("cemStationModeAlphabet");
+  const stationModeLines = byId("cemStationModeLines");
+  const stationGrid = byId("cemStationGrid");
+  const cardsNode = byId("cemCards");
+  const resultMeta = byId("cemResultMeta");
+  const alphaRow = byId("cemAlphaRow");
+  const loadMoreBtn = byId("cemLoadMoreBtn");
+  const showFoundOnMapBtn = byId("cemShowFoundOnMapBtn");
+  const showAllOnMapBtn = byId("cemShowAllOnMapBtn");
+  const REGION_PARAM_TO_LABEL = { "moskva": "Москва", "moskovskaya-oblast": "Московская область" };
+  const LINE_ORDER = [
+    "Сокольническая",
+    "Замоскворецкая",
+    "Арбатско-Покровская",
+    "Филёвская",
+    "Кольцевая",
+    "Калужско-Рижская",
+    "Таганско-Краснопресненская",
+    "Калининская",
+    "Солнцевская",
+    "Калининско-Солнцевская",
+    "Серпуховско-Тимирязевская",
+    "Люблинско-Дмитровская",
+    "Большая кольцевая",
+    "Бутовская",
+    "Некрасовская",
+    "Троицкая",
+    "МЦК",
+    "МЦД-1",
+    "МЦД-2",
+    "МЦД-3",
+    "МЦД-4"
+  ];
+  function getBatchSize() { const w = window.innerWidth || 1200; if (w < 760) return 8; if (w < 1200) return 12; return 18; }
+  function getRequestedRegionLabel() {
+    const params = new URLSearchParams(window.location.search);
+    const key = (params.get("region") || "").trim().toLowerCase();
+    return REGION_PARAM_TO_LABEL[key] || "";
+  }
+  function normalizeText(v) {
+    return String(v == null ? "" : v)
+      .replace(/undefined/gi, "")
+      .replace(/null/gi, "")
+      .replace(/[|]{2,}/g, "|")
+      .replace(/\s{2,}/g, " ")
+      .replace(/\s+,/g, ",")
+      .trim();
+  }
+  function escapeHtml(v) {
+    const amp = String.fromCharCode(38);
+    return normalizeText(v)
+      .split(amp).join(amp + "amp;")
+      .split("<").join(amp + "lt;")
+      .split(">").join(amp + "gt;")
+      .split('"').join(amp + "quot;")
+      .split("'").join(amp + "#39;");
+  }
+  const DETAIL_URLS = {"аксиньинское кладбище": "aksininskoe-kladbishhe", "алабушевское кладбище": "alabushevskoe-kladbishhe-5", "алексеевское кладбище": "alekseevskoe-kladbishhe", "алтуфьевское кладбище": "altufevskoe-kladbishhe", "андреевское кладбище": "andreevskoe-kladbishhe", "анкудиново кладбище": "ankudinovo-kladbishhe", "ачкасовское кладбище": "achkasovskoe-kladbishhe", "бабушкинское кладбище": "babushkinskoe-kladbishhe", "баковское кладбище": "bakovskoe-kladbishhe", "балабановское кладбище": "balabanovskoe-kladbishhe", "барыши кладбище": "baryshi-kladbishhe", "батюшковское кладбище": "batyushkovskoe-kladbishhe", "белавинское кладбище": "belavinskoe-kladbishhe", "белоомутское кладбище": "beloomutskoe-kladbishhe", "белопесоцкое кладбище": "belopesockoe-kladbishhe", "белорастовское кладбище": "belorastovskoe-kladbishhe", "белоусово кладбище": "belousovo-kladbishhe", "богородское кладбище": "bogorodskoe-kladbishhe", "богословское новое кладбище": "bogoslovskoe-novoe-kladbishhe", "большеволжское муниципальное кладбище": "bolshevolzhskoe-municipalnoe-kladbishhe", "большое ивановское кладбище": "bolshoe-ivanovskoe-kladbishhe", "большое покровское кладбище": "bolshoe-pokrovskoe-kladbishhe", "борисовское кладбище": "borisovskoe-kladbishhe", "бочевинка кладбище": "bochevinka-kladbishhe", "братовщина кладбище": "bratovshhina-kladbishhe", "братское кладбище": "bratskoe-kladbishhe", "бронницкое городское кладбище": "bronnickoe-gorodskoe-kladbishhe", "буденновское кладбище": "budennovskoe-kladbishhe", "булатниковское кладбище": "bulatnikovskoe-kladbishhe", "бусиновское кладбище": "businovskoe-kladbishhe", "бутовское кладбище": "butovskoe-kladbishhe", "быково кладбище": "bykovo-kladbishhe", "быловское кладбище": "bylovskoe-kladbishhe", "ваганьковское кладбище": "vagankovskoe-kladbishhe", "варваринское кладбище": "varvarinskoe-kladbishhe", "васюнино кладбище": "vasyunino-kladbishhe", "ватутинское кладбище": "vatutinskoe-kladbishhe", "введенское кладбище": "vvedenskoe-kladbishhe", "вербилки кладбище": "verbilki-kladbishhe", "верзилово кладбище": "verzilovo-kladbishhe", "вертковское кладбище": "vertkovskoe-kladbishhe", "вешняковское кладбище": "veshnyakovskoe-kladbishhe", "видновское кладбище": "vidnovskoe-kladbishhe", "виноградово кладбище": "vinogradovo-kladbishhe", "владыкинское кладбище": "vladykinskoe-kladbishhe", "власовское кладбище": "vlasovskoe-kladbishhe", "возмищенское кладбище": "vozmishhenskoe-kladbishhe", "вознесенское кладбище": "voznesenskoe-kladbishhe", "волковское кладбище": "volkovskoe-kladbishhe", "володарское кладбище": "volodarskoe-kladbishhe", "вороново кладбище": "voronovo-kladbishhe", "ворсино кладбище": "vorsino-kladbishhe", "востряковское северное кладбище": "vostryakovskoe-severnoe-kladbishhe", "востряковское центральное кладбище": "vostryakovskoe-severnoe-kladbishhe", "востряковское южное (иудейское) кладбище": "vostryakovskoe-severnoe-kladbishhe", "всехсвятское кладбище": "vsekhsvyatskoe-kladbishhe", "головинское кладбище": "golovinskoe-kladbishhe", "гольяновское кладбище": "golyanovskoe-kladbishhe", "горкинское кладбище": "gorkinskoe-kladbishhe", "городищенское кладбище": "gorodishhenskoe-kladbishhe", "городское кладбище": "gorodskoe-kladbishhe", "гребенское кладбище": "grebenskoe-kladbishhe", "гульневское кладбище": "gulnevskoe-kladbishhe", "даниловское мусульманское кладбище": "danilovskoe-musulmanskoe-kladbishhe", "даниловское центральное кладбище": "danilovskoe-centralnoe-kladbishhe", "дарьино кладбище": "darino-kladbishhe", "девятское кладбище": "devyatskoe-kladbishhe", "дединовское кладбище": "dedinovskoe-kladbishhe", "дедовское кладбище": "dedovskoe-kladbishhe", "дмитровское кладбище": "dmitrovskoe-kladbishhe", "долгопрудненское центральное кладбище": "dolgoprudnenskoe-yuzhnoe-kladbishhe", "долгопрудненское южное кладбище": "dolgoprudnenskoe-yuzhnoe-kladbishhe", "домодедовское городское кладбище": "domodedovskoe-gorodskoe-kladbishhe", "домодедовское кладбище": "domodedovskoe-kladbishhe", "донское кладбище": "donskoe-kladbishhe", "дрожжинское кладбище": "drozhzhinskoe-kladbishhe", "дятловское кладбище": "dyatlovskoe-kladbishhe", "егорьевское кладбище": "egorevskoe-kladbishhe", "еремино кладбище": "eremino-kladbishhe", "жегаловское кладбище": "zhegalovskoe-kladbishhe", "жестылевское кладбище": "zhestylevskoe-kladbishhe", "жилинское кладбище": "zhilinskoe-kladbishhe", "жилинское муниципальное кладбище": "zhilinskoe-municipalnoe-kladbishhe", "жоховское кладбище": "zhokhovskoe-kladbishhe", "заборьевское кладбище": "zaborevskoe-kladbishhe", "занарское кладбище": "zanarskoe-kladbishhe", "запрудненское кладбище": "zaprudnenskoe-kladbishhe", "захаровское кладбище": "zakharovskoe-kladbishhe", "захарьинское кладбище": "zakharinskoe-kladbishhe", "звенигородское кладбище": "zvenigorodskoe-kladbishhe", "звягинское кладбище": "zvyaginskoe-kladbishhe", "зеленоградское северное кладбище": "zelenogradskoe-severnoe-kladbishhe", "зеленоградское центральное кладбище": "zelenogradskoe-centralnoe-kladbishhe", "знаменское кладбище": "znamenskoe-kladbishhe", "зуевское муниципальное кладбище": "zuevskoe-municipalnoe-kladbishhe", "ивановское кладбище": "ivanovskoe-kladbishhe", "изваринское кладбище": "izvarinskoe-kladbishhe", "ильинское кладбище": "ilinskoe-kladbishhe", "кавезинское кладбище": "kavezinskoe-kladbishhe", "калитниковское кладбище": "kalitnikovskoe-kladbishhe", "капотненское кладбище": "kapotnenskoe-kladbishhe", "качаловское кладбище": "kachalovskoe-kladbishhe", "кирилловское кладбище": "kirillovskoe-kladbishhe", "кладбище богоявление": "kladbishhe", "кладбище большое свинорье": "kladbishhe", "кладбище бородино": "kladbishhe", "кладбище городского округа ликино-дулево": "kladbishhe", "кладбище городского поселения большие вяземы": "kladbishhe", "кладбище губцево": "kladbishhe", "кладбище д. андреевские выселки": "kladbishhe", "кладбище д. коледино": "kladbishhe", "кладбище д. спас-купля": "kladbishhe", "кладбище зосимова пустынь": "kladbishhe", "кладбище исаково": "kladbishhe", "кладбище кленово": "kladbishhe", "кладбище михайловская слобода": "kladbishhe", "кладбище московская область": "kladbishhe", "кладбище остафьево": "kladbishhe", "кладбище пгт серебряные пруды": "kladbishhe", "кладбище поповка": "kladbishhe", "кладбище рождественно": "kladbishhe", "кладбище романцево": "kladbishhe", "кладбище руднево": "kladbishhe", "кладбище с. новый быт": "kladbishhe", "кладбище садки": "kladbishhe", "кладбище свитино": "kladbishhe", "кладбище серебряные пруды муниципальный округ": "kladbishhe", "кладбище талдомский городской округ": "kladbishhe", "кладбище усово": "kladbishhe", "кладбище фрязино": "kladbishhe", "кладбище шатура муниципальный округ": "kladbishhe", "кладбище юдановка": "kladbishhe", "климовское кладбище": "klimovskoe-kladbishhe", "клоково кладбище": "klokovo-kladbishhe", "клязьминское муниципальное кладбище": "klyazminskoe-municipalnoe-kladbishhe", "кобяковское кладбище": "kobyakovskoe-kladbishhe", "козинское кладбище": "kozinskoe-kladbishhe", "комягинское кладбище": "komyaginskoe-kladbishhe", "константиновское кладбище": "konstantinovskoe-kladbishhe", "котельниковское муниципальное кладбище": "kotelnikovskoe-municipalnoe-kladbishhe", "котляковское кладбище": "kotlyakovskoe-kladbishhe", "красноармейское кладбище": "krasnoarmejskoe-kladbishhe", "красногорское кладбище": "krasnogorskoe-kladbishhe", "красное кладбище": "krasnoe-kladbishhe", "краснозаводское кладбище": "krasnozavodskoe-kladbishhe", "краснознаменское кладбище": "krasnoznamenskoe-kladbishhe", "кувекинское кладбище": "kuvekinskoe-kladbishhe", "кузнецовское кладбище": "kuznecovskoe-kladbishhe", "кузьминское кладбище": "kuzminskoe-kladbishhe", "кузьминское мусульманское кладбище": "kuzminskoe-musulmanskoe-kladbishhe", "куликовское кладбище": "kulikovskoe-kladbishhe", "кунцевское кладбище": "kuncevskoe-kladbishhe", "лемешовское кладбище": "lemeshovskoe-kladbishhe", "леоновское кладбище": "leonovskoe-kladbishhe", "летовское кладбище": "letovskoe-kladbishhe", "лианозовское кладбище": "lianozovskoe-kladbishhe", "липецкое кладбище": "lipeckoe-kladbishhe", "лихачевское городское кладбище": "likhachevskoe-gorodskoe-kladbishhe", "лобановское кладбище": "lobanovskoe-kladbishhe", "лосино-петровское кладбище": "losino-petrovskoe-kladbishhe", "лотошинское старое кладбище": "lotoshinskoe-staroe-kladbishhe", "луговское кладбище": "lugovskoe-kladbishhe", "лукошкинское кладбище": "lukoshkinskoe-kladbishhe", "луховицкое городское кладбище": "lukhovickoe-gorodskoe-kladbishhe", "луцинское кладбище": "lucinskoe-kladbishhe", "львовское кладбище": "lvovskoe-kladbishhe", "любическое кладбище": "lyubicheskoe-kladbishhe", "люблинское кладбище": "lyublinskoe-kladbishhe", "маврино кладбище": "mavrino-kladbishhe", "малаховское еврейское кладбище": "malakhovskoe-municipalnoe-kladbishhe", "малаховское муниципальное кладбище": "malakhovskoe-municipalnoe-kladbishhe", "малодубенское новое кладбище": "malodubenskoe-novoe-kladbishhe", "мамоновское городское кладбище": "mamonovskoe-gorodskoe-kladbishhe", "марфинское кладбище": "marfinskoe-kladbishhe", "марьино-знаменское кладбище": "marino-znamenskoe-kladbishhe", "машкинское кладбище": "mashkinskoe-kladbishhe", "медведковское кладбище": "medvedkovskoe-kladbishhe", "мемориальное муниципальное кладбище": "memorialnoe-municipalnoe-kladbishhe", "митинское кладбище": "mitinskoe-kladbishhe", "миусское кладбище": "miusskoe-kladbishhe", "михневское кладбище": "mikhnevskoe-kladbishhe", "муниципальное ивановское кладбище": "municipalnoe-ivanovskoe-kladbishhe", "мусульманское кладбище": "musulmanskoe-kladbishhe", "нахабинское кладбище": "nakhabinskoe-kladbishhe", "невзоровское кладбище": "nevzorovskoe-kladbishhe", "некрасовское кладбище": "nekrasovskoe-kladbishhe", "некрополь донского монастыря": "nekropol-donskogo-monastyrya-kladbishhe", "некрополь спасо-андроникова монастыря": "nekropol-spaso-andronikova-monastyrya-kladbishhe", "николо-архангельское кладбище": "nikolo-arkhangelskoe-kladbishhe", "николо-хованское кладбище": "nikolo-khovanskoe-kladbishhe", "никольско-трубецкое кладбище": "nikolsko-trubeckoe-kladbishhe", "никольское зеленоградское кладбище": "nikolskoe-zelenogradskoe-kladbishhe", "никольское кладбище": "nikolskoe-kladbishhe", "новая деревня кладбище": "novaya-derevnya-kladbishhe", "ново-люберецкое кладбище": "novo-lyubereckoe-kladbishhe", "новогромово кладбище": "novogromovo-kladbishhe", "новодевичье кладбище": "novodeviche-kladbishhe", "новодеревенское кладбище": "novoderevenskoe-kladbishhe", "новое воскресенское кладбище": "novoe-voskresenskoe-kladbishhe", "новое каменское кладбище": "novoe-kamenskoe-kladbishhe", "новое кладбище": "novoe-kladbishhe", "новое кубинское кладбище": "novoe-kubinskoe-kladbishhe", "новое наро-фоминское кладбище": "novoe-naro-fominskoe-kladbishhe", "новое подъячевское кладбище": "novoe-podyachevskoe-kladbishhe", "новое солнечногорское кладбище": "novoe-solnechnogorskoe-kladbishhe", "новое спасское кладбище": "novoe-spasskoe-kladbishhe", "новое чеховское кладбище": "novoe-chekhovskoe-kladbishhe", "новое ямское кладбище": "novoe-yamskoe-kladbishhe", "новокарцевское кладбище": "novokarcevskoe-kladbishhe", "новолужинское кладбище": "novoluzhinskoe-kladbishhe", "новосходненское кладбище": "novoskhodnenskoe-kladbishhe", "новофрязинское муниципальное кладбище": "novofryazinskoe-municipalnoe-kladbishhe", "новское кладбище": "novskoe-kladbishhe", "озерецкое кладбище": "ozereckoe-kladbishhe", "ознобишино кладбище": "oznobishino-kladbishhe", "октябрьское муниципальное кладбище": "oktyabrskoe-municipalnoe-kladbishhe", "ольговское кладбище": "olgovskoe-kladbishhe", "ольявидовское кладбище": "olyavidovskoe-kladbishhe", "ореховское кладбище": "orekhovskoe-kladbishhe", "ореховское муниципальное кладбище городского округа орехово-зуево": "orekhovskoe-kladbishhe", "орловское муниципальное кладбище": "orlovskoe-municipalnoe-kladbishhe", "орудьевское кладбище": "orudevskoe-kladbishhe", "останкинское кладбище": "ostankinskoe-kladbishhe", "островецкое кладбище": "ostroveckoe-kladbishhe", "павло-слободское кладбище": "pavlo-slobodskoe-kladbishhe", "пантеон защитников отечества федеральный военный мемориал": "panteon-zashhitnikov-otechestva-kladbishhe", "пенягинское кладбище": "penyaginskoe-kladbishhe", "переделкинское кладбище": "peredelkinskoe-kladbishhe", "передельцевское кладбище": "peredelcevskoe-kladbishhe", "перепечинское кладбище": "perepechinskoe-kladbishhe", "перловское кладбище": "perlovskoe-kladbishhe", "перовское кладбище": "perovskoe-kladbishhe", "перхушковское кладбище": "perkhushkovskoe-kladbishhe", "песье кладбище": "pese-kladbishhe", "петелинское кладбище": "petelinskoe-kladbishhe", "петровское кладбище": "petrovskoe-kladbishhe", "пешковское кладбище": "peshkovskoe-kladbishhe", "погост михаила архангела администрация кладбища": "pogost-mikhaila-arkhangela-kladbishhe", "покровское кладбище": "pokrovskoe-kladbishhe", "поливановское кладбище": "polivanovskoe-kladbishhe", "преображенское кладбище": "preobrazhenskoe-kladbishhe", "привокзальное кладбище": "privokzalnoe-kladbishhe", "прокшинское кладбище": "prokshinskoe-kladbishhe", "пуршевское кладбище": "purshevskoe-kladbishhe", "пучковское кладбище": "puchkovskoe-kladbishhe", "пыхтинское кладбище": "pykhtinskoe-kladbishhe", "пятницкое кладбище": "pyatnickoe-kladbishhe", "раево кладбище": "raevo-kladbishhe", "раевское кладбище": "raevskoe-kladbishhe", "ракитки кладбище": "rakitki-kladbishhe", "раменская ритуальная служба новое кладбище": "ramenskaya-ritualnaya-sluzhba-kladbishhe", "раменское муниципальное кладбище": "ramenskoe-municipalnoe-kladbishhe", "раменское старое городское кладбище": "ramenskoe-staroe-gorodskoe-kladbishhe", "ритуал кладбище": "ritual-kladbishhe", "рогачевское кладбище": "rogachevskoe-kladbishhe", "рогожское кладбище": "rogozhskoe-kladbishhe", "родниковское муниципальное кладбище": "rodnikovskoe-municipalnoe-kladbishhe", "рождественское кладбище": "rozhdestvenskoe-kladbishhe", "ромашковское кладбище": "romashkovskoe-kladbishhe", "рошальское городское кладбище": "roshalskoe-gorodskoe-kladbishhe", "рублевское кладбище": "rublevskoe-kladbishhe", "рузское городское кладбище": "ruzskoe-gorodskoe-kladbishhe", "сабуровское кладбище": "saburovskoe-kladbishhe", "саввинское церковное муниципальное кладбище": "savvinskoe-cerkovnoe-municipalnoe-kladbishhe", "саларьевское кладбище": "salarevskoe-kladbishhe", "салтыковское еврейское кладбище": "saltykovskoe-evrejjskoe-kladbishhe", "сальково кладбище": "salkovo-kladbishhe", "сатино-русское кладбище": "satino-russkoe-kladbishhe", "свердловское кладбище": "sverdlovskoe-kladbishhe", "селецкое кладбище": "seleckoe-kladbishhe", "селецкое общественное кладбище": "seleckoe-kladbishhe", "середневское кладбище": "serednevskoe-kladbishhe", "сидоровское кладбище": "sidorovskoe-kladbishhe", "синьковское кладбище": "sinkovskoe-kladbishhe", "сосенское кладбище": "sosenskoe-kladbishhe", "спасское кладбище": "spasskoe-kladbishhe", "спасское муниципальное кладбище": "spasskoe-municipalnoe-kladbishhe", "станиславское кладбище": "stanislavskoe-kladbishhe", "старо-марковское кладбище": "staro-markovskoe-kladbishhe", "старо-покровское кладбище": "staro-pokrovskoe-kladbishhe", "старовнуковское кладбище": "starovnukovskoe-kladbishhe", "старое городское кладбище": "staroe-gorodskoe-kladbishhe", "старое городское муниципальное кладбище": "staroe-gorodskoe-municipalnoe-kladbishhe", "старое дубровское кладбище": "staroe-dubrovskoe-kladbishhe", "старое каменское кладбище": "staroe-kamenskoe-kladbishhe", "старое кладбище": "staroe-kladbishhe", "старое кривецкое кладбище": "staroe-kriveckoe-kladbishhe", "старое кубинское кладбище": "staroe-kubinskoe-kladbishhe", "старое лайковское кладбище": "staroe-lajkovskoe-kladbishhe", "старое люберецкое муниципальное кладбище": "staroe-lyubereckoe-municipalnoe-kladbishhe", "старое малодубенское кладбище": "staroe-malodubenskoe-kladbishhe", "старое малышевское кладбище": "staroe-malyshevskoe-kladbishhe", "старое муниципальное городское кладбище": "staroe-malyshevskoe-kladbishhe", "старое растуновское кладбище": "staroe-rastunovskoe-kladbishhe", "старое талдомское кладбище": "staroe-taldomskoe-kladbishhe", "старокупавинское кладбище": "starokupavinskoe-kladbishhe", "старообрядческое кладбище": "staroobryadcheskoe-kladbishhe", "старосходненское муниципальное кладбище": "staroskhodnenskoe-municipalnoe-kladbishhe", "тарычевское кладбище": "tarychevskoe-kladbishhe", "тимоновское кладбище": "timonovskoe-kladbishhe", "тимошкинское кладбище": "timoshkinskoe-kladbishhe", "тихая роща администрация кладбища": "tikhaya-roshha-kladbishhe", "товарищево-1 кладбище": "tovarishhevo-1-kladbishhe", "токаревское кладбище": "tokarevskoe-kladbishhe", "томилинское кладбище": "tomilinskoe-kladbishhe", "троекуровское кладбище": "troekurovskoe-kladbishhe", "троице-лыковское кладбище": "troice-lykovskoe-kladbishhe", "троице-сельцевское кладбище": "troice-selcevskoe-kladbishhe", "троицкое кладбище": "troickoe-kladbishhe", "тураевское старообрядческое кладбище": "turaevskoe-staroobryadcheskoe-kladbishhe", "тургеневское кладбище": "turgenevskoe-kladbishhe", "уваровское кладбище": "uvarovskoe-kladbishhe", "фенинское кладбище": "feninskoe-kladbishhe", "филимонковское кладбище": "filimonkovskoe-kladbishhe", "хатминкинское кладбище": "khatminkinskoe-kladbishhe", "химкинское кладбище": "khimkinskoe-kladbishhe", "хованское западное кладбище": "khovanskoe-severnoe-kladbishhe", "хованское кладбище": "khovanskoe-kladbishhe", "хованское северное кладбище": "khovanskoe-severnoe-kladbishhe", "централизованная ритуальная служба кладбище": "centralizovannaya-ritualnaya-sluzhba-kladbishhe", "черкизовское кладбище": "cherkizovskoe-kladbishhe", "черневское кладбище": "chernevskoe-kladbishhe", "чириково кладбище": "chirikovo-kladbishhe", "шатурское городское кладбище": "shaturskoe-gorodskoe-kladbishhe", "шаховское кладбище": "shakhovskoe-kladbishhe", "шуколовское кладбище": "shukolovskoe-kladbishhe", "щаповоское кладбище": "shhapovoskoe-kladbishhe", "щербинское центральное кладбище": "shherbinskoe-centralnoe-kladbishhe", "щуровское кладбище": "shhurovskoe-kladbishhe", "юдинское кладбище": "yudinskoe-kladbishhe", "языковское кладбище": "yazykovskoe-kladbishhe", "яковлевское кладбище": "yakovlevskoe-kladbishhe", "якотское кладбище": "yakotskoe-kladbishhe", "ясеневское кладбище": "yasenevskoe-kladbishhe", "ястребковское кладбище": "yastrebkovskoe-kladbishhe"};
+  function hasCoords(item) {
+    return Number.isFinite(item.lat) && Number.isFinite(item.lon);
+  }
+  function yandexRouteUrl(item) {
+    if (item.routeUrl) return item.routeUrl;
+    if (hasCoords(item)) return "https://yandex.ru/maps/?rtext=~" + item.lat + "," + item.lon + "&rtt=auto&z=15";
+    return "#";
+  }
+  function normalizeIncomingItem(raw, idx) {
+    if (!raw || typeof raw !== "object") return null;
+    const lat = Number(raw.lat);
+    const lon = Number(raw.lon);
+    const city = normalizeText(raw.city) || normalizeText(raw.address).split(",")[0];
+    const rawTimes = raw.metroTimes && typeof raw.metroTimes === "object" ? raw.metroTimes : {};
+    const metroTimes = {};
+    Object.keys(rawTimes).forEach((k) => {
+      const key = normalizeStationName(k);
+      if (!key) return;
+      const rec = rawTimes[k] || {};
+      const walkMin = Number(rec.walkMin);
+      const driveMin = Number(rec.driveMin);
+      metroTimes[key] = {
+        walkMin: Number.isFinite(walkMin) ? Math.max(1, Math.round(walkMin)) : null,
+        driveMin: Number.isFinite(driveMin) ? Math.max(1, Math.round(driveMin)) : null
+      };
+    });
+    return {
+      id: Number.isFinite(Number(raw.id)) ? Number(raw.id) : idx,
+      name: normalizeText(raw.name),
+      displayName: normalizeText(raw.name),
+      address: normalizeText(raw.address),
+      metro: normalizeText(raw.metro),
+      contacts: normalizeText(raw.contacts),
+      workTime: normalizeText(raw.workTime),
+      metroTimes: metroTimes,
+      type: normalizeText(raw.type || "Кладбище"),
+      region: normalizeText(raw.region),
+      city: city,
+      lat: Number.isFinite(lat) ? lat : null,
+      lon: Number.isFinite(lon) ? lon : null,
+      routeUrl: normalizeText(raw.routeUrl),
+      slugUrl: normalizeText(raw.slugUrl)
+    };
+  }
+  function normalizeNameKey(name) {
+    return normalizeText(name).toLowerCase().replace(/ё/g, "е");
+  }
+  function disambiguationSuffix(item) {
+    const city = normalizeText(item.city);
+    if (city && city.toLowerCase() !== "москва" && city.toLowerCase() !== "московская область") return city;
+    const firstAddressPart = normalizeText(item.address).split(",")[0].trim();
+    if (firstAddressPart && firstAddressPart.toLowerCase() !== "москва" && firstAddressPart.toLowerCase() !== "московская область") return firstAddressPart;
+    return normalizeText(item.region) || city || firstAddressPart;
+  }
+  function applyDisplayNames(list) {
+    const counts = new Map();
+    list.forEach((item) => {
+      const key = normalizeNameKey(item.name);
+      counts.set(key, (counts.get(key) || 0) + 1);
+    });
+    list.forEach((item) => {
+      const key = normalizeNameKey(item.name);
+      if ((counts.get(key) || 0) <= 1) {
+        item.displayName = item.name;
+        return;
+      }
+      const suffix = disambiguationSuffix(item);
+      item.displayName = suffix ? (item.name + " (" + suffix + ")") : item.name;
+    });
+    return list;
+  }
+  function cardText(node, selector) {
+    const target = node.querySelector(selector);
+    return normalizeText(target ? target.textContent : "");
+  }
+  function normalizeStationName(name) {
+    return normalizeText(name).toLowerCase().replace(/ё/g, "е").replace(/[().,]/g, " ").replace(/\s+/g, " ").trim();
+  }
+  function parseTransportTokens(transport) {
+    const src = normalizeText(transport);
+    if (!src) return [];
+    return src.split(/[;|]/).map((x) => normalizeText(x.replace(/\s*\([^)]*\)\s*$/i, ""))).filter(Boolean);
+  }
+  function buildMetroStations(catalog) {
+    return (catalog || []).map((s) => ({
+      name: normalizeText(s.name),
+      lines: Array.isArray(s.lines) ? s.lines : [],
+      line: (s.lines && s.lines[0] && s.lines[0].line) || "Без линии",
+      lineColor: (s.lines && s.lines[0] && s.lines[0].color) || "#9CA3AF"
+    })).filter((x) => x.name).sort((a, b) => a.name.localeCompare(b.name, "ru"));
+  }
+  function itemHasSelectedStation(item, stationName) {
+    const n = normalizeStationName(stationName);
+    if (!n) return false;
+    return parseTransportTokens(item.metro).some((token) => {
+      const t = normalizeStationName(token);
+      return t === n || t.includes(n) || n.includes(t);
+    });
+  }
+  function isStationSelected(name) {
+    const key = normalizeStationName(name);
+    return selectedStations.some((x) => normalizeStationName(x) === key);
+  }
+  function updateMetroButtonLabel() {
+    if (!metroBtn) return;
+    metroBtn.textContent = selectedStations.length ? ("Метро: " + selectedStations.length) : "Поиск по метро";
+  }
+  function lineSortWeight(lineName) {
+    const n = normalizeText(lineName).toLowerCase();
+    const idx = LINE_ORDER.findIndex((x) => n.includes(x.toLowerCase()));
+    return idx === -1 ? 999 : idx;
+  }
+  function stationByName(name) {
+    const key = normalizeStationName(name);
+    return metroStations.find((s) => normalizeStationName(s.name) === key) || null;
+  }
+  function metroTimeText(item, rawName) {
+    const key = normalizeStationName(rawName);
+    const times = item && item.metroTimes ? item.metroTimes[key] : null;
+    if (!times) return "";
+    const walkIcon = '<span class="cem-time-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><circle cx="6" cy="3" r="1.6"></circle><path d="M6 5.2l-1.1 2.2 1.8 1.4"></path><path d="M6.7 6.2l2.6 1.2"></path><path d="M6.1 8.7l-1.7 3.3"></path><path d="M7.8 9.4l1.8 2.8"></path></svg></span>';
+    const carIcon = '<span class="cem-time-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 9.7h10l-1-3H4z"></path><path d="M2.4 9.7h11.2v2.1H2.4z"></path><circle cx="5" cy="12.2" r="1.1"></circle><circle cx="11" cy="12.2" r="1.1"></circle></svg></span>';
+    const parts = [];
+    if (Number.isFinite(times.walkMin)) parts.push('<span class="cem-time-part">' + walkIcon + "<span>" + times.walkMin + "м</span></span>");
+    if (Number.isFinite(times.driveMin)) parts.push('<span class="cem-time-part">' + carIcon + "<span>" + times.driveMin + "м</span></span>");
+    if (!parts.length) return "";
+    return '<span class="cem-metro-time">' + parts.join("") + "</span>";
+  }
+  function metroTagHtml(rawName, item) {
+    const name = normalizeText(rawName);
+    if (!name) return "";
+    const st = stationByName(name);
+    const lines = st && Array.isArray(st.lines) ? st.lines : [];
+    const colors = lines.length ? lines.map((x) => x.color || "#9CA3AF").slice(0, 3) : ["#9CA3AF"];
+    const borderColor = colors[0] || "#9CA3AF";
+    const dots = colors.map((c) => '<span class="cem-metro-dot" style="background:' + c + '"></span>').join("");
+    return '<span class="cem-metro-tag" style="border-color:' + borderColor + '">' + dots + "<span>" + escapeHtml(name) + "</span>" + metroTimeText(item, name) + "</span>";
+  }
+  function metroTagsHtml(transport, item) {
+    const tokens = parseTransportTokens(transport);
+    if (!tokens.length) return "—";
+    return '<span class="cem-metro-tags">' + tokens.map((x) => metroTagHtml(x, item)).filter(Boolean).join("") + "</span>";
+  }
+  function renderContactsHtml(contacts) {
+    const src = normalizeText(contacts);
+    if (!src) return "";
+    const parts = src.match(/\+?\d[\d()\-\s]{8,}\d/g) || [];
+    const uniq = [];
+    const seen = new Set();
+    parts.forEach((p) => {
+      const text = normalizeText(p);
+      const tel = text.replace(/[^\d+]/g, "");
+      if (!tel) return;
+      const key = tel.replace(/[^\d]/g, "");
+      if (!key || seen.has(key)) return;
+      seen.add(key);
+      uniq.push('<a class="cem-phone-link" href="tel:' + tel + '">' + escapeHtml(text) + "</a>");
+    });
+    if (!uniq.length) return escapeHtml(src);
+    return uniq.join(", ");
+  }
+  function compactWorkTime(workTime) {
+    const src = normalizeText(workTime);
+    if (!src) return "";
+    const dayOrder = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"];
+    const dayIndex = new Map(dayOrder.map((d, i) => [d, i]));
+    const matches = [...src.matchAll(/(?:^|,\s*)(Пн|Вт|Ср|Чт|Пт|Сб|Вс)\s*([0-2]\d:[0-5]\d-[0-2]\d:[0-5]\d)/g)];
+    if (!matches.length) return src;
+    const byDay = new Array(7).fill("");
+    matches.forEach((m) => {
+      const idx = dayIndex.get(m[1]);
+      if (idx != null) byDay[idx] = m[2];
+    });
+    if (byDay.every((x) => !x)) return src;
+    const groups = [];
+    let i = 0;
+    while (i < byDay.length) {
+      if (!byDay[i]) { i += 1; continue; }
+      const time = byDay[i];
+      let j = i;
+      while (j + 1 < byDay.length && byDay[j + 1] === time) j += 1;
+      const range = i === j ? dayOrder[i] : (dayOrder[i] + "-" + dayOrder[j]);
+      groups.push(range + " " + time);
+      i = j + 1;
+    }
+    return groups.length ? groups.join(", ") : src;
+  }
+  function refreshTransportStations() {
+    const stationMap = new Map();
+    metroStations.forEach((station) => {
+      const key = normalizeStationName(station.name);
+      if (!key) return;
+      stationMap.set(key, station);
+    });
+    transportStations = [...metroStations].sort((a, b) => a.name.localeCompare(b.name, "ru"));
+    selectedStations = selectedStations.filter((x) => stationMap.has(normalizeStationName(x)));
+    updateMetroButtonLabel();
+  }
+  function initMetroModal() {
+    if (!stationGrid || !stationSearchInput) return;
+    const q = normalizeStationName(stationSearchInput.value);
+    const list = transportStations.filter((s) => !q || normalizeStationName(s.name).includes(q));
+    stationGrid.innerHTML = "";
+    const dotsHTML = (station) => {
+      const lines = station.lines || [];
+      if (!lines.length) {
+        return '<span class="cem-station-dots"><span class="cem-station-dot" style="background:#9CA3AF"></span></span>';
+      }
+      return '<span class="cem-station-dots">' + lines.slice(0, 4).map((l) => '<span class="cem-station-dot" style="background:' + (l.color || "#9CA3AF") + '"></span>').join("") + "</span>";
+    };
+    const renderStationButton = (station, holder) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "cem-station" + (isStationSelected(station.name) ? " active" : "");
+      btn.innerHTML = '<span class="cem-station-check">' + (isStationSelected(station.name) ? "✓" : "") + "</span>" + dotsHTML(station) + '<span class="cem-station-name">' + station.name + "</span>";
+      btn.onclick = () => {
+        if (isStationSelected(station.name)) {
+          selectedStations = selectedStations.filter((x) => normalizeStationName(x) !== normalizeStationName(station.name));
+        } else {
+          selectedStations = [...selectedStations, station.name];
+        }
+        updateMetroButtonLabel();
+        initMetroModal();
+        render(true);
+      };
+      holder.appendChild(btn);
+    };
+
+    if (!list.length) {
+      stationGrid.innerHTML = '<div class="cem-card"><p style="margin:0">Нет станций по текущему фильтру.</p></div>';
+      return;
+    }
+
+    if (stationViewMode === "alphabet") {
+      list.forEach((station) => renderStationButton(station, stationGrid));
+      return;
+    }
+
+    const groups = new Map();
+    list.forEach((station) => {
+      const lines = station.lines && station.lines.length ? station.lines : [{ line: "Без линии", color: "#9CA3AF" }];
+      lines.forEach((lineObj) => {
+        const line = lineObj.line || "Без линии";
+        if (!groups.has(line)) groups.set(line, { color: lineObj.color || "#9CA3AF", stations: [] });
+        const g = groups.get(line);
+        if (!g.stations.some((x) => x.name === station.name)) g.stations.push(station);
+      });
+    });
+
+    const linesGrid = document.createElement("div");
+    linesGrid.className = "cem-station-lines-grid";
+    stationGrid.appendChild(linesGrid);
+
+    [...groups.keys()].sort((a, b) => {
+      const aw = lineSortWeight(a);
+      const bw = lineSortWeight(b);
+      if (aw !== bw) return aw - bw;
+      return a.localeCompare(b, "ru");
+    }).forEach((line) => {
+      const block = document.createElement("div");
+      block.className = "cem-line-block";
+      const color = groups.get(line).color || "#9CA3AF";
+      const opened = expandedMetroLine ? expandedMetroLine === line : lineSortWeight(line) === 0;
+      block.innerHTML = '<button type="button" class="cem-line-title"><span style="display:flex;align-items:center;gap:8px;"><span class="cem-line-swatch" style="background:' + color + ';"></span><span>' + line + '</span></span><span class="cem-line-caret">' + (opened ? "▾" : "▸") + "</span></button>";
+      const listWrap = document.createElement("div");
+      listWrap.className = "cem-line-stations";
+      if (!opened) listWrap.classList.add("cem-hidden");
+      const allBtn = document.createElement("button");
+      allBtn.type = "button";
+      allBtn.className = "cem-station";
+      allBtn.innerHTML = '<span class="cem-station-check"></span><span class="cem-station-name">Все станции</span>';
+      allBtn.onclick = () => {
+        selectedStations = [];
+        updateMetroButtonLabel();
+        initMetroModal();
+        render(true);
+      };
+      listWrap.appendChild(allBtn);
+      groups.get(line).stations.sort((x, y) => x.name.localeCompare(y.name, "ru")).forEach((station) => renderStationButton(station, listWrap));
+      const titleBtn = block.querySelector(".cem-line-title");
+      titleBtn.onclick = () => {
+        expandedMetroLine = expandedMetroLine === line ? "" : line;
+        initMetroModal();
+      };
+      block.appendChild(listWrap);
+      linesGrid.appendChild(block);
+    });
+  }
+  function extractBootstrapItems() {
+    if (!cardsNode) return [];
+    const cards = Array.from(cardsNode.querySelectorAll(".cem-card"));
+    return cards.map((card, idx) => {
+      const region = cardText(card, ".cem-tag");
+      const name = cardText(card, ".cem-card-title");
+      const details = Array.from(card.querySelectorAll("p"));
+      const type = normalizeText((details[0] ? details[0].textContent : "").replace(/^Тип:\s*/i, "")) || "Кладбище";
+      const address = normalizeText((details[1] ? details[1].textContent : "").replace(/^Адрес:\s*/i, ""));
+      const metro = normalizeText((details[2] ? details[2].textContent : "").replace(/^Метро\/остановка:\s*/i, ""));
+      const routeLink = card.querySelector(".cem-actions a[target='_blank']");
+      const detailLink = card.querySelector(".cem-actions a:not([target])");
+      return normalizeIncomingItem({
+        id: idx,
+        name: name,
+        address: address,
+        metro: metro === "—" ? "" : metro,
+        type: type,
+        region: region,
+        city: region === "Москва" ? "Москва" : "",
+        routeUrl: routeLink ? routeLink.getAttribute("href") : "",
+        slugUrl: detailLink ? detailLink.getAttribute("href") : ""
+      }, idx);
+    }).filter(Boolean);
+  }
+  function slugifyRu(value) {
+    const table = {
+      "а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","ё":"e","ж":"zh","з":"z","и":"i","й":"i","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","х":"kh","ц":"c","ч":"ch","ш":"sh","щ":"shh","ъ":"","ы":"y","ь":"","э":"e","ю":"yu","я":"ya"
+    };
+    const src = normalizeText(value).toLowerCase();
+    let out = "";
+    for (const ch of src) {
+      if (table[ch] != null) out += table[ch];
+      else if (/[a-z0-9]/.test(ch)) out += ch;
+      else out += "-";
+    }
+    out = out.replace(/-+/g, "-").replace(/^-|-$/g, "");
+    return out;
+  }
+  function fallbackDetailSlug(name) {
+    const baseRaw = slugifyRu(name).replace(/-kladbishhe$/i, "").replace(/-+$/g, "");
+    if (!baseRaw) return "";
+    return baseRaw + "-kladbishhe";
+  }
+  function detailUrl(item) {
+    if (item.slugUrl) return item.slugUrl;
+    const key = normalizeText(item.name).toLowerCase();
+    if (DETAIL_URLS[key]) return "/cemeteries/" + DETAIL_URLS[key] + "/";
+    const fb = fallbackDetailSlug(item.name);
+    return fb ? ("/cemeteries/" + fb + "/") : "";
+  }
+  function updateCityOptions() {
+    if (!citySelect || !regionSelect) return;
+    const current = citySelect.value;
+    const region = regionSelect.value;
+    const cities = Array.from(new Set(items.filter((x) => !region || x.region === region).map((x) => x.city).filter(Boolean))).sort((a, b) => a.localeCompare(b, "ru"));
+    citySelect.innerHTML = "<option value=''>Город: все</option>";
+    cities.forEach((city) => { const opt = document.createElement("option"); opt.value = city; opt.textContent = city; citySelect.appendChild(opt); });
+    if (cities.includes(current)) citySelect.value = current;
+  }
+  function buildAlpha() {
+    if (!alphaRow) return;
+    alphaRow.innerHTML = "";
+    const all = document.createElement("button"); all.type = "button"; all.textContent = "Все"; all.className = selectedLetter ? "" : "active"; all.onclick = () => { selectedLetter = ""; render(true); }; alphaRow.appendChild(all);
+    alphabet.forEach((letter) => { const b = document.createElement("button"); b.type = "button"; b.textContent = letter; b.className = selectedLetter === letter ? "active" : ""; b.onclick = () => { selectedLetter = selectedLetter === letter ? "" : letter; render(true); }; alphaRow.appendChild(b); });
+  }
+  function getFiltered() {
+    if (!searchInput || !regionSelect || !citySelect || !typeSelect) return [];
+    const q = searchInput.value.trim().toLowerCase();
+    const region = regionSelect.value;
+    const city = citySelect.value;
+    const type = typeSelect.value;
+    return items.filter((item) => {
+      const hay = (normalizeText(item.name) + " " + normalizeText(item.address) + " " + normalizeText(item.metro) + " " + normalizeText(item.contacts)).toLowerCase();
+      const byQ = !q || hay.includes(q);
+      const byRegion = !region || item.region === region;
+      const byCity = !city || item.city === city;
+      const byType = !type || item.type === type;
+      const byMetro = !selectedStations.length || selectedStations.some((station) => itemHasSelectedStation(item, station));
+      const byLetter = !selectedLetter || item.name.toUpperCase().startsWith(selectedLetter);
+      return byQ && byRegion && byCity && byType && byMetro && byLetter;
+    }).sort((a, b) => a.name.localeCompare(b.name, "ru"));
+  }
+  function renderCards(list) {
+    if (!cardsNode) return;
+    cardsNode.innerHTML = "";
+    if (!list.length) { cardsNode.innerHTML = "<article class='cem-card'><p style='margin:0'>Ничего не найдено. Измените фильтр или строку поиска.</p></article>"; return; }
+    list.forEach((item) => {
+      const card = document.createElement("article");
+      card.className = "cem-card";
+      const details = detailUrl(item);
+      card.innerHTML =
+        "<span class='cem-tag'>" + escapeHtml(item.region) + "</span>" +
+        "<p><strong>Тип:</strong> " + escapeHtml(item.type || "Кладбище") + "</p>" +
+        "<h3 class='cem-card-title'>" + escapeHtml(item.displayName || item.name) + "</h3>" +
+        "<p><strong>Адрес:</strong> " + escapeHtml(item.address || "—") + "</p>" +
+        "<p><strong>Метро/остановка:</strong> " + metroTagsHtml(item.metro, item) + "</p>" +
+        (item.contacts ? "<p><strong>Телефон:</strong> " + renderContactsHtml(item.contacts) + "</p>" : "") +
+        (item.workTime ? "<p><strong>Время работы:</strong> " + escapeHtml(compactWorkTime(item.workTime)) + "</p>" : "") +
+        "<div class='cem-actions'><button type='button' data-focus-map='" + item.id + "' class='cem-primary'>Показать на карте</button>" +
+        (details ? "<a class='cem-btn' href='" + details + "'>Карточка кладбища</a>" : "") +
+        "<a class='cem-btn' target='_blank' rel='noopener noreferrer' href='" + yandexRouteUrl(item) + "'>Маршрут в Яндекс Картах</a></div>";
+      cardsNode.appendChild(card);
+    });
+  }
+  function renderMapPoints(list) {
+    if (!map || !clusterer) return;
+    clusterer.removeAll();
+    const marks = list.filter((item) => hasCoords(item)).map((item) => {
+      const balloon = "<div style='max-width:280px'><strong>" + escapeHtml(item.name) + "</strong><br>" + escapeHtml(item.address || "") + "<br>" + (item.metro ? ("Метро/остановка: " + escapeHtml(item.metro) + "<br>") : "") + "<a href='" + yandexRouteUrl(item) + "' target='_blank' rel='noopener noreferrer'>Проложить маршрут</a></div>";
+      return new ymaps.Placemark([item.lat, item.lon], { balloonContent: balloon, hintContent: item.name });
+    });
+    clusterer.add(marks);
+    map.geoObjects.add(clusterer);
+    if (marks.length && clusterer.getBounds()) map.setBounds(clusterer.getBounds(), { checkZoomRange: true, zoomMargin: 20 });
+  }
+  function openMapById(id) {
+    const item = items.find((x) => x.id === id);
+    if (!item || !hasCoords(item)) return;
+    byId("cemMapSection").scrollIntoView({ behavior: "smooth", block: "start" });
+    initMap(() => { map.setCenter([item.lat, item.lon], 15, { duration: 300 }); });
+  }
+  function render(resetLimit) {
+    if (!resultMeta || !loadMoreBtn) return;
+    if (resetLimit && mapMode !== "found") {
+      mapMode = "found";
+      updateMapModeButtons();
+    }
+    const data = getFiltered();
+    updateMapModeButtons(data.length, items.length);
+    if (resetLimit || visibleLimit <= 0) visibleLimit = getBatchSize();
+    const shown = data.slice(0, visibleLimit);
+    renderCards(shown);
+    resultMeta.textContent = "Показано: " + shown.length + " из " + data.length + (selectedStations.length ? " (по метро: " + selectedStations.length + ")" : "");
+    loadMoreBtn.classList.toggle("cem-hidden", shown.length >= data.length);
+    renderMapPoints(mapMode === "all" ? items : data);
+  }
+  function updateMapModeButtons(foundCount, allCount) {
+    const safeFound = Number.isFinite(foundCount) ? foundCount : getFiltered().length;
+    const safeAll = Number.isFinite(allCount) ? allCount : items.length;
+    if (showFoundOnMapBtn) {
+      showFoundOnMapBtn.textContent = "Показать найденные на карте (" + safeFound + ")";
+      showFoundOnMapBtn.classList.toggle("cem-primary", mapMode === "found");
+    }
+    if (showAllOnMapBtn) {
+      showAllOnMapBtn.textContent = "Показать все на карте (" + safeAll + ")";
+      showAllOnMapBtn.classList.toggle("cem-primary", mapMode === "all");
+    }
+  }
+  function showMapUnavailable() {
+    const mapNode = byId("cemMap");
+    if (!mapNode) return;
+    mapNode.innerHTML = "<div style='padding:12px'><p style='margin:0 0 8px'>Карта временно недоступна. Используйте кнопку маршрута в карточках.</p><button type='button' id='cemMapRetryBtn' class='cem-btn'>Повторить загрузку карты</button></div>";
+    const retryBtn = byId("cemMapRetryBtn");
+    if (retryBtn) {
+      retryBtn.addEventListener("click", () => {
+        mapNode.innerHTML = "";
+        initMap();
+      });
+    }
+  }
+  function ensureYmapsLoaded(onReady) {
+    if (window.ymaps) { onReady(); return; }
+    if (!ymapsLoadStarted) {
+      ymapsLoadStarted = true;
+      const existing = document.querySelector("script[data-cem-ymaps='1']");
+      if (!existing) {
+        const s = document.createElement("script");
+        s.src = "https://api-maps.yandex.ru/2.1/?lang=ru_RU";
+        s.async = true;
+        s.setAttribute("data-cem-ymaps", "1");
+        document.head.appendChild(s);
+      }
+    }
+    let attempts = 0;
+    const poll = () => {
+      if (window.ymaps) { onReady(); return; }
+      attempts += 1;
+      if (attempts >= 20) { showMapUnavailable(); mapInitializing = false; return; }
+      setTimeout(poll, 500);
+    };
+    poll();
+  }
+  function initMap(onReady) {
+    if (map) { if (typeof onReady === "function") onReady(); return; }
+    if (mapInitializing) return;
+    mapInitializing = true;
+    ensureYmapsLoaded(() => {
+      if (!window.ymaps) { showMapUnavailable(); mapInitializing = false; return; }
+      ymaps.ready(() => {
+        try {
+          map = new ymaps.Map("cemMap", { center: [55.751244, 37.618423], zoom: 9, controls: ["zoomControl", "fullscreenControl", "typeSelector"] });
+          clusterer = new ymaps.Clusterer({ preset: "islands#blueClusterIcons", groupByCoordinates: false });
+          mapInitializing = false;
+          render(false);
+          if (typeof onReady === "function") onReady();
+        } catch (e) {
+          mapInitializing = false;
+          showMapUnavailable();
+        }
+      });
+    });
+  }
+  function bindEvents() {
+    if (eventsBound) return;
+    eventsBound = true;
+    if (searchInput) searchInput.addEventListener("input", () => render(true));
+    if (regionSelect) regionSelect.addEventListener("change", () => { updateCityOptions(); refreshTransportStations(); initMetroModal(); render(true); });
+    if (citySelect) citySelect.addEventListener("change", () => { refreshTransportStations(); initMetroModal(); render(true); });
+    if (typeSelect) typeSelect.addEventListener("change", () => render(true));
+    if (metroBtn && metroModal) metroBtn.addEventListener("click", () => { initMetroModal(); metroModal.classList.remove("cem-hidden"); });
+    if (metroResetBtn) metroResetBtn.addEventListener("click", () => { selectedStations = []; updateMetroButtonLabel(); initMetroModal(); render(true); });
+    if (closeMetroModal && metroModal) closeMetroModal.addEventListener("click", () => metroModal.classList.add("cem-hidden"));
+    if (metroModal) metroModal.addEventListener("click", (e) => { if (e.target === metroModal) metroModal.classList.add("cem-hidden"); });
+    if (stationSearchInput) stationSearchInput.addEventListener("input", () => initMetroModal());
+    if (stationModeAlphabet && stationModeLines) stationModeAlphabet.addEventListener("click", () => {
+      stationViewMode = "alphabet";
+      stationModeAlphabet.classList.add("active");
+      stationModeLines.classList.remove("active");
+      initMetroModal();
+    });
+    if (stationModeLines && stationModeAlphabet) stationModeLines.addEventListener("click", () => {
+      stationViewMode = "lines";
+      stationModeLines.classList.add("active");
+      stationModeAlphabet.classList.remove("active");
+      if (!expandedMetroLine) expandedMetroLine = "Сокольническая";
+      initMetroModal();
+    });
+    if (cardsNode) cardsNode.addEventListener("click", (e) => { const btn = e.target.closest("[data-focus-map]"); if (!btn) return; openMapById(Number(btn.getAttribute("data-focus-map"))); });
+    if (showFoundOnMapBtn) showFoundOnMapBtn.addEventListener("click", () => {
+      mapMode = "found";
+      const data = getFiltered();
+      updateMapModeButtons(data.length, items.length);
+      byId("cemMapSection").scrollIntoView({ behavior: "smooth", block: "start" });
+      initMap(() => renderMapPoints(data));
+    });
+    if (showAllOnMapBtn) showAllOnMapBtn.addEventListener("click", () => {
+      mapMode = "all";
+      updateMapModeButtons(getFiltered().length, items.length);
+      byId("cemMapSection").scrollIntoView({ behavior: "smooth", block: "start" });
+      initMap(() => renderMapPoints(items));
+    });
+    if (loadMoreBtn) loadMoreBtn.addEventListener("click", () => { visibleLimit += getBatchSize(); render(false); });
+    window.addEventListener("resize", () => render(true));
+  }
+  bindEvents();
+  updateMapModeButtons();
+  const requestedRegion = getRequestedRegionLabel();
+  const bootstrapItems = extractBootstrapItems();
+  if (bootstrapItems.length) {
+    items = applyDisplayNames(bootstrapItems);
+    if (requestedRegion) regionSelect.value = requestedRegion;
+    updateCityOptions();
+    refreshTransportStations();
+    buildAlpha();
+    initMetroModal();
+    render(true);
+  }
+  const dataPromise = fetch(DATA_URL, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const metroPromise = fetch(METRO_CATALOG_URL, { cache: "no-store" }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+  Promise.all([dataPromise, metroPromise]).then(([data, metroCatalog]) => {
+    metroStations = buildMetroStations(metroCatalog);
+    const normalized = Array.isArray(data) ? data.map((x, idx) => normalizeIncomingItem(x, idx)).filter((x) => x && x.name) : [];
+    if (normalized.length) {
+      items = applyDisplayNames(normalized);
+    }
+    if (requestedRegion) regionSelect.value = requestedRegion;
+    if (items.length) {
+      updateCityOptions();
+      refreshTransportStations();
+      buildAlpha();
+      initMetroModal();
+      render(true);
+      initMap();
+    } else {
+      cardsNode.innerHTML = "<article class='cem-card'><p style='margin:0'>Не удалось загрузить каталог кладбищ. Обновите страницу позже.</p></article>";
+    }
+  });
+})();
+</script>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="seo-services-links" style="margin:20px 0; padding:20px 22px; background:#ffffff; border:1px solid #d9d9d9; border-radius:8px;">
+  <h3 style="margin:0 0 10px; font-size:28px; line-height:1.25; color:#8f3f3a;">Сопутствующие ритуальные услуги</h3>
+  <p style="margin:0 0 12px; font-size:18px; line-height:1.5; color:#3f3f3f;">К этому кладбищу часто обращаются по сопутствующим услугам — собрали быстрые ссылки:</p>
+  <div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;">
+    <a href="https://mosritual.net/services/ritualnyjj-agent" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Ритуальный агент</a>
+    <a href="https://mosritual.net/services/ritual-transport" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Ритуальный транспорт</a>
+    <a href="https://mosritual.net/services/ritualnyjj-agent" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Консультация</a>
+    <a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Крематории Москвы</a>
+    <a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Морги Москвы</a>
+    <a href="https://mosritual.net/services/ustanovka-pamyatnika" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Установка памятника</a>
+  </div>
+  <p style="margin:12px 0 0; font-size:16px; line-height:1.45; color:#6b6b6b;">Консультация по телефону: <a href="tel:+74952913351" style="color:#8f3f3a; font-weight:700; text-decoration:underline;">+7 495 291-33-51</a></p>
+</section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="seo-cemetery-links" style="margin:20px 0; padding:20px 22px; background:#ffffff; border:1px solid #d9d9d9; border-radius:8px;">
+  <h3 style="margin:0 0 10px; font-size:28px; line-height:1.25; color:#8f3f3a;">Полезные страницы по кладбищам</h3>
+  <p style="margin:0 0 12px; font-size:18px; line-height:1.5; color:#3f3f3f;">Смотрите также актуальную информацию по другим кладбищам Москвы и области:</p>
+  <div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;">
+    <a href="https://mosritual.net/cemeteries/khovanskoe-kladbishhe-zapadnoe/" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Хованское (Западное)</a>
+    <a href="https://mosritual.net/cemeteries/alabushevskoe-kladbishhe-5/" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Алабушевское кладбище</a>
+    <a href="https://mosritual.net/cemeteries/alekseevskoe-kladbishhe/" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Алексеевское кладбище</a>
+    <a href="https://mosritual.net/cemeteries/altufevskoe-kladbishhe/" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Алтуфьевское кладбище</a>
+  </div>
+</section>
+<!-- /wp:html -->
+
+<!-- wp:shortcode -->
+[seo_random_products_dynamic count="20"]
+<!-- /wp:shortcode -->

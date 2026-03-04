@@ -1,0 +1,26 @@
+{
+  "by_wp_id": {
+    "8598": "override-akulovskoe",
+    "8400": "28",
+    "8403": "238",
+    "8408": "340",
+    "8530": "153",
+    "8679": "235",
+    "8685": "207",
+    "8688": "307",
+    "11154": "139",
+    "11281": "331"
+  },
+  "by_wp_slug": {
+    "akulovskoe-kladbishhe": "override-akulovskoe",
+    "novobogorodskoe-kladbishhe": "28",
+    "perepechinskoe-centralnaya-territoriya-kladbishhe": "238",
+    "khovanskoe-kladbishhe-centralnoe": "340",
+    "leonovskoe-kladbishhe": "153",
+    "penyaginskogo-kladbishha": "235",
+    "novoe-dzerzhinskoe-kladbishhe": "207",
+    "staroe-dzerzhinskoe-kladbishhe": "307",
+    "krasnoarmejskoe-kladbishhe": "139",
+    "troickoe-kladbishhe": "331"
+  }
+}

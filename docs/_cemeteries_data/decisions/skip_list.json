@@ -1,0 +1,32 @@
+{
+  "wp_ids": [
+    8851,
+    11059,
+    11187,
+    11205,
+    11257,
+    11538
+  ],
+  "wp_slugs": [
+    "ivanovskoe-kladbishhe-2",
+    "kladbishhe",
+    "nikolo-arkhangelskoe-kladbishhe-2",
+    "noginskoe-gorodskoe-kladbishhe-2",
+    "noginskoe-gorodskoe-kladbishhe-2-kladbishhe",
+    "staroe-kladbishhe-2"
+  ],
+  "reasons": {
+    "11059": "catalog_hub_page",
+    "kladbishhe": "catalog_hub_page",
+    "8851": "review_decisions_wave3_skip",
+    "ivanovskoe-kladbishhe-2": "review_decisions_wave3_skip",
+    "11187": "review_decisions_wave3_skip",
+    "nikolo-arkhangelskoe-kladbishhe-2": "review_decisions_wave3_skip",
+    "11205": "review_decisions_wave3_skip",
+    "noginskoe-gorodskoe-kladbishhe-2": "review_decisions_wave3_skip",
+    "11257": "review_decisions_wave3_skip",
+    "staroe-kladbishhe-2": "review_decisions_wave3_skip",
+    "11538": "review_decisions_wave3_skip",
+    "noginskoe-gorodskoe-kladbishhe-2-kladbishhe": "review_decisions_wave3_skip"
+  }
+}

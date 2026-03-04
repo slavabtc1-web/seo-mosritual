@@ -1,0 +1,1450 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "8585622444836370",
+          "building_name": "Храм Михаила Архангела",
+          "components": [
+            {
+              "number": "117 ст4",
+              "street": "улица Суворова",
+              "street_id": "8585725524049949",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248001"
+        },
+        "address_name": "улица Суворова, 117 ст4",
+        "building_name": "Храм Михаила Архангела Калужской Епархии Московского Патриархата",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, улица Суворова, 117 ст4",
+        "full_name": "Калуга, Храм Михаила Архангела Калужской Епархии Московского Патриархата",
+        "id": "8585515070749193",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.926299 53.573682,36.257593 54.51721)"
+                ],
+                "points": [
+                  "POINT(36.257593447812319 54.517209801454953)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.257563 54.517122,36.257593 54.51721)"
+                ]
+              },
+              "id": "8586030466734912",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077107561695"
+            },
+            {
+              "id": "70030076342019100"
+            },
+            {
+              "id": "70030076335262408"
+            },
+            {
+              "id": "70030077129386747"
+            },
+            {
+              "id": "70030076249580520"
+            },
+            {
+              "id": "70030076166377773"
+            },
+            {
+              "id": "70030077117598853"
+            },
+            {
+              "id": "70030076195129000"
+            },
+            {
+              "id": "70030076342018243"
+            },
+            {
+              "id": "70030076335262047"
+            },
+            {
+              "id": "70030077120985698"
+            },
+            {
+              "id": "70030076195129803"
+            },
+            {
+              "id": "70030076249677592"
+            },
+            {
+              "id": "70030076419255056"
+            },
+            {
+              "id": "70030076335261978"
+            },
+            {
+              "id": "70030076195130568"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 550,
+              "id": "8585772768690211",
+              "name": "Драмтеатр",
+              "route_types": [
+                "bus",
+                "trolleybus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Михаила Архангела",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660644561",
+          "name": "Храм Михаила Архангела",
+          "primary": "Храм Михаила Архангела"
+        },
+        "point": {
+          "lat": 54.517256,
+          "lon": 36.257614
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444841750",
+          "building_name": "Храм святых апостолов Петра и Павла",
+          "components": [
+            {
+              "number": "1а ст2",
+              "street": "Труда",
+              "street_id": "8585725524050137",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248010"
+        },
+        "address_name": "Труда, 1а ст2",
+        "building_name": "Храм святых апостолов Петра и Павла",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, Труда, 1а ст2",
+        "full_name": "Калуга, Храм святых апостолов Петра и Павла",
+        "id": "8585515070655673",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.26373 54.617583,36.25922 54.52272)"
+                ],
+                "points": [
+                  "POINT(36.2592201171288 54.52272002409412)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.259068 54.522735,36.25922 54.52272)"
+                ]
+              },
+              "id": "8586030466734936",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076184440848"
+            },
+            {
+              "id": "70030076184438496"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 190,
+              "id": "70030076164139776",
+              "name": "Телевизионная",
+              "route_types": [
+                "bus",
+                "trolleybus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм святых апостолов Петра и Павла",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660590265",
+          "name": "Храм святых апостолов Петра и Павла",
+          "primary": "Храм святых апостолов Петра и Павла"
+        },
+        "point": {
+          "lat": 54.522692,
+          "lon": 36.259455
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444858085",
+          "building_name": "Храм Преподобного Сергия Радонежского",
+          "components": [
+            {
+              "number": "5а",
+              "street": "Горная улица",
+              "street_id": "8585725524051318",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249842"
+        },
+        "address_comment": "1 этаж",
+        "address_name": "Горная улица, 5а",
+        "building_name": "Храм Преподобного Сергия Радонежского",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мстихино, Горная улица, 5а",
+        "full_name": "Мстихино, Храм Преподобного Сергия Радонежского",
+        "id": "8585515070730582",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.214015 54.9738,36.125697 54.562904)"
+                ],
+                "points": [
+                  "POINT(36.125697228243133 54.562904195134891)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.125575 54.562959,36.125697 54.562904)"
+                ]
+              },
+              "id": "8586030466731245",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 700,
+              "id": "8585772768690353",
+              "name": "Поворот на д. Мстихино",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Сергия Радонежского",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660638018",
+          "name": "Храм Сергия Радонежского",
+          "primary": "Храм Сергия Радонежского"
+        },
+        "point": {
+          "lat": 54.562837,
+          "lon": 36.125842
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444859813",
+          "components": [
+            {
+              "number": "23",
+              "street": "Братьев Луканиных",
+              "street_id": "8585725524054142",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248039"
+        },
+        "address_comment": "1 этаж",
+        "address_name": "Братьев Луканиных, 23",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, Братьев Луканиных, 23",
+        "id": "70000001031437101",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.102378 54.877308,36.175255 54.502552)"
+                ],
+                "points": [
+                  "POINT(36.175254677353678 54.502551520591375)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.175381 54.502603,36.175255 54.502552)"
+                ]
+              },
+              "id": "70030076211614283",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076181115596"
+            },
+            {
+              "id": "70030076181113539"
+            },
+            {
+              "id": "70030076181114978"
+            },
+            {
+              "id": "70030076181112355"
+            },
+            {
+              "id": "70030076181114868"
+            },
+            {
+              "id": "70030076211616292"
+            },
+            {
+              "id": "70030076181113620"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 70,
+              "id": "8585772768690452",
+              "name": "Кошелев-Проект",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Неопалимая Купина",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001031437100",
+          "name": "Храм Неопалимая Купина",
+          "primary": "Храм Неопалимая Купина"
+        },
+        "point": {
+          "lat": 54.502546,
+          "lon": 36.175242
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444854557",
+          "building_name": "Церковь в честь Святого мученика Трифона",
+          "components": [
+            {
+              "number": "13",
+              "street": "Трифоновская улица",
+              "street_id": "8585725524050108",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248008"
+        },
+        "address_name": "Трифоновская улица, 13",
+        "building_name": "Церковь в честь Святого мученика Трифона",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, Трифоновская улица, 13",
+        "full_name": "Калуга, Церковь в честь Святого мученика Трифона",
+        "id": "8585515070653677",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.298886 54.701289,36.289429 54.564092)"
+                ],
+                "points": [
+                  "POINT(36.289429292323874 54.564091798707118)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.289279 54.564113,36.289429 54.564092)"
+                ]
+              },
+              "id": "8586030466731639",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 850,
+              "id": "8585772768690251",
+              "name": "Обувная фабрика",
+              "route_types": [
+                "bus",
+                "trolleybus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь святого мученика Трифона в г. Калуге",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660588269",
+          "name": "Храм в честь святого мученика Трифона в г. Калуге",
+          "primary": "Храм в честь святого мученика Трифона в г. Калуге"
+        },
+        "point": {
+          "lat": 54.564074,
+          "lon": 36.289541
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "15:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444835479",
+          "components": [
+            {
+              "number": "13/33",
+              "street": "улица Дарвина",
+              "street_id": "8585725524050071",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248000"
+        },
+        "address_comment": "1 этаж",
+        "address_name": "улица Дарвина, 13/33",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, улица Дарвина, 13/33",
+        "id": "8585515070735287",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.3263 53.512319,36.255415 54.509803)"
+                ],
+                "points": [
+                  "POINT(36.255414584090687 54.509803306450642)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.255421 54.509714,36.255415 54.509803)"
+                ]
+              },
+              "id": "8586030466730768",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076746571520"
+            },
+            {
+              "id": "70030077094098266"
+            },
+            {
+              "id": "70030076950660491"
+            },
+            {
+              "id": "8586043351630013"
+            },
+            {
+              "id": "70030077094097970"
+            },
+            {
+              "id": "70030076191444611"
+            },
+            {
+              "id": "70030076193862186"
+            },
+            {
+              "id": "70030077094095509"
+            },
+            {
+              "id": "70030077094094796"
+            },
+            {
+              "id": "70030076191518849"
+            },
+            {
+              "id": "70030077008027824"
+            },
+            {
+              "id": "70030077094093337"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 270,
+              "id": "8585772768690415",
+              "name": "Горуправа",
+              "route_types": [
+                "bus",
+                "trolleybus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм святителя Гурия, архиепископа Казанского",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660640716",
+          "name": "Храм святителя Гурия, архиепископа Казанского",
+          "primary": "Храм святителя Гурия, архиепископа Казанского"
+        },
+        "point": {
+          "lat": 54.509812,
+          "lon": 36.255414
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076160108707",
+          "building_name": "Храм в честь иконы Божией Матери Целительницы",
+          "components": [
+            {
+              "number": "11а",
+              "street": "улица Салтыкова-Щедрина",
+              "street_id": "8585725524050217",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248000"
+        },
+        "address_name": "улица Салтыкова-Щедрина, 11а",
+        "building_name": "Храм в честь иконы Божией Матери Целительницы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, улица Салтыкова-Щедрина, 11а",
+        "full_name": "Калуга, Храм в честь иконы Божией Матери Целительницы",
+        "id": "70000001040702848",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.707226 53.671367,36.263667 54.502255)"
+                ],
+                "points": [
+                  "POINT(36.263667047279782 54.502254669639214)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.263611 54.502171,36.263667 54.502255)"
+                ]
+              },
+              "id": "70030076197020684",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076197026777"
+            },
+            {
+              "id": "70030076197026846"
+            },
+            {
+              "id": "70030076197034815"
+            },
+            {
+              "id": "70030076197034220"
+            },
+            {
+              "id": "8586043351629878"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 430,
+              "id": "8585772768690289",
+              "name": "Швейная фабрика",
+              "route_types": [
+                "bus",
+                "trolleybus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь иконы Божией Матери Целительницы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001040702847",
+          "name": "Храм в честь иконы Божией Матери Целительницы",
+          "primary": "Храм в честь иконы Божией Матери Целительницы"
+        },
+        "point": {
+          "lat": 54.502281,
+          "lon": 36.26368
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444840547",
+          "building_name": "Храм Архангела Михаила",
+          "components": [
+            {
+              "number": "1",
+              "street": "Дальний переулок",
+              "street_id": "8585725524050799",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248012"
+        },
+        "address_name": "Дальний переулок, 1",
+        "building_name": "Храм Архангела Михаила",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, Дальний переулок, 1",
+        "full_name": "Калуга, Храм Архангела Михаила",
+        "id": "8585515070712990",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.28114 54.810116,36.258164 54.596986)"
+                ],
+                "points": [
+                  "POINT(36.258164147512318 54.596985769523535)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.258019 54.597017,36.258164 54.596986)"
+                ]
+              },
+              "id": "8586030466733913",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076980330489"
+            },
+            {
+              "id": "70030076197753458"
+            },
+            {
+              "id": "70030077114831729"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 260,
+              "id": "8585772768690304",
+              "name": "Универмаг",
+              "route_types": [
+                "bus",
+                "trolleybus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Архангела Михаила",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660628030",
+          "name": "Храм Архангела Михаила",
+          "primary": "Храм Архангела Михаила"
+        },
+        "point": {
+          "lat": 54.59683,
+          "lon": 36.258262
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444842910",
+          "building_name": "Храм Георгия Победоносца и Дмитрия Солонского",
+          "components": [
+            {
+              "number": "3",
+              "street": "улица Святослава Фёдорова",
+              "street_id": "8585725524051177",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248007"
+        },
+        "address_name": "улица Святослава Фёдорова, 3",
+        "building_name": "Храм Святых великомучеников Георгия Победоносца и Дмитрия Солонского",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, улица Святослава Фёдорова, 3",
+        "full_name": "Калуга, Храм Святых великомучеников Георгия Победоносца и Дмитрия Солонского",
+        "id": "8585515070718426",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.203365 54.765973,36.176156 54.534289)"
+                ],
+                "points": [
+                  "POINT(36.17615604690976 54.534288684670749)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.176013 54.534323,36.176156 54.534289)"
+                ]
+              },
+              "id": "70030076164862676",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076164901299"
+            },
+            {
+              "id": "70030076164902059"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 260,
+              "id": "8585772768690347",
+              "name": "Областная больница",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм святых великомучеников Георгия Победоносца и Дмитрия Солонского",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660630924",
+          "name": "Храм святых великомучеников Георгия Победоносца и Дмитрия Солонского",
+          "primary": "Храм святых великомучеников Георгия Победоносца и Дмитрия Солонского"
+        },
+        "point": {
+          "lat": 54.534266,
+          "lon": 36.17624
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8585622444845316",
+          "building_name": "Храм Иоанна Воина",
+          "components": [
+            {
+              "number": "28",
+              "street": "улица Гурьянова",
+              "street_id": "8585725524050302",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "248029"
+        },
+        "address_name": "улица Гурьянова, 28",
+        "building_name": "Храм Святого мученика Иоанна Воина",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Калуга, улица Гурьянова, 28",
+        "full_name": "Калуга, Храм Святого мученика Иоанна Воина",
+        "id": "8585515070655669",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.225259 54.569328,36.225259 54.568991)"
+                ],
+                "points": [
+                  "POINT(36.2252593976442 54.568990570179004)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.225105 54.568991,36.225259 54.568991)"
+                ]
+              },
+              "id": "8586030466730353",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076165313523"
+            },
+            {
+              "id": "70030077117784923"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 130,
+              "id": "8585772768690286",
+              "name": "Силикатный",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм святого мученика Иоанна Воина",
+        "org": {
+          "branch_count": 1,
+          "id": "8585523660590261",
+          "name": "Храм святого мученика Иоанна Воина",
+          "primary": "Храм святого мученика Иоанна Воина"
+        },
+        "point": {
+          "lat": 54.568989,
+          "lon": 36.225538
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 60
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076298574762",
+          "components": [
+            {
+              "comment": "Михайлов",
+              "type": "location"
+            }
+          ],
+          "postcode": "391712"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167691",
+            "name": "Михайловский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "mihajlov",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076144331970",
+            "name": "Михайлов",
+            "type": "city"
+          }
+        ],
+        "building_name": "Собор Покрова Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Михайлов, Собор Покрова Пресвятой Богородицы",
+        "id": "70000001104564658",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076446347503",
+              "name": "Собор Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Собор Покрова Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104564657",
+          "name": "Собор Покрова Пресвятой Богородицы",
+          "primary": "Собор Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.237983,
+          "lon": 39.060587
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076552592866",
+          "components": [
+            {
+              "comment": "с. Половнево",
+              "type": "location"
+            }
+          ],
+          "postcode": "391731"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167691",
+            "name": "Михайловский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076127903498",
+            "name": "с. Половнево",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Сергия Радонежского",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Половнево, Церковь Сергия Радонежского",
+        "id": "70000001104564702",
+        "name": "Церковь Сергия Радонежского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104564701",
+          "name": "Церковь Сергия Радонежского",
+          "primary": "Церковь Сергия Радонежского"
+        },
+        "point": {
+          "lat": 53.997809,
+          "lon": 39.066187
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076434815457",
+          "components": [
+            {
+              "comment": "с. Маково",
+              "type": "location"
+            }
+          ],
+          "postcode": "391726"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167691",
+            "name": "Михайловский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076127904955",
+            "name": "с. Маково",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Рождества Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Маково, Церковь Рождества Пресвятой Богородицы",
+        "id": "70000001104565933",
+        "name": "Церковь Рождества Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104565932",
+          "name": "Церковь Рождества Пресвятой Богородицы",
+          "primary": "Церковь Рождества Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.181842,
+          "lon": 38.898385
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076567477857",
+          "components": [
+            {
+              "comment": "Михайловский район",
+              "type": "location"
+            }
+          ]
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447174",
+            "name": "Рязанская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167691",
+            "name": "Михайловский район",
+            "type": "district_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Сооружение",
+        "id": "70000001105538769",
+        "name": "Церковь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001105538768",
+          "name": "Церковь Успения Пресвятой Богородицы",
+          "primary": "Церковь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.173509,
+          "lon": 39.307864
+        },
+        "purpose_name": "Сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 14
+  }
+}

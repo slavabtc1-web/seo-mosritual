@@ -1,0 +1,1290 @@
+{
+  "alabushevskoe-kladbishhe-5": {
+    "station": "Пятницкое шоссе",
+    "mode": "drive",
+    "minutes": 56,
+    "km": 28.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "alekseevskoe-kladbishhe": {
+    "station": "ВДНХ",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "altufevskoe-kladbishhe": {
+    "station": "Алтуфьево",
+    "mode": "drive",
+    "minutes": 3,
+    "km": 1.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "ankudinovo-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 47,
+    "km": 23.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "achkasovskoe-kladbishhe": {
+    "station": "Котельники",
+    "mode": "drive",
+    "minutes": 182,
+    "km": 91.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "babushkinskoe-kladbishhe": {
+    "station": "Бабушкинская",
+    "mode": "drive",
+    "minutes": 7,
+    "km": 3.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "baryshi-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 13,
+    "km": 6.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "belousovo-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 89,
+    "km": 44.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "bogorodskoe-kladbische": {
+    "station": "Преображенская площадь",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 1.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "bogoslovskoe-novoe-kladbishhe": {
+    "station": "Новокосино",
+    "mode": "drive",
+    "minutes": 117,
+    "km": 58.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "bolshoe-pokrovskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 35,
+    "km": 17.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "borisovskoe-kladbische": {
+    "station": "Борисово",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "bulatnikovskoe-kladbishhe": {
+    "station": "Домодедовская",
+    "mode": "drive",
+    "minutes": 15,
+    "km": 7.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "businovskoe-kladbishhe": {
+    "station": "Речной вокзал",
+    "mode": "drive",
+    "minutes": 10,
+    "km": 5.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "butovskoe-kladbishhe": {
+    "station": "Улица Скобелевская",
+    "mode": "drive",
+    "minutes": 6,
+    "km": 2.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "vagankovskoe-kladbishhe": {
+    "station": "Улица 1905 года",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "varvarinskoe-kladbishhe": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 68,
+    "km": 33.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "vasyunino-kladbishhe": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 136,
+    "km": 68.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "vatutinskoe-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 33,
+    "km": 16.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "vvedenskoe-kladbishhe": {
+    "station": "Электрозаводская",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 1.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "verbilki-kladbishhe": {
+    "station": "Октябрьская",
+    "mode": "drive",
+    "minutes": 230,
+    "km": 115.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "veshnyakovskoe-kladbishhe": {
+    "station": "Рязанский проспект",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 1.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "vinogradovo-kladbishhe": {
+    "station": "Алтуфьево",
+    "mode": "drive",
+    "minutes": 14,
+    "km": 6.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "vladykinskoe-kladbishhe": {
+    "station": "Владыкино",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "voronovo-kladbishhe": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 104,
+    "km": 51.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "vostryakovskoe-severnoe-kladbishhe": {
+    "station": "Юго-Западная",
+    "mode": "drive",
+    "minutes": 6,
+    "km": 3.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "vostryakovskoe-centralnoe": {
+    "station": "Тропарёво",
+    "mode": "drive",
+    "minutes": 6,
+    "km": 3.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "vostryakovskoe-yuzhnoe-iudejskoe-kladbishhe": {
+    "station": "Тропарёво",
+    "mode": "drive",
+    "minutes": 5,
+    "km": 2.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "golovinskoe-kladbishhe": {
+    "station": "Водный стадион",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 1.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "golyanovskoe-kladbishhe": {
+    "station": "Щёлковская",
+    "mode": "drive",
+    "minutes": 6,
+    "km": 3.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "gorkinskoe-kladbishhe": {
+    "station": "Домодедовская",
+    "mode": "drive",
+    "minutes": 27,
+    "km": 13.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "danilovskoe-musulmanskoe-kladbishhe": {
+    "station": "Тульская",
+    "mode": "drive",
+    "minutes": 3,
+    "km": 1.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "danilovskoe-centralnoe-kladbishhe": {
+    "station": "Тульская",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 1.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "devyatskoe-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 22,
+    "km": 11.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "domodedovskoe-kladbishhe": {
+    "station": "Зябликово",
+    "mode": "drive",
+    "minutes": 51,
+    "km": 25.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "donskoe-kladbishhe": {
+    "station": "Шаболовская",
+    "mode": "drive",
+    "minutes": 3,
+    "km": 1.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "drozhzhinskoe-kladbishhe": {
+    "station": "Улица Скобелевская",
+    "mode": "drive",
+    "minutes": 9,
+    "km": 4.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "dyatlovskoe-kladbishhe": {
+    "station": "Новокосино",
+    "mode": "drive",
+    "minutes": 34,
+    "km": 17.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "eremino-kladbishhe": {
+    "station": "Алтуфьево",
+    "mode": "drive",
+    "minutes": 31,
+    "km": 15.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "zhokhovskoe-kladbishhe": {
+    "station": "Лесопарковая",
+    "mode": "drive",
+    "minutes": 92,
+    "km": 46.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "zakharinskoe-kladbishhe": {
+    "station": "Улица Скобелевская",
+    "mode": "drive",
+    "minutes": 16,
+    "km": 8.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "zelenogradskoe-severnoe-kladbishhe": {
+    "station": "Пятницкое шоссе",
+    "mode": "drive",
+    "minutes": 35,
+    "km": 17.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "zelenogradskoe-centralnoe-kladbishhe": {
+    "station": "Митино",
+    "mode": "drive",
+    "minutes": 43,
+    "km": 21.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "znamenskoe-kladbishhe": {
+    "station": "Крылатское",
+    "mode": "drive",
+    "minutes": 42,
+    "km": 21.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "ivanovskoe-kladbische": {
+    "station": "Новогиреево",
+    "mode": "drive",
+    "minutes": 6,
+    "km": 3.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "izmajjlovskoe-kladbishhe": {
+    "station": "Измайловская",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 2.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kalitnikovskoe-kladbishhe": {
+    "station": "Волгоградский проспект",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 1.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kapotnenskoe-kladbishhe": {
+    "station": "Марьино",
+    "mode": "drive",
+    "minutes": 8,
+    "km": 4.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kachalovskoe-kladbishhe": {
+    "station": "Бульвар Дмитрия Донского",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-bogoyavlenie": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 117,
+    "km": 58.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-bolshoe-svinore": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 48,
+    "km": 23.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-gubcevo": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 42,
+    "km": 21.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-zosimova-pustyn": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 103,
+    "km": 51.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-isakovo": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 82,
+    "km": 40.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-ostafevo": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 13,
+    "km": 6.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-popovka": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 43,
+    "km": 21.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-rozhdestvenno": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 140,
+    "km": 70.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-romancevo": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 73,
+    "km": 36.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-rudnevo": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 93,
+    "km": 46.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-svitino": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 110,
+    "km": 55.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-yudanovka": {
+    "station": "Лесопарковая",
+    "mode": "drive",
+    "minutes": 95,
+    "km": 47.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-gorodskogo-poseleniya-bolshie-vyazemy": {
+    "station": "Славянский бульвар",
+    "mode": "drive",
+    "minutes": 80,
+    "km": 39.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kladbishhe-d-spas-kuplya": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 130,
+    "km": 64.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "klokovo-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 39,
+    "km": 19.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kobyakovskoe-kladbishhe": {
+    "station": "Славянский бульвар",
+    "mode": "drive",
+    "minutes": 84,
+    "km": 42.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kozinskoe-kladbishhe": {
+    "station": "Митино",
+    "mode": "drive",
+    "minutes": 32,
+    "km": 15.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "konstantinovskoe-kladbishhe": {
+    "station": "Котельники",
+    "mode": "drive",
+    "minutes": 152,
+    "km": 76.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kotlyakovskoe-kladbishhe": {
+    "station": "Южная",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 2.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "krasnogorskoe-kladbishhe": {
+    "station": "Пятницкое шоссе",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 2.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kuvekinskoe-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 18,
+    "km": 9.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kuznecovskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 90,
+    "km": 44.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kuzminskoe-kladbishhe": {
+    "station": "Рязанский проспект",
+    "mode": "drive",
+    "minutes": 3,
+    "km": 1.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kuzminskoe-musulmanskoe-kladbishhe": {
+    "station": "Выхино",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 2.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "kuncevskoe-kladbishhe": {
+    "station": "Кунцевская",
+    "mode": "drive",
+    "minutes": 7,
+    "km": 3.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "lajjkovskoe-kladbishhe": {
+    "station": "Молодёжная",
+    "mode": "drive",
+    "minutes": 33,
+    "km": 16.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "lemeshovskoe-kladbishhe": {
+    "station": "Улица Старокачаловская",
+    "mode": "drive",
+    "minutes": 43,
+    "km": 21.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "leonovskoe-kladbische": {
+    "station": "Ростокино",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "letovskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 17,
+    "km": 8.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "lianozovskoe-kladbishhe": {
+    "station": "Алтуфьево",
+    "mode": "drive",
+    "minutes": 6,
+    "km": 2.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "lobanovskoe-kladbishhe": {
+    "station": "Домодедовская",
+    "mode": "drive",
+    "minutes": 96,
+    "km": 48.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "lukoshkinskoe-kladbishhe": {
+    "station": "Лесопарковая",
+    "mode": "drive",
+    "minutes": 87,
+    "km": 43.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "lvovskoe-kladbishhe": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 113,
+    "km": 56.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "lyublinskoe-kladbishhe": {
+    "station": "Люблино",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 1.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "mavrino-kladbishhe": {
+    "station": "Лесопарковая",
+    "mode": "drive",
+    "minutes": 94,
+    "km": 47.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "malakhovskoe-municipalnoe-kladbishhe": {
+    "station": "Котельники",
+    "mode": "drive",
+    "minutes": 25,
+    "km": 12.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "mamonovskoe-gorodskoe-kladbishhe": {
+    "station": "Зябликово",
+    "mode": "drive",
+    "minutes": 13,
+    "km": 6.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "marino-znamenskoe-kladbishhe": {
+    "station": "Пятницкое шоссе",
+    "mode": "drive",
+    "minutes": 14,
+    "km": 7.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "mashkinskoe-kladbishhe": {
+    "station": "Планерная",
+    "mode": "drive",
+    "minutes": 17,
+    "km": 8.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "medvedkovskoe-kladbishhe": {
+    "station": "Свиблово",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 1.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "memorialnoe-municipalnoe-kladbishhe": {
+    "station": "Первомайская",
+    "mode": "drive",
+    "minutes": 59,
+    "km": 29.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "mitinskoe-kladbishhe": {
+    "station": "Пятницкое шоссе",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 2.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "miusskoe-kladbishhe": {
+    "station": "Савёловская",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 0.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "nakhabinskoe-kladbishhe": {
+    "station": "Пятницкое шоссе",
+    "mode": "drive",
+    "minutes": 25,
+    "km": 12.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "nevzorovskoe-kladbishhe": {
+    "station": "Свиблово",
+    "mode": "drive",
+    "minutes": 59,
+    "km": 29.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "nekrasovskoe-kladbishhe": {
+    "station": "Алтуфьево",
+    "mode": "drive",
+    "minutes": 58,
+    "km": 28.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "nekropol-donskogo-monastyrya-kladbishhe": {
+    "station": "Шаболовская",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 0.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "nekropol-spaso-andronikova-monastyrya-kladbishhe": {
+    "station": "Римская",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 0.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "nikolo-arkhangelskoe-kladbishhe": {
+    "station": "Новокосино",
+    "mode": "drive",
+    "minutes": 5,
+    "km": 2.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "nikolo-khovanskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 5,
+    "km": 2.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "nikolskoe-zelenogradskoe-kladbishhe": {
+    "station": "Митино",
+    "mode": "drive",
+    "minutes": 47,
+    "km": 23.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "nikolskoe-kladbishhe": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 84,
+    "km": 41.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "novo-lyubereckoe-kladbishhe": {
+    "station": "Котельники",
+    "mode": "drive",
+    "minutes": 13,
+    "km": 6.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "novogromovo-kladbishhe": {
+    "station": "Лесопарковая",
+    "mode": "drive",
+    "minutes": 106,
+    "km": 52.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "novodeviche-kladbishhe": {
+    "station": "Спортивная",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "novoe-solnechnogorskoe-kladbishhe": {
+    "station": "Речной вокзал",
+    "mode": "drive",
+    "minutes": 124,
+    "km": 62.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "novoe-spasskoe-kladbishhe": {
+    "station": "Пятницкое шоссе",
+    "mode": "drive",
+    "minutes": 52,
+    "km": 25.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "oktyabrskoe-municipalnoe-kladbishhe": {
+    "station": "Котельники",
+    "mode": "drive",
+    "minutes": 24,
+    "km": 11.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "orekhovskoe-kladbishhe": {
+    "station": "Орехово",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 0.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "orlovskoe-municipalnoe-kladbishhe": {
+    "station": "Зябликово",
+    "mode": "drive",
+    "minutes": 27,
+    "km": 13.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "ostankinskoe-kladbishhe": {
+    "station": "Бутырская",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 1.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "ostroveckoe-kladbishhe": {
+    "station": "Котельники",
+    "mode": "drive",
+    "minutes": 33,
+    "km": 16.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "perepechinskoe-kladbishhe": {
+    "station": "Планерная",
+    "mode": "drive",
+    "minutes": 42,
+    "km": 21.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "perlovskoe-kladbishhe": {
+    "station": "Медведково",
+    "mode": "drive",
+    "minutes": 6,
+    "km": 3.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "perovskoe-kladbishhe": {
+    "station": "Новокосино",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 2.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "peselencheskoe-kladbishhe-derevni-grebnevo": {
+    "station": "Щёлковская",
+    "mode": "drive",
+    "minutes": 60,
+    "km": 30.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "pese-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 42,
+    "km": 21.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "petelinskoe-kladbishhe": {
+    "station": "Славянский бульвар",
+    "mode": "drive",
+    "minutes": 104,
+    "km": 52.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "pogost-mikhaila-arkhangela-kladbishhe": {
+    "station": "Жулебино",
+    "mode": "drive",
+    "minutes": 98,
+    "km": 49.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "pokrovskoe-kladbische-250": {
+    "station": "Улица Академика Янгеля",
+    "mode": "drive",
+    "minutes": 6,
+    "km": 2.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "preobrazhenskoe-kladbishhe": {
+    "station": "Преображенская площадь",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "prokshinskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 12,
+    "km": 6.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "purshevskoe-kladbishhe": {
+    "station": "Новокосино",
+    "mode": "drive",
+    "minutes": 27,
+    "km": 13.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "puchkovskoe-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 43,
+    "km": 21.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "pykhtinskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 20,
+    "km": 10.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "pyatnickoe-kladbishhe": {
+    "station": "Рижская",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 0.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "raevo-kladbishhe": {
+    "station": "Тёплый Стан",
+    "mode": "drive",
+    "minutes": 61,
+    "km": 30.4,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "raevskoe-kladbishhe": {
+    "station": "Бабушкинская",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "rakitki-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 20,
+    "km": 9.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "rogozhskoe-kladbishhe": {
+    "station": "Римская",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 1.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "rozhdestvenskoe-kladbishhe": {
+    "station": "Пятницкое шоссе",
+    "mode": "drive",
+    "minutes": 3,
+    "km": 1.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "romashkovskoe-kladbishhe": {
+    "station": "Молодёжная",
+    "mode": "drive",
+    "minutes": 11,
+    "km": 5.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "rublevskoe-kladbishhe": {
+    "station": "Крылатское",
+    "mode": "drive",
+    "minutes": 11,
+    "km": 5.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "salarevskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 0.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "salkovo-kladbishhe": {
+    "station": "Лесопарковая",
+    "mode": "drive",
+    "minutes": 78,
+    "km": 39.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "satino-russkoe-kladbishhe": {
+    "station": "Лесопарковая",
+    "mode": "drive",
+    "minutes": 69,
+    "km": 34.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "sverdlovskoe-kladbishhe": {
+    "station": "Щёлковская",
+    "mode": "drive",
+    "minutes": 64,
+    "km": 32.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "serednevskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 28,
+    "km": 14.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "sosenskoe-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 12,
+    "km": 5.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "spasskoe-municipalnoe-kladbishhe": {
+    "station": "Аннино",
+    "mode": "drive",
+    "minutes": 14,
+    "km": 6.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "stanislavskoe-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 25,
+    "km": 12.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "staro-markovskoe-kladbishhe": {
+    "station": "Алтуфьево",
+    "mode": "drive",
+    "minutes": 9,
+    "km": 4.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "staro-pokrovskoe-kladbishhe": {
+    "station": "Пражская",
+    "mode": "drive",
+    "minutes": 3,
+    "km": 1.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "staroe-lajkovskoe-kladbishhe": {
+    "station": "Молодёжная",
+    "mode": "drive",
+    "minutes": 36,
+    "km": 18.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "stolichnoe-kladbishhe-domashnikh-zhivotnykh": {
+    "station": "Планерная",
+    "mode": "drive",
+    "minutes": 17,
+    "km": 8.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "tovarishhevo-1-kladbishhe": {
+    "station": "Лесопарковая",
+    "mode": "drive",
+    "minutes": 82,
+    "km": 40.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "troekurovskoe-kladbishhe": {
+    "station": "Кунцевская",
+    "mode": "drive",
+    "minutes": 10,
+    "km": 5.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "troice-lykovskoe-kladbishhe": {
+    "station": "Строгино",
+    "mode": "drive",
+    "minutes": 4,
+    "km": 1.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "troickoe-kladbische-331": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 42,
+    "km": 21.1,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "feninskoe-kladbishhe": {
+    "station": "Новокосино",
+    "mode": "drive",
+    "minutes": 14,
+    "km": 7.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "filimonkovskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 21,
+    "km": 10.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "khatminkinskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 40,
+    "km": 19.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "khimkinskoe-kladbishhe": {
+    "station": "Планерная",
+    "mode": "drive",
+    "minutes": 18,
+    "km": 9.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "khovanskoe-kladbishhe-zapadnoe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 5,
+    "km": 2.5,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "khovanskoe-severnoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 5,
+    "km": 2.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "khovanskoe-kladbishhe": {
+    "station": "Саларьево",
+    "mode": "drive",
+    "minutes": 6,
+    "km": 2.9,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "cherkizovskoe-kladbishhe": {
+    "station": "Черкизовская",
+    "mode": "drive",
+    "minutes": 2,
+    "km": 1.0,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "chernevskoe-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.7,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "shhapovoskoe-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 39,
+    "km": 19.6,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "yudinskoe-kladbishhe": {
+    "station": "Молодёжная",
+    "mode": "drive",
+    "minutes": 43,
+    "km": 21.3,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "yakovlevskoe-kladbishhe": {
+    "station": "Бунинская аллея",
+    "mode": "drive",
+    "minutes": 26,
+    "km": 12.8,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  },
+  "yasenevskoe-kladbishhe": {
+    "station": "Новоясеневская",
+    "mode": "drive",
+    "minutes": 1,
+    "km": 0.2,
+    "source": "fallback-haversine-estimate",
+    "last_verified_at": "2026-03-03"
+  }
+}

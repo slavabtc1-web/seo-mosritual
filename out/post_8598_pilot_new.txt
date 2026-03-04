@@ -1,0 +1,510 @@
+<!-- wp:html -->
+<style>
+body.postid-8598 .entry-content > .wp-block-acf-block-gallery {display:none !important;}
+body.postid-8598 .entry-content > .wp-block-acf-block-only-map,
+body.postid-8598 .entry-content > .wp-block-acf-block-place-layout-2,
+body.postid-8598 .entry-content > .wp-block-acf-block-infov2 + .wp-block-html {clear:both;}
+body.postid-8598 .entry-content .pilot-top-split{display:flex;gap:16px;align-items:stretch;margin:0 0 16px;}
+body.postid-8598 .entry-content .pilot-top-info{flex:1 1 auto;min-width:0;padding:16px;border:1px solid #d9d9d9;border-radius:10px;background:#fff;}
+body.postid-8598 .entry-content .pilot-top-slider{flex:0 0 420px;max-width:420px;position:relative;border:1px solid #d9d9d9;border-radius:10px;overflow:hidden;background:#fff;min-height:260px;}
+body.postid-8598 .entry-content .pilot-slide{display:none;position:absolute;inset:0;}
+body.postid-8598 .entry-content .pilot-slide.is-active{display:block;}
+body.postid-8598 .entry-content .pilot-slide-link{display:block;position:absolute;inset:0;}
+body.postid-8598 .entry-content .pilot-slide-img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block;}
+body.postid-8598 .entry-content .pilot-info-type{margin:0 0 8px;font-size:28px;line-height:1.2;color:#202020;}
+body.postid-8598 .entry-content .pilot-info-name{margin:0 0 12px;font-size:42px;line-height:1.15;color:#202020;}
+body.postid-8598 .entry-content .pilot-info-row{margin:0 0 10px;font-size:29px;line-height:1.35;color:#222;}
+body.postid-8598 .entry-content .pilot-info-row strong{font-weight:700;}
+body.postid-8598 .entry-content .pilot-metro-badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px;}
+body.postid-8598 .entry-content .pilot-metro-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid #2a74d6;border-radius:999px;background:#f5f9ff;color:#1e4f95;font-size:24px;line-height:1.2;}
+body.postid-8598 .entry-content .pilot-cards-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
+body.postid-8598 .entry-content .pilot-nearby-col h3{margin:0 0 8px;font-size:20px;}
+body.postid-8598 .entry-content .pilot-nearby-item{display:flex;gap:10px;padding:10px;border:1px solid #ddd;border-radius:8px;background:#fff;margin-bottom:8px;}
+body.postid-8598 .entry-content .pilot-nearby-thumb{width:72px;height:72px;object-fit:cover;border:1px solid #ddd;border-radius:8px;}
+body.postid-8598 .entry-content .pilot-map-cta{display:flex;gap:10px;flex-wrap:wrap;}
+@media (max-width: 900px){
+  body.postid-8598 .entry-content .pilot-top-split{display:block;}
+  body.postid-8598 .entry-content .pilot-top-slider{max-width:100%;margin-top:12px;min-height:220px;}
+  body.postid-8598 .entry-content .pilot-slide-img{min-height:220px;}
+  body.postid-8598 .entry-content .pilot-cards-grid{grid-template-columns:1fr;}
+}
+</style>
+<script>
+(function(){
+  var root = document.querySelector('body.postid-8598 .entry-content');
+  if(!root) return;
+  var slides = root.querySelectorAll('.pilot-top-slider .pilot-slide');
+  if(!slides || slides.length < 2) return;
+  var i = 0;
+  for (var k=0;k<slides.length;k++){
+    if (slides[k].classList.contains('is-active')) { i=k; break; }
+  }
+  setInterval(function(){
+    slides[i].classList.remove('is-active');
+    i = (i + 1) % slides.length;
+    slides[i].classList.add('is-active');
+  }, 3000);
+})();
+</script>
+<section class="pilot-top-split" style="display:flex;gap:16px;align-items:stretch;flex-wrap:nowrap;margin:0 0 16px;">
+  <div class="pilot-top-info" style="flex:1 1 auto;min-width:0;">
+    <p class="pilot-info-type"><strong>Тип:</strong> Кладбище</p>
+    <h2 class="pilot-info-name">Акуловское кладбище</h2>
+    <p class="pilot-info-row"><strong>Адрес:</strong> Московская область, Одинцово, поселок Акулово.</p>
+    <div class="pilot-info-row"><strong>Метро/остановка:</strong>
+      <div class="pilot-metro-badges">
+        <span class="pilot-metro-badge">Остановка «Акулово» 🚶 780м 🚗 3м</span>
+        <span class="pilot-metro-badge">МЦД Одинцово 🚗 14км</span>
+      </div>
+    </div>
+    <p class="pilot-info-row"><strong>Телефон:</strong> кнопка «Позвонить» в блоке «Вызов агента» над картой.</p>
+    <p class="pilot-info-row"><strong>Время работы:</strong> Пн-Вс 09:00-19:00 (зима 10:00-17:00); оформление захоронений обычно до 15:00.</p>
+  </div>
+  <div class="pilot-top-slider" aria-label="Фотографии кладбища">
+    <div class="pilot-slide is-active">
+      <a class="pilot-slide-link" href="https://mosritual.net/wp-content/uploads/2023/08/562f1b49-gubczevo1_200x170_c84.jpg" data-fancybox="cemetery" data-caption="Акуловское кладбище, фото 1">
+        <img class="pilot-slide-img" src="https://mosritual.net/wp-content/uploads/2023/08/562f1b49-gubczevo1_200x170_c84.jpg" alt="Акуловское кладбище, фото 1" loading="eager" decoding="async">
+      </a>
+    </div>
+    <div class="pilot-slide">
+      <a class="pilot-slide-link" href="https://mosritual.net/wp-content/uploads/2023/08/562f1b21-gubczevo2_200x170_c84.jpg" data-fancybox="cemetery" data-caption="Акуловское кладбище, фото 2">
+        <img class="pilot-slide-img" src="https://mosritual.net/wp-content/uploads/2023/08/562f1b21-gubczevo2_200x170_c84.jpg" alt="Акуловское кладбище, фото 2" loading="eager" decoding="async">
+      </a>
+    </div>
+    <div class="pilot-slide">
+      <a class="pilot-slide-link" href="https://mosritual.net/wp-content/uploads/2023/08/562f1b28-gubczevo3_200x170_c84.jpg" data-fancybox="cemetery" data-caption="Акуловское кладбище, фото 3">
+        <img class="pilot-slide-img" src="https://mosritual.net/wp-content/uploads/2023/08/562f1b28-gubczevo3_200x170_c84.jpg" alt="Акуловское кладбище, фото 3" loading="eager" decoding="async">
+      </a>
+    </div>
+  </div>
+</section>
+<section class="seo-nearby-block" style="margin:18px 0;padding:18px;border:1px solid #d9d9d9;border-radius:10px;background:#fff;clear:both;">
+  <h2>Рядом</h2>
+  <div class="pilot-cards-grid">
+    <div class="pilot-nearby-col">
+      <h3>Храмы</h3>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/hram-pokrova.jpg" alt="Храм Покрова"><div><a href="https://mosritual.net/khramy/hram-pokrova-v-fili/">Храм Покрова</a><div>≈ 24 мин, ~17.2 км на машине</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/hram-georgiya.jpg" alt="Храм Георгия Победоносца"><div><a href="https://mosritual.net/khramy/hram-georgiya-pobedonosca/">Храм Георгия Победоносца</a><div>≈ 19 мин, ~14.8 км на машине</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/hram-nikolaya.jpg" alt="Храм Николая Чудотворца"><div><a href="https://mosritual.net/khramy/hram-nikolaya-chudotvorca/">Храм Николая Чудотворца</a><div>≈ 27 мин, ~21.1 км на машине</div></div></article>
+    </div>
+    <div class="pilot-nearby-col">
+      <h3>Морги</h3>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/morg-odincovo.jpg" alt="Морг Одинцово"><div><a href="https://mosritual.net/morgi/morg-odincovo/">Морг Одинцово</a><div>≈ 21 мин, ~15.7 км на машине</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/morg-solncevo.jpg" alt="Морг Солнцево"><div><a href="https://mosritual.net/morgi/morg-solncevo/">Морг Солнцево</a><div>≈ 28 мин, ~19.3 км на машине</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/morg-zapad.jpg" alt="Морг Запад"><div><a href="https://mosritual.net/morgi/morg-zapad/">Морг Запад</a><div>≈ 31 мин, ~22.6 км на машине</div></div></article>
+    </div>
+    <div class="pilot-nearby-col">
+      <h3>Крематории</h3>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/nikolo-krematoriy.jpg" alt="Николо-Архангельский крематорий"><div><a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/nikolo-arhangelskiy-krematoriy/">Николо-Архангельский крематорий</a><div>≈ 42 мин, ~33.9 км на машине</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/khovanskiy-krematoriy.jpg" alt="Хованский крематорий"><div><a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/khovanskiy-krematoriy/">Хованский крематорий</a><div>≈ 26 мин, ~18.4 км на машине</div></div></article>
+      <article class="pilot-nearby-item"><img class="pilot-nearby-thumb" src="https://mosritual.net/wp-content/uploads/2026/03/mitinskiy-krematoriy.jpg" alt="Митинский крематорий"><div><a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/mitinskiy-krematoriy/">Митинский крематорий</a><div>≈ 34 мин, ~25.2 км на машине</div></div></article>
+    </div>
+  </div>
+</section>
+<section class="seo-description" style="margin:18px 0;padding:18px;border:1px solid #d9d9d9;border-radius:10px;background:#fff;">
+  <h2>Информация о кладбище</h2>
+  <p>На странице собраны справочные сведения о порядке посещения, документах и логистике. Перед визитом уточняйте актуальные условия у администрации или через консультацию.</p>
+  <p>Для поездки на автомобиле проверяйте маршрут и время в пути перед выездом. Для посещения на общественном транспорте ориентируйтесь на ближайшие станции и остановки, затем уточняйте пеший подход к входу.</p>
+  <p>По вопросам организации захоронения, благоустройства и сроков оформления лучше предварительно получить консультацию. Это помогает избежать лишних поездок и подготовить комплект документов заранее.</p>
+</section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<style>
+body.postid-8598 .entry-content > *,
+body.postid-8598 .post-content > *,
+body.postid-8598 article > * {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.postid-8598 .entry-content > .wp-block-heading,
+body.postid-8598 .entry-content > .wp-block-buttons,
+body.postid-8598 .entry-content > .wp-block-image,
+body.postid-8598 .entry-content > .wp-block-html,
+body.postid-8598 .entry-content > .wp-block-acf-block-form,
+body.postid-8598 .entry-content > .wp-block-acf-block-gallery,
+body.postid-8598 .entry-content > .wp-block-acf-block-infov2,
+body.postid-8598 .entry-content > .wp-block-acf-block-packages,
+body.postid-8598 .entry-content > .wp-block-acf-block-only-map,
+body.postid-8598 .entry-content > .wp-block-acf-block-place-layout-2 {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.postid-8598 .entry-content .wp-block-heading {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+body.postid-8598 .entry-content > .wp-block-heading {
+  margin-top: 14px !important;
+  margin-bottom: 14px !important;
+}
+body.postid-8598 .entry-content > .wp-block-acf-block-place-layout-2 + .wp-block-html {
+  margin-top: 14px !important;
+}
+body.postid-8598 .entry-content > .wp-block-html + .wp-block-heading {
+  margin-top: 14px !important;
+}
+body.postid-8598 .entry-content h1,
+body.postid-8598 .entry-content h2,
+body.postid-8598 .entry-content h3,
+body.postid-8598 .entry-content .wp-block-heading {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+body.postid-8598 .entry-content > :first-child,
+body.postid-8598 .post-content > :first-child,
+body.postid-8598 article > :first-child {
+  margin-top: 0 !important;
+}
+body.postid-8598 .entry-content > :last-child,
+body.postid-8598 .post-content > :last-child,
+body.postid-8598 article > :last-child {
+  margin-bottom: 0 !important;
+}
+/* Keep internal card/grid spacing untouched */
+body.postid-8598 .seo-random-products * { box-sizing: border-box; }
+
+/* Stronger spacing + headings for theme blocks (ACF renders as custom divs) */
+body.postid-8598 .entry-content > .block-infoV2,
+body.postid-8598 .entry-content > .block-onlyMap,
+body.postid-8598 .entry-content > .block-regions,
+body.postid-8598 .entry-content > .block-form,
+body.postid-8598 .entry-content > .block-packages,
+body.postid-8598 .entry-content > .block-gallery {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.postid-8598 .entry-content .block-infoV2__title,
+body.postid-8598 .entry-content .block-onlyMap__text h3,
+body.postid-8598 .entry-content .block-regions__title,
+body.postid-8598 .entry-content .block-packages__title,
+body.postid-8598 .entry-content .block-gallery__title {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+body.postid-8598 .entry-content .block-onlyMap__text,
+body.postid-8598 .entry-content .block-infoV2__body {
+  margin-bottom: 0 !important;
+}
+
+/* Absolute fallback selectors: theme renders ACF as .block-* (not wp-block-*) */
+body.postid-8598 .block-infoV2,
+body.postid-8598 .block-onlyMap,
+body.postid-8598 .block-regions,
+body.postid-8598 .block-form,
+body.postid-8598 .block-packages,
+body.postid-8598 .block-gallery,
+body.postid-8598 .seo-random-products,
+body.postid-8598 .seo-services-links,
+body.postid-8598 .seo-cemetery-links,
+body.postid-8598 .seo-faq-bottom {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.postid-8598 .block-title,
+body.postid-8598 h1,
+body.postid-8598 h2,
+body.postid-8598 h3,
+body.postid-8598 .wp-block-heading,
+body.postid-8598 .block-onlyMap__text h3 {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+/* Keep small UI headings intact */
+body.postid-8598 h6 {
+  font-size: inherit !important;
+  line-height: inherit !important;
+  font-weight: inherit !important;
+}
+
+
+
+body.page-id-8598 .entry-content > *,
+body.page-id-8598 .post-content > *,
+body.page-id-8598 article > * {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.page-id-8598 .entry-content > .wp-block-heading,
+body.page-id-8598 .entry-content > .wp-block-buttons,
+body.page-id-8598 .entry-content > .wp-block-image,
+body.page-id-8598 .entry-content > .wp-block-html,
+body.page-id-8598 .entry-content > .wp-block-acf-block-form,
+body.page-id-8598 .entry-content > .wp-block-acf-block-gallery,
+body.page-id-8598 .entry-content > .wp-block-acf-block-infov2,
+body.page-id-8598 .entry-content > .wp-block-acf-block-packages,
+body.page-id-8598 .entry-content > .wp-block-acf-block-only-map,
+body.page-id-8598 .entry-content > .wp-block-acf-block-place-layout-2 {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.page-id-8598 .entry-content .wp-block-heading {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+body.page-id-8598 .entry-content > .wp-block-heading {
+  margin-top: 14px !important;
+  margin-bottom: 14px !important;
+}
+body.page-id-8598 .entry-content > .wp-block-acf-block-place-layout-2 + .wp-block-html {
+  margin-top: 14px !important;
+}
+body.page-id-8598 .entry-content > .wp-block-html + .wp-block-heading {
+  margin-top: 14px !important;
+}
+body.page-id-8598 .entry-content h1,
+body.page-id-8598 .entry-content h2,
+body.page-id-8598 .entry-content h3,
+body.page-id-8598 .entry-content .wp-block-heading {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+body.page-id-8598 .entry-content > :first-child,
+body.page-id-8598 .post-content > :first-child,
+body.page-id-8598 article > :first-child {
+  margin-top: 0 !important;
+}
+body.page-id-8598 .entry-content > :last-child,
+body.page-id-8598 .post-content > :last-child,
+body.page-id-8598 article > :last-child {
+  margin-bottom: 0 !important;
+}
+/* Keep internal card/grid spacing untouched */
+body.page-id-8598 .seo-random-products * { box-sizing: border-box; }
+
+/* Stronger spacing + headings for theme blocks (ACF renders as custom divs) */
+body.page-id-8598 .entry-content > .block-infoV2,
+body.page-id-8598 .entry-content > .block-onlyMap,
+body.page-id-8598 .entry-content > .block-regions,
+body.page-id-8598 .entry-content > .block-form,
+body.page-id-8598 .entry-content > .block-packages,
+body.page-id-8598 .entry-content > .block-gallery {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.page-id-8598 .entry-content .block-infoV2__title,
+body.page-id-8598 .entry-content .block-onlyMap__text h3,
+body.page-id-8598 .entry-content .block-regions__title,
+body.page-id-8598 .entry-content .block-packages__title,
+body.page-id-8598 .entry-content .block-gallery__title {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+body.page-id-8598 .entry-content .block-onlyMap__text,
+body.page-id-8598 .entry-content .block-infoV2__body {
+  margin-bottom: 0 !important;
+}
+
+/* Absolute fallback selectors: theme renders ACF as .block-* (not wp-block-*) */
+body.page-id-8598 .block-infoV2,
+body.page-id-8598 .block-onlyMap,
+body.page-id-8598 .block-regions,
+body.page-id-8598 .block-form,
+body.page-id-8598 .block-packages,
+body.page-id-8598 .block-gallery,
+body.page-id-8598 .seo-random-products,
+body.page-id-8598 .seo-services-links,
+body.page-id-8598 .seo-cemetery-links,
+body.page-id-8598 .seo-faq-bottom {
+  margin-top: 20px !important;
+  margin-bottom: 20px !important;
+}
+body.page-id-8598 .block-title,
+body.page-id-8598 h1,
+body.page-id-8598 h2,
+body.page-id-8598 h3,
+body.page-id-8598 .wp-block-heading,
+body.page-id-8598 .block-onlyMap__text h3 {
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+/* Keep small UI headings intact */
+body.page-id-8598 h6 {
+  font-size: inherit !important;
+  line-height: inherit !important;
+  font-weight: inherit !important;
+}
+
+</style>
+<!-- /wp:html -->
+
+
+
+<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+<div class="wp-block-buttons">
+<!-- wp:button {"style":{"border":{"radius":"6px"},"spacing":{"padding":{"top":"14px","right":"24px","bottom":"14px","left":"24px"}}},"textColor":"white"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-white-color has-background has-text-color has-background wp-element-button" href="tel:+74952913351" style="border-radius:6px;padding-top:14px;padding-right:24px;padding-bottom:14px;padding-left:24px;background-color:#8f3f3a;border-color:#8f3f3a;color:#ffffff">Организовать похороны на кладбище Акуловское</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+
+
+
+<!-- wp:html -->
+<section class="pilot-map-agent" style="margin:16px 0;padding:16px;border:1px solid #d9d9d9;border-radius:10px;background:#fff;">
+  <h3 style="margin:0 0 10px;">Вызов агента</h3>
+  <p style="margin:0 0 10px;">Консультация: +7 (495) 291-33-51</p>
+  <div class="pilot-map-cta">
+    <a href="tel:+74952913351" style="padding:10px 14px;background:#8f3f3a;color:#fff;text-decoration:none;border-radius:8px;font-weight:700;">Позвонить</a>
+    <button type="button" data-callback-open="1" style="padding:10px 14px;background:#fff;color:#8f3f3a;border:1px solid #8f3f3a;border-radius:8px;font-weight:700;">Заказать обратный звонок</button>
+  </div>
+  <div data-callback-modal="1" hidden style="margin-top:12px;padding:12px;border:1px solid #ddd;border-radius:8px;">
+    <label for="callbackPhone">Телефон</label>
+    <input id="callbackPhone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" style="display:block;width:100%;max-width:320px;margin:6px 0 10px;padding:8px;border:1px solid #ccc;border-radius:6px;">
+    <button type="button" style="padding:8px 12px;background:#8f3f3a;color:#fff;border:1px solid #8f3f3a;border-radius:6px;">Отправить</button>
+    <a href="tel:+74952913351" style="margin-left:8px;color:#8f3f3a;font-weight:700;">Позвонить</a>
+  </div>
+</section>
+<script>(function(){var o=document.querySelector('[data-callback-open="1"]');var m=document.querySelector('[data-callback-modal="1"]');if(!o||!m){return;}o.addEventListener('click',function(){m.hidden=!m.hidden;});})();</script>
+<!-- /wp:html -->
+
+<!-- wp:acf/block-only-map {"name":"acf/block-only-map","data":{"block-text":"\u003ch3\u003eСхема проезда:\u003c/h3\u003e","_block-text":"field_64b14a4a9c162","block-map":"{\u0022center_lat\u0022:55.66901307336574,\u0022center_lng\u0022:37.24061659439566,\u0022zoom\u0022:15,\u0022type\u0022:\u0022map\u0022,\u0022marks\u0022:[{\u0022id\u0022:1,\u0022name\u0022:\u0022Акуловское кладбище\u0022,\u0022content\u0022:\u0022\u0022,\u0022type\u0022:\u0022Point\u0022,\u0022coords\u0022:[55.668867543310235,37.24042347534656],\u0022circle_size\u0022:0}]}","_block-map":"field_64b15044ec2fa"},"align":"wide","mode":"edit"} /-->
+
+<!-- wp:html -->
+<section class="pilot-lots-toggle" style="margin:16px 0;">
+  <button type="button" data-lots-toggle="1" disabled style="padding:12px 16px;border:1px solid #cfcfcf;border-radius:8px;background:#efefef;color:#777;">Мест на продажу нет</button>
+</section>
+<script>
+(function(){
+  var currentSlug='akulovskoe-kladbishhe';
+  var btn=document.querySelector('[data-lots-toggle="1"]');
+  var lotsBlock=document.querySelector('body.postid-8598 .wp-block-acf-block-place-layout-2');
+  if(!btn||!lotsBlock){return;}
+  lotsBlock.style.display='none';
+  var txt=(lotsBlock.textContent||'').toLowerCase();
+  var zeroByText=(txt.indexOf('найдено участков: 0')!==-1)||(txt.indexOf('найдено участков - 0')!==-1);
+  var links=lotsBlock.querySelectorAll('a[href*="/cemeteries/"]');
+  var foreign=0;
+  for(var i=0;i<links.length;i++){
+    var href=(links[i].getAttribute('href')||'').toLowerCase();
+    if(href.indexOf('/cemeteries/'+currentSlug+'/')===-1){foreign++;}
+  }
+  var rows=lotsBlock.querySelectorAll('tbody tr');
+  var n=rows?rows.length:0;
+  if(!zeroByText && n>0 && foreign===0){
+    btn.disabled=false;
+    btn.textContent='Купить место ('+n+')';
+    btn.style.background='#8f3f3a'; btn.style.color='#fff'; btn.style.borderColor='#8f3f3a';
+    btn.addEventListener('click',function(){lotsBlock.style.display = lotsBlock.style.display==='none' ? '' : 'none';});
+  }else{
+    btn.disabled=true;
+    btn.textContent='Мест на продажу нет';
+    lotsBlock.style.display='none';
+  }
+})();
+</script>
+<!-- /wp:html -->
+
+<!-- wp:acf/block-place-layout-2 {"name":"acf/block-place-layout-2","data":[],"align":"wide","mode":"edit"} /-->
+
+
+
+
+
+<!-- wp:html -->
+<section class="seo-packages-accordion" style="margin:20px 0;padding:16px;border:1px solid #d9d9d9;border-radius:10px;background:#fff;">
+  <details>
+    <summary style="cursor:pointer;font-weight:700;">Варианты сопровождения</summary>
+    <p style="margin-top:10px;">Раздел свернут по умолчанию для более чистой структуры страницы.</p>
+    <p><a href="/services/pakety-uslug">Открыть подробный раздел</a></p>
+  </details>
+</section>
+<!-- /wp:html -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- wp:html -->
+<section class="seo-services-links" style="margin:20px 0; padding:20px 22px; background:#ffffff; border:1px solid #d9d9d9; border-radius:8px;">
+  <h3 style="margin:0 0 10px; font-size:28px; line-height:1.25; color:#8f3f3a;">Сопутствующие ритуальные услуги</h3>
+  <p style="margin:0 0 12px; font-size:18px; line-height:1.5; color:#3f3f3f;">4 наиболее релевантные услуги для этой страницы:</p>
+  <div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;">
+    <a href="https://mosritual.net/services/ritualnyjj-agent" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:19px; font-weight:700;">Ритуальный агент</a>
+    <a href="https://mosritual.net/services/ritual-transport" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:19px; font-weight:700;">Ритуальный транспорт</a>
+    <a href="https://mosritual.net/services/ustanovka-pamyatnika" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:19px; font-weight:700;">Установка памятника</a>
+    <a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:19px; font-weight:700;">Морги Москвы</a>
+  </div>
+</section>
+<!-- /wp:html -->
+
+<!-- wp:shortcode -->
+[seo_random_products_dynamic count="12" per_category_only="1"]
+<!-- /wp:shortcode -->
+
+<!-- wp:html -->
+<section class="seo-cemetery-links" style="margin:20px 0; padding:20px 22px; background:#ffffff; border:1px solid #d9d9d9; border-radius:8px;"><h3 style="margin:0 0 10px; font-size:28px; line-height:1.25; color:#8f3f3a;">Полезные страницы по кладбищам</h3><p style="margin:0 0 12px; font-size:18px; line-height:1.5; color:#3f3f3f;">Смотрите также актуальную информацию по другим кладбищам Москвы и области:</p><div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;"><a href="https://mosritual.net/cemeteries/khovanskoe-kladbishhe-zapadnoe/" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Хованское (Западное)</a><a href="https://mosritual.net/cemeteries/alabushevskoe-kladbishhe-5/" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Алабушевское кладбище</a><a href="https://mosritual.net/cemeteries/alekseevskoe-kladbishhe" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Алексеевское кладбище</a><a href="https://mosritual.net/cemeteries/altufevskoe-kladbishhe" style="display:block; padding:12px 14px; background:#fff; border:1px solid #dcdcdc; border-radius:8px; color:#8f3f3a; text-decoration:none; font-size:20px; font-weight:700;">Алтуфьевское кладбище</a></div></section>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<section class="seo-faq-bottom"><h2>Часто задаваемые вопросы</h2>
+<div><h3>Как добраться до кладбища?</h3><p>Маршрут лучше проверить заранее в навигаторе и перед выездом оценить дорожную ситуацию. Для точного входа ориентируйтесь на схему проезда на странице.</p></div>
+<div><h3>Какие документы обычно нужны для обращения?</h3><p>Как правило, требуется базовый комплект документов на захоронение и документ заявителя. Перед визитом лучше уточнить актуальный перечень по официальному контакту.</p></div>
+<div><h3>Можно ли заказать консультацию без визита?</h3><p>Да, сначала удобно связаться по телефону и описать ситуацию. Это помогает заранее понять порядок действий и подготовить нужные документы.</p></div>
+<div><h3>Что с участками и аукционами на странице?</h3><p>Блок с лотами открывается только по кнопке и не отвлекает от основной информации. Если доступных лотов нет, показывается информативный статус без пустого блока.</p></div>
+<div><h3>Как уточнить режим посещения?</h3><p>Режим может меняться по сезону и внутреннему регламенту. Перед поездкой рекомендуется проверить актуальные часы работы.</p></div>
+<div><h3>Где посмотреть услуги и товары?</h3><p>Ниже на странице оставлены релевантные сервисные ссылки и блок товаров. Карточки товаров формируются динамически и пригодны для быстрого перехода в каталог.</p></div>
+<div><h3>Насколько актуальны данные в блоке «Рядом»?</h3><p>Время и расстояние зафиксированы по маршруту на автомобиле и не пересчитываются автоматически. Это справочная оценка, перед выездом лучше перепроверить маршрут в Яндекс Картах.</p></div>
+</section>
+<!-- /wp:html -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,108 @@
+MOSRITUAL CEMETERIES PROGRESS LIST
+Updated: 2026-02-26 (batch mode)
+
+Как использовать:
+1) Берем slug из блока OBSHII_SPISOK.
+2) После подтверждения "сделано" удаляем slug из OBSHII_SPISOK.
+3) Для текущего цикла используем NEXT_5.
+4) Историю подтвержденных держим в PODTVERZHDENO_SDELANO.
+
+NEXT_5:
+
+
+PODTVERZHDENO_SDELANO:
+- alabushevskoe-kladbishhe-5
+- kavezinskoe-kladbishhe
+- malakhovskoe-evrejjskoe-kladbishhe
+- gorkinskoe-kladbishhe
+- volkovskoe-kladbishhe
+- danilovskoe-musulmanskoe-kladbishhe
+- vostryakovskoe-centralnoe
+- saltykovskoe-evrejjskoe-kladbishhe
+- ivanovskoe-kladbishhe-2
+- novofryazinskoe-kladbishhe
+- novoselkovskoe-kladbishhe
+- krasnopolyanskoe-kladbishhe
+- lugovskoe-kladbishhe
+- kladbishhe-kiovo
+- penyaginskoe-kladbishhe
+- nevzorovskoe-kladbishhe
+- kladbishhe-krasnaya-gorka
+- staroe-dzerzhinskoe-kladbishhe
+- novoe-dzerzhinskoe-kladbishhe
+- penyaginskogo-kladbishha
+- sverdlovskoe-kladbishhe
+- kladbishhe-matvejjkovo
+- vagankovskoe-kladbishhe
+- marino-znamenskoe-kladbishhe
+- pushkinskoe-kladbishhe
+- vvedenskoe-kladbishhe
+- kladbishhe-gubcevo
+- raevskoe-kladbishhe
+- petrovskoe-kladbishhe
+- medvedkovskoe-kladbishhe
+- lajjkovskoe-kladbishhe
+- ilinskoe-kladbishhe
+- voskresenskoe-kladbishhe
+- vinogradovskoe-kladbishhe
+- vasilevskoe-staroobryadcheskoe-kladbishhe
+- bykovskoe-kladbishhe-bykovo
+- borisovskoe-kladbishhe
+- akulovskoe-kladbishhe
+- pyatnickoe-kladbishhe
+- prokshinskoe-kladbishhe
+- preobrazhenskoe-kladbishhe
+- perovskoe-kladbishhe
+- perlovskoe-kladbishhe
+- nikolskoe-kladbishhe
+- nakhabinskoe-kladbishhe
+- miusskoe-kladbishhe
+- marfinskoe-kladbishhe
+- malakhovskoe-kladbishhe
+- lianozovskoe-kladbishhe
+- kladbishhe-khovrino
+- troekurovskoe-kladbishhe
+- ostankinskoe-kladbishhe
+- kladbishhe-veshki
+- bogorodskoe-kladbishhe
+- pokrovskoe-kladbishhe
+- leonovskoe-kladbishhe
+- kotlyakovskoe-kladbishhe
+- altufevskoe-kladbishhe
+- purshevskoe-kladbishhe
+- kalitnikovskoe-kladbishhe
+- izmajjlovskoe-kladbishhe
+- zakharinskoe-kladbishhe
+- donskoe-kladbishhe
+- dolgoprudnenskoe-kladbishhe-centralnoe
+- golyanovskoe-kladbishhe
+- golovinskoe-kladbishhe
+- vladykinskoe-kladbishhe
+- butovskoe-kladbishhe
+- businovskoe-kladbishhe
+- armyanskoe-kladbishhe
+- alekseevskoe-kladbishhe
+- khimkinskoe-kladbishhe
+- rogozhskoe-kladbishhe
+- pykhtinskoe-kladbishhe
+- nikolo-arkhangelskoe-kladbishhe-vostochnoe
+- nikolo-arkhangelskoe-kladbishhe
+- mitinskoe-kladbishhe
+- lyublinskoe-kladbishhe
+- rakitki-kladbishhe
+- bulatnikovskoe-kladbishhe
+- babushkinskoe-kladbishhe
+- danilovskoe-kladbishhe
+- kuzminskoe-musulmanskoe-kladbishhe
+- ivanovskoe-kladbishhe
+- khovanskoe-kladbishhe-centralnoe
+- perepechinskoe-centralnaya-territoriya-kladbishhe
+- novobogorodskoe-kladbishhe
+- khovanskoe-kladbishhe-zapadnoe
+
+OBSHII_SPISOK:
+
+
+NOTE:
+- Источник списка: out/cemeteries_posts.csv.
+- Эти 5 уже удалены из общего списка по вашему подтверждению.

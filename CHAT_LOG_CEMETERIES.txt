@@ -1,0 +1,86 @@
+MOSRITUAL CEMETERIES CHAT LOG
+Updated: 2026-02-26
+
+Правило ведения:
+- Этот файл обновляется после каждого значимого шага.
+- Формат: [время] USER / AGENT / RESULT.
+- Если страница применена на прод, фиксируем slug и ссылку.
+
+=== SESSION NOTES ===
+[2026-02-26] USER: Просьба продолжить генерацию страниц кладбищ по утвержденному пайплайну.
+[2026-02-26] AGENT: Найден рабочий пайплайн в C:\home\s\slavab1j\tools\mosritual_seo_pass1.
+[2026-02-26] AGENT: Выявлена причина пропажи SEO-блока: поломка JSON-экранирования в safe-apply.
+[2026-02-26] AGENT: Исправлен файл run_wp_apply_cemetery_generated.py (замена desc через callable).
+[2026-02-26] RESULT: Блоки на butovskoe-kladbishhe восстановлены.
+[2026-02-26] USER: Не видно, где остановились. Нужен файл-история и список на удаление.
+[2026-02-26] AGENT: Созданы файлы CHAT_LOG_CEMETERIES.txt и CEMETERIES_PROGRESS_LIST.txt.
+[2026-02-26] RESULT: Добавлен базовый реестр прогресса и done-список.
+[2026-02-26] USER: Прогнать первые 5 кладбищ по одному, с перегенерацией и заменой.
+[2026-02-26] AGENT: Выполнена генерация через gpt-4o и apply --force для 5 slug.
+[2026-02-26] RESULT: kavezinskoe-kladbishhe, malakhovskoe-evrejjskoe-kladbishhe, gorkinskoe-kladbishhe, volkovskoe-kladbishhe, danilovskoe-musulmanskoe-kladbishhe.
+[2026-02-26] USER: Эти 5 сделаны, удалить из общего списка, перейти к следующим 5.
+[2026-02-26] AGENT: Обновлен CEMETERIES_PROGRESS_LIST.txt: первые 5 убраны из OBSHII_SPISOK, сформирован NEXT_5.
+[2026-02-26] USER: Запустить следующий пакет из 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: vostryakovskoe-centralnoe, saltykovskoe-evrejjskoe-kladbishhe, ivanovskoe-kladbishhe-2, novofryazinskoe-kladbishhe, novoselkovskoe-kladbishhe.
+[2026-02-26] RESULT: NEXT_5 обновлен на следующий пакет.
+[2026-02-26] USER: Зафиксировать как сделанные и идти дальше.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: krasnopolyanskoe-kladbishhe, lugovskoe-kladbishhe, kladbishhe-kiovo, penyaginskoe-kladbishhe, nevzorovskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 перенесен в PODTVERZHDENO_SDELANO, NEXT_5 обновлен.
+[2026-02-26] USER: Добавить требование к генерации — в разделах "Описание", "Услуги и виды", "Тарифы" минимум по 5 предложений.
+[2026-02-26] AGENT: Обновлен generate_cemetery_pass2_gpt4o.py: требования в промпте + автоматическая валидация min 5 предложений в трех H2-секциях.
+[2026-02-26] USER: Запустить следующие.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: kladbishhe-krasnaya-gorka, staroe-dzerzhinskoe-kladbishhe, novoe-dzerzhinskoe-kladbishhe, penyaginskogo-kladbishha, sverdlovskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 перенесен в PODTVERZHDENO_SDELANO, NEXT_5 обновлен.
+[2026-02-26] USER: Давай следующие 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: kladbishhe-matvejjkovo, vagankovskoe-kladbishhe, marino-znamenskoe-kladbishhe, pushkinskoe-kladbishhe, vvedenskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 перенесен в PODTVERZHDENO_SDELANO, NEXT_5 обновлен.
+[2026-02-26] USER: Давай след 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: kladbishhe-gubcevo, raevskoe-kladbishhe, petrovskoe-kladbishhe, medvedkovskoe-kladbishhe, lajjkovskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 перенесен в PODTVERZHDENO_SDELANO, NEXT_5 обновлен.
+[2026-02-26] USER: Давай след 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: ilinskoe-kladbishhe, voskresenskoe-kladbishhe, vinogradovskoe-kladbishhe, vasilevskoe-staroobryadcheskoe-kladbishhe, bykovskoe-kladbishhe-bykovo.
+[2026-02-26] RESULT: Пакет из 5 перенесен в PODTVERZHDENO_SDELANO, NEXT_5 обновлен.
+[2026-02-26] USER: Давай след 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: borisovskoe-kladbishhe, akulovskoe-kladbishhe, pyatnickoe-kladbishhe, prokshinskoe-kladbishhe, preobrazhenskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 перенесен в PODTVERZHDENO_SDELANO, NEXT_5 обновлен.
+[2026-02-26] USER: Давай следующие 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: perovskoe-kladbishhe, perlovskoe-kladbishhe, nikolskoe-kladbishhe, nakhabinskoe-kladbishhe, miusskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 перенесен в PODTVERZHDENO_SDELANO, NEXT_5 обновлен.
+[2026-02-26] USER: Давай след 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: marfinskoe-kladbishhe, malakhovskoe-kladbishhe, lianozovskoe-kladbishhe, kladbishhe-khovrino, troekurovskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 перенесен в PODTVERZHDENO_SDELANO, NEXT_5 обновлен.
+[2026-02-26] USER: Давай след 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: ostankinskoe-kladbishhe, kladbishhe-veshki, bogorodskoe-kladbishhe, pokrovskoe-kladbishhe, leonovskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 применен на прод, перенесен в PODTVERZHDENO_SDELANO, NEXT_5 обновлен.
+[2026-02-26] USER: Давай дальше 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: kotlyakovskoe-kladbishhe, altufevskoe-kladbishhe, purshevskoe-kladbishhe, kalitnikovskoe-kladbishhe, izmajjlovskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 применен на прод, перенесен в PODTVERZHDENO_SDELANO, NEXT_5 обновлен.
+[2026-02-26] USER: Дальше 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: zakharinskoe-kladbishhe, donskoe-kladbishhe, dolgoprudnenskoe-kladbishhe-centralnoe, golyanovskoe-kladbishhe, golovinskoe-kladbishhe.
+[2026-02-26] RESULT: На golyanovskoe был JSONDecodeError при первой генерации, после retry пакет успешно закрыт, NEXT_5 обновлен.
+[2026-02-26] USER: Давай следующие 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: vladykinskoe-kladbishhe, butovskoe-kladbishhe, businovskoe-kladbishhe, armyanskoe-kladbishhe, alekseevskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 успешно применен на прод, NEXT_5 обновлен.
+[2026-02-26] USER: Давай след 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: khimkinskoe-kladbishhe, rogozhskoe-kladbishhe, pykhtinskoe-kladbishhe, nikolo-arkhangelskoe-kladbishhe-vostochnoe, nikolo-arkhangelskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 успешно применен на прод, NEXT_5 обновлен.
+[2026-02-26] USER: Давай след 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: mitinskoe-kladbishhe, lyublinskoe-kladbishhe, rakitki-kladbishhe, bulatnikovskoe-kladbishhe, babushkinskoe-kladbishhe.
+[2026-02-26] RESULT: Пакет из 5 успешно применен на прод, NEXT_5 обновлен.
+[2026-02-26] USER: Давай след 5.
+[2026-02-26] AGENT: Выполнены генерация и apply для slug: danilovskoe-kladbishhe, kuzminskoe-musulmanskoe-kladbishhe, ivanovskoe-kladbishhe, khovanskoe-kladbishhe-centralnoe, perepechinskoe-centralnaya-territoriya-kladbishhe.
+[2026-02-26] RESULT: На khovanskoe-kladbishhe-centralnoe первая генерация не прошла валидацию секций, на retry пакет успешно завершен.
+[2026-02-26] USER: Убрать старый блок на perepechinskoe и догенерировать последние 3.
+[2026-02-26] AGENT: Удален legacy-блок "Перепечинское кладбище сайт" с perepechinskoe-centralnaya-territoriya-kladbishhe; выполнены генерация и apply для slug: novobogorodskoe-kladbishhe, khovanskoe-kladbishhe-zapadnoe, alabushevskoe-kladbishhe-5.
+[2026-02-26] RESULT: Последние 3 страницы применены, список кладбищ закрыт.
+
+=== LAST KNOWN APPLIED PAGE ===
+slug: butovskoe-kladbishhe
+url: https://mosritual.net/cemeteries/butovskoe-kladbishhe/
+status: applied
+notes: после фикса экранирования текст и FAQ отображаются
+
+=== NEXT STEP TEMPLATE ===
+[YYYY-MM-DD HH:MM] USER: <что попросил>
+[YYYY-MM-DD HH:MM] AGENT: <что сделал>
+[YYYY-MM-DD HH:MM] RESULT: slug=<slug> url=<url> status=<dry-run/apply/verify>

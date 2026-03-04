@@ -1,0 +1,5 @@
+openai
+beautifulsoup4
+aiohttp
+python-dotenv
+tqdm

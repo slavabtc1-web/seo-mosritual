@@ -1,0 +1,1427 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076264501659",
+          "components": [
+            {
+              "comment": "Клин",
+              "type": "location"
+            }
+          ],
+          "postcode": "141609"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "klin",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true
+            },
+            "id": "70030076188866004",
+            "is_default": true,
+            "name": "Клин",
+            "type": "city"
+          },
+          {
+            "detailed_subtype": "territory",
+            "id": "70030077038472421",
+            "name": "Клин-9",
+            "type": "living_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Клин, Религиозное сооружение",
+        "id": "70000001065457061",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.813957 56.295958,36.813681 56.319454)"
+                ],
+                "points": [
+                  "POINT(36.813680702244326 56.319453961974922)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.813519 56.31945,36.813681 56.319454)"
+                ]
+              },
+              "id": "70030076464393351",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077093188957"
+            },
+            {
+              "id": "70030076674075359"
+            },
+            {
+              "id": "70030076674075358"
+            },
+            {
+              "id": "70030076464393364"
+            },
+            {
+              "id": "70030076980990305"
+            },
+            {
+              "id": "70030076676772290"
+            },
+            {
+              "id": "70030076676772312"
+            },
+            {
+              "id": "70030076980990303"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 310,
+              "id": "70030076307418425",
+              "name": "Башня",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Серафима Преподбномученика",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001065457060",
+          "name": "Храм Серафима Преподбномученика",
+          "primary": "Храм Серафима Преподбномученика"
+        },
+        "point": {
+          "lat": 56.31946,
+          "lon": 36.813771
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260138669",
+          "components": [
+            {
+              "number": "20",
+              "street": "село Шестаково",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143616"
+        },
+        "address_name": "село Шестаково, 20",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652354",
+            "name": "Волоколамский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364556",
+            "name": "с. Шестаково",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Шестаково (Волоколамский муниципальный округ), село Шестаково, 20",
+        "full_name": "Шестаково, село Шестаково, 20",
+        "id": "70000001095266435",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1819 г.",
+              "id": "70030076958049820",
+              "name": "Церковь Рождества Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076551399702"
+            },
+            {
+              "id": "70030076680845074"
+            },
+            {
+              "id": "70030076551400645"
+            },
+            {
+              "id": "70030076680877763"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 330,
+              "id": "70030076307463687",
+              "name": "с. Шестаково",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Рождества Богородицы, с. Шестаково",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001095266434",
+          "name": "Церковь Рождества Богородицы, с. Шестаково",
+          "primary": "Церковь Рождества Богородицы"
+        },
+        "point": {
+          "lat": 56.161616,
+          "lon": 36.257897
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076266779453",
+          "components": [
+            {
+              "comment": "с. Спас-Заулок",
+              "type": "location"
+            }
+          ],
+          "postcode": "141667"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365302",
+            "name": "с. Спас-Заулок",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Преображения Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Спас-Заулок, Храм Преображения Господня",
+        "id": "70000001095270708",
+        "links": {
+          "attractions": [
+            {
+              "authors": "Архитектор: И.И. Озеров.",
+              "dates": "Построена в 1833-1837 гг.",
+              "id": "70030077012118249",
+              "name": "Церковь Преображения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.617149 56.207012,36.580717 56.474478)"
+                ],
+                "points": [
+                  "POINT(36.580716736857887 56.474477516522853)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.580572 56.474437,36.580717 56.474478)"
+                ]
+              },
+              "id": "70030077005118522",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 360,
+              "id": "70030076307463211",
+              "name": "Спас-Заулок-2",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Преображения Господня",
+        "org": {
+          "branch_count": 3,
+          "id": "70000001050648619",
+          "name": "Храм Преображения Господня",
+          "primary": "Храм Преображения Господня"
+        },
+        "point": {
+          "lat": 56.474593,
+          "lon": 36.581359
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076202519508",
+          "components": [
+            {
+              "number": "7",
+              "street": "улица Ленина",
+              "street_id": "70030076198011332",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141650"
+        },
+        "address_name": "улица Ленина, 7",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "vysokovsk",
+            "id": "70030076129364480",
+            "name": "Высоковск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Храм Царевича Алексия",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Высоковск, улица Ленина, 7",
+        "full_name": "Высоковск, Храм Царевича Алексия",
+        "id": "70000001096252724",
+        "links": {
+          "branches": {
+            "count": 2
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.498223 56.648995,36.554588 56.318007)"
+                ],
+                "points": [
+                  "POINT(36.554587619851759 56.318007141461614)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.554724 56.318055,36.554588 56.318007)"
+                ]
+              },
+              "id": "70030077003996211",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076317764850"
+            },
+            {
+              "id": "70030077092297547"
+            },
+            {
+              "id": "70030077092297552"
+            },
+            {
+              "id": "70030077092297551"
+            },
+            {
+              "id": "70030076317764864"
+            },
+            {
+              "id": "70030076334871512"
+            },
+            {
+              "id": "70030077092297555"
+            },
+            {
+              "id": "70030076317764972"
+            },
+            {
+              "id": "70030076317764987"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 260,
+              "id": "70030076307432150",
+              "name": "Фабрика",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Царевича Алексия",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001096252723",
+          "name": "Храм Царевича Алексия",
+          "primary": "Храм Царевича Алексия"
+        },
+        "point": {
+          "lat": 56.317966,
+          "lon": 36.554481
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260277169",
+          "components": [
+            {
+              "comment": "д. Аксеново",
+              "type": "location"
+            }
+          ],
+          "postcode": "141644"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364024",
+            "name": "д. Аксеново",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Аксеново, Религиозное сооружение",
+        "id": "70000001109909143",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1852 г.",
+              "id": "70030076958252459",
+              "name": "Церковь Димитрия Солунского на Донховском погосте",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 410,
+              "id": "70030076307419287",
+              "name": "Больница",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Димитрия Солунского, д. Аксеново",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001109909142",
+          "name": "Церковь Димитрия Солунского, д. Аксеново",
+          "primary": "Церковь Димитрия Солунского"
+        },
+        "point": {
+          "lat": 56.459628,
+          "lon": 36.843519
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "18:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "06:00",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "06:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260231041",
+          "components": [
+            {
+              "number": "61",
+              "street": "Кленково деревня",
+              "type": "street_number"
+            }
+          ]
+        },
+        "address_name": "Кленково деревня, 61",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364791",
+            "name": "д. Кленково",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Кленково, Кленково деревня, 61",
+        "full_name": "Кленково, Кленково деревня, 61",
+        "id": "70000001109909148",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1814 г.",
+              "id": "70030076932552213",
+              "name": "Церковь Казанской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 210,
+              "id": "70030076307439011",
+              "name": "Кленковское кладбище",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Казанской иконы Божией Матери, д. Кленково",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001109909147",
+          "name": "Церковь Казанской иконы Божией Матери, д. Кленково",
+          "primary": "Церковь Казанской иконы Божией Матери"
+        },
+        "point": {
+          "lat": 56.346473,
+          "lon": 36.859227
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:00",
+                "to": "15:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260198895",
+          "components": [
+            {
+              "number": "95",
+              "street": "деревня Стреглово",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141607"
+        },
+        "address_name": "деревня Стреглово, 95",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364888",
+            "name": "д. Стреглово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Стреглово, деревня Стреглово, 95",
+        "full_name": "Стреглово, деревня Стреглово, 95",
+        "id": "70000001109909241",
+        "links": {
+          "nearest_stations": [
+            {
+              "distance": 600,
+              "id": "70030076312185186",
+              "name": "д. Сохино",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Святого праведного Алексия Московского",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001109909240",
+          "name": "Храм Святого праведного Алексия Московского",
+          "primary": "Храм Святого праведного Алексия Московского"
+        },
+        "point": {
+          "lat": 56.294821,
+          "lon": 36.735111
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "16:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260204486",
+          "components": [
+            {
+              "number": "38а",
+              "street": "Борозда деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141663"
+        },
+        "address_name": "Борозда деревня, 38а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364509",
+            "name": "д. Борозда",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Борозда, Борозда деревня, 38а",
+        "full_name": "Борозда, Борозда деревня, 38а",
+        "id": "70000001109909248",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1731-1736 гг.",
+              "id": "70030076955753855",
+              "name": "Церковь Спаса Преображения в Молчанове",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 1000,
+              "id": "70030076307419864",
+              "name": "д. Борозда",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Преображения Господня, д. Борозда",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001109909247",
+          "name": "Церковь Преображения Господня, д. Борозда",
+          "primary": "Церковь Преображения Господня"
+        },
+        "point": {
+          "lat": 56.308186,
+          "lon": 36.797922
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260116994",
+          "components": [
+            {
+              "comment": "д. Амельфино",
+              "type": "location"
+            }
+          ],
+          "postcode": "143600"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652354",
+            "name": "Волоколамский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364701",
+            "name": "д. Амельфино",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Николая Чудотворца",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Амельфино, Церковь Николая Чудотворца",
+        "id": "70000001111350967",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1857-1861 гг.",
+              "id": "70030077012089754",
+              "name": "Церковь Николая Чудотворца",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца, д. Амельфино",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001111350966",
+          "name": "Церковь Николая Чудотворца, д. Амельфино",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 56.061501,
+          "lon": 36.129292
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "is_24x7": true
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260147733",
+          "components": [
+            {
+              "number": "20",
+              "street": "Тархово деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "141656"
+        },
+        "address_name": "Тархово деревня, 20",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652361",
+            "name": "Клин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365183",
+            "name": "д. Тархово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тархово, Тархово деревня, 20",
+        "full_name": "Тархово, Тархово деревня, 20",
+        "id": "70000001111351603",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1805 г.",
+              "id": "70030076930455344",
+              "name": "Церковь Вознесения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 370,
+              "id": "70030076307432909",
+              "name": "д. Тархово",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Вознесенский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001111351602",
+          "name": "Вознесенский храм",
+          "primary": "Вознесенский храм"
+        },
+        "point": {
+          "lat": 56.203817,
+          "lon": 36.320262
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 49
+  }
+}

@@ -1,0 +1,916 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076316743382",
+          "components": [
+            {
+              "number": "32г",
+              "street": "Первомайская улица",
+              "street_id": "70030076134263997",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143700"
+        },
+        "address_name": "Первомайская улица, 32г",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652544",
+            "name": "Шаховская муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129364815",
+            "name": "пгт Шаховская",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Всех Святых",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Шаховская (Шаховская муниципальный округ), Первомайская улица, 32г",
+        "full_name": "Шаховская, Храм Всех Святых",
+        "id": "70000001050647844",
+        "links": {
+          "branches": {
+            "count": 2
+          },
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.513378 56.072019,35.51222 56.023911)"
+                ],
+                "points": [
+                  "POINT(35.512220113738337 56.023911144872969)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.51206 56.023919,35.51222 56.023911)"
+                ]
+              },
+              "id": "70030076500324614",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076488602247"
+            },
+            {
+              "id": "70030076316095677"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 130,
+              "id": "70030076307439965",
+              "name": "Южная",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Всех Святых",
+        "org": {
+          "branch_count": 3,
+          "id": "70000001050647843",
+          "name": "Церковь Всех Святых",
+          "primary": "Церковь Всех Святых"
+        },
+        "point": {
+          "lat": 56.023945,
+          "lon": 35.512569
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076266643596",
+          "components": [
+            {
+              "comment": "д. Городково",
+              "type": "location"
+            }
+          ],
+          "postcode": "143700"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652544",
+            "name": "Шаховская муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365029",
+            "name": "д. Городково",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Городково, Религиозное сооружение",
+        "id": "70000001050717961",
+        "links": {
+          "nearest_stations": [
+            {
+              "distance": 110,
+              "id": "70030076307426716",
+              "name": "д. Городково",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Михаила Архангела",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050717960",
+          "name": "Церковь Михаила Архангела",
+          "primary": "Церковь Михаила Архангела"
+        },
+        "point": {
+          "lat": 56.072698,
+          "lon": 35.36439
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260024220",
+          "components": [
+            {
+              "number": "1",
+              "street": "Усадьба Август-парк",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143722"
+        },
+        "address_name": "Усадьба Август-парк, 1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652544",
+            "name": "Шаховская муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364821",
+            "name": "д. Панюково",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Панюково (Шаховская муниципальный округ), Усадьба Август-парк, 1",
+        "full_name": "Панюково, Усадьба Август-парк, 1",
+        "id": "70000001050718135",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1798-1803 гг.",
+              "id": "70030077021076304",
+              "name": "Церковь Рождества Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Рождества Пресвятой Богородицы д. Панюково",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050718134",
+          "name": "Церковь Рождества Пресвятой Богородицы д. Панюково",
+          "primary": "Церковь Рождества Пресвятой Богородицы д. Панюково"
+        },
+        "point": {
+          "lat": 55.786675,
+          "lon": 35.401348
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076265986955",
+          "components": [
+            {
+              "number": "2",
+              "street": "деревня Пески",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143721"
+        },
+        "address_name": "деревня Пески, 2",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652544",
+            "name": "Шаховская муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364130",
+            "name": "д. Пески",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Сретенский храм",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Пески (Шаховская муниципальный округ), деревня Пески, 2",
+        "full_name": "Пески, Сретенский храм",
+        "id": "70000001055801813",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена во второй половине XIII в.",
+              "id": "70030076602268114",
+              "name": "Церковь Сретения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 440,
+              "id": "70030076307457465",
+              "name": "д. Пески",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Сретенский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001055801812",
+          "name": "Сретенский храм",
+          "primary": "Сретенский храм"
+        },
+        "point": {
+          "lat": 55.828336,
+          "lon": 35.630761
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076260102648",
+          "components": [
+            {
+              "number": "32а/1",
+              "street": "Южная улица",
+              "street_id": "70030076138223419",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143700"
+        },
+        "address_name": "Южная улица, 32а/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652544",
+            "name": "Шаховская муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129364815",
+            "name": "пгт Шаховская",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Святых новомучеников и исповедников российских",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Шаховская (Шаховская муниципальный округ), Южная улица, 32а/1",
+        "full_name": "Шаховская, Храм Святых новомучеников и исповедников российских",
+        "id": "70000001104566598",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.516069 56.116761,35.511726 56.02367)"
+                ],
+                "points": [
+                  "POINT(35.511726219995133 56.023669817912229)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.511568 56.023685,35.511726 56.02367)"
+                ]
+              },
+              "id": "70030076316095441",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076488602247"
+            },
+            {
+              "id": "70030076316095677"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 120,
+              "id": "70030076307439965",
+              "name": "Южная",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Святых новомучеников и исповедников российских",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104566597",
+          "name": "Храм Святых новомучеников и исповедников российских",
+          "primary": "Храм Святых новомучеников и исповедников российских"
+        },
+        "point": {
+          "lat": 56.02366,
+          "lon": 35.511843
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "19:30"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "16:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076541147553",
+          "components": [
+            {
+              "number": "20/1",
+              "street": "улица Пионерская площадь",
+              "street_id": "70030076317509277",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "172310"
+        },
+        "address_name": "улица Пионерская площадь, 20/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447181",
+            "name": "Тверская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167915",
+            "name": "Зубцовский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128022341",
+            "name": "с. Погорелое Городище",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Илии Пророка в Погорелом Городище",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Погорелое Городище (Зубцовский муниципальный округ), улица Пионерская площадь, 20/1",
+        "full_name": "Погорелое Городище, Церковь Илии Пророка в Погорелом Городище",
+        "id": "70000001074494283",
+        "name": "Церковь Илии Пророка в Погорелом Городище",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001074494282",
+          "name": "Церковь Илии Пророка в Погорелом Городище",
+          "primary": "Церковь Илии Пророка в Погорелом Городище"
+        },
+        "point": {
+          "lat": 56.139505,
+          "lon": 34.932365
+        },
+        "purpose_name": "Административное здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              },
+              {
+                "from": "17:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076711646442",
+          "components": [
+            {
+              "number": "3а",
+              "street": "Советская улица",
+              "street_id": "70030076137903693",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "215047"
+        },
+        "address_name": "Советская улица, 3а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447179",
+            "name": "Смоленская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167849",
+            "name": "Гагаринский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128006398",
+            "name": "с. Карманово",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь иконы Божией Матери Всех скорбящих Радость",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Карманово (Кармановское СП, Гагаринский район), Советская улица, 3а",
+        "full_name": "Карманово, Церковь иконы Божией Матери Всех скорбящих Радость",
+        "id": "70000001075409072",
+        "name": "Церковь иконы Божией Матери всех скорбящих радость",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001075409069",
+          "name": "Церковь иконы Божией Матери всех скорбящих радость",
+          "primary": "Церковь иконы Божией Матери всех скорбящих радость"
+        },
+        "point": {
+          "lat": 55.837294,
+          "lon": 34.866325
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:45",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076292998314",
+          "components": [
+            {
+              "number": "7",
+              "street": "улица Герцена",
+              "street_id": "70030076134096851",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "215010"
+        },
+        "address_name": "улица Герцена, 7",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447179",
+            "name": "Смоленская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167849",
+            "name": "Гагаринский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "gagarin",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128006401",
+            "name": "Гагарин",
+            "type": "city"
+          }
+        ],
+        "building_name": "Собор Благовещения Пресвятой Богородицы в Гагарине",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Гагарин (Гагаринское ГП, Гагаринский район), улица Герцена, 7",
+        "full_name": "Гагарин, Собор Благовещения Пресвятой Богородицы в Гагарине",
+        "id": "70000001104563142",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076319805498",
+              "name": "Благовещенский собор",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "branches": {
+            "count": 1
+          }
+        },
+        "name": "Собор Благовещения Пресвятой Богородицы в Гагарине",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104563141",
+          "name": "Собор Благовещения Пресвятой Богородицы в Гагарине",
+          "primary": "Собор Благовещения Пресвятой Богородицы в Гагарине"
+        },
+        "point": {
+          "lat": 55.555196,
+          "lon": 35.001945
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 8
+  }
+}

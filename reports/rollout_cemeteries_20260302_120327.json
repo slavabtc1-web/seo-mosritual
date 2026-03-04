@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-03-02T12:03:27",
+  "dry_run": true,
+  "fail_rate_limit": 0.1,
+  "requested_batches": [
+    1,
+    2
+  ],
+  "total_slugs_requested": 3,
+  "waves": [
+    {
+      "ok": false,
+      "stdout_tail": "\nTraceback (most recent call last):\n  File \"C:\\SEO\\scripts\\main.py\", line 277, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"C:\\SEO\\scripts\\main.py\", line 270, in main\n    json_path, html_path = run(args, cfg)\n                           ^^^^^^^^^^^^^^\n  File \"C:\\SEO\\scripts\\main.py\", line 251, in run\n    rows = [process_slug(slug=s, cfg=cfg, dry_run=args.dry_run) for s in slugs]\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\SEO\\scripts\\main.py\", line 175, in process_slug\n    gen = asyncio.run(\n          ^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\asyncio\\runners.py\", line 195, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\asyncio\\runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\asyncio\\base_events.py\", line 691, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"C:\\SEO\\scripts\\content_gen.py\", line 524, in generate_page_content\n    raw = await _chat_completion(cfg, system_prompt, user_prompt)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\SEO\\scripts\\content_gen.py\", line 494, in _chat_completion\n    raise RuntimeError(\"OPENAI_API_KEY is missing\")\nRuntimeError: OPENAI_API_KEY is missing\n",
+      "report_json": "",
+      "wave": 1,
+      "batch_size": 1,
+      "slugs": [
+        "feninskoe-kladbishhe"
+      ]
+    }
+  ]
+}

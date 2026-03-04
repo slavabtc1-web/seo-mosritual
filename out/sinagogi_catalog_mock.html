@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Синагоги Москвы и Московской области — каталог с поиском и картой</title>
+  <meta name="description" content="Каталог синагог Москвы и Московской области: поиск по названию и адресу, фильтры по региону, городу, типу и метро, карта и быстрый маршрут в Яндекс Картах.">
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #1d4ed8;
+      --line: #e5e7eb;
+      --ok: #0f766e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.45;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 20px 16px 36px; }
+    .catalog-title { margin: 0 0 8px; font-size: 30px; line-height: 1.2; }
+    .lead { margin: 0 0 16px; color: var(--muted); }
+    .seo-block, .controls, .map-section, .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    .seo-block, .controls, .map-section { padding: 14px; margin-bottom: 16px; }
+    .seo-block h2 { margin: 0 0 8px; font-size: 22px; }
+    .seo-block h3 { margin: 12px 0 6px; font-size: 18px; }
+    .seo-block p { margin: 0 0 8px; font-size: 15px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .row:last-child { margin-bottom: 0; }
+    .filters-row {
+      display: grid;
+      grid-template-columns: minmax(250px, 2fr) repeat(3, minmax(150px, 1fr)) minmax(156px, auto) minmax(120px, auto);
+      gap: 8px;
+      align-items: center;
+    }
+    .filters-row > * { min-height: 42px; }
+    input[type="search"], select, button, .btn {
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 14px;
+      min-height: 42px;
+      background: #fff;
+      color: #111827;
+    }
+    input[type="search"], select { padding: 10px 12px; }
+    button, .btn {
+      padding: 10px 12px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      white-space: nowrap;
+    }
+    .primary {
+      border-color: var(--primary);
+      color: #fff;
+      background: var(--primary);
+    }
+    .alpha button { padding: 6px 8px; min-height: 34px; min-width: 34px; font-size: 12px; }
+    .alpha .active { background: #111827; color: #fff; border-color: #111827; }
+    .meta { margin: 0; font-size: 14px; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(315px, 1fr)); gap: 12px; }
+    .card { padding: 14px; }
+    .card-title { margin: 0 0 8px; font-size: 18px; line-height: 1.3; }
+    .card p { margin: 6px 0; font-size: 14px; }
+    .tag {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid #a5f3fc;
+      background: #ecfeff;
+      color: var(--ok);
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+    .card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .load-more-wrap { display: flex; justify-content: center; margin-top: 14px; }
+    .map-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+    #map { width: 100%; height: 520px; border-radius: 10px; border: 1px solid var(--line); overflow: hidden; }
+    .quick-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .quick-link { border-radius: 999px; }
+    .hidden { display: none; }
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      z-index: 1000;
+    }
+    .modal.hidden { display: none; }
+    .modal-card {
+      width: min(760px, 100%);
+      max-height: 88vh;
+      overflow: auto;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .station-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 8px; margin-top: 10px; }
+    .station-item { text-align: left; padding: 8px 10px; }
+    .station-item.active { border-color: var(--primary); background: #eff6ff; }
+    .top-static-list { columns: 2; column-gap: 20px; margin-top: 8px; }
+    .top-static-list ul { margin: 0; padding-left: 18px; }
+    .top-static-list li { break-inside: avoid; margin: 0 0 6px; font-size: 14px; }
+    @media (max-width: 1100px) {
+      .filters-row { grid-template-columns: minmax(250px, 1fr) repeat(3, minmax(145px, 1fr)); }
+      #metroBtn, #metroResetBtn { width: 100%; }
+    }
+    @media (max-width: 760px) {
+      .catalog-title { font-size: 24px; }
+      .filters-row { grid-template-columns: 1fr; }
+      #map { height: 360px; }
+      .top-static-list { columns: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h2 class="catalog-title">Синагоги Москвы и Московской области — каталог</h2>
+    <p class="lead">Найдите синагоги, общинные центры и профильные службы по названию, адресу, городу и станции метро. Доступны карта объектов и быстрый маршрут в Яндекс Картах.</p>
+
+    <section class="controls">
+      <div class="row filters-row">
+        <input id="searchInput" type="search" placeholder="Поиск по названию, адресу, метро, телефону...">
+        <select id="regionSelect">
+          <option value="">Регион: все</option>
+          <option value="Москва">Москва</option>
+          <option value="Московская область">Московская область</option>
+        </select>
+        <select id="citySelect"><option value="">Город: все</option></select>
+        <select id="typeSelect"><option value="">Тип: все</option></select>
+        <button id="metroBtn" type="button">Поиск по метро</button>
+        <button id="metroResetBtn" type="button">Сброс метро</button>
+      </div>
+      <div class="row alpha" id="alphaRow"></div>
+      <div class="row"><p class="meta" id="resultMeta">Найдено: 0</p></div>
+    </section>
+
+    <section class="seo-block">
+      <h2>Каталог синагог и еврейской инфраструктуры</h2>
+      <p>В каталоге собраны синагоги Москвы и Московской области, а также релевантные общинные контакты. Можно фильтровать выдачу по региону, городу, типу и первой букве названия.</p>
+      <p>В каждой карточке есть адрес, телефон, станция метро (если указана), кнопка маршрута и переход к точке на карте.</p>
+    </section>
+
+    <section class="cards" id="cards"></section>
+    <div class="load-more-wrap"><button id="loadMoreBtn" type="button" class="primary hidden">Показать еще</button></div>
+
+    <section class="map-section" id="mapSection">
+      <div class="map-header">
+        <h2 style="margin:0;font-size:22px;">Синагоги и релевантные службы на карте</h2>
+        <button id="showAllOnMap" type="button">Показать найденные на карте</button>
+      </div>
+      <div id="map"></div>
+    </section>
+
+    <section class="seo-block">
+      <h2>Топ объектов каталога</h2>
+      <p class="meta">Статический список для быстрого обзора ключевых точек.</p>
+      <div class="top-static-list">
+        <ul>
+          <li><strong>Большая Хоральная синагога</strong> — Москва, Большой Спасоглинищевский переулок, 10.</li>
+          <li><strong>Синагога в Марьиной Роще</strong> — Москва, 2-й Вышеславцев переулок, 5А.</li>
+          <li><strong>Синагога на Большой Бронной</strong> — Москва, Большая Бронная, 6.</li>
+          <li><strong>Мемориальная синагога на Поклонной горе</strong> — Москва, Минская, 10.</li>
+          <li><strong>Синагога в Отрадном</strong> — Москва, Сигнальный проезд, 19Б.</li>
+          <li><strong>Синагога в Сокольниках</strong> — Москва, Олений Вал, 3.</li>
+          <li><strong>Синагога в Малаховке</strong> — Московская область, Малаховка, Лермонтова, 24.</li>
+          <li><strong>Синагога в Салтыковке</strong> — Московская область, Балашиха, Золотопрудная, 25.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seo-block" id="jewishClientBlock">
+      <h2>Полезно для еврейских клиентов</h2>
+      <p><strong>МЕОЦ:</strong> общинный центр в Марьиной Роще, телефон <a href="tel:+74956455000">+7 (495) 645-50-00</a>.</p>
+      <p><strong>Главный раввинат России:</strong> консультационные вопросы, телефон <a href="tel:+74959260002">+7 (495) 926-00-02</a>.</p>
+      <p><strong>Хевра Кадиша:</strong> официальный контакт с сайта hevkad.com — телефон <a href="tel:+74996475712">+7 (499) 647-57-12</a>, email <a href="mailto:info@hevkad.com">info@hevkad.com</a>, адрес: Москва, Озёрная улица, 49А.</p>
+      <p class="meta">Перед обращением уточняйте график работы и условия консультации на официальных сайтах организаций.</p>
+      <p>
+        <a href="https://centralsynagogue.ru/kontakty/" rel="nofollow">Московская хоральная синагога</a> |
+        <a href="https://mjcc.ru/" rel="nofollow">МЕОЦ</a> |
+        <a href="https://hevkad.com/kontakty/" rel="nofollow">Хевра Кадиша (hevkad.com)</a>
+      </p>
+    </section>
+
+    <section class="seo-block" id="seoFaq">
+      <h2>Часто задаваемые вопросы</h2>
+      <h3>Как быстро найти ближайшую синагогу?</h3>
+      <p>Введите часть адреса или названия в строку поиска и откройте карточку с маршрутом в Яндекс Картах.</p>
+      <h3>Можно ли фильтровать по метро?</h3>
+      <p>Да, используйте кнопку «Поиск по метро» и отметьте одну или несколько станций.</p>
+      <h3>Есть ли контакты общин и профильных служб?</h3>
+      <p>Да, в каталоге и в блоке «Полезно для еврейских клиентов» собраны ключевые контакты для консультаций.</p>
+      <h3>Можно ли отобрать только Московскую область?</h3>
+      <p>Да, выберите регион «Московская область» и при необходимости уточните город.</p>
+    </section>
+
+    <section class="seo-block">
+      <h2>Полезные разделы</h2>
+      <p>
+        <a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/morgi-moskvy/">Морги Москвы</a>
+        <a href="https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/krematorii-moskvy/">Крематории Москвы</a>
+      </p>
+    </section>
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как быстро найти ближайшую синагогу?","acceptedAnswer":{"@type":"Answer","text":"Введите часть адреса или названия в строку поиска и откройте карточку с маршрутом в Яндекс Картах."}},{"@type":"Question","name":"Можно ли фильтровать по метро?","acceptedAnswer":{"@type":"Answer","text":"Да, используйте кнопку поиска по метро и отметьте одну или несколько станций."}},{"@type":"Question","name":"Есть ли контакты общин и профильных служб?","acceptedAnswer":{"@type":"Answer","text":"Да, в каталоге и в блоке полезных контактов собраны ключевые телефоны и адреса."}},{"@type":"Question","name":"Можно ли отобрать только Московскую область?","acceptedAnswer":{"@type":"Answer","text":"Да, выберите регион Московская область и при необходимости уточните город."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://mosritual.net/"},{"@type":"ListItem","position":2,"name":"Полезная информация","item":"https://mosritual.net/poleznaya-informaciya/"},{"@type":"ListItem","position":3,"name":"Ритуальная инфраструктура","item":"https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/"},{"@type":"ListItem","position":4,"name":"Синагоги","item":"https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/sinagogi/"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Синагоги Москвы и Московской области","url":"https://mosritual.net/poleznaya-informaciya/ritualnaya-infrastruktura/sinagogi/","about":["Синагоги","Еврейские общины","Религиозная инфраструктура"],"isPartOf":{"@type":"WebSite","name":"Мосритуал","url":"https://mosritual.net/"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Синагоги Москвы и Московской области","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Place","name":"Большая Хоральная синагога","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"Большой Спасоглинищевский переулок, 10"}}},{"@type":"ListItem","position":2,"item":{"@type":"Place","name":"Синагога в Марьиной Роще","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"2-й Вышеславцев переулок, 5А"}}},{"@type":"ListItem","position":3,"item":{"@type":"Place","name":"Синагога на Большой Бронной","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"Большая Бронная, 6"}}},{"@type":"ListItem","position":4,"item":{"@type":"Place","name":"Мемориальная синагога на Поклонной горе","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"улица Минская, 10"}}},{"@type":"ListItem","position":5,"item":{"@type":"Place","name":"Синагога в Отрадном","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"Сигнальный проезд, 19Б"}}},{"@type":"ListItem","position":6,"item":{"@type":"Place","name":"Синагога в Малаховке","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Московская область","addressLocality":"Малаховка","streetAddress":"улица Лермонтова, 24"}}},{"@type":"ListItem","position":7,"item":{"@type":"Place","name":"Синагога в Сокольниках","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Москва","addressLocality":"Москва","streetAddress":"улица Олений Вал, 3"}}},{"@type":"ListItem","position":8,"item":{"@type":"Place","name":"Синагога в Салтыковке","address":{"@type":"PostalAddress","addressCountry":"RU","addressRegion":"Московская область","addressLocality":"Балашиха","streetAddress":"Золотопрудная улица, 25"}}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ReligiousOrganization","name":"Большая Хоральная синагога","url":"https://centralsynagogue.ru/","telephone":"+7 (495) 624-24-24","address":{"@type":"PostalAddress","streetAddress":"Большой Спасоглинищевский переулок, 10","addressLocality":"Москва","addressRegion":"Москва","postalCode":"101000","addressCountry":"RU"}},{"@type":"ReligiousOrganization","name":"МЕОЦ (Московский еврейский общинный центр)","url":"https://mjcc.ru/","telephone":"+7 (495) 645-50-00","address":{"@type":"PostalAddress","streetAddress":"2-й Вышеславцев переулок, 5А","addressLocality":"Москва","addressRegion":"Москва","addressCountry":"RU"}},{"@type":"Organization","name":"Главный раввинат России","url":"http://ravvinat.ru/ru/","telephone":"+7 (495) 926-00-02","address":{"@type":"PostalAddress","streetAddress":"улица Образцова, 11с5","addressLocality":"Москва","addressRegion":"Москва","addressCountry":"RU"}},{"@type":"FuneralHome","name":"Хевра Кадиша (hevkad.com)","url":"https://hevkad.com/","telephone":"+7 (499) 647-57-12","email":"info@hevkad.com","address":{"@type":"PostalAddress","streetAddress":"Озёрная улица, 49А","addressLocality":"Москва","addressRegion":"Москва","postalCode":"119602","addressCountry":"RU"}}]}</script>
+    <script type="application/ld+json" id="itemListSchema"></script>
+    <noscript>
+      <section class="seo-block">
+        <h2>Каталог синагог без JavaScript</h2>
+        <ul>
+          <li><strong>Большая Хоральная синагога</strong> — Москва, Большой Спасоглинищевский переулок, 10</li>
+          <li><strong>Синагога в Марьиной Роще</strong> — Москва, 2-й Вышеславцев переулок, 5А</li>
+          <li><strong>Синагога на Большой Бронной</strong> — Москва, Большая Бронная, 6</li>
+          <li><strong>Мемориальная синагога на Поклонной горе</strong> — Москва, Минская, 10</li>
+          <li><strong>Синагога в Салтыковке</strong> — Московская область, Балашиха, Золотопрудная, 25</li>
+        </ul>
+      </section>
+    </noscript>
+  </div>
+
+  <div id="metroModal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+        <h3 style="margin:0;">Выберите станцию метро</h3>
+        <button id="closeMetroModal" type="button">Закрыть</button>
+      </div>
+      <p class="meta" style="margin-top:8px;">Доступны станции метро, отмеченные в карточках каталога.</p>
+      <input id="stationSearchInput" type="search" placeholder="Поиск станции метро...">
+      <div class="station-grid" id="stationGrid"></div>
+    </div>
+  </div>
+
+  <script src="https://api-maps.yandex.ru/2.1/?lang=ru_RU"></script>
+  <script>
+    const DATA_URL = "https://mosritual.net/out/sinagogi_dataset.json";
+    const alphabet = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯ".split("");
+    let items = [];
+    let selectedLetter = "";
+    let selectedStations = [];
+    let visibleLimit = 0;
+    let map;
+    let clusterer;
+    let mapInitializing = false;
+    let allStations = [];
+
+    const searchInput = document.getElementById("searchInput");
+    const regionSelect = document.getElementById("regionSelect");
+    const citySelect = document.getElementById("citySelect");
+    const typeSelect = document.getElementById("typeSelect");
+    const cardsNode = document.getElementById("cards");
+    const resultMeta = document.getElementById("resultMeta");
+    const alphaRow = document.getElementById("alphaRow");
+    const metroBtn = document.getElementById("metroBtn");
+    const metroResetBtn = document.getElementById("metroResetBtn");
+    const loadMoreBtn = document.getElementById("loadMoreBtn");
+    const itemListSchemaNode = document.getElementById("itemListSchema");
+    const metroModal = document.getElementById("metroModal");
+    const closeMetroModal = document.getElementById("closeMetroModal");
+    const stationSearchInput = document.getElementById("stationSearchInput");
+    const stationGrid = document.getElementById("stationGrid");
+    const showAllOnMap = document.getElementById("showAllOnMap");
+
+    function getBatchSize() {
+      const w = window.innerWidth || 1200;
+      if (w < 760) return 8;
+      if (w < 1200) return 12;
+      return 18;
+    }
+
+    function parseMetroTokens(value) {
+      return (value || "")
+        .split(/[;,/]/)
+        .map((x) => x.trim())
+        .filter(Boolean);
+    }
+
+    function updateCityOptions() {
+      const current = citySelect.value;
+      const region = regionSelect.value;
+      const cities = Array.from(new Set(items
+        .filter((x) => !region || x.region === region)
+        .map((x) => x.city)
+        .filter(Boolean)))
+        .sort((a, b) => a.localeCompare(b, "ru"));
+      citySelect.innerHTML = "<option value=\"\">Город: все</option>";
+      cities.forEach((city) => {
+        const opt = document.createElement("option");
+        opt.value = city;
+        opt.textContent = city;
+        citySelect.appendChild(opt);
+      });
+      if (cities.includes(current)) {
+        citySelect.value = current;
+      }
+    }
+
+    function updateTypeOptions() {
+      const current = typeSelect.value;
+      const types = Array.from(new Set(items.map((x) => x.type).filter(Boolean)))
+        .sort((a, b) => a.localeCompare(b, "ru"));
+      typeSelect.innerHTML = "<option value=\"\">Тип: все</option>";
+      types.forEach((type) => {
+        const opt = document.createElement("option");
+        opt.value = type;
+        opt.textContent = type;
+        typeSelect.appendChild(opt);
+      });
+      if (types.includes(current)) {
+        typeSelect.value = current;
+      }
+    }
+
+    function buildAlpha() {
+      alphaRow.innerHTML = "";
+      const allBtn = document.createElement("button");
+      allBtn.type = "button";
+      allBtn.textContent = "Все";
+      allBtn.className = selectedLetter ? "" : "active";
+      allBtn.onclick = () => { selectedLetter = ""; buildAlpha(); render(true); };
+      alphaRow.appendChild(allBtn);
+      alphabet.forEach((ch) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.textContent = ch;
+        if (selectedLetter === ch) btn.classList.add("active");
+        btn.onclick = () => { selectedLetter = ch; buildAlpha(); render(true); };
+        alphaRow.appendChild(btn);
+      });
+    }
+
+    function getFiltered() {
+      const q = searchInput.value.trim().toLowerCase();
+      const region = regionSelect.value;
+      const city = citySelect.value;
+      const type = typeSelect.value;
+      return items.filter((item) => {
+        if (region && item.region !== region) return false;
+        if (city && item.city !== city) return false;
+        if (type && item.type !== type) return false;
+        if (selectedLetter && !(item.name || "").toUpperCase().startsWith(selectedLetter)) return false;
+        const stations = parseMetroTokens(item.metro);
+        if (selectedStations.length && !stations.some((s) => selectedStations.includes(s))) return false;
+        if (!q) return true;
+        const blob = [item.name, item.address, item.metro, item.contacts, item.city, item.region, item.type].join(" ").toLowerCase();
+        return blob.includes(q);
+      });
+    }
+
+    function escapeHtml(v) {
+      return String(v || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/\"/g, "&quot;");
+    }
+
+    function routeLink(item) {
+      return "https://yandex.ru/maps/?rtext=~" + item.lat + "," + item.lon + "&rtt=auto&z=16";
+    }
+
+    function renderCards(data) {
+      cardsNode.innerHTML = data.map((item) => {
+        const metroText = item.metro ? "<p><strong>Метро:</strong> " + escapeHtml(item.metro) + "</p>" : "";
+        const contactsText = item.contacts ? "<p><strong>Контакты:</strong> " + escapeHtml(item.contacts) + "</p>" : "";
+        const workTimeText = item.workTime ? "<p><strong>Режим:</strong> " + escapeHtml(item.workTime) + "</p>" : "";
+        return "<article class=\"card\">" +
+          "<span class=\"tag\">" + escapeHtml(item.type || "Объект") + "</span>" +
+          "<h3 class=\"card-title\">" + escapeHtml(item.name) + "</h3>" +
+          "<p><strong>Адрес:</strong> " + escapeHtml(item.address) + "</p>" +
+          "<p><strong>Регион:</strong> " + escapeHtml(item.region || "—") + (item.city ? ", " + escapeHtml(item.city) : "") + "</p>" +
+          metroText + contactsText + workTimeText +
+          "<div class=\"card-actions\">" +
+          "<a class=\"btn primary\" href=\"" + routeLink(item) + "\" target=\"_blank\" rel=\"nofollow noopener\">Маршрут в Яндекс Картах</a>" +
+          "<button type=\"button\" data-focus-map=\"" + item.id + "\">Показать на карте</button>" +
+          "</div>" +
+          "</article>";
+      }).join("");
+    }
+
+    function updateItemListSchema(data) {
+      const top = data.slice(0, 20);
+      const schema = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "Синагоги и релевантные контакты Москвы и Московской области",
+        "numberOfItems": top.length,
+        "itemListElement": top.map((x, i) => ({
+          "@type": "ListItem",
+          "position": i + 1,
+          "item": {
+            "@type": "Place",
+            "name": x.name,
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "RU",
+              "addressRegion": x.region || "",
+              "addressLocality": x.city || "",
+              "streetAddress": x.address || ""
+            }
+          }
+        }))
+      };
+      itemListSchemaNode.textContent = JSON.stringify(schema);
+    }
+
+    function renderMapPoints(data) {
+      if (!map || !clusterer) return;
+      clusterer.removeAll();
+      const marks = data
+        .filter((x) => x.lat != null && x.lon != null)
+        .map((x) => new ymaps.Placemark([x.lat, x.lon], {
+          balloonContentHeader: escapeHtml(x.name),
+          balloonContentBody: escapeHtml(x.address) + (x.contacts ? "<br>" + escapeHtml(x.contacts) : ""),
+          balloonContentFooter: "<a href='" + routeLink(x) + "' target='_blank' rel='nofollow noopener'>Маршрут</a>"
+        }));
+      clusterer.add(marks);
+      map.geoObjects.add(clusterer);
+      if (marks.length) map.setBounds(clusterer.getBounds(), { checkZoomRange: true, zoomMargin: 20 });
+    }
+
+    function render(resetLimit) {
+      const filtered = getFiltered().sort((a, b) => a.name.localeCompare(b.name, "ru"));
+      if (resetLimit || visibleLimit <= 0) visibleLimit = getBatchSize();
+      const shown = filtered.slice(0, visibleLimit);
+      renderCards(shown);
+      updateItemListSchema(filtered);
+      resultMeta.textContent = "Показано: " + shown.length + " из " + filtered.length +
+        (selectedStations.length ? " (метро: " + selectedStations.join(", ") + ")" : "");
+      loadMoreBtn.classList.toggle("hidden", shown.length >= filtered.length);
+      renderMapPoints(shown);
+    }
+
+    function openMapById(id) {
+      const item = items.find((x) => x.id === id);
+      if (!item || item.lat == null || item.lon == null) return;
+      document.getElementById("mapSection").scrollIntoView({ behavior: "smooth", block: "start" });
+      initMap(() => map.setCenter([item.lat, item.lon], 15, { duration: 300 }));
+    }
+
+    function initMetroModal() {
+      const q = stationSearchInput.value.trim().toLowerCase();
+      const stations = allStations.filter((s) => !q || s.toLowerCase().includes(q));
+      stationGrid.innerHTML = "";
+      stations.forEach((station) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "station-item" + (selectedStations.includes(station) ? " active" : "");
+        btn.textContent = station;
+        btn.onclick = () => {
+          if (selectedStations.includes(station)) {
+            selectedStations = selectedStations.filter((x) => x !== station);
+          } else {
+            selectedStations.push(station);
+          }
+          initMetroModal();
+          render(true);
+        };
+        stationGrid.appendChild(btn);
+      });
+    }
+
+    function bindEvents() {
+      searchInput.addEventListener("input", () => render(true));
+      regionSelect.addEventListener("change", () => { updateCityOptions(); render(true); });
+      citySelect.addEventListener("change", () => render(true));
+      typeSelect.addEventListener("change", () => render(true));
+      metroResetBtn.addEventListener("click", () => { selectedStations = []; render(true); initMetroModal(); });
+      metroBtn.addEventListener("click", () => metroModal.classList.remove("hidden"));
+      closeMetroModal.addEventListener("click", () => metroModal.classList.add("hidden"));
+      metroModal.addEventListener("click", (e) => { if (e.target === metroModal) metroModal.classList.add("hidden"); });
+      stationSearchInput.addEventListener("input", initMetroModal);
+      cardsNode.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-focus-map]");
+        if (!btn) return;
+        openMapById(Number(btn.getAttribute("data-focus-map")));
+      });
+      showAllOnMap.addEventListener("click", () => {
+        document.getElementById("mapSection").scrollIntoView({ behavior: "smooth", block: "start" });
+        initMap(() => renderMapPoints(getFiltered()));
+      });
+      loadMoreBtn.addEventListener("click", () => { visibleLimit += getBatchSize(); render(false); });
+      window.addEventListener("resize", () => render(true));
+    }
+
+    function initMap(onReady) {
+      if (map) { if (typeof onReady === "function") onReady(); return; }
+      if (mapInitializing) return;
+      if (!window.ymaps) {
+        document.getElementById("map").innerHTML = "<p style='padding:12px'>Карта временно недоступна.</p>";
+        return;
+      }
+      mapInitializing = true;
+      ymaps.ready(() => {
+        map = new ymaps.Map("map", { center: [55.751244, 37.618423], zoom: 10, controls: ["zoomControl", "fullscreenControl"] });
+        clusterer = new ymaps.Clusterer({ preset: "islands#blueClusterIcons", groupByCoordinates: false });
+        mapInitializing = false;
+        render(true);
+        if (typeof onReady === "function") onReady();
+      });
+    }
+
+    function setupLazyMap() {
+      const section = document.getElementById("mapSection");
+      if (!("IntersectionObserver" in window)) { initMap(); return; }
+      const observer = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          initMap();
+          observer.disconnect();
+        }
+      }, { rootMargin: "150px 0px", threshold: 0.05 });
+      observer.observe(section);
+    }
+
+    async function loadData() {
+      resultMeta.textContent = "Загрузка каталога...";
+      try {
+        const resp = await fetch(DATA_URL, { cache: "no-store" });
+        if (!resp.ok) throw new Error("HTTP " + resp.status);
+        items = await resp.json();
+      } catch (e) {
+        items = [];
+      }
+    }
+
+    async function bootstrap() {
+      buildAlpha();
+      bindEvents();
+      await loadData();
+      updateTypeOptions();
+      updateCityOptions();
+      allStations = Array.from(new Set(items.flatMap((x) => parseMetroTokens(x.metro)))).sort((a, b) => a.localeCompare(b, "ru"));
+      const metroEnabled = allStations.length > 0;
+      metroBtn.disabled = !metroEnabled;
+      metroResetBtn.disabled = !metroEnabled;
+      if (!metroEnabled) {
+        metroBtn.textContent = "Метро не указано";
+      }
+      initMetroModal();
+      render(true);
+      setupLazyMap();
+    }
+
+    bootstrap();
+  </script>
+</body>
+</html>

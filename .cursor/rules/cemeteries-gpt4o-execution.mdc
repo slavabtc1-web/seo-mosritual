@@ -1,0 +1,39 @@
+---
+description: Mandatory workflow for cemetery page generation via GPT-4o
+alwaysApply: true
+---
+
+# Cemetery Generation: Non-Negotiable Steps
+
+When user asks to generate/update cemetery pages, follow this exact order:
+
+1. Generate content via NeuroAPI with model `openai/gpt-4o` (not mini models).
+2. Persist proof files per slug:
+   - `out/pass2_cemeteries_json/<slug>_model.txt`
+   - `out/pass2_cemeteries_json/<slug>_api_raw.json`
+3. Update pass2 artifacts before apply:
+   - `out/pass2_cemeteries_html/<slug>.html`
+   - `out/pass2_cemeteries_faq/<slug>.html`
+4. Apply only after generation:
+   - `run_wp_apply_cemetery_generated.py --apply --slug <slug> --force`
+5. Clear page cache for that slug (WP Rocket file cache).
+6. Enforce no-duplication policy before publish:
+   - exactly one SEO description block on page
+   - exactly one FAQ block on page
+   - if duplicates exist, remove old/extra blocks first, then re-apply once
+7. Validate on clean URL (no query params):
+   - HTTP 200
+   - no mojibake (`Ð`, `Ñ`)
+   - one SEO description block
+   - one FAQ block
+   - one `Наши товары` block
+8. In report, include model used and verification results.
+
+Never claim GPT-4o generation if proof files were not created.
+
+Block order policy for cemetery pages:
+- keep these sections exactly in this order:
+  1) "Сопутствующие ритуальные услуги"
+  2) "Наши товары"
+  3) "Полезные страницы по кладбищам"
+- if order is broken or duplicates exist, normalize to one block each and re-apply.

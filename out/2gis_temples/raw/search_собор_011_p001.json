@@ -1,0 +1,871 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076182846232",
+          "components": [
+            {
+              "number": "43",
+              "street": "Советская улица",
+              "street_id": "70030076178834581",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301360"
+        },
+        "address_name": "Советская улица, 43",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167960",
+            "name": "Алексин городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "aleksin",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128015552",
+            "name": "Алексин",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Алексин (Алексин городской округ), Советская улица, 43",
+        "full_name": "Алексин, Советская улица, 43",
+        "id": "70000001039185670",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(36.098388 54.605479,37.094155 54.513562)"
+                ],
+                "points": [
+                  "POINT(37.094154946040334 54.513562230150633)"
+                ],
+                "vectors": [
+                  "LINESTRING(37.094002 54.513576,37.094155 54.513562)"
+                ]
+              },
+              "id": "70030076261326726",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ]
+        },
+        "name": "Свято-Никольский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001039185669",
+          "name": "Свято-Никольский храм",
+          "primary": "Свято-Никольский храм"
+        },
+        "point": {
+          "lat": 54.513593,
+          "lon": 37.094438
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076222465392",
+          "components": [
+            {
+              "number": "1",
+              "street": "площадь Ленина",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249100"
+        },
+        "address_name": "площадь Ленина, 1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167198",
+            "name": "Тарусский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tarusa",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128195442",
+            "name": "Таруса",
+            "type": "city"
+          }
+        ],
+        "building_name": "Собор святых апостолов Петра и Павла",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Таруса (Город Таруса ГП, Тарусский район), площадь Ленина, 1",
+        "full_name": "Таруса, Собор святых апостолов Петра и Павла",
+        "id": "70000001045133748",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076411791357",
+              "name": "Собор святых апостолов Петра и Павла",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Собор святых апостолов Петра и Павла",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001045133747",
+          "name": "Собор святых апостолов Петра и Павла",
+          "primary": "Собор святых апостолов Петра и Павла"
+        },
+        "point": {
+          "lat": 54.729366,
+          "lon": 37.180419
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076222235748",
+          "components": [
+            {
+              "number": "7",
+              "street": "улица Ефремова",
+              "street_id": "70030076134114817",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249100"
+        },
+        "address_name": "улица Ефремова, 7",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167198",
+            "name": "Тарусский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "tarusa",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076128195442",
+            "name": "Таруса",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Воскресения Христова",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Таруса (Город Таруса ГП, Тарусский район), улица Ефремова, 7",
+        "full_name": "Таруса, Церковь Воскресения Христова",
+        "id": "70000001045133731",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076411786756",
+              "name": "Церковь Воскресения Христова",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Храм в честь Воскресения Христова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001045133730",
+          "name": "Храм в честь Воскресения Христова",
+          "primary": "Храм в честь Воскресения Христова"
+        },
+        "point": {
+          "lat": 54.724595,
+          "lon": 37.187421
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076341944015",
+          "components": [
+            {
+              "number": "19/1",
+              "street": "Богимово село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249800"
+        },
+        "address_name": "Богимово село, 19/1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956948",
+            "name": "Ферзиковский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128124582",
+            "name": "с. Богимово",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Успения Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Богимово (Село Сашкино СП, Ферзиковский район), Богимово село, 19/1",
+        "full_name": "Богимово, Церковь Успения Пресвятой Богородицы",
+        "id": "70000001063023561",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076413048739",
+              "name": "Церковь Успения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001063023560",
+          "name": "Церковь Успения Пресвятой Богородицы",
+          "primary": "Церковь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.532874,
+          "lon": 36.900219
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076544842546",
+          "components": [
+            {
+              "comment": "с. Вознесенье",
+              "type": "location"
+            }
+          ],
+          "postcode": "249103"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167198",
+            "name": "Тарусский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128124242",
+            "name": "с. Вознесенье",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Вознесения Господня",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Вознесенье, Церковь Вознесения Господня",
+        "id": "70000001068090877",
+        "name": "Храм Вознесения Господня",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001068090876",
+          "name": "Храм Вознесения Господня",
+          "primary": "Храм Вознесения Господня"
+        },
+        "point": {
+          "lat": 54.602722,
+          "lon": 37.07489
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "00:00",
+                "to": "24:00"
+              }
+            ]
+          },
+          "is_24x7": true
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076555830164",
+          "components": [
+            {
+              "comment": "с. Истомино",
+              "type": "location"
+            }
+          ],
+          "postcode": "249100"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167198",
+            "name": "Тарусский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128124568",
+            "name": "с. Истомино",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Успения Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Истомино, Церковь Успения Пресвятой Богородицы",
+        "id": "70000001075766737",
+        "name": "Храм в честь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001075766736",
+          "name": "Храм в честь Успения Пресвятой Богородицы",
+          "primary": "Храм в честь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.722252,
+          "lon": 37.071828
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076552781861",
+          "components": [
+            {
+              "number": "9",
+              "street": "Советская улица",
+              "street_id": "70030076155604101",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249106"
+        },
+        "address_name": "Советская улица, 9",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167198",
+            "name": "Тарусский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128124406",
+            "name": "с. Барятино",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Успения Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Барятино (Село Барятино СП, Тарусский район), Советская улица, 9",
+        "full_name": "Барятино, Храм Успения Пресвятой Богородицы",
+        "id": "70000001104558273",
+        "name": "Храм Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104558272",
+          "name": "Храм Успения Пресвятой Богородицы",
+          "primary": "Храм Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.728191,
+          "lon": 36.827921
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076346269508",
+          "components": [
+            {
+              "number": "11",
+              "street": "улица Карпова",
+              "street_id": "70030076207377030",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "249800"
+        },
+        "address_name": "улица Карпова, 11",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "8586000401956948",
+            "name": "Ферзиковский район",
+            "type": "district_area"
+          },
+          {
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142881224",
+            "name": "пос. Ферзиково",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Трёх Святителей",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Ферзиково (Посёлок Ферзиково СП, Ферзиковский район), улица Карпова, 11",
+        "full_name": "Ферзиково, Церковь Трёх Святителей",
+        "id": "70000001104565751",
+        "name": "Церковь Трёх Святителей",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104565750",
+          "name": "Церковь Трёх Святителей",
+          "primary": "Церковь Трёх Святителей"
+        },
+        "point": {
+          "lat": 54.515733,
+          "lon": 36.76295
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076553237504",
+          "components": [
+            {
+              "comment": "с. Лопатино",
+              "type": "location"
+            }
+          ],
+          "postcode": "249105"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167198",
+            "name": "Тарусский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128125952",
+            "name": "с. Лопатино",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь иконы Божией Матери Знамение",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Лопатино, Церковь иконы Божией Матери Знамение",
+        "id": "70000001104568618",
+        "name": "Церковь иконы Божией Матери Знамение",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104568617",
+          "name": "Церковь иконы Божией Матери Знамение",
+          "primary": "Церковь иконы Божией Матери Знамение"
+        },
+        "point": {
+          "lat": 54.740828,
+          "lon": 37.005473
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076556469183",
+          "components": [
+            {
+              "comment": "с. Кузьмищево",
+              "type": "location"
+            }
+          ],
+          "postcode": "249107"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447154",
+            "name": "Калужская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118167198",
+            "name": "Тарусский район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128125951",
+            "name": "с. Кузьмищево",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Иоанна Богослова в Кузьмищево",
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Кузьмищево, Церковь Иоанна Богослова в Кузьмищево",
+        "id": "70000001104763050",
+        "links": {
+          "branches": {
+            "count": 1
+          }
+        },
+        "name": "Церковь Иоанна Богослова",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104763049",
+          "name": "Церковь Иоанна Богослова",
+          "primary": "Церковь Иоанна Богослова"
+        },
+        "point": {
+          "lat": 54.765095,
+          "lon": 37.200809
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 25
+  }
+}

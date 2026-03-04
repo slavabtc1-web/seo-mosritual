@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 403,
+    "error": {
+      "message": "Authorization error, incorrect key.",
+      "type": "forbidden"
+    },
+    "issue_date": "20260228"
+  }
+}

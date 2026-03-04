@@ -1,0 +1,723 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "8304147468134432",
+          "components": [
+            {
+              "number": "18",
+              "street": "улица Институтский городок",
+              "street_id": "8304250547340323",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "600901"
+        },
+        "address_comment": "2 этаж",
+        "address_name": "улица Институтский городок, 18",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118166987",
+            "name": "Владимир городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "vladimir",
+            "flags": {
+              "is_default": true,
+              "is_district_area_center": true,
+              "is_region_center": true
+            },
+            "id": "8304134583222334",
+            "is_default": true,
+            "name": "Владимир",
+            "type": "city"
+          },
+          {
+            "id": "8304121698320385",
+            "name": "Ленинский район",
+            "type": "district"
+          },
+          {
+            "detailed_subtype": "microdistrict",
+            "id": "8304173237927945",
+            "name": "Юрьевец м-н",
+            "type": "living_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Владимир, улица Институтский городок, 18",
+        "id": "8304040093944723",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.287295 56.190879,40.283892 56.108447)"
+                ],
+                "points": [
+                  "POINT(40.283891509419 56.108446727038761)"
+                ],
+                "vectors": [
+                  "LINESTRING(40.283733 56.10846,40.283892 56.108447)"
+                ]
+              },
+              "id": "70030076425232728",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076428282284"
+            },
+            {
+              "id": "70030076426437372"
+            },
+            {
+              "id": "70030076426438589"
+            },
+            {
+              "id": "70030076425232960"
+            },
+            {
+              "id": "70030076426372267"
+            },
+            {
+              "id": "70030076428253837"
+            },
+            {
+              "id": "70030076425232962"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 550,
+              "id": "8304297791979653",
+              "name": "Михалькова",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Всехсвятский",
+        "org": {
+          "branch_count": 1,
+          "id": "8304048683879315",
+          "name": "Храм Всехсвятский",
+          "primary": "Храм Всехсвятский"
+        },
+        "point": {
+          "lat": 56.108445,
+          "lon": 40.283907
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8304147468138730",
+          "components": [
+            {
+              "number": "36",
+              "street": "Школьная улица",
+              "street_id": "8304250547340302",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601213"
+        },
+        "address_name": "Школьная улица, 36",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "70030076118166987",
+            "name": "Владимир городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "vladimir",
+            "id": "8304134583222294",
+            "name": "с. Устье",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Никольская церковь в с. Устье",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Устье, Школьная улица, 36",
+        "full_name": "Устье, Никольская церковь в с. Устье",
+        "id": "70000001007239039",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Возведена в 1802-1805 гг.",
+              "id": "8304207597667168",
+              "name": "Никольская церковь",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.197058 56.163208,40.190306 56.047196)"
+                ],
+                "points": [
+                  "POINT(40.190306011266244 56.047195968418464)"
+                ],
+                "vectors": [
+                  "LINESTRING(40.190149 56.047214,40.190306 56.047196)"
+                ]
+              },
+              "id": "8304555490022591",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ]
+        },
+        "name": "Никольская церковь в с. Устье",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001007239040",
+          "name": "Никольская церковь в с. Устье",
+          "primary": "Никольская церковь в с. Устье"
+        },
+        "point": {
+          "lat": 56.047165,
+          "lon": 40.19059
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "8304147468137444",
+          "components": [
+            {
+              "comment": "Судогодский район",
+              "type": "location"
+            }
+          ],
+          "postcode": "601380"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "8304525425246287",
+            "name": "Судогодский район",
+            "type": "district_area"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "id": "70000001110793199",
+        "name": "Храм Всех Святых",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001110793198",
+          "name": "Храм Всех Святых",
+          "primary": "Храм Всех Святых"
+        },
+        "point": {
+          "lat": 56.043885,
+          "lon": 40.43711
+        },
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "12:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076200525928",
+          "components": [
+            {
+              "number": "7",
+              "street": "улица Коммунаров",
+              "street_id": "70030076198011015",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140730"
+        },
+        "address_name": "улица Коммунаров, 7",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "roshal",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076142597895",
+            "name": "Рошаль",
+            "type": "city"
+          }
+        ],
+        "building_name": "Храм в честь иконы Всех скорбящих радость",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рошаль (Шатура муниципальный округ), улица Коммунаров, 7",
+        "full_name": "Рошаль, Храм в честь иконы Всех скорбящих радость",
+        "id": "70000001075282176",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.881912 55.700412,39.881112 55.660408)"
+                ],
+                "points": [
+                  "POINT(39.881111549858588 55.660408214071445)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.880953 55.660415,39.881112 55.660408)"
+                ]
+              },
+              "id": "70030076297894620",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076297894838"
+            },
+            {
+              "id": "70030077073413862"
+            },
+            {
+              "id": "70030076611689379"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 340,
+              "id": "70030076307438515",
+              "name": "Кинотеатр Родина",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм в честь иконы Всех скорбящих радость",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001075282175",
+          "name": "Храм в честь иконы Всех скорбящих радость",
+          "primary": "Храм в честь иконы Всех скорбящих радость"
+        },
+        "point": {
+          "lat": 55.660581,
+          "lon": 39.881353
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076265207579",
+          "components": [
+            {
+              "comment": "с. Власово",
+              "type": "location"
+            }
+          ],
+          "postcode": "140720"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479944",
+            "name": "Шатура муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365454",
+            "name": "с. Власово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Власово, Религиозное сооружение",
+        "id": "70000001102973090",
+        "links": {
+          "attractions": [
+            {
+              "description": "Однокупольный храм в русско-византийском стиле, к храму пристроены трапезная и высокая колокольня. Объект культурного наследия народов РФ.\nОснован на средства Петра Голицына. Затем был перестроен из кирпича на средства промышленников Костеревых.",
+              "id": "70030076298815270",
+              "name": "Храм Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(39.613056 54.674383,39.752177 55.664658)",
+                  "LINESTRING(39.891309 56.655004,39.752187 55.664728)"
+                ],
+                "points": [
+                  "POINT(39.752177 55.664658)",
+                  "POINT(39.752187 55.664728)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.752165 55.664569,39.752177 55.664658)",
+                  "LINESTRING(39.7522 55.664818,39.752187 55.664728)"
+                ]
+              },
+              "id": "70030077076816434",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 330,
+              "id": "70030076446808027",
+              "name": "Власово-2",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Покрова Пресвятой Богородицы",
+        "org": {
+          "branch_count": 2,
+          "id": "70000001050718096",
+          "name": "Храм Покрова Пресвятой Богородицы",
+          "primary": "Храм Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.664651,
+          "lon": 39.752768
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 15
+  }
+}

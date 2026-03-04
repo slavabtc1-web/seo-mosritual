@@ -1,0 +1,26 @@
+---
+description: Cemetery pages must pass live expert SEO gate 96-97+
+alwaysApply: true
+---
+
+# Cemetery Live SEO Gate (Hard Rule)
+
+For all cemetery pages (`/cemeteries/<slug>/`), old and new:
+
+1. Technical pipeline score remains mandatory: `100/100`.
+2. Live expert SEO audit is mandatory on published URL.
+3. Acceptance threshold:
+   - hard minimum: `>= 96/100`
+   - target: `>= 97/100`
+4. If live score is below 96:
+   - regenerate content via NeuroAPI model `openai/gpt-4o`;
+   - update pass2 artifacts and apply page;
+   - clear page cache;
+   - re-run live audit;
+   - repeat until threshold is reached or page is escalated for manual review.
+5. Contacts/facts policy:
+   - use local master data table as source of truth for factual fields;
+   - company phone must match local table/canonical policy;
+   - if mismatch is detected on old pages, reapply with corrected data.
+6. Reporting is required per batch:
+   - slug, technical score, live score, status (pass/fail), and remediation attempts.

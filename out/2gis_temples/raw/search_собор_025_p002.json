@@ -1,0 +1,1310 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076281260420",
+          "components": [
+            {
+              "number": "100",
+              "street": "СНТ Князево",
+              "type": "street_number"
+            }
+          ]
+        },
+        "address_name": "СНТ Князево, 100",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652524",
+            "name": "Можайский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129366568",
+            "name": "д. Денисьево",
+            "type": "settlement"
+          },
+          {
+            "detailed_subtype": "dachi",
+            "id": "70030076364823991",
+            "name": "Князево",
+            "type": "living_area"
+          }
+        ],
+        "building_name": "Церковь Архангела Михаила",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Денисьево (Можайский муниципальный округ), СНТ Князево, 100",
+        "full_name": "Денисьево, Церковь Архангела Михаила",
+        "id": "70000001050647544",
+        "name": "Церковь Архангела Михаила",
+        "org": {
+          "branch_count": 6,
+          "id": "70000001062909388",
+          "name": "Церковь Архангела Михаила",
+          "primary": "Церковь Архангела Михаила"
+        },
+        "point": {
+          "lat": 55.513245,
+          "lon": 36.186192
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076201815200",
+          "components": [
+            {
+              "number": "2",
+              "street": "улица 19 Января",
+              "street_id": "70030076198009678",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143330"
+        },
+        "address_name": "улица 19 Января, 2",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652526",
+            "name": "Наро-Фоминский городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "vereya",
+            "id": "70030076129367360",
+            "name": "Верея",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Верея (Наро-Фоминский городской округ), улица 19 Января, 2",
+        "full_name": "Верея, улица 19 Января, 2",
+        "id": "70000001050647630",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1777-1781 гг.",
+              "id": "70030077012190773",
+              "name": "Церковь Косьмы и Дамиана",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.199307 55.494652,36.188485 55.347927)"
+                ],
+                "points": [
+                  "POINT(36.188484795363614 55.347927069860113)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.188332 55.34795,36.188485 55.347927)"
+                ]
+              },
+              "id": "70030077013757376",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076957356422"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 650,
+              "id": "70030076307433981",
+              "name": "Заречье",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Богоявления Господня, г. Верея",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001050647629",
+          "name": "Церковь Богоявления Господня, г. Верея",
+          "primary": "Церковь Богоявления Господня"
+        },
+        "point": {
+          "lat": 55.347915,
+          "lon": 36.188691
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263399341",
+          "components": [
+            {
+              "number": "2а",
+              "street": "деревня Архангельское",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143335"
+        },
+        "address_name": "деревня Архангельское, 2а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652526",
+            "name": "Наро-Фоминский городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129367358",
+            "name": "д. Архангельское",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "деревня Архангельское, 2а",
+        "full_name": "Архангельское, деревня Архангельское, 2а",
+        "id": "70000001055425163",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1790 г.",
+              "id": "70030077012190109",
+              "name": "Церковь Михаила Архангела",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Церковь Архангела Михаила в Архангельском",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001055425162",
+          "name": "Церковь Архангела Михаила в Архангельском",
+          "primary": "Церковь Архангела Михаила в Архангельском"
+        },
+        "point": {
+          "lat": 55.321741,
+          "lon": 35.961777
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "13:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "15:00",
+                "to": "16:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076198876898",
+          "components": [
+            {
+              "comment": "Можайск",
+              "type": "location"
+            }
+          ],
+          "landmark_name": "Можайский кремль",
+          "postcode": "143200"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652524",
+            "name": "Можайский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "mozhajsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129366272",
+            "name": "Можайск",
+            "type": "city"
+          }
+        ],
+        "building_name": "Церковь Петра и Павла",
+        "flags": {
+          "has_model": {},
+          "photos": true
+        },
+        "full_name": "Можайск, Церковь Петра и Павла",
+        "id": "70000001057301065",
+        "links": {
+          "attractions": [
+            {
+              "authors": "Архитектор: А.М. Шестаков.",
+              "dates": "Построена в 1849-1853 гг.",
+              "id": "70030076980010020",
+              "name": "Церковь Петра и Павла (Старо-Никольский собор)",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.011127 55.493223,36.010997 55.509325)"
+                ],
+                "points": [
+                  "POINT(36.010997458157846 55.509324994829157)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.010839 55.509322,36.010997 55.509325)"
+                ]
+              },
+              "id": "70030076320075169",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077064132943"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 400,
+              "id": "70030076307417702",
+              "name": "Аптека",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Петра и Павла",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001057301064",
+          "name": "Церковь Петра и Павла",
+          "primary": "Церковь Петра и Павла"
+        },
+        "point": {
+          "lat": 55.509298,
+          "lon": 36.011123
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076198838720",
+          "components": [
+            {
+              "comment": "Можайск",
+              "type": "location"
+            }
+          ],
+          "postcode": "143200"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652524",
+            "name": "Можайский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "mozhajsk",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "70030076129366272",
+            "name": "Можайск",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Можайск, Религиозное сооружение",
+        "id": "70000001057349612",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1390-х гг., перестроена в 1770-х, 1882-1884 гг.",
+              "id": "70030076958430373",
+              "name": "Церковь Ахтырской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.432246 56.323181,36.016672 55.511735)"
+                ],
+                "points": [
+                  "POINT(36.016672475133738 55.511734750111856)"
+                ],
+                "vectors": [
+                  "LINESTRING(36.016613 55.511818,36.016672 55.511735)"
+                ]
+              },
+              "id": "70030076942692667",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 410,
+              "id": "70030076307422920",
+              "name": "Ветлечебница",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь иконы Божией Матери Ахтырская",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001057349611",
+          "name": "Церковь иконы Божией Матери Ахтырская",
+          "primary": "Церковь иконы Божией Матери Ахтырская"
+        },
+        "point": {
+          "lat": 55.511669,
+          "lon": 36.016618
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "09:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259912577",
+          "components": [
+            {
+              "number": "21",
+              "street": "Бородино деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143240"
+        },
+        "address_name": "Бородино деревня, 21",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652524",
+            "name": "Можайский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076144258356",
+            "name": "д. Бородино",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Смоленской иконы Божией Матери",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Бородино (Можайский муниципальный округ), Бородино деревня, 21",
+        "full_name": "Бородино, Церковь Смоленской иконы Божией Матери",
+        "id": "70000001065012776",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Дата основания: 1697 год.",
+              "description": "Храм был заложен окольничим Т.П. Савеловым.\nВ ходе Бородинского сражения отсюда велось наблюдения за передвижением врагов. Во время сражения храм сильно пострадал и был сожжен французами. После этого восстановлением храма занялась М.М. Тучкова. Во время Великой Отечественной войны на колокольне храма было устроено пулемётное \"гнездо\".\nВ после военное время из стен храма добывался кирпич, колокольня была уничтожена полностью. К 150-летней годовщине сражения здание храма восстановили.",
+              "id": "70030076298992930",
+              "name": "Церковь Смоленской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076309120045"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 360,
+              "id": "70030076312383631",
+              "name": "д. Бородино",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Смоленской иконы Божией Матери",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001065012775",
+          "name": "Церковь Смоленской иконы Божией Матери",
+          "primary": "Церковь Смоленской иконы Божией Матери"
+        },
+        "point": {
+          "lat": 55.527277,
+          "lon": 35.817979
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "18:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263350261",
+          "components": [
+            {
+              "number": "2",
+              "street": "Парковая улица",
+              "street_id": "70030076134263417",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143163"
+        },
+        "address_name": "Парковая улица, 2",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "1267651007479922",
+            "name": "Рузский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129366528",
+            "name": "с. Богородское",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Покрова Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Богородское (Рузский муниципальный округ), Парковая улица, 2",
+        "full_name": "Богородское, Храм Покрова Пресвятой Богородицы",
+        "id": "70000001065014824",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построен в 1807 году.",
+              "description": "Кирпичная, оштукатуренная церковь с широким применением белого камня в деталях, выстроена в стиле зрелого классицизма.\nПостроена на территории усадьбы Гурьевых.",
+              "id": "70030076299458436",
+              "name": "Храм Покрова Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 430,
+              "id": "70030076307419104",
+              "name": "Богородское-1",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Покрова Пресвятой Богородицы, с. Богородское",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001065014823",
+          "name": "Храм Покрова Пресвятой Богородицы, с. Богородское",
+          "primary": "Храм Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.427349,
+          "lon": 36.239579
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259863618",
+          "components": [
+            {
+              "number": "6",
+              "street": "Школьная улица",
+              "street_id": "70030076137915558",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143232"
+        },
+        "address_name": "Школьная улица, 6",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652524",
+            "name": "Можайский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129366372",
+            "name": "с. Тропарёво",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Покрова Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Тропарёво (Можайский муниципальный округ), Школьная улица, 6",
+        "full_name": "Тропарёво, Храм Покрова Пресвятой Богородицы",
+        "id": "70000001065039469",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076297791928",
+              "name": "Покровская церковь",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(35.898242 54.378916,35.898242 55.378916)"
+                ],
+                "points": [
+                  "POINT(35.898242091505018 55.378915812204511)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.898242 55.378826,35.898242 55.378916)"
+                ]
+              },
+              "id": "70030077008108950",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 110,
+              "id": "70030076312404920",
+              "name": "с. Тропарёво",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Храм Покрова Пресвятой Богородицы, с. Тропарёво",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001065039468",
+          "name": "Храм Покрова Пресвятой Богородицы, с. Тропарёво",
+          "primary": "Храм Покрова Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.378987,
+          "lon": 35.898084
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "14:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "14:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076346253115",
+          "components": [
+            {
+              "number": "8а",
+              "street": "Торговая улица",
+              "street_id": "70030076137915847",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143260"
+        },
+        "address_name": "Торговая улица, 8а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652524",
+            "name": "Можайский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129366504",
+            "name": "пгт Уваровка",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Уваровка (Можайский муниципальный округ), Торговая улица, 8а",
+        "full_name": "Уваровка, Торговая улица, 8а",
+        "id": "70000001091439897",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(34.615442 55.587521,35.613674 55.528088)"
+                ],
+                "points": [
+                  "POINT(35.61367422495929 55.528088327058356)"
+                ],
+                "vectors": [
+                  "LINESTRING(35.613517 55.528098,35.613674 55.528088)"
+                ]
+              },
+              "id": "70030076346258844",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077062382722"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 440,
+              "id": "70030076307463259",
+              "name": "Станция Уваровка",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Серафима Саровского в Уваровке",
+        "org": {
+          "branch_count": 2,
+          "id": "70000001091439896",
+          "name": "Церковь Серафима Саровского в Уваровке",
+          "primary": "Церковь Серафима Саровского в Уваровке"
+        },
+        "point": {
+          "lat": 55.52804,
+          "lon": 35.61385
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "17:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259984226",
+          "components": [
+            {
+              "number": "5а",
+              "street": "Приморская улица",
+              "street_id": "70030076134266864",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "143222"
+        },
+        "address_name": "Приморская улица, 5а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652524",
+            "name": "Можайский муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129364275",
+            "name": "д. Мышкино",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Успения Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Мышкино (Можайский муниципальный округ), Приморская улица, 5а",
+        "full_name": "Мышкино, Церковь Успения Пресвятой Богородицы",
+        "id": "70000001095263660",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1862-1865 гг.",
+              "id": "70030077018811572",
+              "name": "Церковь Успения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 80,
+              "id": "70030076307434048",
+              "name": "д. Мышкино",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 3,
+          "id": "70000001095263659",
+          "name": "Церковь Успения Пресвятой Богородицы",
+          "primary": "Церковь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.665121,
+          "lon": 35.68049
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "12:00",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 25
+  }
+}

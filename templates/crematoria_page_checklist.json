@@ -1,0 +1,38 @@
+{
+  "required_order": [
+    "hero_intro",
+    "map_and_routes",
+    "timeline",
+    "documents_checklist",
+    "cost_overview",
+    "ceremony_steps",
+    "comparison",
+    "nearby_3x3x3",
+    "seo-services-links",
+    "seo-faq-bottom"
+  ],
+  "required_counts": {
+    "h1": 1,
+    "seo-services-links": 1,
+    "seo-faq-bottom": 1,
+    "faq_json_ld": 1,
+    "nearby_each_group": 3,
+    "faq_items_min": 4
+  },
+  "required_fields": [
+    "slug",
+    "title_h1",
+    "meta_title",
+    "meta_description",
+    "address",
+    "worktime",
+    "coordinates",
+    "routes",
+    "timeline_items",
+    "documents_items",
+    "cost_notes",
+    "comparison_items",
+    "nearby",
+    "faq_items"
+  ]
+}

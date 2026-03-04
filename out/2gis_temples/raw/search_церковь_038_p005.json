@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076221835156",
+          "components": [
+            {
+              "number": "2в",
+              "street": "Кузнецкая улица",
+              "street_id": "4504338361898994",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "601136"
+        },
+        "address_name": "Кузнецкая улица, 2в",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447147",
+            "name": "Владимирская область",
+            "type": "region"
+          },
+          {
+            "id": "8304525425246292",
+            "name": "Петушинский район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow",
+            "id": "4504222397639867",
+            "name": "д. Санино",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Новомучеников и исповедников Церкви Русской",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Санино (Нагорное СП, Петушинский район, Владимирская обл.), Кузнецкая улица, 2в",
+        "full_name": "Санино, Церковь Новомучеников и исповедников Церкви Русской",
+        "id": "70000001104566624",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.006132 55.616494,38.929056 56.001475)"
+                ],
+                "points": [
+                  "POINT(38.929055901339538 56.001475049529311)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.928927 56.001421,38.929056 56.001475)"
+                ]
+              },
+              "id": "70030076221835551",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 1400,
+              "id": "4504385606435715",
+              "name": "Санино",
+              "route_logo": "suburban_train",
+              "route_types": [
+                "suburban_train"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Новомучеников и исповедников Церкви Русской",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104566623",
+          "name": "Церковь Новомучеников и исповедников Церкви Русской",
+          "primary": "Церковь Новомучеников и исповедников Церкви Русской"
+        },
+        "point": {
+          "lat": 56.001327,
+          "lon": 38.929173
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 41
+  }
+}

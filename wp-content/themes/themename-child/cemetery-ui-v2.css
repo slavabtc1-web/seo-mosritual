@@ -1,0 +1,176 @@
+.cemetery-ui-v2 {
+  background: #fff;
+}
+
+.cemetery-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.cemetery-hero {
+  margin: 8px 0 18px;
+}
+
+.cemetery-h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.15;
+}
+
+.cemetery-debug {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #6b6b6b;
+}
+
+.cemetery-section {
+  margin: 16px 0;
+}
+
+.cemetery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.cemetery-card {
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  padding: 16px;
+  background: #fff;
+}
+
+.cemetery-card-compact {
+  padding: 14px;
+}
+
+.cemetery-section-title {
+  margin: 0 0 12px;
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+.cemetery-card-title {
+  margin: 0 0 8px;
+  min-height: 44px;
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.cemetery-card-value {
+  margin: 0;
+  color: #1f1f1f;
+  line-height: 1.45;
+}
+
+.cemetery-anchor {
+  display: block;
+  height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.cemetery-section-compact {
+  margin-top: 8px;
+}
+
+.cemetery-h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.cemetery-kv {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.cemetery-kv li {
+  margin: 6px 0;
+}
+
+.cemetery-muted {
+  margin: 0;
+  color: #6b6b6b;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.cemetery-link {
+  color: #8f3f3a;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* Commerce collapsible */
+.commerce-collapsible {
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.commerce-summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  min-height: 56px; /* fixed-ish header to prevent first screen jumps */
+  position: relative;
+}
+
+.commerce-summary::-webkit-details-marker {
+  display: none;
+}
+
+.commerce-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #111;
+}
+
+.commerce-cta {
+  font-size: 14px;
+  font-weight: 700;
+  color: #8f3f3a;
+}
+
+.commerce-cta::after {
+  content: "▾";
+  display: inline-block;
+  margin-left: 6px;
+  transition: transform .18s ease;
+}
+
+.commerce-collapsible[open] .commerce-cta::after {
+  transform: rotate(180deg);
+}
+
+.commerce-body {
+  border-top: 1px solid #e6e6e6;
+  padding: 14px 16px;
+}
+
+/* Desktop: open commerce by default (no jump), keep details UX on mobile */
+@media (min-width: 980px) {
+  .cemetery-container {
+    padding: 20px;
+  }
+
+  .cemetery-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cemetery-card-title {
+    min-height: 48px;
+  }
+
+  .commerce-collapsible[open] .commerce-cta {
+    display: none;
+  }
+}
+

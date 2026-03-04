@@ -1,0 +1,18 @@
+{
+  "score": 95,
+  "technical_score": 100,
+  "editorial_score": 85,
+  "structural_score": 100,
+  "passed": false,
+  "blocking_fails": [
+    "commercial_template_overload_absence"
+  ],
+  "fails": [
+    {
+      "name": "commercial_template_overload_absence",
+      "group": "editorial",
+      "weight": 7,
+      "message": "Commercial template markers detected: 2"
+    }
+  ]
+}

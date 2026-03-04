@@ -1,0 +1,1266 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076259803399",
+          "components": [
+            {
+              "number": "116а",
+              "street": "Центральная улица",
+              "street_id": "70030076251761665",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140516"
+        },
+        "address_name": "Центральная улица, 116а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129367086",
+            "name": "с. Городна",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Николая Чудотворца",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Городна (Луховицы муниципальный округ), Центральная улица, 116а",
+        "full_name": "Городна, Церковь Николая Чудотворца",
+        "id": "70000001050718057",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1825 г.",
+              "id": "70030077011240975",
+              "name": "Церковь Николая Чудотворца",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 550,
+              "id": "70030076307426730",
+              "name": "Городна-3",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Николая Чудотворца",
+        "org": {
+          "branch_count": 8,
+          "id": "70000001061185283",
+          "name": "Церковь Николая Чудотворца",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 54.958781,
+          "lon": 38.802482
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "12:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259753293",
+          "components": [
+            {
+              "number": "22а",
+              "street": "Рожново деревня",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140633"
+        },
+        "address_name": "Рожново деревня, 22а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652358",
+            "name": "Зарайск муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129367253",
+            "name": "д. Рожново",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Успения Пресвятой Богородицы",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Рожново (Зарайск муниципальный округ), Рожново деревня, 22а",
+        "full_name": "Рожново, Церковь Успения Пресвятой Богородицы",
+        "id": "70000001050718219",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1874-1884 гг.",
+              "id": "70030077010165207",
+              "name": "Церковь Успения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 160,
+              "id": "70030076307430977",
+              "name": "д. Рожново",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 6,
+          "id": "70000001050649132",
+          "name": "Церковь Успения Пресвятой Богородицы",
+          "primary": "Церковь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.681044,
+          "lon": 39.142815
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "20:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259815803",
+          "components": [
+            {
+              "number": "11а",
+              "street": "улица Октябрьской Революции",
+              "street_id": "70030076134262488",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140551"
+        },
+        "address_name": "улица Октябрьской Революции, 11а",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365855",
+            "name": "с. Ловцы",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Храм Воскресения Христова",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Ловцы (Луховицы муниципальный округ), улица Октябрьской Революции, 11а",
+        "full_name": "Ловцы, Храм Воскресения Христова",
+        "id": "70000001055425179",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1835-1843 гг.",
+              "id": "70030077012544794",
+              "name": "Церковь Воскресения Христова",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.776225 54.129173,39.249876 55.009885)"
+                ],
+                "points": [
+                  "POINT(39.249876448985795 55.009885131044321)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.24983 55.009799,39.249876 55.009885)"
+                ]
+              },
+              "id": "70030077111692312",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 110,
+              "id": "70030076307433133",
+              "name": "с. Ловцы",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Воскресения Христова, с. Ловцы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001055425178",
+          "name": "Церковь Воскресения Христова, с. Ловцы",
+          "primary": "Церковь Воскресения Христова"
+        },
+        "point": {
+          "lat": 55.010055,
+          "lon": 39.249572
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "17:00",
+                "to": "19:15"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "07:30",
+                "to": "11:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263210366",
+          "components": [
+            {
+              "number": "22а",
+              "street": "улица Кирова",
+              "street_id": "70030076134118330",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140520"
+        },
+        "address_name": "улица Кирова, 22в",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365903",
+            "name": "пгт Белоомут",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Белоомут (Луховицы муниципальный округ), улица Кирова, 22в",
+        "full_name": "Белоомут, улица Кирова, 22а",
+        "id": "70000001055425274",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1839-1840 гг.",
+              "id": "70030076959058937",
+              "name": "Церковь Успения Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.353807 54.909186,39.353464 54.935379)"
+                ],
+                "points": [
+                  "POINT(39.353464148838064 54.935379144514485)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.353308 54.935375,39.353464 54.935379)"
+                ]
+              },
+              "id": "70030077109171333",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076345380183"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 360,
+              "id": "70030076307433128",
+              "name": "Лесовичок",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Успения Пресвятой Богородицы",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001055425273",
+          "name": "Церковь Успения Пресвятой Богородицы, пгт. Белоомут",
+          "primary": "Церковь Успения Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 54.93539,
+          "lon": 39.353885
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "17:00",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:00",
+                "to": "11:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076263230492",
+          "components": [
+            {
+              "number": "14",
+              "street": "село Раменки",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140315"
+        },
+        "address_name": "село Раменки, 14",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652357",
+            "name": "Егорьевск муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129366155",
+            "name": "с. Раменки",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Раменки (Егорьевск муниципальный округ), село Раменки, 14",
+        "full_name": "Раменки, село Раменки, 14",
+        "id": "70000001060360694",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1804-1816 гг.",
+              "id": "70030077012206010",
+              "name": "Церковь Рождества Пресвятой Богородицы",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030076350022157"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 300,
+              "id": "70030076310280517",
+              "name": "с. Раменки",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь рождества Пресвятой Богородицы, с. Раменки",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001060360693",
+          "name": "Церковь рождества Пресвятой Богородицы, с. Раменки",
+          "primary": "Церковь рождества Пресвятой Богородицы"
+        },
+        "point": {
+          "lat": 55.169531,
+          "lon": 39.149387
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "19:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "19:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076261702350",
+          "components": [
+            {
+              "number": "56",
+              "street": "Лелечи село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140326"
+        },
+        "address_name": "Лелечи село, 56",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652357",
+            "name": "Егорьевск муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129365992",
+            "name": "с. Лелечи",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Лелечи (Егорьевск муниципальный округ), Лелечи село, 56",
+        "full_name": "Лелечи, Лелечи село, 56",
+        "id": "70000001065022815",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1856-1866 гг.",
+              "id": "70030077012188386",
+              "name": "Церковь Троицы Живоначальной",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 650,
+              "id": "70030076307430409",
+              "name": "с. Лелечи",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Троицкий храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001065022814",
+          "name": "Троицкий храм",
+          "primary": "Троицкий храм"
+        },
+        "point": {
+          "lat": 55.196206,
+          "lon": 39.360043
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "08:30",
+                "to": "11:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "4504235283266630",
+          "components": [
+            {
+              "number": "1Б",
+              "street": "улица Кислова",
+              "street_id": "4504338361864654",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140513"
+        },
+        "address_name": "улица Кислова, 1Б",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "4504222397639786",
+            "name": "с. Дединово",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Дединово (Луховицы муниципальный округ), улица Кислова, 1Б",
+        "full_name": "Дединово, улица Кислова, 1Б",
+        "id": "70000001068298542",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1845 г.",
+              "id": "70030077012858217",
+              "name": "Церковь Казанской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.111487 55.047704,39.111487 55.047704)"
+                ],
+                "points": [
+                  "POINT(39.111487296374513 55.047704009248235)"
+                ],
+                "vectors": [
+                  "LINESTRING(39.111331 55.047704,39.111487 55.047704)"
+                ]
+              },
+              "id": "70030077109521267",
+              "is_primary": true,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077109519554"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 170,
+              "id": "70030076307425468",
+              "name": "Дединово-1",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Казанский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001068298541",
+          "name": "Казанский храм",
+          "primary": "Казанский храм"
+        },
+        "point": {
+          "lat": 55.04768,
+          "lon": 39.111792
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076266582298",
+          "components": [
+            {
+              "number": "20в",
+              "street": "Алпатьево село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140550"
+        },
+        "address_name": "Алпатьево село, 20в",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129367331",
+            "name": "с. Алпатьево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Алпатьево (Луховицы муниципальный округ), Алпатьево село, 20в",
+        "full_name": "Алпатьево, Алпатьево село, 20в",
+        "id": "70000001096216948",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1872 г.",
+              "id": "70030076961489186",
+              "name": "Церковь Казанской иконы Божией Матери",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 650,
+              "id": "70030076307417450",
+              "name": "с. Алпатьево",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Иконы Божией Матери Казанская в Алпатьево",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001096216947",
+          "name": "Церковь Иконы Божией Матери Казанская в Алпатьево",
+          "primary": "Церковь Иконы Божией Матери Казанская в Алпатьево"
+        },
+        "point": {
+          "lat": 54.884523,
+          "lon": 39.313694
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259808565",
+          "components": [
+            {
+              "number": "24",
+              "street": "Пионерская улица",
+              "street_id": "70030076248584180",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140478"
+        },
+        "address_name": "Пионерская улица, 24",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652362",
+            "name": "Коломна городской округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129367165",
+            "name": "с. Акатьево",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Акатьево (Коломна городской округ), Пионерская улица, 24",
+        "full_name": "Акатьево, Пионерская улица, 24",
+        "id": "70000001097006246",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(37.759374 54.899156,38.756203 54.97873)"
+                ],
+                "points": [
+                  "POINT(38.756202523526916 54.97872994521768)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.756048 54.978718,38.756203 54.97873)"
+                ]
+              },
+              "id": "70030077007585898",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077007586225"
+            },
+            {
+              "id": "70030077007586233"
+            },
+            {
+              "id": "70030076345992565"
+            },
+            {
+              "id": "70030076560913205"
+            },
+            {
+              "id": "70030076560913214"
+            },
+            {
+              "id": "70030077007586229"
+            },
+            {
+              "id": "70030076346276433"
+            },
+            {
+              "id": "70030076346281191"
+            },
+            {
+              "id": "70030077007586218"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 380,
+              "id": "70030076309891271",
+              "name": "с. Акатьево-1",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Серафима Саровского в Акатьеве",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001097006245",
+          "name": "Церковь Серафима Саровского в Акатьеве",
+          "primary": "Церковь Серафима Саровского в Акатьеве"
+        },
+        "point": {
+          "lat": 54.97875,
+          "lon": 38.756401
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076259795347",
+          "components": [
+            {
+              "number": "1д",
+              "street": "Совхозная улица",
+              "street_id": "70030076248583746",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "140542"
+        },
+        "address_name": "Совхозная улица, 1д",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447163",
+            "name": "Московская область",
+            "type": "region"
+          },
+          {
+            "id": "4504613239652366",
+            "name": "Луховицы муниципальный округ",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "moscow_region",
+            "id": "70030076129367323",
+            "name": "пос. Фруктовая",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Церковь Спаса Преображения",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Фруктовая (Луховицы муниципальный округ), Совхозная улица, 1д",
+        "full_name": "Фруктовая, Церковь Спаса Преображения",
+        "id": "70000001097026041",
+        "links": {
+          "attractions": [
+            {
+              "dates": "Построена в 1903-1909 гг.",
+              "id": "70030077012189876",
+              "name": "Церковь Преображения Господня",
+              "subtype_name": "интересное здание"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 480,
+              "id": "70030076307433839",
+              "name": "Станция Фруктовая",
+              "route_types": [
+                "bus"
+              ]
+            }
+          ]
+        },
+        "name": "Церковь Преображения Господня в Фруктовой",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001097026040",
+          "name": "Церковь Преображения Господня в Фруктовой",
+          "primary": "Церковь Преображения Господня в Фруктовой"
+        },
+        "point": {
+          "lat": 54.919625,
+          "lon": 39.26137
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      }
+    ],
+    "total": 49
+  }
+}

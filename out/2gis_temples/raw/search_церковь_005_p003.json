@@ -1,0 +1,415 @@
+{
+  "meta": {
+    "api_version": "3.0.19861",
+    "code": 200,
+    "issue_date": "20260228"
+  },
+  "result": {
+    "items": [
+      {
+        "address": {
+          "building_id": "70030076567804211",
+          "components": [
+            {
+              "number": "190",
+              "street": "Краснополье село",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301741"
+        },
+        "address_name": "Краснополье село, 190",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073746",
+            "name": "Кимовский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128017171",
+            "name": "с. Краснополье",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Краснополье (Новольвовское СП, Кимовский муниципальный район), Краснополье село, 190",
+        "full_name": "Краснополье, Краснополье село, 190",
+        "id": "70000001076083161",
+        "name": "Никольский храм",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001076083160",
+          "name": "Никольский храм",
+          "primary": "Никольский храм"
+        },
+        "point": {
+          "lat": 53.892686,
+          "lon": 38.597216
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Fri": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Mon": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Sat": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Sun": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Thu": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Tue": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "11:00"
+              }
+            ]
+          },
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "10:00",
+                "to": "11:00"
+              }
+            ]
+          }
+        },
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076567327561",
+          "components": [
+            {
+              "number": "22",
+              "street": "Красная площадь",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301740"
+        },
+        "address_name": "Красная площадь, 22",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073746",
+            "name": "Кимовский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128017430",
+            "name": "рп. Епифань",
+            "type": "settlement"
+          }
+        ],
+        "building_name": "Никольский собор",
+        "flags": {
+          "photos": true
+        },
+        "full_address_name": "Епифань (Епифанское СП, Кимовский муниципальный район), Красная площадь, 22",
+        "full_name": "Епифань, Никольский собор",
+        "id": "70000001104562714",
+        "links": {
+          "attractions": [
+            {
+              "id": "70030076711723721",
+              "name": "Никольский собор",
+              "subtype_name": "интересное здание"
+            }
+          ]
+        },
+        "name": "Никольский собор",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001104562713",
+          "name": "Никольский собор",
+          "primary": "Никольский собор"
+        },
+        "point": {
+          "lat": 53.826242,
+          "lon": 38.552923
+        },
+        "purpose_name": "Ремонтируемое здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          },
+          {
+            "alias": "interesnye_zdaniya",
+            "id": "112670",
+            "kind": "geo",
+            "name": "Интересные здания",
+            "parent_id": "112663",
+            "short_id": 112670
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076324872822",
+          "components": [
+            {
+              "comment": "с. Гремячее",
+              "type": "location"
+            }
+          ],
+          "postcode": "301682"
+        },
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073749",
+            "name": "Новомосковск городской округ",
+            "type": "district_area"
+          },
+          {
+            "id": "70030076128016453",
+            "name": "с. Гремячее",
+            "type": "settlement"
+          }
+        ],
+        "flags": {
+          "photos": true
+        },
+        "full_name": "Гремячее, Строящееся здание",
+        "id": "70000001111285722",
+        "name": "Церковь Николая Чудотворца",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001111285721",
+          "name": "Церковь Николая Чудотворца",
+          "primary": "Церковь Николая Чудотворца"
+        },
+        "point": {
+          "lat": 54.133089,
+          "lon": 38.663679
+        },
+        "purpose_name": "Строящееся здание",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "type": "branch"
+      },
+      {
+        "address": {
+          "building_id": "70030076358502960",
+          "components": [
+            {
+              "number": "1",
+              "street": "улица Пушкина",
+              "street_id": "5067288315170807",
+              "type": "street_number"
+            }
+          ],
+          "postcode": "301607"
+        },
+        "address_name": "улица Пушкина, 1",
+        "adm_div": [
+          {
+            "id": "1",
+            "name": "Россия",
+            "type": "country"
+          },
+          {
+            "id": "1267655302447183",
+            "name": "Тульская область",
+            "type": "region"
+          },
+          {
+            "id": "5067563193073747",
+            "name": "Узловский муниципальный район",
+            "type": "district_area"
+          },
+          {
+            "city_alias": "uzlovaya",
+            "flags": {
+              "is_district_area_center": true
+            },
+            "id": "5067172351050074",
+            "name": "Узловая",
+            "type": "city"
+          }
+        ],
+        "flags": {
+          "photos": true,
+          "temporary_closed": "unknown"
+        },
+        "full_address_name": "Узловая (город Узловая ГП, Узловский муниципальный район), улица Пушкина, 1",
+        "full_name": "Узловая, улица Пушкина, 1",
+        "id": "70000001061270913",
+        "links": {
+          "entrances": [
+            {
+              "geometry": {
+                "normals": [
+                  "LINESTRING(38.010526 52.993443,38.182785 53.978495)"
+                ],
+                "points": [
+                  "POINT(38.182785150296731 53.978494930433378)"
+                ],
+                "vectors": [
+                  "LINESTRING(38.18277 53.978406,38.182785 53.978495)"
+                ]
+              },
+              "id": "70030076592501914",
+              "is_primary": false,
+              "is_visible_on_map": true
+            }
+          ],
+          "nearest_parking": [
+            {
+              "id": "70030077111222270"
+            },
+            {
+              "id": "70030076323904357"
+            },
+            {
+              "id": "70030076323904345"
+            },
+            {
+              "id": "70030076220448364"
+            },
+            {
+              "id": "70030076142434982"
+            },
+            {
+              "id": "70030076323904358"
+            },
+            {
+              "id": "70030076220448350"
+            }
+          ],
+          "nearest_stations": [
+            {
+              "distance": 650,
+              "id": "5067335559807667",
+              "name": "Больница",
+              "route_types": [
+                "bus",
+                "shuttle_bus"
+              ]
+            }
+          ]
+        },
+        "name": "Православный приход храма Святой Блаженной Матроны",
+        "org": {
+          "branch_count": 1,
+          "id": "70000001061270912",
+          "name": "Православный приход храма Святой Блаженной Матроны, МРО"
+        },
+        "point": {
+          "lat": 53.978545,
+          "lon": 38.182793
+        },
+        "purpose_name": "Религиозное сооружение",
+        "rubrics": [
+          {
+            "alias": "khramy_sobory_cerkvi",
+            "id": "194",
+            "kind": "primary",
+            "name": "Храмы / Соборы / Церкви",
+            "parent_id": "4",
+            "short_id": 194
+          }
+        ],
+        "schedule": {
+          "Wed": {
+            "working_hours": [
+              {
+                "from": "15:00",
+                "to": "17:00"
+              }
+            ]
+          },
+          "comment": "летний период: ср 18:00-19:00"
+        },
+        "type": "branch"
+      }
+    ],
+    "total": 24
+  }
+}
